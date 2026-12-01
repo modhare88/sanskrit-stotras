@@ -1,0 +1,1562 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Kaupina Panchakam — Sanskrit Stotras: “वेदान्तवाक्येषु सदा रमन्तो” — English and Marathi translation, word-by-word analysis and commentary. Sanskrit Stotras Study.">
+<title>Kaupina Panchakam — Sanskrit Stotras</title>
+<style>:root{
+  --paper:#faf6ee; --ink:#2b241c; --muted:#6f6355;
+  --accent:#9a3b1e; --accent-soft:#f5e7d2; --card:#fffdf8;
+  --border:#e5d9c3; --gold:#a8791f;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);
+  font-family:Georgia,'Times New Roman','Noto Serif Devanagari','Tiro Devanagari Sanskrit',serif;
+  line-height:1.7;font-size:17px}
+.deva{font-family:'Tiro Devanagari Sanskrit','Noto Sans Devanagari','Noto Serif Devanagari','Kokila','Mangal',serif}
+.wrap{max-width:780px;margin:0 auto;padding:1.25rem 1.25rem 4rem}
+a{color:var(--accent)}
+.view{display:none}
+.view.active{display:block}
+.view:target{display:block}
+.apphead{display:flex;align-items:center;justify-content:space-between;gap:.6rem;
+  padding:.9rem 0;border-bottom:1px solid var(--border);margin-bottom:1.2rem}
+.apphead a.brand{text-decoration:none;color:var(--ink);font-weight:bold;font-size:1.1rem}
+.apphead a.brand span{color:var(--accent)}
+.topbar{display:flex;align-items:center;gap:.6rem;flex-wrap:wrap;
+  font-size:.95rem;margin-bottom:.6rem}
+.topbar .crumb{color:var(--muted);text-decoration:none}
+.topbar .crumb:hover{color:var(--accent)}
+.topbar .here{font-weight:bold}
+.verse-block{background:var(--card);border:1px solid var(--border);border-radius:12px;
+  padding:1.75rem 1.5rem;text-align:center;margin:1.5rem 0;box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.verse-deva{font-size:1.65rem;line-height:2.1;color:var(--ink)}
+.verse-iast{font-style:italic;color:var(--muted);margin-top:.9rem;line-height:1.9}
+.verse-trans{margin-top:1rem;padding-top:1rem;border-top:1px dashed var(--border);
+  font-size:1.05rem;text-align:left}
+.verse-vigraha{margin-top:.9rem;padding:.8rem 1rem;background:#f7f1e3;border-radius:8px;text-align:left}
+.verse-vigraha .lbl{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.3rem}
+.verse-vigraha .deva{font-size:1.15rem;line-height:2}
+.vig-iast{font-style:italic;color:var(--muted);font-size:.9rem;margin-top:.3rem}
+.trans-label{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.2rem}
+.lang-mr{margin-top:.7rem}
+body[data-lang="en"] .lang-mr{display:none}
+body[data-lang="mr"] .lang-en{display:none}
+.langset{display:flex;gap:.25rem;background:var(--accent-soft);border-radius:20px;padding:.2rem}
+.langset button{border:0;background:transparent;border-radius:14px;padding:.25rem .7rem;
+  font-size:.8rem;cursor:pointer;color:var(--muted);font-family:inherit}
+.langset button.on{background:var(--card);color:var(--accent);font-weight:bold;
+  box-shadow:0 1px 3px rgba(0,0,0,.12)}
+h1{font-size:1.9rem;margin:.4rem 0 .2rem}
+h2{font-size:1.3rem;color:var(--accent);margin:2.2rem 0 .8rem;
+  padding-bottom:.3rem;border-bottom:2px solid var(--accent-soft)}
+.meta{color:var(--muted);font-size:.95rem}
+.word{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.1rem;margin:0 0 .9rem}
+.word-head{display:flex;align-items:baseline;gap:.8rem;flex-wrap:wrap}
+.word-deva{font-size:1.35rem;font-weight:bold;color:var(--accent)}
+.word-iast{font-style:italic;color:var(--muted)}
+.word-grammar{display:inline-block;font-size:.8rem;background:var(--accent-soft);
+  color:#7a4a12;border-radius:20px;padding:.1rem .7rem;margin:.5rem 0}
+.word-meaning{margin:.4rem 0}
+.word-form{font-size:.85rem;color:var(--muted);font-style:italic}
+.word-usage{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin-top:.7rem}
+.word-usage .deva{font-size:1.1rem}
+.usage-iast{font-style:italic;color:var(--muted);font-size:.92rem}
+.usage-meaning{font-size:.95rem}
+.word-xref{font-size:.85rem;color:var(--muted);margin-top:.5rem}
+.commentary{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.2rem;margin:0 0 .9rem}
+.commentary .src{font-weight:bold;color:var(--accent);font-size:.95rem;
+  text-transform:uppercase;letter-spacing:.04em}
+.stotra-card{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:12px;padding:1.4rem;margin:0 0 1rem;text-decoration:none;color:var(--ink);
+  box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.stotra-card:hover{border-color:var(--accent)}
+.stotra-card h3{margin:0 0 .2rem;font-size:1.4rem;color:var(--accent)}
+.stotra-card .deva{font-size:1.2rem;color:var(--muted)}
+.verse-link{display:flex;gap:1rem;align-items:baseline;background:var(--card);
+  border:1px solid var(--border);border-radius:10px;padding:.9rem 1.1rem;
+  margin:0 0 .7rem;text-decoration:none;color:var(--ink)}
+.verse-link:hover{border-color:var(--accent)}
+.verse-num{font-weight:bold;color:var(--accent);min-width:4.5rem;flex-shrink:0}
+.verse-first{font-size:1.05rem}
+.pagenav{display:grid;grid-template-columns:1fr 1fr;gap:.8rem;margin-top:2.5rem}
+.pagenav a{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:10px;padding:.8rem 1rem;text-decoration:none;color:var(--ink)}
+.pagenav a:hover{border-color:var(--accent)}
+.pagenav .lbl{font-size:.8rem;color:var(--muted);text-transform:uppercase;letter-spacing:.05em}
+.pagenav .next{text-align:right}
+.footer{margin-top:3rem;padding-top:1rem;border-top:1px solid var(--border);
+  color:var(--muted);font-size:.85rem;text-align:center}
+.catch{font-size:1.25rem;color:var(--accent);margin:2.2rem 0 .7rem;
+  padding-bottom:.25rem;border-bottom:2px solid var(--accent-soft)}
+.libsearch{position:sticky;top:0;background:var(--paper);padding:.7rem 0 .4rem;z-index:5}
+.libsearch input{width:100%;font-family:inherit;font-size:1.05rem;padding:.7rem 1rem;
+  border:1px solid var(--border);border-radius:24px;background:var(--card);color:var(--ink)}
+.libsearch input:focus{outline:none;border-color:var(--accent)}
+.librow{display:flex;align-items:center;gap:.6rem;margin-top:.5rem;flex-wrap:wrap}
+.libfilters{display:flex;gap:.5rem;flex-wrap:wrap;margin-top:.5rem}
+.libfilters select{font-family:inherit;font-size:.9rem;padding:.4rem .6rem;
+  border:1px solid var(--border);border-radius:16px;background:var(--card);color:var(--ink)}
+.libfilters select:focus{outline:none;border-color:var(--accent)}
+.libcount{font-size:.85rem;color:var(--muted)}
+.libclear{border:1px solid var(--border);background:var(--card);border-radius:16px;
+  padding:.25rem .8rem;font-size:.85rem;cursor:pointer;color:var(--muted);font-family:inherit}
+.libclear:hover{color:var(--accent);border-color:var(--accent)}
+.catchips{display:flex;flex-wrap:wrap;gap:.45rem;margin:.9rem 0 .4rem}
+.catchips a{font-size:.85rem;text-decoration:none;color:var(--ink);background:var(--card);
+  border:1px solid var(--border);border-radius:18px;padding:.28rem .8rem}
+.catchips a:hover{border-color:var(--accent);color:var(--accent)}
+.catchips a .n{color:var(--muted);font-size:.78rem}
+.catdesc{font-size:.92rem;color:var(--muted);margin:-.4rem 0 .8rem}
+.libnoresults{display:none;background:var(--card);border:1px solid var(--border);
+  border-radius:12px;padding:1.5rem;text-align:center;color:var(--muted);margin-top:1rem}
+.hide{display:none!important}
+@media (max-width:600px){ .verse-deva{font-size:1.35rem} h1{font-size:1.5rem} }
+@media print{ .apphead,.pagenav{display:none} }
+.jayjay{text-align:center;color:var(--accent);font-size:1.2rem;letter-spacing:.02em;margin:.2rem 0 1.1rem}
+.jayjay.end{margin:2rem 0 1rem}
+.goto{display:flex;gap:.5rem;align-items:center;flex-wrap:wrap;margin:.9rem 0 .4rem;font-size:.92rem;color:var(--muted)}
+.goto select,.goto input{font:inherit;font-size:.92rem;padding:.2rem .5rem;border:1px solid var(--border);border-radius:8px;background:var(--card);color:var(--ink)}
+.goto input{width:4.5rem}.goto button{font:inherit;font-size:.88rem;border:0;border-radius:14px;padding:.25rem .9rem;background:var(--accent);color:#fff;cursor:pointer}
+body[data-lang="both"] .goto .bl-mr{display:inline;margin:0}body[data-lang="both"] .goto .bl-mr::before{content:" / ";opacity:.6}
+body[data-lang="both"] .verse-num .bl-mr,body[data-lang="both"] .meta .bl-mr{display:inline;margin-top:0}
+body[data-lang="both"] .verse-num .bl-mr::before,body[data-lang="both"] .meta .bl-mr::before{content:" / ";font-weight:normal;opacity:.6}
+body[data-lang="both"] .tag .bl-mr,body[data-lang="both"] .toc a .bl-mr{display:inline;margin:0}
+body[data-lang="both"] .tag .bl-mr::before,body[data-lang="both"] .toc a .bl-mr::before{content:" / ";opacity:.6}
+body[data-lang="both"] .verse-link{flex-wrap:wrap;row-gap:.3rem}body[data-lang="both"] .verse-link .verse-num{min-width:0}
+body[data-lang="both"] .verse-link>span:last-child{flex:1 1 16rem}
+/*CSS-POLISH-2*/body[data-lang="both"] .bl-mr{display:block;margin-top:.12em}/*CSS-BLOCK*/</style>
+</head>
+<body data-lang="both">
+<div class="wrap">
+<div class="apphead">
+  <a class="brand" href="../index.html"><span>&#x1FA94;</span> <span class="bl-en lang-en">Sanskrit Stotras</span><span class="bl-mr lang-mr">संस्कृत स्तोत्रे</span></a>
+  <div class="langset" role="group" aria-label="Language">
+    <button type="button" data-setlang="en">EN</button><button type="button" data-setlang="both" class="on">EN + मराठी</button><button type="button" data-setlang="mr">मराठी</button>
+  </div>
+</div>
+<div class="jayjay deva">॥ श्रीगुरुभ्यो नमः ॥</div>
+
+<section class="view active" id="stotra-kaupina-panchakam" data-title="Kaupina Panchakam — Sanskrit Stotras">
+<div class="topbar">
+  <a class="crumb" href="../index.html"><span class="bl-en lang-en">Library</span><span class="bl-mr lang-mr">ग्रंथालय</span></a><span>&rsaquo;</span>
+  <span class="here"><span class="bl-en lang-en">Kaupina Panchakam</span><span class="bl-mr lang-mr">कौपीनपञ्चकम्</span></span>
+</div>
+<h1><span class="bl-en lang-en">Kaupina Panchakam</span><span class="bl-mr lang-mr">कौपीनपञ्चकम्</span></h1>
+<div class="deva" style="font-size:1.4rem;color:var(--muted)">कौपीनपञ्चकम्</div>
+<p class="meta"><span class="bl-en lang-en">Advaita &amp; Vedantic Stotras · Source: sanskritdocuments.org — &#x27;kaupīna-pañcakam athavā yati-pañcakam (sārtham, śaṅkarācāryakṛtam)&#x27;, encoded from Swami Nikhilananda&#x27;s &#x27;Self-Knowledge of Adi Sankaracharya&#x27; (Ramakrishna Math, Madras, 1967) · 5 verses</span><span class="bl-mr lang-mr">अद्वैत आणि वेदान्त स्तोत्रे · स्रोत: sanskritdocuments.org — &#x27;kaupīna-pañcakam athavā yati-pañcakam (sārtham, śaṅkarācāryakṛtam)&#x27;, encoded from Swami Nikhilananda&#x27;s &#x27;Self-Knowledge of Adi Sankaracharya&#x27; (Ramakrishna Math, Madras, 1967) · 5 श्लोक</span></p>
+<p>The Kaupina Panchakam — &#x27;Five Verses on the Loincloth&#x27; — is one of Adi Shankara&#x27;s shortest and sharpest works, also known as the Yati Panchakam, &#x27;Five Verses on the Renunciate&#x27;. In five compact verses it paints the portrait of the true sannyasin: a man whose only garment is a kaupina (the small strip of cloth worn by ascetics) and whose only wealth is the Self. Every verse closes with the same refrain — kaupīnavantaḥ khalu bhāgyavantaḥ, &#x27;blessed indeed is the wearer of the loincloth&#x27; — while the opening lines describe, in turn, his delight in Vedanta, his indifference to comfort and wealth, his bliss in the Self, his witness-consciousness, and his constant meditation on &#x27;I am Brahman&#x27;.</p>
+<h2 ><span class="lang-en">Verses</span><span class="lang-mr"><br>श्लोक</span></h2>
+
+<a class="verse-link" href="#verse-kaupina-panchakam-1">
+  <span class="verse-num"><span class="bl-en lang-en">Verse 1</span><span class="bl-mr lang-mr">श्लोक 1</span></span>
+  <span class="deva verse-first">वेदान्तवाक्येषु सदा रमन्तो</span>
+</a>
+<a class="verse-link" href="#verse-kaupina-panchakam-2">
+  <span class="verse-num"><span class="bl-en lang-en">Verse 2</span><span class="bl-mr lang-mr">श्लोक 2</span></span>
+  <span class="deva verse-first">मूलं तरोः केवलमाश्रयन्तः</span>
+</a>
+<a class="verse-link" href="#verse-kaupina-panchakam-3">
+  <span class="verse-num"><span class="bl-en lang-en">Verse 3</span><span class="bl-mr lang-mr">श्लोक 3</span></span>
+  <span class="deva verse-first">स्वानन्दभावे परितुष्टिमन्तः</span>
+</a>
+<a class="verse-link" href="#verse-kaupina-panchakam-4">
+  <span class="verse-num"><span class="bl-en lang-en">Verse 4</span><span class="bl-mr lang-mr">श्लोक 4</span></span>
+  <span class="deva verse-first">देहादिभावं परिवर्तयन्तः</span>
+</a>
+<a class="verse-link" href="#verse-kaupina-panchakam-5">
+  <span class="verse-num"><span class="bl-en lang-en">Verse 5</span><span class="bl-mr lang-mr">श्लोक 5</span></span>
+  <span class="deva verse-first">ब्रह्माक्षरं पावनमुच्चरन्तो</span>
+</a>
+</section>
+
+<section class="view" id="verse-kaupina-panchakam-1" data-title="Verse 1 — Kaupina Panchakam">
+<div class="topbar">
+  <a class="crumb" href="../index.html"><span class="bl-en lang-en">Library</span><span class="bl-mr lang-mr">ग्रंथालय</span></a><span>&rsaquo;</span>
+  <a class="crumb" href="#stotra-kaupina-panchakam"><span class="bl-en lang-en">Kaupina Panchakam</span><span class="bl-mr lang-mr">कौपिन पन्छकम</span></a><span>&rsaquo;</span>
+  <span class="here"><span class="bl-en lang-en">Verse 1</span><span class="bl-mr lang-mr">श्लोक 1</span></span>
+</div>
+<h1><span class="bl-en lang-en">Verse 1</span><span class="bl-mr lang-mr">श्लोक 1</span> <span class="meta">of 5</span></h1>
+<div class="verse-block">
+  <div class="deva verse-deva">वेदान्तवाक्येषु सदा रमन्तो<br>भिक्षान्नमात्रेण च तुष्टिमन्तः ।<br>विशोकमन्तःकरणे चरन्तः<br>कौपीनवन्तः खलु भाग्यवन्तः ॥ १॥</div>
+  <div class="verse-iast">vedāntavākyeṣu sadā ramanto<br>bhikṣānnamātreṇa ca tuṣṭimantaḥ /<br>viśokamantaḥkaraṇe carantaḥ<br>kaupīnavantaḥ khalu bhāgyavantaḥ // 1 //</div>
+  <div class="verse-vigraha"><div class="lbl"><span class="bl-en lang-en">सन्धिविग्रह · sandhi-vigraha (word by word)</span><span class="bl-mr lang-mr">सन्धिविग्रह · संधी सोडवून शब्दशः</span></div><div class="deva">वेदान्त-वाक्येषु सदा रमन्तः<br>भिक्षा-अन्न-मात्रेण च तुष्टिमन्तः ।<br>विशोकम् अन्तःकरणे चरन्तः<br>कौपीनवन्तः खलु भाग्यवन्तः ॥</div><div class="vig-iast">vedānta-vākyeṣu sadā ramantaḥ<br>bhikṣā-anna-mātreṇa ca tuṣṭimantaḥ |<br>viśokam antaḥkaraṇe carantaḥ<br>kaupīnavantaḥ khalu bhāgyavantaḥ //</div></div>
+  <div class="verse-vigraha"><div class="lbl"><span class="bl-en lang-en">अन्वय · anvaya (prose order)</span><span class="bl-mr lang-mr">अन्वय · गद्य क्रम</span></div><div class="deva">वेदान्त-वाक्येषु सदा रमन्तः भिक्षा-अन्न-मात्रेण च तुष्टिमन्तः विशोकम् अन्तःकरणे चरन्तः कौपीनवन्तः खलु भाग्यवन्तः (अस्ति) ।</div><div class="vig-iast">vedānta-vākyeṣu sadā ramantaḥ bhikṣā-anna-mātreṇa ca tuṣṭimantaḥ viśokam antaḥkaraṇe carantaḥ kaupīnavantaḥ khalu bhāgyavantaḥ (asti) ।</div></div>
+  <div class="verse-trans"><div class="lang-en"><div class="trans-label">English</div><p>Ever delighting in the words of Vedanta, ever content with mere alms-food, moving about with a sorrow-free heart — blessed indeed is the wearer of the loincloth.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>वेदान्ताच्या वाक्यांत सदैव रममाण, भिक्षेच्या अन्नानेच संतुष्ट, शोकविरहित अंतःकरणाने विचरण करणारा — खरोखरच भाग्यवान आहे कौपीन धारण करणारा.</p></div></div>
+</div>
+
+<h2><span class="bl-en lang-en">Word by word</span><span class="bl-mr lang-mr">शब्दार्थ</span></h2>
+
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">वेदान्त</span>
+    <span class="word-iast">vedānta</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">noun · masculine · compound of वेद (&#x27;knowledge, the Vedas&#x27;) + अन्त (&#x27;end&#x27;)</span><span class="bl-mr lang-mr">नाम · पुल्लिंगी · समास वेद चे ('ज्ञान, Vedas') + अन्त ('अंत')</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: वेदान्त in वेदान्तवाक्येषु</span><span class="bl-mr lang-mr">या श्लोकात: वेदान्त in वेदान्तवाक्येषु</span></div>
+  <p class="word-meaning lang-en">Vedānta — &#x27;the end of the Veda&#x27;; the Upanishads and the non-dual philosophy founded on them</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>वेदान्त — &#x27;वेदाचा अंत&#x27;; उपनिषदे आणि त्यांवर आधारलेले अद्वैत तत्त्वज्ञान</p>
+  <div class="word-usage">
+    <div class="deva">वेदान्तः ब्रह्मज्ञानं बोधयति।</div>
+    <div class="usage-iast">vedāntaḥ brahmajñānaṃ bodhayati.</div>
+    <div class="usage-meaning lang-en">Vedanta teaches the knowledge of Brahman.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>वेदान्त ब्रह्मज्ञान शिकवतो.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">वाक्य</span>
+    <span class="word-iast">vākya</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">noun · neuter · locative plural of वाक्य</span><span class="bl-mr lang-mr">वाक्य चे नाम · नपुंसकलिंगी · सप्तमी अनेकवचन रूप</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: वाक्य in वाक्येषु (locative plural)</span><span class="bl-mr lang-mr">या श्लोकात: वाक्य in वाक्येषु (सप्तमी अनेकवचन)</span></div>
+  <p class="word-meaning lang-en">word, statement, utterance; a sentence of scripture</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>वाक्य, विधान, उच्चार; शास्त्राचे वचन</p>
+  <div class="word-usage">
+    <div class="deva">गुरोर्वाक्यं शिष्यः शृणोति।</div>
+    <div class="usage-iast">gurorvākyaṃ śiṣyaḥ śṛṇoti.</div>
+    <div class="usage-meaning lang-en">The student hears the guru&#x27;s word.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>शिष्य गुरूंचे वाक्य ऐकतो.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">सदा</span>
+    <span class="word-iast">sadā</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">indeclinable (avyaya)</span><span class="bl-mr lang-mr">अव्यय (avyaya)</span></span></div>
+  
+  <p class="word-meaning lang-en">always, ever, at all times</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>सदैव, नेहमी, सर्वकाळ</p>
+  <div class="word-usage">
+    <div class="deva">सदा सत्यं वद।</div>
+    <div class="usage-iast">sadā satyaṃ vada.</div>
+    <div class="usage-meaning lang-en">Always speak the truth.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>नेहमी सत्य बोल.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">रमन्तः</span>
+    <span class="word-iast">ramantaḥ</span>
+  </div>
+  <div><span class="word-grammar">present participle · masculine · nominative plural of √रम् (&#x27;to delight, play&#x27;)</span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: रमन्तो (रमन्तः before voiced sounds)</span><span class="bl-mr lang-mr">या श्लोकात: रमन्तो (रमन्तः before voiced sounds)</span></div>
+  <p class="word-meaning lang-en">delighting, rejoicing, taking delight in</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>रममाण, आनंद घेत असलेले, खेळणारे</p>
+  <div class="word-usage">
+    <div class="deva">बालाः उद्याने रमन्ते।</div>
+    <div class="usage-iast">bālāḥ udyāne ramante.</div>
+    <div class="usage-meaning lang-en">The children play in the garden.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>मुले बागेत खेळतात.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">भिक्षा</span>
+    <span class="word-iast">bhikṣā</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">noun · feminine</span><span class="bl-mr lang-mr">नाम · स्त्रीलिंगी</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: भिक्षा in भिक्षान्नमात्रेण</span><span class="bl-mr lang-mr">या श्लोकात: भिक्षा in भिक्षान्नमात्रेण</span></div>
+  <p class="word-meaning lang-en">begging, alms</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>भिक्षा, भीक</p>
+  <div class="word-usage">
+    <div class="deva">यतिः भिक्षां चरति।</div>
+    <div class="usage-iast">yatiḥ bhikṣāṃ carati.</div>
+    <div class="usage-meaning lang-en">The ascetic goes begging for alms.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>यती भिक्षा मागतो.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">अन्न</span>
+    <span class="word-iast">anna</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">noun · neuter</span><span class="bl-mr lang-mr">नाम · नपुंसकलिंगी</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: अन्न in भिक्षान्नमात्रेण</span><span class="bl-mr lang-mr">या श्लोकात: अन्न in भिक्षान्नमात्रेण</span></div>
+  <p class="word-meaning lang-en">food, grain, cooked rice</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>अन्न, धान्य, शिजवलेला भात</p>
+  <div class="word-usage">
+    <div class="deva">अन्नं ब्रह्मेति वेदः।</div>
+    <div class="usage-iast">annaṃ brahmeti vedaḥ.</div>
+    <div class="usage-meaning lang-en">Food is Brahman, says the Veda.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>अन्न हेच ब्रह्म, असे वेद म्हणतो.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">मात्र</span>
+    <span class="word-iast">mātra</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">noun · neuter · instrumental singular of मात्रा</span><span class="bl-mr lang-mr">मात्रा चे नाम · नपुंसकलिंगी · तृतीया एकवचन रूप</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: मात्र in मात्रेण (instrumental singular)</span><span class="bl-mr lang-mr">या श्लोकात: मात्र in मात्रेण (तृतीया एकवचन)</span></div>
+  <p class="word-meaning lang-en">mere, only; a measure, a trifle</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>केवळ, फक्त; माप, अल्प प्रमाण</p>
+  <div class="word-usage">
+    <div class="deva">किञ्चिन्मात्रं जलं देहि।</div>
+    <div class="usage-iast">kiñcinmātraṃ jalaṃ dehi.</div>
+    <div class="usage-meaning lang-en">Give me just a little water.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>मला थोडेसे पाणी दे.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">च</span>
+    <span class="word-iast">ca</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">indeclinable (avyaya)</span><span class="bl-mr lang-mr">अव्यय (avyaya)</span></span></div>
+  
+  <p class="word-meaning lang-en">and, also</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>आणि, तसेच</p>
+  <div class="word-usage">
+    <div class="deva">रामश्च कृष्णश्च गच्छतः।</div>
+    <div class="usage-iast">rāmaśca kṛṣṇaśca gacchataḥ.</div>
+    <div class="usage-meaning lang-en">Rama and Krishna go.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>राम आणि कृष्ण जातात.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">तुष्टिमन्तः</span>
+    <span class="word-iast">tuṣṭimantaḥ</span>
+  </div>
+  <div><span class="word-grammar">adjective · masculine · nominative plural; तुष्टि (&#x27;contentment&#x27;) + मतुप् suffix</span></div>
+  
+  <p class="word-meaning lang-en">contented, satisfied</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>संतुष्ट, तृप्त</p>
+  <div class="word-usage">
+    <div class="deva">तुष्टिमान् नरः सुखी भवति।</div>
+    <div class="usage-iast">tuṣṭimān naraḥ sukhī bhavati.</div>
+    <div class="usage-meaning lang-en">A contented man is happy.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>संतुष्ट माणूस सुखी असतो.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">विशोक</span>
+    <span class="word-iast">viśoka</span>
+  </div>
+  <div><span class="word-grammar">adjective · वि (&#x27;free from&#x27;) + शोक (&#x27;sorrow&#x27;)</span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: विशोक in विशोकम् (accusative, agreeing with अन्तःकरणम्)</span><span class="bl-mr lang-mr">या श्लोकात: विशोक in विशोकम् (accusative, agreeing with अन्तःकरणम्)</span></div>
+  <p class="word-meaning lang-en">free from sorrow, grief-free</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>शोकविरहित, दुःखरहित</p>
+  <div class="word-usage">
+    <div class="deva">ज्ञानी विशोकः भवति।</div>
+    <div class="usage-iast">jñānī viśokaḥ bhavati.</div>
+    <div class="usage-meaning lang-en">The knower is free from sorrow.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>ज्ञानी शोकविरहित असतो.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">अन्तःकरण</span>
+    <span class="word-iast">antaḥkaraṇa</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">noun · neuter · locative singular of अन्तःकरण</span><span class="bl-mr lang-mr">अन्तःकरण चे नाम · नपुंसकलिंगी · सप्तमी एकवचन रूप</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: अन्तःकरण in अन्तःकरणे (locative singular)</span><span class="bl-mr lang-mr">या श्लोकात: अन्तःकरण in अन्तःकरणे (सप्तमी एकवचन)</span></div>
+  <p class="word-meaning lang-en">the inner organ; the mind-heart (mind, intellect, ego, memory together)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>अंतःकरण; मन, बुद्धी, अहंकार, चित्त यांचा समूह</p>
+  <div class="word-usage">
+    <div class="deva">अन्तःकरणं शुद्धं कुरु।</div>
+    <div class="usage-iast">antaḥkaraṇaṃ śuddhaṃ kuru.</div>
+    <div class="usage-meaning lang-en">Make the inner organ pure.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>अंतःकरण शुद्ध कर.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">चरन्तः</span>
+    <span class="word-iast">carantaḥ</span>
+  </div>
+  <div><span class="word-grammar">present participle · masculine · nominative plural of √चर् (&#x27;to move, roam&#x27;)</span></div>
+  
+  <p class="word-meaning lang-en">moving, wandering, roaming about</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>विचरण करणारे, फिरणारे</p>
+  <div class="word-usage">
+    <div class="deva">मृगाः वने चरन्ति।</div>
+    <div class="usage-iast">mṛgāḥ vane caranti.</div>
+    <div class="usage-meaning lang-en">The deer roam in the forest.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>हरिणे जंगलात फिरतात.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">कौपीनवन्तः</span>
+    <span class="word-iast">kaupīnavantaḥ</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">adjective · masculine · nominative plural; कौपीन + मतुप् suffix</span><span class="bl-mr lang-mr">विशेषण · पुल्लिंगी · प्रथमा अनेकवचन; कौपीन + मतुप् प्रत्यय</span></span></div>
+  
+  <p class="word-meaning lang-en">wearing the kaupīna — the small loincloth of the renunciate</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>कौपीन धारण करणारे — संन्याशाचे लहान लंगोट</p>
+  <div class="word-usage">
+    <div class="deva">कौपीनवान् यतिः न किञ्चिदिच्छति।</div>
+    <div class="usage-iast">kaupīnavān yatiḥ na kiñcidicchati.</div>
+    <div class="usage-meaning lang-en">The loincloth-wearing ascetic desires nothing.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>कौपीन धारण करणारा यती काहीही इच्छित नाही.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">खलु</span>
+    <span class="word-iast">khalu</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">indeclinable (avyaya)</span><span class="bl-mr lang-mr">अव्यय (avyaya)</span></span></div>
+  
+  <p class="word-meaning lang-en">indeed, surely, certainly</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>खरोखरच, नक्कीच, अवश्य</p>
+  <div class="word-usage">
+    <div class="deva">खलु सत्यमेतत्।</div>
+    <div class="usage-iast">khalu satyametat.</div>
+    <div class="usage-meaning lang-en">This is indeed true.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>हे खरोखरच सत्य आहे.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">भाग्यवन्तः</span>
+    <span class="word-iast">bhāgyavantaḥ</span>
+  </div>
+  <div><span class="word-grammar">adjective · masculine · nominative plural; भाग्य (&#x27;fortune&#x27;) + मतुप् suffix</span></div>
+  
+  <p class="word-meaning lang-en">fortunate, blessed</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>भाग्यवान, धन्य</p>
+  <div class="word-usage">
+    <div class="deva">भाग्यवान् सः यः सन्तुष्टः।</div>
+    <div class="usage-iast">bhāgyavān saḥ yaḥ santuṣṭaḥ.</div>
+    <div class="usage-meaning lang-en">Blessed is he who is content.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>जो संतुष्ट तो भाग्यवान.</div>
+  </div>
+  
+</article>
+
+<h2><span class="bl-en lang-en">Spiritual meaning</span><span class="bl-mr lang-mr">आध्यात्मिक अर्थ</span></h2>
+<div class="lang-en"><div class="trans-label">English</div><p>The first verse lays the whole philosophy of the panchakam in a single picture. The renunciate&#x27;s &#x27;play&#x27; (ram-) is not in the world but in the sentences of Vedanta — tat tvam asi and its kin. His contentment is not won by acquiring more but by needing less: &#x27;mere alms-food&#x27; suffices. And the result is a heart without sorrow (viśoka): sorrow needs an address — a possession, a plan, a person — and he has cancelled all three. The refrain then delivers Shankara&#x27;s verdict: this man, owning nothing, is the fortunate one.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>पहिला श्लोक संपूर्ण पञ्चकमाचे तत्त्वज्ञान एकाच चित्रात मांडतो. संन्याशाचा &#x27;खेळ&#x27; (रम्) जगात नाही, तर वेदान्ताच्या वाक्यांत आहे — तत्त्वमसि वगैरे. त्याचा संतोष अधिक मिळवून नव्हे, तर कमी गरज ठेवून मिळतो: &#x27;केवळ भिक्षेचे अन्न&#x27; पुरेसे ठरते. आणि परिणाम म्हणजे शोकविरहित (विशोक) हृदय: शोकाला पत्ता लागतो — संपत्ती, योजना, व्यक्ती — आणि त्याने तिन्ही रद्द केले आहेत. मग घोषवाक्य शंकरांचा निकाल देते: काहीही नसलेला हा माणूसच भाग्यवान आहे.</p></div>
+
+<h2><span class="bl-en lang-en">Commentaries</span><span class="bl-mr lang-mr">टीका</span></h2>
+<div class="commentary"><div class="src">Śaṅkara — the method of the verse</div><div class="lang-en"><p>Shankara begins not with austerity but with delight: vedāntavākyeṣu sadā ramante. The renunciate&#x27;s play is in the great sentences of the Upanishads. The point is programmatic for the whole panchakam: vairagya is not gloom; it is the transfer of delight from objects to the Self. A man who has found the greater joy does not need to be told to leave the lesser.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>शंकर तपश्चर्येने नव्हे, तर आनंदाने सुरुवात करतात: वेदान्तवाक्येषु सदा रमन्ते. संन्याशाचा खेळ उपनिषदांच्या महावाक्यांत आहे. संपूर्ण पञ्चकमासाठी हा कार्यक्रम ठरतो: वैराग्य म्हणजे उदासीनता नव्हे; वस्तूंपासून आत्म्याकडे आनंदाचे स्थानांतरण आहे. ज्याला मोठा आनंद सापडला, त्याला लहान सोडायला सांगण्याची गरज नाही.</p></div></div><div class="commentary"><div class="src">Vivekananda — fearlessness</div><div class="lang-en"><p>Vivekananda read this refrain as the charter of the sannyasin&#x27;s fearlessness: the man in the loincloth is bhāgyavān, blessed, precisely because there is nothing left in him for fortune to take away. He who has nothing to lose fears nothing — the kaupina is not poverty but the uniform of one who has finished bargaining with the world.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>विवेकानंदांनी या घोषवाक्यात संन्याशाच्या निर्भयतेचा जाहीरनामा वाचला: कौपीन धारण करणारा भाग्यवान आहे, कारण त्याच्यात नशिबाला हिसकावून घेण्यासारखे काहीच उरलेले नाही. ज्याच्याकडे गमावण्यासारखे काही नाही तो कशालाही घाबरत नाही — कौपीन ही दारिद्र्य नव्हे, तर जगाशी सौदा संपवलेल्याचा गणवेश आहे.</p></div></div><div class="commentary"><div class="src">Chinmayananda — the sorrow-free heart</div><div class="lang-en"><p>Chinmayananda dwelt on viśokamantaḥkaraṇam: bhikṣānnamātreṇa tuṣṭimantaḥ is not a boast of endurance but a diagnosis. Contentment with little is the natural state of a mind that has stopped asking the world for happiness — and a mind that asks nothing of the world has nothing in it that the world can wound.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>चिन्मयानंद विशोकमन्तःकरणम् यावर थांबले: भिक्षान्नमात्रेण तुष्टिमन्तः हा सहनशक्तीचा गर्व नव्हे, तर निदान आहे. थोड्याने संतोष ही अशा मनाची नैसर्गिक अवस्था आहे, ज्याने जगाकडे सुख मागणे थांबवले आहे — आणि जे मन जगाकडे काही मागत नाही, त्यात जग जखमी करू शकेल असे काहीच नसते.</p></div></div>
+
+<div class="pagenav"><a href="#stotra-kaupina-panchakam"><div class="lbl"><span class="bl-en lang-en">← Back</span><span class="bl-mr lang-mr">← मागे</span></div><div><span class="bl-en lang-en">Index</span><span class="bl-mr lang-mr">सूची</span></div></a><a class="next" href="#verse-kaupina-panchakam-2"><div class="lbl"><span class="bl-en lang-en">Next →</span><span class="bl-mr lang-mr">पुढील →</span></div><div><span class="bl-en lang-en">Verse 2</span><span class="bl-mr lang-mr">श्लोक 2</span></div></a></div>
+</section>
+<section class="view" id="verse-kaupina-panchakam-2" data-title="Verse 2 — Kaupina Panchakam">
+<div class="topbar">
+  <a class="crumb" href="../index.html"><span class="bl-en lang-en">Library</span><span class="bl-mr lang-mr">ग्रंथालय</span></a><span>&rsaquo;</span>
+  <a class="crumb" href="#stotra-kaupina-panchakam"><span class="bl-en lang-en">Kaupina Panchakam</span><span class="bl-mr lang-mr">कौपिन पन्छकम</span></a><span>&rsaquo;</span>
+  <span class="here"><span class="bl-en lang-en">Verse 2</span><span class="bl-mr lang-mr">श्लोक 2</span></span>
+</div>
+<h1><span class="bl-en lang-en">Verse 2</span><span class="bl-mr lang-mr">श्लोक 2</span> <span class="meta">of 5</span></h1>
+<div class="verse-block">
+  <div class="deva verse-deva">मूलं तरोः केवलमाश्रयन्तः<br>पाणिद्वयं भोक्तुममन्त्रयन्तः ।<br>कन्थामिव श्रीमपि कुत्सयन्तः<br>कौपीनवन्तः खलु भाग्यवन्तः ॥ २॥</div>
+  <div class="verse-iast">mūlaṃ taroḥ kevalamāśrayantaḥ<br>pāṇidvayaṃ bhoktumamantryantaḥ /<br>kanthāmiva śrīmapi kutsayantaḥ<br>kaupīnavantaḥ khalu bhāgyavantaḥ // 2 //</div>
+  <div class="verse-vigraha"><div class="lbl"><span class="bl-en lang-en">सन्धिविग्रह · sandhi-vigraha (word by word)</span><span class="bl-mr lang-mr">सन्धिविग्रह · संधी सोडवून शब्दशः</span></div><div class="deva">मूलम् तरोः केवलम् आश्रयन्तः<br>पाणि-द्वयम् भोक्तुम् अमन्त्रयन्तः ।<br>कन्थाम् इव श्रीम् अपि कुत्सयन्तः<br>कौपीनवन्तः खलु भाग्यवन्तः ॥</div><div class="vig-iast">mūlam taroḥ kevalam āśrayantaḥ<br>pāṇi-dvayam bhoktum amantryantaḥ |<br>kanthām iva śrīm api kutsayantaḥ<br>kaupīnavantaḥ khalu bhāgyavantaḥ //</div></div>
+  <div class="verse-vigraha"><div class="lbl"><span class="bl-en lang-en">अन्वय · anvaya (prose order)</span><span class="bl-mr lang-mr">अन्वय · गद्य क्रम</span></div><div class="deva">मूलम् तरोः केवलम् आश्रयन्तः पाणि-द्वयम् भोक्तुम् अमन्त्रयन्तः कन्थाम् इव श्रीम् अपि कुत्सयन्तः कौपीनवन्तः खलु भाग्यवन्तः (अस्ति) ।</div><div class="vig-iast">mūlam taroḥ kevalam āśrayantaḥ pāṇi-dvayam bhoktum amantrayantaḥ kanthām iva śrīm api kutsayantaḥ kaupīnavantaḥ khalu bhāgyavantaḥ (asti) ।</div></div>
+  <div class="verse-trans"><div class="lang-en"><div class="trans-label">English</div><p>Taking shelter only at the root of a tree, eating with his two hands and inviting no one, spurning even Lakshmi (wealth) like a patched rag — blessed indeed is the wearer of the loincloth.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>केवळ झाडाच्या मुळाशी आश्रय घेणारा, दोन हातांनी जेवणारा आणि कोणालाही न बोलावणारा, लक्ष्मीलाही (संपत्तीला) फाटक्या चिंधीप्रमाणे तुच्छ मानणारा — खरोखरच भाग्यवान आहे कौपीन धारण करणारा.</p></div></div>
+</div>
+
+<h2><span class="bl-en lang-en">Word by word</span><span class="bl-mr lang-mr">शब्दार्थ</span></h2>
+
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">मूल</span>
+    <span class="word-iast">mūla</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">noun · neuter · accusative singular of मूल</span><span class="bl-mr lang-mr">मूल चे नाम · नपुंसकलिंगी · द्वितीया एकवचन रूप</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: मूल in मूलम् (accusative singular)</span><span class="bl-mr lang-mr">या श्लोकात: मूल in मूलम् (द्वितीया एकवचन)</span></div>
+  <p class="word-meaning lang-en">root, base; the foot (of a tree)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>मूळ, पाया; (झाडाचे) बुंध्याजवळचे स्थान</p>
+  <div class="word-usage">
+    <div class="deva">वृक्षस्य मूलं गम्भीरम्।</div>
+    <div class="usage-iast">vṛkṣasya mūlaṃ gambhīram.</div>
+    <div class="usage-meaning lang-en">The root of the tree is deep.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>झाडाचे मूळ खोल आहे.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">तरु</span>
+    <span class="word-iast">taru</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">noun · masculine · genitive singular of तरु</span><span class="bl-mr lang-mr">तरु चे नाम · पुल्लिंगी · षष्ठी एकवचन रूप</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: तरु in तरोः (genitive singular)</span><span class="bl-mr lang-mr">या श्लोकात: तरु in तरोः (षष्ठी एकवचन)</span></div>
+  <p class="word-meaning lang-en">tree</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>झाड, वृक्ष</p>
+  <div class="word-usage">
+    <div class="deva">तरवः छायां ददति।</div>
+    <div class="usage-iast">taravaḥ chāyāṃ dadati.</div>
+    <div class="usage-meaning lang-en">Trees give shade.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>झाडे सावली देतात.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">केवल</span>
+    <span class="word-iast">kevala</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">adjective · neuter · accusative singular, used adverbially</span><span class="bl-mr lang-mr">विशेषण · नपुंसकलिंगी · द्वितीया एकवचन, क्रियाविशेषण म्हणून वापरलेले</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: केवल in केवलम् (accusative, adverbial)</span><span class="bl-mr lang-mr">या श्लोकात: केवल in केवलम् (द्वितीया, क्रियाविशेषणात्मक)</span></div>
+  <p class="word-meaning lang-en">mere, only, alone; exclusive</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>केवळ, फक्त, एकटेच</p>
+  <div class="word-usage">
+    <div class="deva">केवलं जलं पिबामि।</div>
+    <div class="usage-iast">kevalaṃ jalaṃ pibāmi.</div>
+    <div class="usage-meaning lang-en">I drink only water.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>मी फक्त पाणी पितो.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">आश्रयन्तः</span>
+    <span class="word-iast">āśrayantaḥ</span>
+  </div>
+  <div><span class="word-grammar">present participle · masculine · nominative plural of आ + √श्रि (&#x27;to resort to, take shelter&#x27;)</span></div>
+  
+  <p class="word-meaning lang-en">taking shelter in, resorting to</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>आश्रय घेणारे, अवलंबून असलेले</p>
+  <div class="word-usage">
+    <div class="deva">पथिकाः वृक्षमाश्रयन्ते।</div>
+    <div class="usage-iast">pathikāḥ vṛkṣamāśrayante.</div>
+    <div class="usage-meaning lang-en">Travellers take shelter under a tree.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>प्रवासी झाडाखाली आश्रय घेतात.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">पाणि</span>
+    <span class="word-iast">pāṇi</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">noun · masculine</span><span class="bl-mr lang-mr">नाम · पुल्लिंगी</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: पाणि in पाणिद्वयम्</span><span class="bl-mr lang-mr">या श्लोकात: पाणि in पाणिद्वयम्</span></div>
+  <p class="word-meaning lang-en">hand</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>हात</p>
+  <div class="word-usage">
+    <div class="deva">पाणिना जलं पिबति।</div>
+    <div class="usage-iast">pāṇinā jalaṃ pibati.</div>
+    <div class="usage-meaning lang-en">He drinks water with his hand.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>तो हाताने पाणी पितो.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">द्वय</span>
+    <span class="word-iast">dvaya</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">noun · neuter · accusative singular of द्वय</span><span class="bl-mr lang-mr">द्वय चे नाम · नपुंसकलिंगी · द्वितीया एकवचन रूप</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: द्वय in द्वयम् (accusative singular)</span><span class="bl-mr lang-mr">या श्लोकात: द्वय in द्वयम् (द्वितीया एकवचन)</span></div>
+  <p class="word-meaning lang-en">a pair, a couple</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>जोडी, युग्म</p>
+  <div class="word-usage">
+    <div class="deva">नेत्रद्वयं सुन्दरम्।</div>
+    <div class="usage-iast">netradvayaṃ sundaram.</div>
+    <div class="usage-meaning lang-en">The pair of eyes is beautiful.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>डोळ्यांची जोडी सुंदर आहे.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">भोक्तुम्</span>
+    <span class="word-iast">bhoktum</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">infinitive of √भुज् (&#x27;to eat, enjoy&#x27;)</span><span class="bl-mr lang-mr">√भुज् (''खाणे, भोगणे'') चे तुमन्त</span></span></div>
+  
+  <p class="word-meaning lang-en">in order to eat, to eat</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>खाण्यासाठी, जेवण्यासाठी</p>
+  <div class="word-usage">
+    <div class="deva">भोक्तुं फलानि आनय।</div>
+    <div class="usage-iast">bhoktuṃ phalāni ānaya.</div>
+    <div class="usage-meaning lang-en">Bring fruits to eat.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>खायला फळे आण.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">अमन्त्रयन्तः</span>
+    <span class="word-iast">amantryantaḥ</span>
+  </div>
+  <div><span class="word-grammar">present participle · masculine · nominative plural of आ + √मन्त्र् (&#x27;to invite, consult&#x27;), negated by अ</span></div>
+  
+  <p class="word-meaning lang-en">inviting no one, consulting no one; eating without company</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>कोणालाही न बोलावणारे, एकटेच जेवणारे</p>
+  <div class="word-usage">
+    <div class="deva">सः अमन्त्रयन् एकाकी भुङ्क्ते।</div>
+    <div class="usage-iast">saḥ amantryan ekākī bhuṅkte.</div>
+    <div class="usage-meaning lang-en">He eats alone, inviting no one.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>तो कोणालाही न बोलावता एकटाच जेवतो.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">कन्था</span>
+    <span class="word-iast">kanthā</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">noun · feminine · accusative singular of कन्था</span><span class="bl-mr lang-mr">कन्था चे नाम · स्त्रीलिंगी · द्वितीया एकवचन रूप</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: कन्था in कन्थाम् (accusative singular)</span><span class="bl-mr lang-mr">या श्लोकात: कन्था in कन्थाम् (द्वितीया एकवचन)</span></div>
+  <p class="word-meaning lang-en">a patched rag-garment, a beggar&#x27;s patched cloak</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>गोधडी, फाटके ठिगळांचे वस्त्र</p>
+  <div class="word-usage">
+    <div class="deva">भिक्षुः कन्थां धारयति।</div>
+    <div class="usage-iast">bhikṣuḥ kanthāṃ dhārayati.</div>
+    <div class="usage-meaning lang-en">The mendicant wears a patched robe.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>भिक्षू गोधडी धारण करतो.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">इव</span>
+    <span class="word-iast">iva</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">indeclinable (avyaya)</span><span class="bl-mr lang-mr">अव्यय (avyaya)</span></span></div>
+  
+  <p class="word-meaning lang-en">like, as, as if</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>प्रमाणे, सारखे, जणू</p>
+  <div class="word-usage">
+    <div class="deva">चन्द्र इव मुखम्।</div>
+    <div class="usage-iast">candra iva mukham.</div>
+    <div class="usage-meaning lang-en">A face like the moon.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>चंद्रासारखे मुख.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">श्री</span>
+    <span class="word-iast">śrī</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">noun · feminine · accusative singular of श्री</span><span class="bl-mr lang-mr">श्री चे नाम · स्त्रीलिंगी · द्वितीया एकवचन रूप</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: श्री in श्रीम् (accusative singular)</span><span class="bl-mr lang-mr">या श्लोकात: श्री in श्रीम् (द्वितीया एकवचन)</span></div>
+  <p class="word-meaning lang-en">wealth, prosperity, splendour; the goddess Lakshmi</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>संपत्ती, वैभव, शोभा; लक्ष्मी देवी</p>
+  <div class="word-usage">
+    <div class="deva">श्रियं त्यक्त्वा यतिः सुखी।</div>
+    <div class="usage-iast">śriyaṃ tyaktvā yatiḥ sukhī.</div>
+    <div class="usage-meaning lang-en">Having abandoned wealth, the ascetic is happy.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>संपत्ती सोडून यती सुखी आहे.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">अपि</span>
+    <span class="word-iast">api</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">indeclinable (avyaya)</span><span class="bl-mr lang-mr">अव्यय (avyaya)</span></span></div>
+  
+  <p class="word-meaning lang-en">also, even, too</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>देखील, सुद्धा, अगदी</p>
+  <div class="word-usage">
+    <div class="deva">सः अपि गच्छति।</div>
+    <div class="usage-iast">saḥ api gacchati.</div>
+    <div class="usage-meaning lang-en">He also goes.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>तोही जातो.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">कुत्सयन्तः</span>
+    <span class="word-iast">kutsayantaḥ</span>
+  </div>
+  <div><span class="word-grammar">present participle · masculine · nominative plural of √कुत्स् (&#x27;to despise, scorn&#x27;)</span></div>
+  
+  <p class="word-meaning lang-en">despising, scorning, holding in contempt</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>तुच्छ मानणारे, निंदणारे</p>
+  <div class="word-usage">
+    <div class="deva">ज्ञानी धनं कुत्सयन् जीवति।</div>
+    <div class="usage-iast">jñānī dhanaṃ kutsayan jīvati.</div>
+    <div class="usage-meaning lang-en">The knower lives despising wealth.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>ज्ञानी धनाला तुच्छ मानून जगतो.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">कौपीनवन्तः</span>
+    <span class="word-iast">kaupīnavantaḥ</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">adjective · masculine · nominative plural; कौपीन + मतुप् suffix</span><span class="bl-mr lang-mr">विशेषण · पुल्लिंगी · प्रथमा अनेकवचन; कौपीन + मतुप् प्रत्यय</span></span></div>
+  
+  <p class="word-meaning lang-en">wearing the kaupīna — the small loincloth of the renunciate</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>कौपीन धारण करणारे — संन्याशाचे लहान लंगोट</p>
+  <div class="word-usage">
+    <div class="deva">कौपीनवान् यतिः न किञ्चिदिच्छति।</div>
+    <div class="usage-iast">kaupīnavān yatiḥ na kiñcidicchati.</div>
+    <div class="usage-meaning lang-en">The loincloth-wearing ascetic desires nothing.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>कौपीन धारण करणारा यती काहीही इच्छित नाही.</div>
+  </div>
+  <div class="word-xref"><span class="bl-en lang-en">Also appears in</span><span class="bl-mr lang-mr">येथेही आढळतो</span> <a href="#verse-kaupina-panchakam-1"><span class="bl-en lang-en">Verse 1</span><span class="bl-mr lang-mr">श्लोक 1</span></a>; first explained there.</div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">खलु</span>
+    <span class="word-iast">khalu</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">indeclinable (avyaya)</span><span class="bl-mr lang-mr">अव्यय (avyaya)</span></span></div>
+  
+  <p class="word-meaning lang-en">indeed, surely, certainly</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>खरोखरच, नक्कीच, अवश्य</p>
+  <div class="word-usage">
+    <div class="deva">खलु सत्यमेतत्।</div>
+    <div class="usage-iast">khalu satyametat.</div>
+    <div class="usage-meaning lang-en">This is indeed true.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>हे खरोखरच सत्य आहे.</div>
+  </div>
+  <div class="word-xref"><span class="bl-en lang-en">Also appears in</span><span class="bl-mr lang-mr">येथेही आढळतो</span> <a href="#verse-kaupina-panchakam-1"><span class="bl-en lang-en">Verse 1</span><span class="bl-mr lang-mr">श्लोक 1</span></a>; first explained there.</div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">भाग्यवन्तः</span>
+    <span class="word-iast">bhāgyavantaḥ</span>
+  </div>
+  <div><span class="word-grammar">adjective · masculine · nominative plural; भाग्य (&#x27;fortune&#x27;) + मतुप् suffix</span></div>
+  
+  <p class="word-meaning lang-en">fortunate, blessed</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>भाग्यवान, धन्य</p>
+  <div class="word-usage">
+    <div class="deva">भाग्यवान् सः यः सन्तुष्टः।</div>
+    <div class="usage-iast">bhāgyavān saḥ yaḥ santuṣṭaḥ.</div>
+    <div class="usage-meaning lang-en">Blessed is he who is content.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>जो संतुष्ट तो भाग्यवान.</div>
+  </div>
+  <div class="word-xref"><span class="bl-en lang-en">Also appears in</span><span class="bl-mr lang-mr">येथेही आढळतो</span> <a href="#verse-kaupina-panchakam-1"><span class="bl-en lang-en">Verse 1</span><span class="bl-mr lang-mr">श्लोक 1</span></a>; first explained there.</div>
+</article>
+
+<h2><span class="bl-en lang-en">Spiritual meaning</span><span class="bl-mr lang-mr">आध्यात्मिक अर्थ</span></h2>
+<div class="lang-en"><div class="trans-label">English</div><p>The second verse turns the portrait outward: the yati&#x27;s homelessness is described in three strokes. His shelter is the root of a tree (mūlaṃ taroḥ) — nature&#x27;s own porch, needing no rent. His bowl is his two hands (pāṇidvayam) — no vessel to wash, own, or lose. And his attitude to wealth is the sharpest stroke: śrīmapi kutsayantaḥ, he spurns even Prosperity herself &#x27;like a patched rag&#x27; (kanthāmiva). Not managing wealth well, not giving it away nobly — but seeing through it, the way a wise man sees through a beggar&#x27;s patched cloak.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>दुसरा श्लोक हे चित्र बाहेरून रंगवतो: यतीचे बेघरपण तीन स्ट्रोकांत वर्णन केले आहे. त्याचा आश्रय झाडाचे मूळ (मूलं तरोः) आहे — निसर्गाचाच ओसरा, ज्याला भाडे लागत नाही. त्याचे भांडे त्याचे दोन हात (पाणिद्वयम्) आहेत — धुवायला, बाळगायला किंवा गमावायला कोणतेही भांडे नाही. आणि संपत्तीबद्दलची त्याची वृत्ती हा सर्वांत तीक्ष्ण स्ट्रोक आहे: श्रीमपि कुत्सयन्तः, तो स्वतः समृद्धीलाच &#x27;फाटक्या चिंधीप्रमाणे&#x27; (कन्थामिव) तुच्छ मानतो. संपत्तीचे चांगले व्यवस्थापन नव्हे, उदात्तपणे दान नव्हे — तर तिच्यातून पार पाहणे, जसे शहाणा माणूस भिकाऱ्याच्या फाटक्या झग्यातून पार पाहतो.</p></div>
+
+<h2><span class="bl-en lang-en">Commentaries</span><span class="bl-mr lang-mr">टीका</span></h2>
+<div class="commentary"><div class="src">Jnaneshwar — the tree-root seat</div><div class="lang-en"><p>The Marathi saint Jnaneshwar paints the same yati in the Dnyaneshwari: the yogi whose home is the root of a tree and whose bowl is his own two hands. Mūlaṃ taroḥ kevalamāśrayantaḥ is not romantic poverty — it is the outer sign of an inner fact: one who has found shelter in the Self needs no other shelter.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>मराठी संत ज्ञानेश्वर ज्ञानेश्वरीत तोच यती रंगवतात: ज्याचे घर झाडाचे मूळ आणि ज्याचे भांडे त्याचे दोन हात असा योगी. मूलं तरोः केवलमाश्रयन्तः हे कविकल्पनेतील दारिद्र्य नव्हे — ती आंतरिक सत्याची बाह्य खूण आहे: ज्याला आत्म्यात आश्रय सापडला, त्याला दुसऱ्या आश्रयाची गरज नाही.</p></div></div><div class="commentary"><div class="src">Gandhi — voluntary poverty</div><div class="lang-en"><p>Gandhi heard in kanthāmiva śrīmapi kutsayantaḥ his own doctrine of aparigraha, non-possession. Lakshmi herself — śrī, wealth and splendour — is spurned like a patched rag. The verse refuses the usual compromise: not that wealth is managed well, but that it is seen through.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>गांधींनी कन्थामिव श्रीमपि कुत्सयन्तः यात त्यांचाच अपरिग्रहाचा सिद्धान्त ऐकला. स्वतः लक्ष्मी — श्री, संपत्ती आणि वैभव — फाटक्या चिंधीप्रमाणे तुच्छ मानली जाते. श्लोक नेहमीच्या तडजोडीला नकार देतो: संपत्तीचे चांगले व्यवस्थापन नव्हे, तर तिच्यातून पार पाहणे.</p></div></div><div class="commentary"><div class="src">Tilak — self-reliance</div><div class="lang-en"><p>Tilak&#x27;s reading stresses pāṇidvayaṃ bhoktum: eating from the two hands, with no vessel, no store, no servant. The yati&#x27;s whole economy is reduced to what the body itself provides. This is sannyasa as total self-reliance of the spirit — dependence on nothing that can be withdrawn.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>टिळकांचे वाचन पाणिद्वयं भोक्तुम् यावर भर देते: दोन हातांनी जेवणे — भांडे नाही, साठा नाही, नोकर नाही. यतीची संपूर्ण अर्थव्यवस्था शरीर स्वतः जे देते तेवढ्यावर आणली आहे. हे आत्म्याचे पूर्ण स्वावलंबन म्हणून संन्यास आहे — काढून घेता येईल अशा कशावरही अवलंबित्व नाही.</p></div></div>
+
+<div class="pagenav"><a href="#verse-kaupina-panchakam-1"><div class="lbl"><span class="bl-en lang-en">← Previous</span><span class="bl-mr lang-mr">← मागील</span></div><div><span class="bl-en lang-en">Verse 1</span><span class="bl-mr lang-mr">श्लोक 1</span></div></a><a class="next" href="#verse-kaupina-panchakam-3"><div class="lbl"><span class="bl-en lang-en">Next →</span><span class="bl-mr lang-mr">पुढील →</span></div><div><span class="bl-en lang-en">Verse 3</span><span class="bl-mr lang-mr">श्लोक 3</span></div></a></div>
+</section>
+<section class="view" id="verse-kaupina-panchakam-3" data-title="Verse 3 — Kaupina Panchakam">
+<div class="topbar">
+  <a class="crumb" href="../index.html"><span class="bl-en lang-en">Library</span><span class="bl-mr lang-mr">ग्रंथालय</span></a><span>&rsaquo;</span>
+  <a class="crumb" href="#stotra-kaupina-panchakam"><span class="bl-en lang-en">Kaupina Panchakam</span><span class="bl-mr lang-mr">कौपिन पन्छकम</span></a><span>&rsaquo;</span>
+  <span class="here"><span class="bl-en lang-en">Verse 3</span><span class="bl-mr lang-mr">श्लोक 3</span></span>
+</div>
+<h1><span class="bl-en lang-en">Verse 3</span><span class="bl-mr lang-mr">श्लोक 3</span> <span class="meta">of 5</span></h1>
+<div class="verse-block">
+  <div class="deva verse-deva">स्वानन्दभावे परितुष्टिमन्तः<br>सुशान्तसर्वेन्द्रियवृत्तिमन्तः ।<br>अहर्निशं ब्रह्मसुखे रमन्तः<br>कौपीनवन्तः खलु भाग्यवन्तः ॥ ३॥</div>
+  <div class="verse-iast">svānandabhāve parituṣṭimantaḥ<br>suśāntasarvendriyavṛttimantaḥ /<br>aharniśaṃ brahmasukhe ramantaḥ<br>kaupīnavantaḥ khalu bhāgyavantaḥ // 3 //</div>
+  <div class="verse-vigraha"><div class="lbl"><span class="bl-en lang-en">सन्धिविग्रह · sandhi-vigraha (word by word)</span><span class="bl-mr lang-mr">सन्धिविग्रह · संधी सोडवून शब्दशः</span></div><div class="deva">स्व-आनन्द-भावे परितुष्टिमन्तः<br>सुशान्त-सर्व-इन्द्रिय-वृत्तिमन्तः ।<br>अहः-निशम् ब्रह्म-सुखे रमन्तः<br>कौपीनवन्तः खलु भाग्यवन्तः ॥</div><div class="vig-iast">sva-ānanda-bhāve parituṣṭimantaḥ<br>suśānta-sarva-indriya-vṛttimantaḥ |<br>ahaḥ-niśam brahma-sukhe ramantaḥ<br>kaupīnavantaḥ khalu bhāgyavantaḥ //</div></div>
+  <div class="verse-vigraha"><div class="lbl"><span class="bl-en lang-en">अन्वय · anvaya (prose order)</span><span class="bl-mr lang-mr">अन्वय · गद्य क्रम</span></div><div class="deva">स्व-आनन्द-भावे परितुष्टिमन्तः सुशान्त-सर्व-इन्द्रिय-वृत्तिमन्तः अहः-निशम् ब्रह्म-सुखे रमन्तः कौपीनवन्तः खलु भाग्यवन्तः (अस्ति) ।</div><div class="vig-iast">sva-ānanda-bhāve parituṣṭimantaḥ suśānta-sarva-indriya-vṛttimantaḥ ahaḥ-niśam brahma-sukhe ramantaḥ kaupīnavantaḥ khalu bhāgyavantaḥ (asti) ।</div></div>
+  <div class="verse-trans"><div class="lang-en"><div class="trans-label">English</div><p>Fully satisfied in the state of his own bliss, with all the activities of his senses well pacified, delighting day and night in the bliss of Brahman — blessed indeed is the wearer of the loincloth.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>स्वतःच्या आनंदाच्या अवस्थेत पूर्णपणे तृप्त, सर्व इंद्रियांच्या वृत्ती शांत झालेला, रात्रंदिवस ब्रह्मसुखात रममाण — खरोखरच भाग्यवान आहे कौपीन धारण करणारा.</p></div></div>
+</div>
+
+<h2><span class="bl-en lang-en">Word by word</span><span class="bl-mr lang-mr">शब्दार्थ</span></h2>
+
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">स्व</span>
+    <span class="word-iast">sva</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">pronoun/adjective · one&#x27;s own</span><span class="bl-mr lang-mr">सर्वनाम/विशेषण · एक चे स्वतःचे</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: स्व in स्वानन्दभावे</span><span class="bl-mr lang-mr">या श्लोकात: स्व in स्वानन्दभावे</span></div>
+  <p class="word-meaning lang-en">one&#x27;s own, self</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>स्वतःचा, स्वकीय</p>
+  <div class="word-usage">
+    <div class="deva">स्वं कार्यं कुरु।</div>
+    <div class="usage-iast">svaṃ kāryaṃ kuru.</div>
+    <div class="usage-meaning lang-en">Do your own work.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>स्वतःचे काम कर.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">आनन्द</span>
+    <span class="word-iast">ānanda</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">noun · masculine</span><span class="bl-mr lang-mr">नाम · पुल्लिंगी</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: आनन्द in स्वानन्दभावे</span><span class="bl-mr lang-mr">या श्लोकात: आनन्द in स्वानन्दभावे</span></div>
+  <p class="word-meaning lang-en">bliss, joy, delight</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>आनंद, सुख</p>
+  <div class="word-usage">
+    <div class="deva">आनन्दो ब्रह्मेति व्यजानात्।</div>
+    <div class="usage-iast">ānando brahmeti vyajānāt.</div>
+    <div class="usage-meaning lang-en">He knew bliss as Brahman.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>त्याने आनंदालाच ब्रह्म म्हणून जाणले.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">भाव</span>
+    <span class="word-iast">bhāva</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">noun · masculine · locative singular of भाव</span><span class="bl-mr lang-mr">भाव चे नाम · पुल्लिंगी · सप्तमी एकवचन रूप</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: भाव in भावे (locative singular)</span><span class="bl-mr lang-mr">या श्लोकात: भाव in भावे (सप्तमी एकवचन)</span></div>
+  <p class="word-meaning lang-en">state, condition, feeling, disposition</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>अवस्था, भावना, वृत्ती</p>
+  <div class="word-usage">
+    <div class="deva">भावेन देवं पूजय।</div>
+    <div class="usage-iast">bhāvena devaṃ pūjaya.</div>
+    <div class="usage-meaning lang-en">Worship God with feeling.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>भावनेने देवाची पूजा कर.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">परितुष्टिमन्तः</span>
+    <span class="word-iast">parituṣṭimantaḥ</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">adjective · masculine · nominative plural; परि + तुष्टि + मतुप्</span><span class="bl-mr lang-mr">विशेषण · पुल्लिंगी · प्रथमा अनेकवचन; परि + तुष्टि + मतुप्</span></span></div>
+  
+  <p class="word-meaning lang-en">fully satisfied, completely content</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>पूर्णपणे तृप्त, परिपूर्ण संतुष्ट</p>
+  <div class="word-usage">
+    <div class="deva">परितुष्टिमान् यतिः सुखी।</div>
+    <div class="usage-iast">parituṣṭimān yatiḥ sukhī.</div>
+    <div class="usage-meaning lang-en">The fully satisfied ascetic is happy.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>पूर्ण तृप्त यती सुखी आहे.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">सुशान्त</span>
+    <span class="word-iast">suśānta</span>
+  </div>
+  <div><span class="word-grammar">adjective · सु (&#x27;well&#x27;) + शान्त (past participle of √शम्, &#x27;calmed&#x27;)</span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: सुशान्त in सुशान्तसर्वेन्द्रियवृत्तिमन्तः</span><span class="bl-mr lang-mr">या श्लोकात: सुशान्त in सुशान्तसर्वेन्द्रियवृत्तिमन्तः</span></div>
+  <p class="word-meaning lang-en">well-calmed, thoroughly pacified</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>चांगले शांत झालेले, पूर्णपणे निवालेले</p>
+  <div class="word-usage">
+    <div class="deva">सुशान्तं मनः सुखाय।</div>
+    <div class="usage-iast">suśāntaṃ manaḥ sukhāya.</div>
+    <div class="usage-meaning lang-en">A well-calmed mind is for happiness.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>चांगले शांत झालेले मन सुखासाठी असते.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">सर्व</span>
+    <span class="word-iast">sarva</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">adjective/pronoun</span><span class="bl-mr lang-mr">विशेषण/सर्वनाम</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: सर्व in सर्वेन्द्रियवृत्तिमन्तः</span><span class="bl-mr lang-mr">या श्लोकात: सर्व in सर्वेन्द्रियवृत्तिमन्तः</span></div>
+  <p class="word-meaning lang-en">all, whole, entire</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>सर्व, सगळे, संपूर्ण</p>
+  <div class="word-usage">
+    <div class="deva">सर्वं खल्विदं ब्रह्म।</div>
+    <div class="usage-iast">sarvaṃ khalvidaṃ brahma.</div>
+    <div class="usage-meaning lang-en">All this is indeed Brahman.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>हे सर्व खरोखरच ब्रह्म आहे.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">इन्द्रिय</span>
+    <span class="word-iast">indriya</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">noun · neuter</span><span class="bl-mr lang-mr">नाम · नपुंसकलिंगी</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: इन्द्रिय in इन्द्रियवृत्तिमन्तः</span><span class="bl-mr lang-mr">या श्लोकात: इन्द्रिय in इन्द्रियवृत्तिमन्तः</span></div>
+  <p class="word-meaning lang-en">sense-organ (of knowledge or action)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>इंद्रिय (ज्ञानेंद्रिय किंवा कर्मेंद्रिय)</p>
+  <div class="word-usage">
+    <div class="deva">इन्द्रियाणि वशीकुरु।</div>
+    <div class="usage-iast">indriyāṇi vaśīkuru.</div>
+    <div class="usage-meaning lang-en">Bring the senses under control.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>इंद्रिये वश कर.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">वृत्ति</span>
+    <span class="word-iast">vṛtti</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">noun · feminine</span><span class="bl-mr lang-mr">नाम · स्त्रीलिंगी</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: वृत्ति in वृत्तिमन्तः</span><span class="bl-mr lang-mr">या श्लोकात: वृत्ति in वृत्तिमन्तः</span></div>
+  <p class="word-meaning lang-en">activity, mode of functioning, mental modification</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>वृत्ती, क्रियाशीलता, मनाची अवस्था</p>
+  <div class="word-usage">
+    <div class="deva">चित्तवृत्तिनिरोधो योगः।</div>
+    <div class="usage-iast">cittavṛttinirodho yogaḥ.</div>
+    <div class="usage-meaning lang-en">Yoga is the stilling of the mind&#x27;s activities.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>चित्तवृत्तींचा निरोध हाच योग आहे.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">अहर्निशम्</span>
+    <span class="word-iast">aharniśam</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">indeclinable (avyaya); compound of अहन् (&#x27;day&#x27;) + निशा (&#x27;night&#x27;), accusative of duration</span><span class="bl-mr lang-mr">duration चे अव्यय (avyaya); समास अहन् चे ('दिवस') + निशा ('रात्र'), द्वितीया रूप</span></span></div>
+  
+  <p class="word-meaning lang-en">day and night, constantly, unceasingly</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>रात्रंदिवस, सतत, अहोरात्र</p>
+  <div class="word-usage">
+    <div class="deva">अहर्निशं जपं करोति।</div>
+    <div class="usage-iast">aharniśaṃ japaṃ karoti.</div>
+    <div class="usage-meaning lang-en">He does japa day and night.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>तो रात्रंदिवस जप करतो.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">ब्रह्मसुख</span>
+    <span class="word-iast">brahmasukha</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">noun · neuter · locative singular; ब्रह्मन् + सुख</span><span class="bl-mr lang-mr">नाम · नपुंसकलिंगी · सप्तमी एकवचन; ब्रह्मन् + सुख</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: ब्रह्मसुख in ब्रह्मसुखे (locative singular)</span><span class="bl-mr lang-mr">या श्लोकात: ब्रह्मसुख in ब्रह्मसुखे (सप्तमी एकवचन)</span></div>
+  <p class="word-meaning lang-en">the bliss of Brahman</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>ब्रह्मसुख, परब्रह्माचा आनंद</p>
+  <div class="word-usage">
+    <div class="deva">ब्रह्मसुखं परमं सुखम्।</div>
+    <div class="usage-iast">brahmasukhaṃ paramaṃ sukham.</div>
+    <div class="usage-meaning lang-en">The bliss of Brahman is the supreme happiness.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>ब्रह्मसुख हेच परम सुख आहे.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">रमन्तः</span>
+    <span class="word-iast">ramantaḥ</span>
+  </div>
+  <div><span class="word-grammar">present participle · masculine · nominative plural of √रम् (&#x27;to delight, play&#x27;)</span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: रमन्तो (रमन्तः before voiced sounds)</span><span class="bl-mr lang-mr">या श्लोकात: रमन्तो (रमन्तः before voiced sounds)</span></div>
+  <p class="word-meaning lang-en">delighting, rejoicing, taking delight in</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>रममाण, आनंद घेत असलेले, खेळणारे</p>
+  <div class="word-usage">
+    <div class="deva">बालाः उद्याने रमन्ते।</div>
+    <div class="usage-iast">bālāḥ udyāne ramante.</div>
+    <div class="usage-meaning lang-en">The children play in the garden.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>मुले बागेत खेळतात.</div>
+  </div>
+  <div class="word-xref"><span class="bl-en lang-en">Also appears in</span><span class="bl-mr lang-mr">येथेही आढळतो</span> <a href="#verse-kaupina-panchakam-1"><span class="bl-en lang-en">Verse 1</span><span class="bl-mr lang-mr">श्लोक 1</span></a>; first explained there.</div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">कौपीनवन्तः</span>
+    <span class="word-iast">kaupīnavantaḥ</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">adjective · masculine · nominative plural; कौपीन + मतुप् suffix</span><span class="bl-mr lang-mr">विशेषण · पुल्लिंगी · प्रथमा अनेकवचन; कौपीन + मतुप् प्रत्यय</span></span></div>
+  
+  <p class="word-meaning lang-en">wearing the kaupīna — the small loincloth of the renunciate</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>कौपीन धारण करणारे — संन्याशाचे लहान लंगोट</p>
+  <div class="word-usage">
+    <div class="deva">कौपीनवान् यतिः न किञ्चिदिच्छति।</div>
+    <div class="usage-iast">kaupīnavān yatiḥ na kiñcidicchati.</div>
+    <div class="usage-meaning lang-en">The loincloth-wearing ascetic desires nothing.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>कौपीन धारण करणारा यती काहीही इच्छित नाही.</div>
+  </div>
+  <div class="word-xref"><span class="bl-en lang-en">Also appears in</span><span class="bl-mr lang-mr">येथेही आढळतो</span> <a href="#verse-kaupina-panchakam-1"><span class="bl-en lang-en">Verse 1</span><span class="bl-mr lang-mr">श्लोक 1</span></a>; first explained there.</div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">खलु</span>
+    <span class="word-iast">khalu</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">indeclinable (avyaya)</span><span class="bl-mr lang-mr">अव्यय (avyaya)</span></span></div>
+  
+  <p class="word-meaning lang-en">indeed, surely, certainly</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>खरोखरच, नक्कीच, अवश्य</p>
+  <div class="word-usage">
+    <div class="deva">खलु सत्यमेतत्।</div>
+    <div class="usage-iast">khalu satyametat.</div>
+    <div class="usage-meaning lang-en">This is indeed true.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>हे खरोखरच सत्य आहे.</div>
+  </div>
+  <div class="word-xref"><span class="bl-en lang-en">Also appears in</span><span class="bl-mr lang-mr">येथेही आढळतो</span> <a href="#verse-kaupina-panchakam-1"><span class="bl-en lang-en">Verse 1</span><span class="bl-mr lang-mr">श्लोक 1</span></a>; first explained there.</div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">भाग्यवन्तः</span>
+    <span class="word-iast">bhāgyavantaḥ</span>
+  </div>
+  <div><span class="word-grammar">adjective · masculine · nominative plural; भाग्य (&#x27;fortune&#x27;) + मतुप् suffix</span></div>
+  
+  <p class="word-meaning lang-en">fortunate, blessed</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>भाग्यवान, धन्य</p>
+  <div class="word-usage">
+    <div class="deva">भाग्यवान् सः यः सन्तुष्टः।</div>
+    <div class="usage-iast">bhāgyavān saḥ yaḥ santuṣṭaḥ.</div>
+    <div class="usage-meaning lang-en">Blessed is he who is content.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>जो संतुष्ट तो भाग्यवान.</div>
+  </div>
+  <div class="word-xref"><span class="bl-en lang-en">Also appears in</span><span class="bl-mr lang-mr">येथेही आढळतो</span> <a href="#verse-kaupina-panchakam-1"><span class="bl-en lang-en">Verse 1</span><span class="bl-mr lang-mr">श्लोक 1</span></a>; first explained there.</div>
+</article>
+
+<h2><span class="bl-en lang-en">Spiritual meaning</span><span class="bl-mr lang-mr">आध्यात्मिक अर्थ</span></h2>
+<div class="lang-en"><div class="trans-label">English</div><p>The third verse turns inward and names the yati&#x27;s real treasure: svānanda, the bliss of his own Self. Parituṣṭimantaḥ — fully, completely satisfied — is not the contentment of verse 1 repeated but deepened: the satisfaction now has a source, the ānanda of the Self. Suśāntasarvendriyavṛttimantaḥ describes the senses not destroyed but pacified, like a lake after wind. And aharniśaṃ — day and night — marks the difference between a practice and a state: for the yati, bliss is not visited occasionally, it is inhabited.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>तिसरा श्लोक आत वळतो आणि यतीच्या खऱ्या खजिन्याचे नाव घेतो: स्वानन्द, स्वतःच्या आत्म्याचा आनंद. परितुष्टिमन्तः — पूर्णपणे तृप्त — हे पहिल्या श्लोकातील संतोषाची पुनरावृत्ती नव्हे, तर खोलीकरण आहे: तृप्तीला आता स्रोत आहे, आत्म्याचा आनंद. सुशान्तसर्वेन्द्रियवृत्तिमन्तः इंद्रिये नष्ट झालेली नव्हे, तर शांत झालेली वर्णन करतो — वाऱ्यानंतरच्या सरोवराप्रमाणे. आणि अहर्निशं — रात्रंदिवस — साधना आणि अवस्था यांतील फरक दाखवतो: यतीसाठी आनंद कधीकधी भेट देणारा नव्हे, तर वस्ती करणारा आहे.</p></div>
+
+<h2><span class="bl-en lang-en">Commentaries</span><span class="bl-mr lang-mr">टीका</span></h2>
+<div class="commentary"><div class="src">Aurobindo — the inner delight</div><div class="lang-en"><p>Aurobindo would call svānandabhāve parituṣṭimantaḥ the decisive turn: delight no longer chased in the object but found in the Self&#x27;s own being. Aharniśaṃ brahmasukhe ramantaḥ marks the difference between a practice and a state — for the yati, bliss is not visited, it is inhabited.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>अरविंद स्वानन्दभावे परितुष्टिमन्तः याला निर्णायक वळण म्हणतील: आनंद आता वस्तूत शोधला जात नाही, तर आत्म्याच्या स्वतःच्या अस्तित्वात सापडतो. अहर्निशं ब्रह्मसुखे रमन्तः साधना आणि अवस्था यांतील फरक दाखवतो — यतीसाठी आनंद भेट देणारा नव्हे, तर वस्ती करणारा आहे.</p></div></div><div class="commentary"><div class="src">Śaṅkara — the pacified senses</div><div class="lang-en"><p>Suśāntasarvendriyavṛttimantaḥ: the senses are not destroyed but pacified — śānta, like a lake after wind. Shankara&#x27;s Advaita never demands the impossible war against the senses; it demands their master. When the senses rest in the Self&#x27;s bliss, they cease to be enemies and become instruments.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>सुशान्तसर्वेन्द्रियवृत्तिमन्तः: इंद्रिये नष्ट झालेली नव्हेत, तर शांत झालेली आहेत — शान्त, वाऱ्यानंतरच्या सरोवराप्रमाणे. शंकरांचे अद्वैत इंद्रियांविरुद्ध अशक्य युद्ध मागत नाही; त्यांचा स्वामी मागतो. जेव्हा इंद्रिये आत्म्याच्या आनंदात विश्रांती घेतात, तेव्हा त्या शत्रू राहत नाहीत, साधने बनतात.</p></div></div><div class="commentary"><div class="src">Vivekananda — strength in stillness</div><div class="lang-en"><p>Vivekananda contrasted the world&#x27;s idea of strength — acquisition, assertion — with this verse&#x27;s: the strongest man is the one whose senses lie still. Senses mastered without a fight is the proof, for him, that brahma-sukha is not a theory but a lived, testable condition.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>विवेकानंदांनी जगाच्या शक्तीच्या कल्पनेची — संपादन, ठामपणा — या श्लोकातील कल्पनेशी तुलना केली: सर्वांत बलवान माणूस तो, ज्याची इंद्रिये शांत पडलेली आहेत. युद्धाशिवाय जिंकलेली इंद्रिये हाच त्यांच्यासाठी पुरावा आहे की ब्रह्मसुख हा सिद्धान्त नव्हे, तर जगलेली, तपासता येणारी अवस्था आहे.</p></div></div>
+
+<div class="pagenav"><a href="#verse-kaupina-panchakam-2"><div class="lbl"><span class="bl-en lang-en">← Previous</span><span class="bl-mr lang-mr">← मागील</span></div><div><span class="bl-en lang-en">Verse 2</span><span class="bl-mr lang-mr">श्लोक 2</span></div></a><a class="next" href="#verse-kaupina-panchakam-4"><div class="lbl"><span class="bl-en lang-en">Next →</span><span class="bl-mr lang-mr">पुढील →</span></div><div><span class="bl-en lang-en">Verse 4</span><span class="bl-mr lang-mr">श्लोक 4</span></div></a></div>
+</section>
+<section class="view" id="verse-kaupina-panchakam-4" data-title="Verse 4 — Kaupina Panchakam">
+<div class="topbar">
+  <a class="crumb" href="../index.html"><span class="bl-en lang-en">Library</span><span class="bl-mr lang-mr">ग्रंथालय</span></a><span>&rsaquo;</span>
+  <a class="crumb" href="#stotra-kaupina-panchakam"><span class="bl-en lang-en">Kaupina Panchakam</span><span class="bl-mr lang-mr">कौपिन पन्छकम</span></a><span>&rsaquo;</span>
+  <span class="here"><span class="bl-en lang-en">Verse 4</span><span class="bl-mr lang-mr">श्लोक 4</span></span>
+</div>
+<h1><span class="bl-en lang-en">Verse 4</span><span class="bl-mr lang-mr">श्लोक 4</span> <span class="meta">of 5</span></h1>
+<div class="verse-block">
+  <div class="deva verse-deva">देहादिभावं परिवर्तयन्तः<br>स्वात्मानमात्मन्यवलोकयन्तः ।<br>नान्तं न मध्यं न बहिः स्मरन्तः<br>कौपीनवन्तः खलु भाग्यवन्तः ॥ ४॥</div>
+  <div class="verse-iast">dehādibhāvaṃ parivartayantaḥ<br>svātmānamātmanyavalokayantaḥ /<br>nāntaṃ na madhyaṃ na bahiḥ smarantaḥ<br>kaupīnavantaḥ khalu bhāgyavantaḥ // 4 //</div>
+  <div class="verse-vigraha"><div class="lbl"><span class="bl-en lang-en">सन्धिविग्रह · sandhi-vigraha (word by word)</span><span class="bl-mr lang-mr">सन्धिविग्रह · संधी सोडवून शब्दशः</span></div><div class="deva">देह-आदि-भावम् परिवर्तयन्तः<br>स्व-आत्मानम् आत्मनि अवलोकयन्तः ।<br>न अन्तम् न मध्यम् न बहिः स्मरन्तः<br>कौपीनवन्तः खलु भाग्यवन्तः ॥</div><div class="vig-iast">deha-ādi-bhāvam parivartayantaḥ<br>sva-ātmānam ātmani avalokayantaḥ |<br>na antam na madhyam na bahiḥ smarantaḥ<br>kaupīnavantaḥ khalu bhāgyavantaḥ //</div></div>
+  <div class="verse-vigraha"><div class="lbl"><span class="bl-en lang-en">अन्वय · anvaya (prose order)</span><span class="bl-mr lang-mr">अन्वय · गद्य क्रम</span></div><div class="deva">देह-आदि-भावम् परिवर्तयन्तः स्व-आत्मानम् आत्मनि अवलोकयन्तः न अन्तम् न मध्यम् न बहिः स्मरन्तः कौपीनवन्तः खलु भाग्यवन्तः (अस्ति) ।</div><div class="vig-iast">deha-ādi-bhāvam parivartayantaḥ sva-ātmānam ātmani avalokayantaḥ na antam na madhyam na bahiḥ smarantaḥ kaupīnavantaḥ khalu bhāgyavantaḥ (asti) ।</div></div>
+  <div class="verse-trans"><div class="lang-en"><div class="trans-label">English</div><p>Witnessing the changes of the body and the rest, beholding his own Self within the Self, remembering neither end nor middle nor outside — blessed indeed is the wearer of the loincloth.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>देहादींचे बदल पाहणारा, आत्म्यातच स्वात्म्याला पाहणारा, अंत-मध्य-बाह्य कशाचीही आठवण न ठेवणारा — खरोखरच भाग्यवान आहे कौपीन धारण करणारा.</p></div></div>
+</div>
+
+<h2><span class="bl-en lang-en">Word by word</span><span class="bl-mr lang-mr">शब्दार्थ</span></h2>
+
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">देह</span>
+    <span class="word-iast">deha</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">noun · masculine</span><span class="bl-mr lang-mr">नाम · पुल्लिंगी</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: देह in देहादिभावम्</span><span class="bl-mr lang-mr">या श्लोकात: देह in देहादिभावम्</span></div>
+  <p class="word-meaning lang-en">body</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>देह, शरीर</p>
+  <div class="word-usage">
+    <div class="deva">देहो नात्मा इति वेदान्तः।</div>
+    <div class="usage-iast">deho nātmā iti vedāntaḥ.</div>
+    <div class="usage-meaning lang-en">The body is not the Self, says Vedanta.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>देह आत्मा नव्हे, असे वेदान्त सांगतो.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">आदि</span>
+    <span class="word-iast">ādi</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">noun · masculine</span><span class="bl-mr lang-mr">नाम · पुल्लिंगी</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: आदि in आदिभावम्</span><span class="bl-mr lang-mr">या श्लोकात: आदि in आदिभावम्</span></div>
+  <p class="word-meaning lang-en">beginning; &#x27;and the rest&#x27;, et cetera (in compounds)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>आदि, सुरुवात; (समासात) &#x27;वगैरे&#x27;</p>
+  <div class="word-usage">
+    <div class="deva">आदौ गुरवे नमः।</div>
+    <div class="usage-iast">ādau gurave namaḥ.</div>
+    <div class="usage-meaning lang-en">Salutation to the guru first of all.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>सर्वांत आधी गुरूंना नमस्कार.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">भाव</span>
+    <span class="word-iast">bhāva</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">noun · masculine · locative singular of भाव</span><span class="bl-mr lang-mr">भाव चे नाम · पुल्लिंगी · सप्तमी एकवचन रूप</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: भाव in भावे (locative singular)</span><span class="bl-mr lang-mr">या श्लोकात: भाव in भावे (सप्तमी एकवचन)</span></div>
+  <p class="word-meaning lang-en">state, condition, feeling, disposition</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>अवस्था, भावना, वृत्ती</p>
+  <div class="word-usage">
+    <div class="deva">भावेन देवं पूजय।</div>
+    <div class="usage-iast">bhāvena devaṃ pūjaya.</div>
+    <div class="usage-meaning lang-en">Worship God with feeling.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>भावनेने देवाची पूजा कर.</div>
+  </div>
+  <div class="word-xref"><span class="bl-en lang-en">Also appears in</span><span class="bl-mr lang-mr">येथेही आढळतो</span> <a href="#verse-kaupina-panchakam-3"><span class="bl-en lang-en">Verse 3</span><span class="bl-mr lang-mr">श्लोक 3</span></a>; first explained there.</div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">परिवर्तयन्तः</span>
+    <span class="word-iast">parivartayantaḥ</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">present participle · masculine · nominative plural of परि + √वृत् (&#x27;to turn about, change&#x27;)</span><span class="bl-mr lang-mr">वर्तमानकालवाचक कृदंत · पुल्लिंगी · प्रथमा अनेकवचन परि चे + √वृत् ('वळणे विषयी, बदल')</span></span></div>
+  
+  <p class="word-meaning lang-en">watching the turning/changes of; witnessing the revolving of</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>बदल पाहणारे; फिरण्याचे साक्षी असलेले</p>
+  <div class="word-usage">
+    <div class="deva">ज्ञानी देहस्य परिवर्तनं पश्यति।</div>
+    <div class="usage-iast">jñānī dehasya parivartanaṃ paśyati.</div>
+    <div class="usage-meaning lang-en">The knower watches the body&#x27;s changes.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>ज्ञानी देहाचे बदल पाहतो.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">स्वात्मन्</span>
+    <span class="word-iast">svātman</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">noun · masculine · accusative singular of स्वात्मन्</span><span class="bl-mr lang-mr">स्वात्मन् चे नाम · पुल्लिंगी · द्वितीया एकवचन रूप</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: स्वात्मा in स्वात्मानम् (accusative singular)</span><span class="bl-mr lang-mr">या श्लोकात: स्वात्मा in स्वात्मानम् (द्वितीया एकवचन)</span></div>
+  <p class="word-meaning lang-en">one&#x27;s own Self</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>स्वतःचा आत्मा, स्वात्मा</p>
+  <div class="word-usage">
+    <div class="deva">स्वात्मानं जानीहि।</div>
+    <div class="usage-iast">svātmānaṃ jānīhi.</div>
+    <div class="usage-meaning lang-en">Know your own Self.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>स्वतःच्या आत्म्याला जाण.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">आत्मन्</span>
+    <span class="word-iast">ātman</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">noun · masculine · locative singular of आत्मन्</span><span class="bl-mr lang-mr">आत्मन् चे नाम · पुल्लिंगी · सप्तमी एकवचन रूप</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: आत्मा in आत्मनि (locative singular)</span><span class="bl-mr lang-mr">या श्लोकात: आत्मा in आत्मनि (सप्तमी एकवचन)</span></div>
+  <p class="word-meaning lang-en">the Self, the soul; one&#x27;s own self</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>आत्मा, जीवात्मा; स्वतः</p>
+  <div class="word-usage">
+    <div class="deva">आत्मा अमृतः।</div>
+    <div class="usage-iast">ātmā amṛtaḥ.</div>
+    <div class="usage-meaning lang-en">The Self is immortal.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>आत्मा अमर आहे.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">अवलोकयन्तः</span>
+    <span class="word-iast">avalokayantaḥ</span>
+  </div>
+  <div><span class="word-grammar">present participle · masculine · nominative plural of अव + √लोक् (&#x27;to behold, look upon&#x27;)</span></div>
+  
+  <p class="word-meaning lang-en">beholding, looking upon, seeing</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>पाहणारे, अवलोकन करणारे</p>
+  <div class="word-usage">
+    <div class="deva">चन्द्रं अवलोकयन् सः तिष्ठति।</div>
+    <div class="usage-iast">candraṃ avalokayan saḥ tiṣṭhati.</div>
+    <div class="usage-meaning lang-en">He stands beholding the moon.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>तो चंद्र पाहत उभा आहे.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">न</span>
+    <span class="word-iast">na</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">indeclinable (avyaya)</span><span class="bl-mr lang-mr">अव्यय (avyaya)</span></span></div>
+  
+  <p class="word-meaning lang-en">not, no</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>नाही, न</p>
+  <div class="word-usage">
+    <div class="deva">नाहं देहः।</div>
+    <div class="usage-iast">nāhaṃ dehaḥ.</div>
+    <div class="usage-meaning lang-en">I am not the body.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>मी देह नाही.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">अन्त</span>
+    <span class="word-iast">anta</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">noun · masculine · accusative singular of अन्त</span><span class="bl-mr lang-mr">अन्त चे नाम · पुल्लिंगी · द्वितीया एकवचन रूप</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: अन्त in अन्तम् (accusative singular)</span><span class="bl-mr lang-mr">या श्लोकात: अन्त in अन्तम् (द्वितीया एकवचन)</span></div>
+  <p class="word-meaning lang-en">end; inside, interior</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>अंत, शेवट; आतील भाग</p>
+  <div class="word-usage">
+    <div class="deva">अन्तं याति सर्वम्।</div>
+    <div class="usage-iast">antaṃ yāti sarvam.</div>
+    <div class="usage-meaning lang-en">Everything comes to an end.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>सर्व काही अंताला जाते.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">मध्य</span>
+    <span class="word-iast">madhya</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">noun · neuter · accusative singular of मध्य</span><span class="bl-mr lang-mr">मध्य चे नाम · नपुंसकलिंगी · द्वितीया एकवचन रूप</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: मध्य in मध्यम् (accusative singular)</span><span class="bl-mr lang-mr">या श्लोकात: मध्य in मध्यम् (द्वितीया एकवचन)</span></div>
+  <p class="word-meaning lang-en">middle, centre</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>मध्य, केंद्र</p>
+  <div class="word-usage">
+    <div class="deva">मध्ये ग्रामस्य देवालयः।</div>
+    <div class="usage-iast">madhye grāmasya devālayaḥ.</div>
+    <div class="usage-meaning lang-en">In the middle of the village is the temple.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>गावाच्या मध्यभागी देवालय आहे.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">बहिः</span>
+    <span class="word-iast">bahiḥ</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">indeclinable (avyaya)</span><span class="bl-mr lang-mr">अव्यय (avyaya)</span></span></div>
+  
+  <p class="word-meaning lang-en">outside, outward, externally</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>बाहेर, बाह्यतः</p>
+  <div class="word-usage">
+    <div class="deva">बहिर्गच्छ।</div>
+    <div class="usage-iast">bahirgaccha.</div>
+    <div class="usage-meaning lang-en">Go outside.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>बाहेर जा.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">स्मरन्तः</span>
+    <span class="word-iast">smarantaḥ</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">present participle · masculine · nominative plural of √स्मृ (&#x27;to remember&#x27;)</span><span class="bl-mr lang-mr">√स्मृ (स्मरणे) चे वर्तमानकालवाचक कृदंत · पुल्लिंगी · प्रथमा अनेकवचन रूप</span></span></div>
+  
+  <p class="word-meaning lang-en">remembering, thinking of, keeping in mind</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>आठवण ठेवणारे, स्मरण करणारे</p>
+  <div class="word-usage">
+    <div class="deva">स्मरन् हरिं सुखं लभते।</div>
+    <div class="usage-iast">smaran hariṃ sukhaṃ labhate.</div>
+    <div class="usage-meaning lang-en">Remembering Hari, he attains happiness.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>हरीचे स्मरण करून त्याला सुख मिळते.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">कौपीनवन्तः</span>
+    <span class="word-iast">kaupīnavantaḥ</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">adjective · masculine · nominative plural; कौपीन + मतुप् suffix</span><span class="bl-mr lang-mr">विशेषण · पुल्लिंगी · प्रथमा अनेकवचन; कौपीन + मतुप् प्रत्यय</span></span></div>
+  
+  <p class="word-meaning lang-en">wearing the kaupīna — the small loincloth of the renunciate</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>कौपीन धारण करणारे — संन्याशाचे लहान लंगोट</p>
+  <div class="word-usage">
+    <div class="deva">कौपीनवान् यतिः न किञ्चिदिच्छति।</div>
+    <div class="usage-iast">kaupīnavān yatiḥ na kiñcidicchati.</div>
+    <div class="usage-meaning lang-en">The loincloth-wearing ascetic desires nothing.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>कौपीन धारण करणारा यती काहीही इच्छित नाही.</div>
+  </div>
+  <div class="word-xref"><span class="bl-en lang-en">Also appears in</span><span class="bl-mr lang-mr">येथेही आढळतो</span> <a href="#verse-kaupina-panchakam-1"><span class="bl-en lang-en">Verse 1</span><span class="bl-mr lang-mr">श्लोक 1</span></a>; first explained there.</div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">खलु</span>
+    <span class="word-iast">khalu</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">indeclinable (avyaya)</span><span class="bl-mr lang-mr">अव्यय (avyaya)</span></span></div>
+  
+  <p class="word-meaning lang-en">indeed, surely, certainly</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>खरोखरच, नक्कीच, अवश्य</p>
+  <div class="word-usage">
+    <div class="deva">खलु सत्यमेतत्।</div>
+    <div class="usage-iast">khalu satyametat.</div>
+    <div class="usage-meaning lang-en">This is indeed true.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>हे खरोखरच सत्य आहे.</div>
+  </div>
+  <div class="word-xref"><span class="bl-en lang-en">Also appears in</span><span class="bl-mr lang-mr">येथेही आढळतो</span> <a href="#verse-kaupina-panchakam-1"><span class="bl-en lang-en">Verse 1</span><span class="bl-mr lang-mr">श्लोक 1</span></a>; first explained there.</div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">भाग्यवन्तः</span>
+    <span class="word-iast">bhāgyavantaḥ</span>
+  </div>
+  <div><span class="word-grammar">adjective · masculine · nominative plural; भाग्य (&#x27;fortune&#x27;) + मतुप् suffix</span></div>
+  
+  <p class="word-meaning lang-en">fortunate, blessed</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>भाग्यवान, धन्य</p>
+  <div class="word-usage">
+    <div class="deva">भाग्यवान् सः यः सन्तुष्टः।</div>
+    <div class="usage-iast">bhāgyavān saḥ yaḥ santuṣṭaḥ.</div>
+    <div class="usage-meaning lang-en">Blessed is he who is content.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>जो संतुष्ट तो भाग्यवान.</div>
+  </div>
+  <div class="word-xref"><span class="bl-en lang-en">Also appears in</span><span class="bl-mr lang-mr">येथेही आढळतो</span> <a href="#verse-kaupina-panchakam-1"><span class="bl-en lang-en">Verse 1</span><span class="bl-mr lang-mr">श्लोक 1</span></a>; first explained there.</div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">स्व</span>
+    <span class="word-iast">sva</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">reflexive pronominal adjective</span><span class="bl-mr lang-mr">आत्मवाचक सर्वनामात्मक विशेषण</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: स्व</span><span class="bl-mr lang-mr">या श्लोकात: स्व</span></div>
+  <p class="word-meaning lang-en">own</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>स्वतःचा</p>
+  <div class="word-usage">
+    <div class="deva">स्वधर्मं पालय।</div>
+    <div class="usage-iast">svadharmaṃ pālaya.</div>
+    <div class="usage-meaning lang-en">Uphold your own dharma.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>स्वधर्माचे पालन कर.</div>
+  </div>
+  <div class="word-xref"><span class="bl-en lang-en">Common word · same meaning in every verse.</span><span class="bl-mr lang-mr">सामान्य शब्द · अर्थ प्रत्येक श्लोकात तोच.</span></div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">आत्मन्</span>
+    <span class="word-iast">ātman</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">masculine noun (an-stem); acc. sg.</span><span class="bl-mr lang-mr">पुल्लिंगी नाम (an-stem); द्वितीया एकवचन</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: आत्मानम्</span><span class="bl-mr lang-mr">या श्लोकात: आत्मानम्</span></div>
+  <p class="word-meaning lang-en">the self, oneself</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>आत्मा, स्वतः</p>
+  <div class="word-usage">
+    <div class="deva">योगी आत्मानं जानाति।</div>
+    <div class="usage-iast">yogī ātmānaṃ jānāti.</div>
+    <div class="usage-meaning lang-en">The yogi knows the self.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>योगी आत्म्याला जाणतो.</div>
+  </div>
+  <div class="word-xref"><span class="bl-en lang-en">Common word · same meaning in every verse.</span><span class="bl-mr lang-mr">सामान्य शब्द · अर्थ प्रत्येक श्लोकात तोच.</span></div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">आत्मन्</span>
+    <span class="word-iast">ātman</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">masculine noun ātman, &#x27;self&#x27;; locative singular</span><span class="bl-mr lang-mr">पुल्लिंगी नाम ātman, 'आत्मा'; सप्तमी एकवचन</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: आत्मनि</span><span class="bl-mr lang-mr">या श्लोकात: आत्मनि</span></div>
+  <p class="word-meaning lang-en">in the self, within oneself</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>आत्म्यात, स्वतःमध्ये</p>
+  <div class="word-usage">
+    <div class="deva">शान्तिमात्मनि विन्दति योगी</div>
+    <div class="usage-iast">śāntim ātmani vindati yogī</div>
+    <div class="usage-meaning lang-en">The yogi finds peace within the self.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>योगी आत्म्यात शांती प्राप्त करतो.</div>
+  </div>
+  <div class="word-xref"><span class="bl-en lang-en">Common word · same meaning in every verse.</span><span class="bl-mr lang-mr">सामान्य शब्द · अर्थ प्रत्येक श्लोकात तोच.</span></div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">अन्तम्</span>
+    <span class="word-iast">antam</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">Accusative singular of अन्त (masculine)</span><span class="bl-mr lang-mr">अन्त या शब्दाचे द्वितीया एकवचन रूप (पुल्लिंगी)</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: अन्तम्</span><span class="bl-mr lang-mr">या श्लोकात: अन्तम्</span></div>
+  <p class="word-meaning lang-en">end (as object)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>शेवट</p>
+  <div class="word-usage">
+    <div class="deva">कथायाः अन्तं शृणु।</div>
+    <div class="usage-iast">kathāyāḥ antaṃ śṛṇu.</div>
+    <div class="usage-meaning lang-en">Listen to the end of the story.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>गोष्टीचा शेवट ऐक.</div>
+  </div>
+  <div class="word-xref"><span class="bl-en lang-en">Common word · same meaning in every verse.</span><span class="bl-mr lang-mr">सामान्य शब्द · अर्थ प्रत्येक श्लोकात तोच.</span></div>
+</article>
+
+<h2><span class="bl-en lang-en">Spiritual meaning</span><span class="bl-mr lang-mr">आध्यात्मिक अर्थ</span></h2>
+<div class="lang-en"><div class="trans-label">English</div><p>The fourth verse is the most inward: it describes the yati&#x27;s consciousness itself. Dehādibhāvaṃ parivartayantaḥ — the body, the senses, the mind (the &#x27;etcetera&#x27; of ādi) keep changing, and he watches the changes: this is sākṣī-bhāva, the witness-attitude, presented not as a technique but as the man&#x27;s ordinary condition. He does not stop the changes; he stops being them. Then the impossible image: svātmānamātmanyavalokayantaḥ, beholding the Self in the Self — the eye that sees itself. And nāntaṃ na madhyaṃ na bahiḥ: the spatial metaphors collapse — the Self has no inside to retreat into and no outside to escape.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>चौथा श्लोक सर्वांत आंतरिक आहे: तो यतीच्या चेतनेचेच वर्णन करतो. देहादिभावं परिवर्तयन्तः — देह, इंद्रिये, मन (आदीतील &#x27;वगैरे&#x27;) बदलतच राहतात, आणि तो ते बदल पाहतो: ही साक्षीभावना आहे, जी साधना म्हणून नव्हे, तर त्या माणसाची नेहमीची अवस्था म्हणून मांडली आहे. तो बदल थांबवत नाही; तो ते बदल असणे थांबवतो. मग अशक्य प्रतिमा: स्वात्मानमात्मन्यवलोकयन्तः, आत्म्यातच आत्म्याला पाहणारा — स्वतःलाच पाहणारा डोळा. आणि नान्तं न मध्यं न बहिः: स्थानिक रूपके कोसळतात — आत्म्याला आत शिरायला आत नाही आणि पळायला बाहेर नाही.</p></div>
+
+<h2><span class="bl-en lang-en">Commentaries</span><span class="bl-mr lang-mr">टीका</span></h2>
+<div class="commentary"><div class="src">Chinmayananda — the witness</div><div class="lang-en"><p>Dehādibhāvaṃ parivartayantaḥ: the body and mind keep changing, and the yati watches the changes. This is sākṣī-bhāva, the witness-attitude, described not as a technique but as a man&#x27;s ordinary condition. He does not stop the changes; he stops being them — the first freedom, and the foundation of all the rest.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>देहादिभावं परिवर्तयन्तः: देह आणि मन बदलतच राहतात, आणि यती ते बदल पाहतो. ही साक्षीभावना आहे — साधना म्हणून नव्हे, तर माणसाची नेहमीची अवस्था म्हणून वर्णन केलेली. तो बदल थांबवत नाही; तो ते बदल असणे थांबवतो — हे पहिले स्वातंत्र्य, आणि बाकी सर्वांचा पाया.</p></div></div><div class="commentary"><div class="src">Abhinavagupta — beyond inner and outer</div><div class="lang-en"><p>Nāntaṃ na madhyaṃ na bahiḥ: neither end nor middle nor outside. The masters of non-dual Shaivism read such negations as the collapse of spatial metaphors for consciousness — the Self has no interior to retreat into and no exterior to escape. Smarantaḥ, &#x27;not remembering&#x27;, is the final release: even the categories of experience are forgotten.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>नान्तं न मध्यं न बहिः: अंत नाही, मध्य नाही, बाह्य नाही. अद्वैत शैव परंपरेचे आचार्य अशा नकारांना चेतनेसाठीच्या स्थानिक रूपकांचे कोसळणे म्हणून वाचतात — आत्म्याला आत शिरायला आत नाही आणि पळायला बाहेर नाही. स्मरन्तः, &#x27;आठवण न ठेवणे&#x27;, ही अंतिम मुक्ती आहे: अनुभवाच्याही श्रेणी विसरल्या जातात.</p></div></div><div class="commentary"><div class="src">Jnaneshwar — the Self beholding the Self</div><div class="lang-en"><p>Svātmānamātmanyavalokayantaḥ — beholding the Self in the Self. Jnaneshwar returns to this image again and again: the eye cannot see itself, yet here the impossible happens — consciousness, with no second thing to look at, rests in its own seeing. This is not an act the yati performs; it is what he is.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>स्वात्मानमात्मन्यवलोकयन्तः — आत्म्यातच आत्म्याला पाहणारा. ज्ञानेश्वर या प्रतिमेकडे पुन्हा पुन्हा वळतात: डोळा स्वतःला पाहू शकत नाही, तरी येथे अशक्य घडते — पाहायला दुसरे काही नसताना चेतना स्वतःच्याच पाहण्यात विश्रांती घेते. ही यती करत असलेली क्रिया नव्हे; तो हाच आहे.</p></div></div>
+
+<div class="pagenav"><a href="#verse-kaupina-panchakam-3"><div class="lbl"><span class="bl-en lang-en">← Previous</span><span class="bl-mr lang-mr">← मागील</span></div><div><span class="bl-en lang-en">Verse 3</span><span class="bl-mr lang-mr">श्लोक 3</span></div></a><a class="next" href="#verse-kaupina-panchakam-5"><div class="lbl"><span class="bl-en lang-en">Next →</span><span class="bl-mr lang-mr">पुढील →</span></div><div><span class="bl-en lang-en">Verse 5</span><span class="bl-mr lang-mr">श्लोक 5</span></div></a></div>
+</section>
+<section class="view" id="verse-kaupina-panchakam-5" data-title="Verse 5 — Kaupina Panchakam">
+<div class="topbar">
+  <a class="crumb" href="../index.html"><span class="bl-en lang-en">Library</span><span class="bl-mr lang-mr">ग्रंथालय</span></a><span>&rsaquo;</span>
+  <a class="crumb" href="#stotra-kaupina-panchakam"><span class="bl-en lang-en">Kaupina Panchakam</span><span class="bl-mr lang-mr">कौपिन पन्छकम</span></a><span>&rsaquo;</span>
+  <span class="here"><span class="bl-en lang-en">Verse 5</span><span class="bl-mr lang-mr">श्लोक 5</span></span>
+</div>
+<h1><span class="bl-en lang-en">Verse 5</span><span class="bl-mr lang-mr">श्लोक 5</span> <span class="meta">of 5</span></h1>
+<div class="verse-block">
+  <div class="deva verse-deva">ब्रह्माक्षरं पावनमुच्चरन्तो<br>ब्रह्माहमस्मीति विभावयन्तः ।<br>भिक्षाशिनो दिक्षु परिभ्रमन्तः<br>कौपीनवन्तः खलु भाग्यवन्तः ॥ ५॥</div>
+  <div class="verse-iast">brahmākṣaraṃ pāvanamuccaranto<br>brahmāhamasmīti vibhāvayantaḥ /<br>bhikṣāśino dikṣu paribhramantaḥ<br>kaupīnavantaḥ khalu bhāgyavantaḥ // 5 //</div>
+  <div class="verse-vigraha"><div class="lbl"><span class="bl-en lang-en">सन्धिविग्रह · sandhi-vigraha (word by word)</span><span class="bl-mr lang-mr">सन्धिविग्रह · संधी सोडवून शब्दशः</span></div><div class="deva">ब्रह्म-अक्षरम् पावनम् उच्चरन्तः<br>ब्रह्म अहम् अस्मि इति विभावयन्तः ।<br>भिक्षा-अशिनः दिक्षु परिभ्रमन्तः<br>कौपीनवन्तः खलु भाग्यवन्तः ॥</div><div class="vig-iast">brahma-akṣaram pāvanam uccarantaḥ<br>brahma aham asmi iti vibhāvayantaḥ |<br>bhikṣā-aśinaḥ dikṣu paribhramantaḥ<br>kaupīnavantaḥ khalu bhāgyavantaḥ //</div></div>
+  <div class="verse-vigraha"><div class="lbl"><span class="bl-en lang-en">अन्वय · anvaya (prose order)</span><span class="bl-mr lang-mr">अन्वय · गद्य क्रम</span></div><div class="deva">ब्रह्म-अक्षरम् पावनम् उच्चरन्तः ब्रह्म अहम् अस्मि इति विभावयन्तः भिक्षा-अशिनः दिक्षु परिभ्रमन्तः कौपीनवन्तः खलु भाग्यवन्तः (अस्ति) ।</div><div class="vig-iast">brahma-akṣaram pāvanam uccarantaḥ brahma aham asmi iti vibhāvayantaḥ bhikṣā-aśinaḥ dikṣu paribhramantaḥ kaupīnavantaḥ khalu bhāgyavantaḥ (asti) ।</div></div>
+  <div class="verse-trans"><div class="lang-en"><div class="trans-label">English</div><p>Uttering the purifying syllable of Brahman (Om), contemplating &#x27;I am Brahman&#x27;, living on alms and wandering in all directions — blessed indeed is the wearer of the loincloth.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>ब्रह्माचे पावन अक्षर (ॐ) उच्चारणारा, &#x27;मी ब्रह्म आहे&#x27; असे चिंतन करणारा, भिक्षेवर जगणारा आणि सर्व दिशांत फिरणारा — खरोखरच भाग्यवान आहे कौपीन धारण करणारा.</p></div></div>
+</div>
+
+<h2><span class="bl-en lang-en">Word by word</span><span class="bl-mr lang-mr">शब्दार्थ</span></h2>
+
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">ब्रह्मन्</span>
+    <span class="word-iast">brahman</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">noun · neuter</span><span class="bl-mr lang-mr">नाम · नपुंसकलिंगी</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: ब्रह्म in ब्रह्माक्षरम्</span><span class="bl-mr lang-mr">या श्लोकात: ब्रह्म in ब्रह्माक्षरम्</span></div>
+  <p class="word-meaning lang-en">Brahman — the Absolute, ultimate Reality</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>ब्रह्म — परमतत्त्व, अंतिम सत्य</p>
+  <div class="word-usage">
+    <div class="deva">ब्रह्म सत्यं जगन्मिथ्या।</div>
+    <div class="usage-iast">brahma satyaṃ jaganmithyā.</div>
+    <div class="usage-meaning lang-en">Brahman is real; the world is appearance.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>ब्रह्म सत्य आहे; जग हा भास आहे.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">अक्षर</span>
+    <span class="word-iast">akṣara</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">noun · neuter · accusative singular of अक्षर</span><span class="bl-mr lang-mr">अक्षर चे नाम · नपुंसकलिंगी · द्वितीया एकवचन रूप</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: अक्षर in अक्षरम् (accusative singular)</span><span class="bl-mr lang-mr">या श्लोकात: अक्षर in अक्षरम् (द्वितीया एकवचन)</span></div>
+  <p class="word-meaning lang-en">syllable, letter; the imperishable (a-kṣara, &#x27;not perishing&#x27;)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>अक्षर, वर्ण; अविनाशी (अ-क्षर, &#x27;नाश न पावणारे&#x27;)</p>
+  <div class="word-usage">
+    <div class="deva">ॐ इत्येतदक्षरम्।</div>
+    <div class="usage-iast">oṃ ityetadakṣaram.</div>
+    <div class="usage-meaning lang-en">Om is this syllable (the imperishable).</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>ॐ हेच अक्षर (अविनाशी) आहे.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">पावन</span>
+    <span class="word-iast">pāvana</span>
+  </div>
+  <div><span class="word-grammar">adjective · from √पू (&#x27;to purify&#x27;)</span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: पावन in पावनम् (accusative, agreeing with अक्षरम्)</span><span class="bl-mr lang-mr">या श्लोकात: पावन in पावनम् (accusative, agreeing with अक्षरम्)</span></div>
+  <p class="word-meaning lang-en">purifying, sanctifying, holy</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>पावन, पवित्र करणारे</p>
+  <div class="word-usage">
+    <div class="deva">गङ्गाजलं पावनम्।</div>
+    <div class="usage-iast">gaṅgājalaṃ pāvanam.</div>
+    <div class="usage-meaning lang-en">Ganga water is purifying.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>गंगेचे पाणी पावन आहे.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">उच्चरन्तः</span>
+    <span class="word-iast">uccarantaḥ</span>
+  </div>
+  <div><span class="word-grammar">present participle · masculine · nominative plural of उत् + √चर् (&#x27;to utter, pronounce&#x27;)</span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: उच्चरन्तो (उच्चरन्तः before voiced sounds)</span><span class="bl-mr lang-mr">या श्लोकात: उच्चरन्तो (उच्चरन्तः before voiced sounds)</span></div>
+  <p class="word-meaning lang-en">uttering, pronouncing, reciting</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>उच्चारण करणारे, म्हणणारे</p>
+  <div class="word-usage">
+    <div class="deva">मन्त्रं उच्चरन् सः तिष्ठति।</div>
+    <div class="usage-iast">mantraṃ uccaran saḥ tiṣṭhati.</div>
+    <div class="usage-meaning lang-en">He stands uttering the mantra.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>तो मंत्र म्हणत उभा आहे.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">ब्रह्माहमस्मि</span>
+    <span class="word-iast">brahmāhamasmi</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">sentence; ब्रह्म (nominative) + अहम् (&#x27;I&#x27;) + अस्मि (&#x27;am&#x27;)</span><span class="bl-mr lang-mr">वाक्य; ब्रह्म (प्रथमा) + अहम् () + अस्मि ('am')</span></span></div>
+  
+  <p class="word-meaning lang-en">&#x27;I am Brahman&#x27; — the great Upanishadic declaration (mahāvākya) of identity with the Absolute</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>&#x27;मी ब्रह्म आहे&#x27; — परब्रह्माशी ऐक्याची महान उपनिषदिक घोषणा (महावाक्य)</p>
+  <div class="word-usage">
+    <div class="deva">ब्रह्माहमस्मीति ध्यायति।</div>
+    <div class="usage-iast">brahmāhamasmīti dhyāyati.</div>
+    <div class="usage-meaning lang-en">He meditates: &#x27;I am Brahman.&#x27;</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>तो &#x27;मी ब्रह्म आहे&#x27; असे ध्यान करतो.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">इति</span>
+    <span class="word-iast">iti</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">indeclinable (avyaya)</span><span class="bl-mr lang-mr">अव्यय (avyaya)</span></span></div>
+  
+  <p class="word-meaning lang-en">thus; marking a quotation or the end of a thought</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>असे; उद्धरण दर्शवणारे</p>
+  <div class="word-usage">
+    <div class="deva">राम इति नाम।</div>
+    <div class="usage-iast">rāma iti nāma.</div>
+    <div class="usage-meaning lang-en">&#x27;Rama&#x27; is the name.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>&#x27;राम&#x27; हे नाव आहे.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">विभावयन्तः</span>
+    <span class="word-iast">vibhāvayantaḥ</span>
+  </div>
+  <div><span class="word-grammar">present participle · masculine · nominative plural of वि + √भू (causative, &#x27;to contemplate, meditate upon&#x27;)</span></div>
+  
+  <p class="word-meaning lang-en">contemplating, meditating upon, realising inwardly</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>चिंतन करणारे, मनन करणारे</p>
+  <div class="word-usage">
+    <div class="deva">आत्मानं विभावयन् योगी तिष्ठति।</div>
+    <div class="usage-iast">ātmānaṃ vibhāvayan yogī tiṣṭhati.</div>
+    <div class="usage-meaning lang-en">The yogi stands contemplating the Self.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>योगी आत्म्याचे चिंतन करत उभा आहे.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">भिक्षाशिन्</span>
+    <span class="word-iast">bhikṣāśin</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">adjective · masculine · nominative plural of भिक्षाशिन् (भिक्षा + √अश्, &#x27;to eat&#x27;)</span><span class="bl-mr lang-mr">भिक्षाशिन् ('भिक्षा + √अश्, 'खाणे) चे विशेषण · पुल्लिंगी · प्रथमा अनेकवचन रूप</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: भिक्षाशिनः (masculine nominative plural)</span><span class="bl-mr lang-mr">या श्लोकात: भिक्षाशिनः (पुल्लिंगी प्रथमा अनेकवचन)</span></div>
+  <p class="word-meaning lang-en">living on alms, eating begged food</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>भिक्षेवर जगणारे</p>
+  <div class="word-usage">
+    <div class="deva">भिक्षाशी यतिः सुखी।</div>
+    <div class="usage-iast">bhikṣāśī yatiḥ sukhī.</div>
+    <div class="usage-meaning lang-en">The alms-eating ascetic is happy.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>भिक्षा खाणारा यती सुखी आहे.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">दिश्</span>
+    <span class="word-iast">diś</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">noun · feminine · locative plural of दिश्</span><span class="bl-mr lang-mr">दिश् चे नाम · स्त्रीलिंगी · सप्तमी अनेकवचन रूप</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: दिश् in दिक्षु (locative plural)</span><span class="bl-mr lang-mr">या श्लोकात: दिश् in दिक्षु (सप्तमी अनेकवचन)</span></div>
+  <p class="word-meaning lang-en">quarter, direction</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>दिशा</p>
+  <div class="word-usage">
+    <div class="deva">दिक्षु सर्वासु चरति।</div>
+    <div class="usage-iast">dikṣu sarvāsu carati.</div>
+    <div class="usage-meaning lang-en">He wanders in all directions.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>तो सर्व दिशांत फिरतो.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">परिभ्रमन्तः</span>
+    <span class="word-iast">paribhramantaḥ</span>
+  </div>
+  <div><span class="word-grammar">present participle · masculine · nominative plural of परि + √भ्रम् (&#x27;to wander about&#x27;)</span></div>
+  
+  <p class="word-meaning lang-en">wandering about, roaming freely</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>फिरणारे, भ्रमण करणारे</p>
+  <div class="word-usage">
+    <div class="deva">तीर्थानि परिभ्रमन् सः गच्छति।</div>
+    <div class="usage-iast">tīrthāni paribhraman saḥ gacchati.</div>
+    <div class="usage-meaning lang-en">Wandering to holy places, he goes.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>तीर्थक्षेत्री भ्रमण करत तो जातो.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">कौपीनवन्तः</span>
+    <span class="word-iast">kaupīnavantaḥ</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">adjective · masculine · nominative plural; कौपीन + मतुप् suffix</span><span class="bl-mr lang-mr">विशेषण · पुल्लिंगी · प्रथमा अनेकवचन; कौपीन + मतुप् प्रत्यय</span></span></div>
+  
+  <p class="word-meaning lang-en">wearing the kaupīna — the small loincloth of the renunciate</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>कौपीन धारण करणारे — संन्याशाचे लहान लंगोट</p>
+  <div class="word-usage">
+    <div class="deva">कौपीनवान् यतिः न किञ्चिदिच्छति।</div>
+    <div class="usage-iast">kaupīnavān yatiḥ na kiñcidicchati.</div>
+    <div class="usage-meaning lang-en">The loincloth-wearing ascetic desires nothing.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>कौपीन धारण करणारा यती काहीही इच्छित नाही.</div>
+  </div>
+  <div class="word-xref"><span class="bl-en lang-en">Also appears in</span><span class="bl-mr lang-mr">येथेही आढळतो</span> <a href="#verse-kaupina-panchakam-1"><span class="bl-en lang-en">Verse 1</span><span class="bl-mr lang-mr">श्लोक 1</span></a>; first explained there.</div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">खलु</span>
+    <span class="word-iast">khalu</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">indeclinable (avyaya)</span><span class="bl-mr lang-mr">अव्यय (avyaya)</span></span></div>
+  
+  <p class="word-meaning lang-en">indeed, surely, certainly</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>खरोखरच, नक्कीच, अवश्य</p>
+  <div class="word-usage">
+    <div class="deva">खलु सत्यमेतत्।</div>
+    <div class="usage-iast">khalu satyametat.</div>
+    <div class="usage-meaning lang-en">This is indeed true.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>हे खरोखरच सत्य आहे.</div>
+  </div>
+  <div class="word-xref"><span class="bl-en lang-en">Also appears in</span><span class="bl-mr lang-mr">येथेही आढळतो</span> <a href="#verse-kaupina-panchakam-1"><span class="bl-en lang-en">Verse 1</span><span class="bl-mr lang-mr">श्लोक 1</span></a>; first explained there.</div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">भाग्यवन्तः</span>
+    <span class="word-iast">bhāgyavantaḥ</span>
+  </div>
+  <div><span class="word-grammar">adjective · masculine · nominative plural; भाग्य (&#x27;fortune&#x27;) + मतुप् suffix</span></div>
+  
+  <p class="word-meaning lang-en">fortunate, blessed</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>भाग्यवान, धन्य</p>
+  <div class="word-usage">
+    <div class="deva">भाग्यवान् सः यः सन्तुष्टः।</div>
+    <div class="usage-iast">bhāgyavān saḥ yaḥ santuṣṭaḥ.</div>
+    <div class="usage-meaning lang-en">Blessed is he who is content.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>जो संतुष्ट तो भाग्यवान.</div>
+  </div>
+  <div class="word-xref"><span class="bl-en lang-en">Also appears in</span><span class="bl-mr lang-mr">येथेही आढळतो</span> <a href="#verse-kaupina-panchakam-1"><span class="bl-en lang-en">Verse 1</span><span class="bl-mr lang-mr">श्लोक 1</span></a>; first explained there.</div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">अक्षर</span>
+    <span class="word-iast">akṣara</span>
+  </div>
+  <div><span class="word-grammar">neuter noun (a-kṣara, &#x27;imperishable&#x27;)</span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: अक्षरम्</span><span class="bl-mr lang-mr">या श्लोकात: अक्षरम्</span></div>
+  <p class="word-meaning lang-en">syllable, letter; the imperishable</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>अक्षर</p>
+  <div class="word-usage">
+    <div class="deva">ॐकारः परममक्षरम्</div>
+    <div class="usage-iast">oṁkāraḥ paramam akṣaram</div>
+    <div class="usage-meaning lang-en">Om is the supreme syllable.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>ओंकार हे परम अक्षर आहे.</div>
+  </div>
+  <div class="word-xref"><span class="bl-en lang-en">Common word · same meaning in every verse.</span><span class="bl-mr lang-mr">सामान्य शब्द · अर्थ प्रत्येक श्लोकात तोच.</span></div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">अहम्</span>
+    <span class="word-iast">aham</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">personal pronoun, 1st person: अहम्/अहं (nom. sg.), माम् (acc. sg.), मम/मे (gen./dat. sg. enclitic), मत् (abl. sg.)</span><span class="bl-mr lang-mr">पुरुषवाचक सर्वनाम, प्रथम पुरुष: अहम्/अहं (प्रथमा एकवचन), माम् (द्वितीया एकवचन), मम/मे (षष्ठी/चतुर्थी एकवचन संलग्न), मत् (पंचमी एकवचन)</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: अहम्</span><span class="bl-mr lang-mr">या श्लोकात: अहम्</span></div>
+  <p class="word-meaning lang-en">I; me; my, of me; to me</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>मी; मला; माझे; मला</p>
+  <div class="word-usage">
+    <div class="deva">अहं गच्छामि।</div>
+    <div class="usage-iast">ahaṃ gacchāmi.</div>
+    <div class="usage-meaning lang-en">I am going.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>मी जात आहे.</div>
+  </div>
+  <div class="word-xref"><span class="bl-en lang-en">Common word · same meaning in every verse.</span><span class="bl-mr lang-mr">सामान्य शब्द · अर्थ प्रत्येक श्लोकात तोच.</span></div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">अस्मि</span>
+    <span class="word-iast">asmi</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">verb, present 1st singular of अस् (to be)</span><span class="bl-mr lang-mr">अस् ('असणे') चे क्रियापद रूप: वर्तमानकाळ प्रथम पुरुष एकवचन</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: अस्मि</span><span class="bl-mr lang-mr">या श्लोकात: अस्मि</span></div>
+  <p class="word-meaning lang-en">I am</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>मी आहे</p>
+  <div class="word-usage">
+    <div class="deva">अहं रामः अस्मि।</div>
+    <div class="usage-iast">ahaṃ rāmaḥ asmi.</div>
+    <div class="usage-meaning lang-en">I am Rama.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>मी राम आहे.</div>
+  </div>
+  <div class="word-xref"><span class="bl-en lang-en">Common word · same meaning in every verse.</span><span class="bl-mr lang-mr">सामान्य शब्द · अर्थ प्रत्येक श्लोकात तोच.</span></div>
+</article>
+
+<h2><span class="bl-en lang-en">Spiritual meaning</span><span class="bl-mr lang-mr">आध्यात्मिक अर्थ</span></h2>
+<div class="lang-en"><div class="trans-label">English</div><p>The closing verse gives the yati&#x27;s daily practice in three strokes: the mouth utters the imperishable syllable (brahmākṣaram — Om), the heart contemplates the great sentence &#x27;I am Brahman&#x27;, and the feet wander freely in all directions, living on alms. Japa and bhāvanā — utterance and contemplation — are joined: the mantra is not magic but the mind&#x27;s rehearsal of its own truth. And the panchakam closes as it opened, with the deliberate inversion at its heart: the world calls the possessor fortunate; Shankara calls the possessor of nothing fortunate.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>शेवटचा श्लोक यतीची दैनंदिन साधना तीन स्ट्रोकांत देतो: तोंड अविनाशी अक्षर (ब्रह्माक्षरम् — ॐ) उच्चारते, हृदय &#x27;मी ब्रह्म आहे&#x27; या महावाक्याचे चिंतन करते, आणि पाय भिक्षेवर जगत सर्व दिशांत मुक्तपणे फिरतात. जप आणि भावना — उच्चार आणि चिंतन — जोडले गेले आहेत: मंत्र जादू नव्हे, तर मनाच्याच सत्याची तालीम आहे. आणि पञ्चकम जसे उघडले तसेच बंद होते, त्याच्या हृदयातील जाणीवपूर्वक उलट्यासह: जग संपत्तीधारकाला भाग्यवान म्हणते; शंकर काहीही नसलेल्याला भाग्यवान म्हणतात.</p></div>
+
+<h2><span class="bl-en lang-en">Commentaries</span><span class="bl-mr lang-mr">टीका</span></h2>
+<div class="commentary"><div class="src">Śaṅkara — the syllable and the sentence</div><div class="lang-en"><p>Brahmākṣaram pāvanamuccarantaḥ: the imperishable syllable — Om — on the lips; brahmāhamasmi iti vibhāvayantaḥ: &#x27;I am Brahman&#x27; in the heart. Shankara joins japa and bhāvanā, utterance and contemplation. The mantra is not magic but the mind&#x27;s rehearsal of its own truth — the mouth repeats what the mind must become.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>ब्रह्माक्षरं पावनमुच्चरन्तः: ओठांवर अविनाशी अक्षर — ॐ; ब्रह्माहमस्मीति विभावयन्तः: हृदयात &#x27;मी ब्रह्म आहे&#x27;. शंकर जप आणि भावना — उच्चार आणि चिंतन — जोडतात. मंत्र जादू नव्हे, तर मनाच्याच सत्याची तालीम आहे — तोंड तेच पुनरुच्चारते जे मनाने व्हायचे आहे.</p></div></div><div class="commentary"><div class="src">Gandhi — the wandering servant</div><div class="lang-en"><p>Bhikṣāśino dikṣu paribhramantaḥ — living on alms, wandering in all directions. Gandhi saw the parivrājaka, the wandering monk, as India&#x27;s original social worker: owning nothing, he belongs everywhere; needing nothing, he can serve everyone. The yati&#x27;s homelessness is not escape from the world but availability to it.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>भिक्षाशिनो दिक्षु परिभ्रमन्तः — भिक्षेवर जगणारा, सर्व दिशांत फिरणारा. गांधींनी परिव्राजकाला — फिरत्या साधूला — भारताचा मूळ समाजसेवक म्हणून पाहिले: काहीही नसल्याने तो सर्वत्रचा आहे; काहीही नको असल्याने तो सर्वांची सेवा करू शकतो. यतीचे बेघरपण जगापासून पलायन नव्हे, तर जगासाठी उपलब्धता आहे.</p></div></div><div class="commentary"><div class="src">Tilak — the refrain&#x27;s verdict</div><div class="lang-en"><p>The panchakam closes as it opened: kaupīnavantaḥ khalu bhāgyavantaḥ. Tilak noted the deliberate inversion — the world calls the possessor fortunate; Shankara calls the possessor of nothing fortunate. Five verses, one argument: blessedness was never in the having.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>पञ्चकम जसे उघडले तसेच बंद होते: कौपीनवन्तः खलु भाग्यवन्तः. टिळकांनी जाणीवपूर्वक उलट्याची नोंद केली — जग संपत्तीधारकाला भाग्यवान म्हणते; शंकर काहीही नसलेल्याला भाग्यवान म्हणतात. पाच श्लोक, एकच युक्तिवाद: धन्यता कधीच &#x27;असण्यात&#x27; नव्हती.</p></div></div>
+
+<div class="pagenav"><a href="#verse-kaupina-panchakam-4"><div class="lbl"><span class="bl-en lang-en">← Previous</span><span class="bl-mr lang-mr">← मागील</span></div><div><span class="bl-en lang-en">Verse 4</span><span class="bl-mr lang-mr">श्लोक 4</span></div></a><a class="next" href="#stotra-kaupina-panchakam"><div class="lbl"><span class="bl-en lang-en">Next →</span><span class="bl-mr lang-mr">पुढील →</span></div><div><span class="bl-en lang-en">Index</span><span class="bl-mr lang-mr">सूची</span></div></a></div>
+</section>
+<div class="jayjay end deva">॥ श्रीगुरुभ्यो नमः ॥</div>
+<div class="footer"><span class="bl-en lang-en">Sanskrit Stotras · a local library — works offline, no internet needed.</span><span class="bl-mr lang-mr">संस्कृत स्तोत्रे · स्थानिक ग्रंथालय — ऑफलाइन चालते, इंटरनेट लागत नाही.</span></div>
+</div>
+
+<script>
+(function(){
+  var LANG_KEY = 'stotra-lang';
+  function applyLang(l){
+    document.body.setAttribute('data-lang', l);
+    var btns = document.querySelectorAll('[data-setlang]');
+    for(var i = 0; i < btns.length; i++)
+      btns[i].classList.toggle('on', btns[i].getAttribute('data-setlang') === l);
+    try { localStorage.setItem(LANG_KEY, l); } catch(e) {}
+  }
+  var initLang = 'both';
+  try { initLang = localStorage.getItem(LANG_KEY) || 'both'; } catch(e) {}
+  applyLang(initLang);
+  document.addEventListener('click', function(e){
+    var b = e.target.closest ? e.target.closest('[data-setlang]') : null;
+    if(b) applyLang(b.getAttribute('data-setlang'));
+  });
+  function route(){
+    var h = location.hash || '';
+    var m, el = null;
+    if((m = h.match(/^#verse-([A-Za-z0-9-]+)-([0-9]+)$/))){
+      el = document.getElementById('verse-' + m[1] + '-' + m[2]);
+    } else if((m = h.match(/^#stotra-([A-Za-z0-9-]+)$/))){
+      el = document.getElementById('stotra-' + m[1]);
+    }
+    if(!el) el = document.querySelector('.view.active') || document.querySelector('.view');
+    var views = document.querySelectorAll('.view');
+    for(var i = 0; i < views.length; i++) views[i].classList.remove('active');
+    if(el){
+      el.classList.add('active');
+      document.title = el.getAttribute('data-title') || 'Sanskrit Stotras';
+    }
+    window.scrollTo(0, 0);
+  }
+  window.addEventListener('hashchange', route);
+  route();
+  var notes = document.querySelectorAll('textarea[data-notes]');
+  for(var i = 0; i < notes.length; i++)(function(ta){
+    var key = 'stotra-notes|' + ta.getAttribute('data-notes');
+    try { ta.value = localStorage.getItem(key) || ''; } catch(e) {}
+    var saved = ta.parentElement.querySelector('.notes-saved');
+    ta.addEventListener('input', function(){
+      try { localStorage.setItem(key, ta.value); } catch(e) {}
+      if(saved){ saved.textContent = 'Saved \u2713';
+        clearTimeout(ta._t); ta._t = setTimeout(function(){ saved.textContent=''; }, 1500); }
+    });
+  })(notes[i]);
+})();
+</script>
+
+</body>
+</html>

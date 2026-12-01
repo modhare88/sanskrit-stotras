@@ -1,0 +1,782 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Eka Sloki Ramayanam — Sanskrit Stotras: “आदौ राम तपोवनादिगमनं हत्वा मृगं काञ्चनं वैदेहीहरणं जटायुमरणं सुग्रीवसम्भाषणम् ।” — English and Marathi translation, word-by-word analysis and commentary. Sanskrit Stotras Study.">
+<title>Eka Sloki Ramayanam — Sanskrit Stotras</title>
+<style>:root{
+  --paper:#faf6ee; --ink:#2b241c; --muted:#6f6355;
+  --accent:#9a3b1e; --accent-soft:#f5e7d2; --card:#fffdf8;
+  --border:#e5d9c3; --gold:#a8791f;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);
+  font-family:Georgia,'Times New Roman','Noto Serif Devanagari','Tiro Devanagari Sanskrit',serif;
+  line-height:1.7;font-size:17px}
+.deva{font-family:'Tiro Devanagari Sanskrit','Noto Sans Devanagari','Noto Serif Devanagari','Kokila','Mangal',serif}
+.wrap{max-width:780px;margin:0 auto;padding:1.25rem 1.25rem 4rem}
+a{color:var(--accent)}
+.view{display:none}
+.view.active{display:block}
+.view:target{display:block}
+.apphead{display:flex;align-items:center;justify-content:space-between;gap:.6rem;
+  padding:.9rem 0;border-bottom:1px solid var(--border);margin-bottom:1.2rem}
+.apphead a.brand{text-decoration:none;color:var(--ink);font-weight:bold;font-size:1.1rem}
+.apphead a.brand span{color:var(--accent)}
+.topbar{display:flex;align-items:center;gap:.6rem;flex-wrap:wrap;
+  font-size:.95rem;margin-bottom:.6rem}
+.topbar .crumb{color:var(--muted);text-decoration:none}
+.topbar .crumb:hover{color:var(--accent)}
+.topbar .here{font-weight:bold}
+.verse-block{background:var(--card);border:1px solid var(--border);border-radius:12px;
+  padding:1.75rem 1.5rem;text-align:center;margin:1.5rem 0;box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.verse-deva{font-size:1.65rem;line-height:2.1;color:var(--ink)}
+.verse-iast{font-style:italic;color:var(--muted);margin-top:.9rem;line-height:1.9}
+.verse-trans{margin-top:1rem;padding-top:1rem;border-top:1px dashed var(--border);
+  font-size:1.05rem;text-align:left}
+.verse-vigraha{margin-top:.9rem;padding:.8rem 1rem;background:#f7f1e3;border-radius:8px;text-align:left}
+.verse-vigraha .lbl{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.3rem}
+.verse-vigraha .deva{font-size:1.15rem;line-height:2}
+.vig-iast{font-style:italic;color:var(--muted);font-size:.9rem;margin-top:.3rem}
+.trans-label{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.2rem}
+.lang-mr{margin-top:.7rem}
+body[data-lang="en"] .lang-mr{display:none}
+body[data-lang="mr"] .lang-en{display:none}
+.langset{display:flex;gap:.25rem;background:var(--accent-soft);border-radius:20px;padding:.2rem}
+.langset button{border:0;background:transparent;border-radius:14px;padding:.25rem .7rem;
+  font-size:.8rem;cursor:pointer;color:var(--muted);font-family:inherit}
+.langset button.on{background:var(--card);color:var(--accent);font-weight:bold;
+  box-shadow:0 1px 3px rgba(0,0,0,.12)}
+h1{font-size:1.9rem;margin:.4rem 0 .2rem}
+h2{font-size:1.3rem;color:var(--accent);margin:2.2rem 0 .8rem;
+  padding-bottom:.3rem;border-bottom:2px solid var(--accent-soft)}
+.meta{color:var(--muted);font-size:.95rem}
+.word{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.1rem;margin:0 0 .9rem}
+.word-head{display:flex;align-items:baseline;gap:.8rem;flex-wrap:wrap}
+.word-deva{font-size:1.35rem;font-weight:bold;color:var(--accent)}
+.word-iast{font-style:italic;color:var(--muted)}
+.word-grammar{display:inline-block;font-size:.8rem;background:var(--accent-soft);
+  color:#7a4a12;border-radius:20px;padding:.1rem .7rem;margin:.5rem 0}
+.word-meaning{margin:.4rem 0}
+.word-form{font-size:.85rem;color:var(--muted);font-style:italic}
+.word-usage{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin-top:.7rem}
+.word-usage .deva{font-size:1.1rem}
+.usage-iast{font-style:italic;color:var(--muted);font-size:.92rem}
+.usage-meaning{font-size:.95rem}
+.word-xref{font-size:.85rem;color:var(--muted);margin-top:.5rem}
+.commentary{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.2rem;margin:0 0 .9rem}
+.commentary .src{font-weight:bold;color:var(--accent);font-size:.95rem;
+  text-transform:uppercase;letter-spacing:.04em}
+.stotra-card{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:12px;padding:1.4rem;margin:0 0 1rem;text-decoration:none;color:var(--ink);
+  box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.stotra-card:hover{border-color:var(--accent)}
+.stotra-card h3{margin:0 0 .2rem;font-size:1.4rem;color:var(--accent)}
+.stotra-card .deva{font-size:1.2rem;color:var(--muted)}
+.verse-link{display:flex;gap:1rem;align-items:baseline;background:var(--card);
+  border:1px solid var(--border);border-radius:10px;padding:.9rem 1.1rem;
+  margin:0 0 .7rem;text-decoration:none;color:var(--ink)}
+.verse-link:hover{border-color:var(--accent)}
+.verse-num{font-weight:bold;color:var(--accent);min-width:4.5rem;flex-shrink:0}
+.verse-first{font-size:1.05rem}
+.pagenav{display:grid;grid-template-columns:1fr 1fr;gap:.8rem;margin-top:2.5rem}
+.pagenav a{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:10px;padding:.8rem 1rem;text-decoration:none;color:var(--ink)}
+.pagenav a:hover{border-color:var(--accent)}
+.pagenav .lbl{font-size:.8rem;color:var(--muted);text-transform:uppercase;letter-spacing:.05em}
+.pagenav .next{text-align:right}
+.footer{margin-top:3rem;padding-top:1rem;border-top:1px solid var(--border);
+  color:var(--muted);font-size:.85rem;text-align:center}
+.catch{font-size:1.25rem;color:var(--accent);margin:2.2rem 0 .7rem;
+  padding-bottom:.25rem;border-bottom:2px solid var(--accent-soft)}
+.libsearch{position:sticky;top:0;background:var(--paper);padding:.7rem 0 .4rem;z-index:5}
+.libsearch input{width:100%;font-family:inherit;font-size:1.05rem;padding:.7rem 1rem;
+  border:1px solid var(--border);border-radius:24px;background:var(--card);color:var(--ink)}
+.libsearch input:focus{outline:none;border-color:var(--accent)}
+.librow{display:flex;align-items:center;gap:.6rem;margin-top:.5rem;flex-wrap:wrap}
+.libfilters{display:flex;gap:.5rem;flex-wrap:wrap;margin-top:.5rem}
+.libfilters select{font-family:inherit;font-size:.9rem;padding:.4rem .6rem;
+  border:1px solid var(--border);border-radius:16px;background:var(--card);color:var(--ink)}
+.libfilters select:focus{outline:none;border-color:var(--accent)}
+.libcount{font-size:.85rem;color:var(--muted)}
+.libclear{border:1px solid var(--border);background:var(--card);border-radius:16px;
+  padding:.25rem .8rem;font-size:.85rem;cursor:pointer;color:var(--muted);font-family:inherit}
+.libclear:hover{color:var(--accent);border-color:var(--accent)}
+.catchips{display:flex;flex-wrap:wrap;gap:.45rem;margin:.9rem 0 .4rem}
+.catchips a{font-size:.85rem;text-decoration:none;color:var(--ink);background:var(--card);
+  border:1px solid var(--border);border-radius:18px;padding:.28rem .8rem}
+.catchips a:hover{border-color:var(--accent);color:var(--accent)}
+.catchips a .n{color:var(--muted);font-size:.78rem}
+.catdesc{font-size:.92rem;color:var(--muted);margin:-.4rem 0 .8rem}
+.libnoresults{display:none;background:var(--card);border:1px solid var(--border);
+  border-radius:12px;padding:1.5rem;text-align:center;color:var(--muted);margin-top:1rem}
+.hide{display:none!important}
+@media (max-width:600px){ .verse-deva{font-size:1.35rem} h1{font-size:1.5rem} }
+@media print{ .apphead,.pagenav{display:none} }
+.jayjay{text-align:center;color:var(--accent);font-size:1.2rem;letter-spacing:.02em;margin:.2rem 0 1.1rem}
+.jayjay.end{margin:2rem 0 1rem}
+.goto{display:flex;gap:.5rem;align-items:center;flex-wrap:wrap;margin:.9rem 0 .4rem;font-size:.92rem;color:var(--muted)}
+.goto select,.goto input{font:inherit;font-size:.92rem;padding:.2rem .5rem;border:1px solid var(--border);border-radius:8px;background:var(--card);color:var(--ink)}
+.goto input{width:4.5rem}.goto button{font:inherit;font-size:.88rem;border:0;border-radius:14px;padding:.25rem .9rem;background:var(--accent);color:#fff;cursor:pointer}
+body[data-lang="both"] .goto .bl-mr{display:inline;margin:0}body[data-lang="both"] .goto .bl-mr::before{content:" / ";opacity:.6}
+body[data-lang="both"] .verse-num .bl-mr,body[data-lang="both"] .meta .bl-mr{display:inline;margin-top:0}
+body[data-lang="both"] .verse-num .bl-mr::before,body[data-lang="both"] .meta .bl-mr::before{content:" / ";font-weight:normal;opacity:.6}
+body[data-lang="both"] .tag .bl-mr,body[data-lang="both"] .toc a .bl-mr{display:inline;margin:0}
+body[data-lang="both"] .tag .bl-mr::before,body[data-lang="both"] .toc a .bl-mr::before{content:" / ";opacity:.6}
+body[data-lang="both"] .verse-link{flex-wrap:wrap;row-gap:.3rem}body[data-lang="both"] .verse-link .verse-num{min-width:0}
+body[data-lang="both"] .verse-link>span:last-child{flex:1 1 16rem}
+/*CSS-POLISH-2*/body[data-lang="both"] .bl-mr{display:block;margin-top:.12em}/*CSS-BLOCK*/</style>
+</head>
+<body data-lang="both">
+<div class="wrap">
+<div class="apphead">
+  <a class="brand" href="../index.html"><span>&#x1FA94;</span> <span class="bl-en lang-en">Sanskrit Stotras</span><span class="bl-mr lang-mr">संस्कृत स्तोत्रे</span></a>
+  <div class="langset" role="group" aria-label="Language">
+    <button type="button" data-setlang="en">EN</button><button type="button" data-setlang="both" class="on">EN + मराठी</button><button type="button" data-setlang="mr">मराठी</button>
+  </div>
+</div>
+<div class="jayjay deva">॥ श्रीगुरुभ्यो नमः ॥</div>
+
+<section class="view active" id="stotra-eka-sloki-ramayanam" data-title="Eka Sloki Ramayanam — Sanskrit Stotras">
+<div class="topbar">
+  <a class="crumb" href="../index.html"><span class="bl-en lang-en">Library</span><span class="bl-mr lang-mr">ग्रंथालय</span></a><span>&rsaquo;</span>
+  <span class="here"><span class="bl-en lang-en">Eka Sloki Ramayanam</span><span class="bl-mr lang-mr">एकश्लोकीरामायणम्</span></span>
+</div>
+<h1><span class="bl-en lang-en">Eka Sloki Ramayanam</span><span class="bl-mr lang-mr">एकश्लोकीरामायणम्</span></h1>
+<div class="deva" style="font-size:1.4rem;color:var(--muted)">एकश्लोकीरामायणम्</div>
+<p class="meta"><span class="bl-en lang-en">Shiva Stotras · Source: Traditional (sanskritdocuments.org ekashlokiraama.itx; Rāmakarṇāmṛtam 4.55) · 1 verses</span><span class="bl-mr lang-mr">शिव स्तोत्रे · स्रोत: Traditional (sanskritdocuments.org ekashlokiraama.itx; Rāmakarṇāmṛtam 4.55) · 1 श्लोक</span></p>
+<p>The Ekaślokī Rāmāyaṇam is the most famous feat of compression in Sanskrit literature: the entire Rāmāyaṇa — all seven kāṇḍas, from Ayodhyā to Laṅkā — condensed into a single anuṣṭubh śloka. The received recension (sanskritdocuments.org ekashlokiraama.itx; also Rāmakarṇāmṛtam 4.55) opens with a direct address, &#x27;rāma&#x27; — O Rāma! — as if the whole epic were spoken to his face. Tradition ascribes it to the practice of sūkṣma-pārāyaṇa, the &#x27;subtle recitation,&#x27; in which the whole epic is invoked in one breath; it is recited daily by those who cannot undertake the full pārāyaṇa.</p>
+<h2 ><span class="lang-en">Verses</span><span class="lang-mr"><br>श्लोक</span></h2>
+
+<a class="verse-link" href="#verse-eka-sloki-ramayanam-1">
+  <span class="verse-num"><span class="bl-en lang-en">Verse 1</span><span class="bl-mr lang-mr">श्लोक 1</span></span>
+  <span class="deva verse-first">आदौ राम तपोवनादिगमनं हत्वा मृगं काञ्चनं वैदेहीहरणं जटायुमरणं सुग्रीवसम्भाषणम् ।</span>
+</a>
+</section>
+
+<section class="view" id="verse-eka-sloki-ramayanam-1" data-title="Verse 1 — Eka Sloki Ramayanam">
+<div class="topbar">
+  <a class="crumb" href="../index.html"><span class="bl-en lang-en">Library</span><span class="bl-mr lang-mr">ग्रंथालय</span></a><span>&rsaquo;</span>
+  <a class="crumb" href="#stotra-eka-sloki-ramayanam"><span class="bl-en lang-en">Eka Sloki Ramayanam</span><span class="bl-mr lang-mr">एक स्लोकि रमयनम</span></a><span>&rsaquo;</span>
+  <span class="here"><span class="bl-en lang-en">Verse 1</span><span class="bl-mr lang-mr">श्लोक 1</span></span>
+</div>
+<h1><span class="bl-en lang-en">Verse 1</span><span class="bl-mr lang-mr">श्लोक 1</span> <span class="meta">of 1</span></h1>
+<div class="verse-block">
+  <div class="deva verse-deva">आदौ राम तपोवनादिगमनं हत्वा मृगं काञ्चनं वैदेहीहरणं जटायुमरणं सुग्रीवसम्भाषणम् ।<br>वालीनिग्रहणं समुद्रतरणं लङ्कापुरीदाहनं पश्चाद्रावणकुम्भकर्णहननमेतद्धि रामायणम् ॥</div>
+  <div class="verse-iast">ādau rāma tapovanādigamanaṃ hatvā mṛgaṃ kāñcanaṃ vaidehīharaṇaṃ jaṭāyumaraṇaṃ sugrīvasambhāṣaṇam |<br>vālīnigrahaṇaṃ samudrataraṇaṃ laṅkāpurīdāhanaṃ paścād rāvaṇakumbhakarṇahananam etad dhi rāmāyaṇam ||</div>
+  <div class="verse-vigraha"><div class="lbl"><span class="bl-en lang-en">सन्धिविग्रह · sandhi-vigraha (word by word)</span><span class="bl-mr lang-mr">सन्धिविग्रह · संधी सोडवून शब्दशः</span></div><div class="deva">आदौ । राम । तपोवन । आदि । गमनम् । मृगम् । काञ्चनम् । वैदेही । हरणम् । जटायु । मरणम् । सुग्रीव ।<br>वालिन् । समुद्र । लङ्का । पश्चात् । रावण । कुम्भकर्ण । हननम् । एतत् । हि । रामायणम् ॥</div><div class="vig-iast">ādau | rāma | tapovana | ādi | gamanam | mṛgam | kāñcanam | vaidehī | haraṇam | jaṭāyu | maraṇam | sugrīva |<br>vālin | samudra | laṅkā | paścāt | rāvaṇa | kumbhakarṇa | hananam | etat | hi | rāmāyaṇam ||</div></div>
+  <div class="verse-vigraha"><div class="lbl"><span class="bl-en lang-en">अन्वय · anvaya (prose order)</span><span class="bl-mr lang-mr">अन्वय · गद्य क्रम</span></div><div class="deva">आदौ राम तपोवन आदि गमनम् मृगम् काञ्चनम् वैदेही हरणम् जटायु मरणम् सुग्रीव वालिन् समुद्र लङ्का पश्चात् रावण कुम्भकर्ण हननम् एतत् हि रामायणम् (अस्ति) ।</div><div class="vig-iast">ādau rāma tapovana ādi gamanam mṛgam kāñcanam vaidehī haraṇam jaṭāyu maraṇam sugrīva vālin samudra laṅkā paścāt rāvaṇa kumbhakarṇa hananam etat hi rāmāyaṇam (asti) ।</div></div>
+  <div class="verse-trans"><div class="lang-en"><div class="trans-label">English</div><p>O Rāma! First, the going to the forest of austerities and the rest, having slain the golden deer; the abduction of Vaidehī, the death of Jaṭāyu, the converse with Sugrīva; the felling of Vālin, the crossing of the ocean, the burning of the city of Laṅkā; and afterwards, the slaying of Rāvaṇa and Kumbhakarṇa — this indeed is the Rāmāyaṇa.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>हे रामा! प्रथम, तपोवनादी गमन, सुवर्णमृगाचा वध करून; वैदेहीचे हरण, जटायूचे मरण, सुग्रीवाशी संभाषण; वालीचा वध, समुद्रतरण, लंकापुरीचे दहन; आणि नंतर रावण-कुंभकर्णाचा वध — हेच खरोखर रामायण.</p></div></div>
+</div>
+
+<h2><span class="bl-en lang-en">Word by word</span><span class="bl-mr lang-mr">शब्दार्थ</span></h2>
+
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">आदौ</span>
+    <span class="word-iast">ādau</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">indeclinable</span><span class="bl-mr lang-mr">अव्यय</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: आदौ</span><span class="bl-mr lang-mr">या श्लोकात: आदौ</span></div>
+  <p class="word-meaning lang-en">at first, in the beginning</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>प्रथम, सुरुवातीला</p>
+  <div class="word-usage">
+    <div class="deva">आदौ वन्दे गुरुम्।</div>
+    <div class="usage-iast">ādau vande gurum।</div>
+    <div class="usage-meaning lang-en">First I salute the guru.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>प्रथम मी गुरुला वंदन करतो.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">राम</span>
+    <span class="word-iast">rāma</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">m. proper noun, voc. sg.</span><span class="bl-mr lang-mr">पुल्लिंगी विशेषनाम, संबोधन एकवचन</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: राम</span><span class="bl-mr lang-mr">या श्लोकात: राम</span></div>
+  <p class="word-meaning lang-en">O Rāma</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>हे रामा</p>
+  <div class="word-usage">
+    <div class="deva">राम पाहि माम्।</div>
+    <div class="usage-iast">rāma pāhi mām।</div>
+    <div class="usage-meaning lang-en">O Rāma, protect me.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>हे रामा, माझे रक्षण कर.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">तपोवन</span>
+    <span class="word-iast">tapovana</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">n. compound</span><span class="bl-mr lang-mr">नपुंसकलिंगी समास</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: तपोवनादिगमनं (tapovana + ādi + gamanam)</span><span class="bl-mr lang-mr">या श्लोकात: तपोवनादिगमनं (tapovana + ādi + gamanam)</span></div>
+  <p class="word-meaning lang-en">forest of austerities</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>तपोवन</p>
+  <div class="word-usage">
+    <div class="deva">तपोवने मुनयः वसन्ति।</div>
+    <div class="usage-iast">tapovane munayaḥ vasanti।</div>
+    <div class="usage-meaning lang-en">Sages dwell in the forest of austerities.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>तपोवनात मुनी वास करतात.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">गमन</span>
+    <span class="word-iast">gamana</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">n. noun, acc. sg.</span><span class="bl-mr lang-mr">नपुंसकलिंगी नाम, द्वितीया एकवचन</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: गमनं</span><span class="bl-mr lang-mr">या श्लोकात: गमनं</span></div>
+  <p class="word-meaning lang-en">going</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>गमन</p>
+  <div class="word-usage">
+    <div class="deva">गमनं शुभं भवतु।</div>
+    <div class="usage-iast">gamanaṁ śubhaṁ bhavatu।</div>
+    <div class="usage-meaning lang-en">May the going be auspicious.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>गमन शुभ असो.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">मृग</span>
+    <span class="word-iast">mṛga</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">m. noun, acc. sg.</span><span class="bl-mr lang-mr">पुल्लिंगी नाम, द्वितीया एकवचन</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: मृगं</span><span class="bl-mr lang-mr">या श्लोकात: मृगं</span></div>
+  <p class="word-meaning lang-en">deer</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>हरिण</p>
+  <div class="word-usage">
+    <div class="deva">मृगं वनं गच्छति।</div>
+    <div class="usage-iast">mṛgaṁ vanaṁ gacchati।</div>
+    <div class="usage-meaning lang-en">The deer goes to the forest.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>हरिण वनात जाते.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">काञ्चन</span>
+    <span class="word-iast">kāñcana</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">m. adjective, acc. sg.</span><span class="bl-mr lang-mr">पुल्लिंगी विशेषण, द्वितीया एकवचन</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: काञ्चनं</span><span class="bl-mr lang-mr">या श्लोकात: काञ्चनं</span></div>
+  <p class="word-meaning lang-en">golden</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>सुवर्ण</p>
+  <div class="word-usage">
+    <div class="deva">काञ्चनं मृगं दृष्ट्वा।</div>
+    <div class="usage-iast">kāñcanaṁ mṛgaṁ dṛṣṭvā।</div>
+    <div class="usage-meaning lang-en">Having seen the golden deer.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>सुवर्णमृग पाहून.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">वैदेही</span>
+    <span class="word-iast">vaidehī</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">f. proper noun</span><span class="bl-mr lang-mr">स्त्रीलिंगी विशेषनाम</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: वैदेहीहरणं (vaidehī + haraṇam)</span><span class="bl-mr lang-mr">या श्लोकात: वैदेहीहरणं (vaidehī + haraṇam)</span></div>
+  <p class="word-meaning lang-en">Vaidehī (Sītā, princess of Videha)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>वैदेही (सीता)</p>
+  <div class="word-usage">
+    <div class="deva">वैदेही सीता।</div>
+    <div class="usage-iast">vaidehī sītā।</div>
+    <div class="usage-meaning lang-en">Vaidehī is Sītā.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>वैदेही म्हणजे सीता.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">हरण</span>
+    <span class="word-iast">haraṇa</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">n. noun, acc. sg.</span><span class="bl-mr lang-mr">नपुंसकलिंगी नाम, द्वितीया एकवचन</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: हरणं</span><span class="bl-mr lang-mr">या श्लोकात: हरणं</span></div>
+  <p class="word-meaning lang-en">abduction, carrying away</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>हरण</p>
+  <div class="word-usage">
+    <div class="deva">हरणं दुःखदम्।</div>
+    <div class="usage-iast">haraṇaṁ duḥkhadam।</div>
+    <div class="usage-meaning lang-en">Abduction causes sorrow.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>हरण दुःख देते.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">जटायु</span>
+    <span class="word-iast">jaṭāyu</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">m. proper noun</span><span class="bl-mr lang-mr">पुल्लिंगी विशेषनाम</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: जटायुमरणं (jaṭāyu + maraṇam)</span><span class="bl-mr lang-mr">या श्लोकात: जटायुमरणं (jaṭāyu + maraṇam)</span></div>
+  <p class="word-meaning lang-en">Jaṭāyu (the vulture-king)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>जटायू</p>
+  <div class="word-usage">
+    <div class="deva">जटायुः रामभक्तः।</div>
+    <div class="usage-iast">jaṭāyuḥ rāmabhaktaḥ।</div>
+    <div class="usage-meaning lang-en">Jaṭāyu is Rāma&#x27;s devotee.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>जटायू रामभक्त आहे.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">मरण</span>
+    <span class="word-iast">maraṇa</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">n. noun, acc. sg.</span><span class="bl-mr lang-mr">नपुंसकलिंगी नाम, द्वितीया एकवचन</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: मरणं</span><span class="bl-mr lang-mr">या श्लोकात: मरणं</span></div>
+  <p class="word-meaning lang-en">death</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>मरण</p>
+  <div class="word-usage">
+    <div class="deva">मरणं ध्रुवम्।</div>
+    <div class="usage-iast">maraṇaṁ dhruvam।</div>
+    <div class="usage-meaning lang-en">Death is certain.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>मरण निश्चित आहे.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">सुग्रीव</span>
+    <span class="word-iast">sugrīva</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">m. proper noun</span><span class="bl-mr lang-mr">पुल्लिंगी विशेषनाम</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: सुग्रीवसम्भाषणम् (sugrīva + sambhāṣaṇam)</span><span class="bl-mr lang-mr">या श्लोकात: सुग्रीवसम्भाषणम् (sugrīva + sambhāṣaṇam)</span></div>
+  <p class="word-meaning lang-en">Sugrīva (the monkey-king)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>सुग्रीव</p>
+  <div class="word-usage">
+    <div class="deva">सुग्रीवः रामसखा।</div>
+    <div class="usage-iast">sugrīvaḥ rāmasakhā।</div>
+    <div class="usage-meaning lang-en">Sugrīva is Rāma&#x27;s friend.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>सुग्रीव रामाचा सखा आहे.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">वालिन्</span>
+    <span class="word-iast">vālin</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">m. proper noun</span><span class="bl-mr lang-mr">पुल्लिंगी विशेषनाम</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: वालीनिग्रहणं (vālin + nigrahaṇam)</span><span class="bl-mr lang-mr">या श्लोकात: वालीनिग्रहणं (vālin + nigrahaṇam)</span></div>
+  <p class="word-meaning lang-en">Vālin (king of Kiṣkindhā)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>वाली</p>
+  <div class="word-usage">
+    <div class="deva">वाली महाबलः।</div>
+    <div class="usage-iast">vālī mahābalaḥ।</div>
+    <div class="usage-meaning lang-en">Vālin is mighty.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>वाली महाबली आहे.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">समुद्र</span>
+    <span class="word-iast">samudra</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">m. noun</span><span class="bl-mr lang-mr">पुल्लिंगी नाम</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: समुद्रतरणं (samudra + taraṇam)</span><span class="bl-mr lang-mr">या श्लोकात: समुद्रतरणं (samudra + taraṇam)</span></div>
+  <p class="word-meaning lang-en">ocean</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>समुद्र</p>
+  <div class="word-usage">
+    <div class="deva">समुद्रः गम्भीरः।</div>
+    <div class="usage-iast">samudraḥ gambhīraḥ।</div>
+    <div class="usage-meaning lang-en">The ocean is deep.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>समुद्र गंभीर आहे.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">लङ्का</span>
+    <span class="word-iast">laṅkā</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">f. proper noun</span><span class="bl-mr lang-mr">स्त्रीलिंगी विशेषनाम</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: लङ्कापुरीदाहनं (laṅkā + purī + dahanam)</span><span class="bl-mr lang-mr">या श्लोकात: लङ्कापुरीदाहनं (laṅkā + purī + dahanam)</span></div>
+  <p class="word-meaning lang-en">Laṅkā</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>लंका</p>
+  <div class="word-usage">
+    <div class="deva">लङ्का सुवर्णमयी।</div>
+    <div class="usage-iast">laṅkā suvarṇamayī।</div>
+    <div class="usage-meaning lang-en">Laṅkā is golden.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>लंका सुवर्णमयी आहे.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">पश्चात्</span>
+    <span class="word-iast">paścāt</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">indeclinable</span><span class="bl-mr lang-mr">अव्यय</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: पश्चाद्रावण (paścāt + rāvaṇa)</span><span class="bl-mr lang-mr">या श्लोकात: पश्चाद्रावण (paścāt + rāvaṇa)</span></div>
+  <p class="word-meaning lang-en">afterwards</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>नंतर</p>
+  <div class="word-usage">
+    <div class="deva">पश्चात् आगच्छ।</div>
+    <div class="usage-iast">paścāt āgaccha।</div>
+    <div class="usage-meaning lang-en">Come afterwards.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>नंतर ये.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">रावण</span>
+    <span class="word-iast">rāvaṇa</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">m. proper noun</span><span class="bl-mr lang-mr">पुल्लिंगी विशेषनाम</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: रावण</span><span class="bl-mr lang-mr">या श्लोकात: रावण</span></div>
+  <p class="word-meaning lang-en">Rāvaṇa</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>रावण</p>
+  <div class="word-usage">
+    <div class="deva">रावणः दशाननः।</div>
+    <div class="usage-iast">rāvaṇaḥ daśānanaḥ।</div>
+    <div class="usage-meaning lang-en">Rāvaṇa is ten-faced.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>रावण दशानन आहे.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">कुम्भकर्ण</span>
+    <span class="word-iast">kumbhakarṇa</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">m. proper noun</span><span class="bl-mr lang-mr">पुल्लिंगी विशेषनाम</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: कुम्भकर्णहननम् (kumbhakarṇa + hananam)</span><span class="bl-mr lang-mr">या श्लोकात: कुम्भकर्णहननम् (kumbhakarṇa + hananam)</span></div>
+  <p class="word-meaning lang-en">Kumbhakarṇa</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>कुंभकर्ण</p>
+  <div class="word-usage">
+    <div class="deva">कुम्भकर्णः महाकायः।</div>
+    <div class="usage-iast">kumbhakarṇaḥ mahākāyaḥ।</div>
+    <div class="usage-meaning lang-en">Kumbhakarṇa is huge-bodied.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>कुंभकर्ण महाकाय आहे.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">हनन</span>
+    <span class="word-iast">hanana</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">n. noun, acc. sg.</span><span class="bl-mr lang-mr">नपुंसकलिंगी नाम, द्वितीया एकवचन</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: हननम्</span><span class="bl-mr lang-mr">या श्लोकात: हननम्</span></div>
+  <p class="word-meaning lang-en">slaying</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>वध</p>
+  <div class="word-usage">
+    <div class="deva">हननं युद्धे।</div>
+    <div class="usage-iast">hananaṁ yuddhe।</div>
+    <div class="usage-meaning lang-en">Slaying in battle.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>युद्धात वध.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">एतत्</span>
+    <span class="word-iast">etat</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">demonstrative pronoun, nom. n. sg.</span><span class="bl-mr lang-mr">दर्शक सर्वनाम, प्रथमा नपुंसकलिंगी एकवचन</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: एतद्धि (etat + hi)</span><span class="bl-mr lang-mr">या श्लोकात: एतद्धि (etat + hi)</span></div>
+  <p class="word-meaning lang-en">this</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>हे</p>
+  <div class="word-usage">
+    <div class="deva">एतत् सत्यम्।</div>
+    <div class="usage-iast">etat satyam।</div>
+    <div class="usage-meaning lang-en">This is true.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>हे सत्य आहे.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">रामायण</span>
+    <span class="word-iast">rāmāyaṇa</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">n. proper noun, nom. sg.</span><span class="bl-mr lang-mr">नपुंसकलिंगी विशेषनाम, प्रथमा एकवचन</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: रामायणम्</span><span class="bl-mr lang-mr">या श्लोकात: रामायणम्</span></div>
+  <p class="word-meaning lang-en">the Rāmāyaṇa</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>रामायण</p>
+  <div class="word-usage">
+    <div class="deva">रामायणं पठ।</div>
+    <div class="usage-iast">rāmāyaṇaṁ paṭha।</div>
+    <div class="usage-meaning lang-en">Read the Rāmāyaṇa.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>रामायण वाच.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">मृगम्</span>
+    <span class="word-iast">mṛgam</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">acc. sg. of m. noun मृग</span><span class="bl-mr lang-mr">द्वितीया एकवचन पुल्लिंगी चे नाम मृग</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: मृगम्</span><span class="bl-mr lang-mr">या श्लोकात: मृगम्</span></div>
+  <p class="word-meaning lang-en">the deer (Mārīca in deer-form)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>हरीण (मारीच हरीणरूपात)</p>
+  <div class="word-usage">
+    <div class="deva">सीता काञ्चनं मृगम् अपश्यत्।</div>
+    <div class="usage-iast">sītā kāñcanaṃ mṛgam apaśyat.</div>
+    <div class="usage-meaning lang-en">Sita saw the golden deer.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>सीतेने सोनेरी हरीण पाहिले.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">काञ्चनम्</span>
+    <span class="word-iast">kāñcanam</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">acc. sg. of n. noun काञ्चन (also used adjectivally)</span><span class="bl-mr lang-mr">द्वितीया एकवचन नपुंसकलिंगी चे नाम काञ्चन (सुद्धा वापरलेले विशेषण म्हणून)</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: काञ्चनम्</span><span class="bl-mr lang-mr">या श्लोकात: काञ्चनम्</span></div>
+  <p class="word-meaning lang-en">gold; golden</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>सुवर्ण; सोनेरी</p>
+  <div class="word-usage">
+    <div class="deva">रावणः काञ्चनम् मायामृगम् प्रेषयत्।</div>
+    <div class="usage-iast">rāvaṇaḥ kāñcanam māyāmṛgam preṣayat.</div>
+    <div class="usage-meaning lang-en">Ravana sent the golden illusory deer.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>रावणाने सोनेरी मायावी हरीण पाठवले.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">गमनम्</span>
+    <span class="word-iast">gamanam</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">acc. sg. of n. noun गमन</span><span class="bl-mr lang-mr">द्वितीया एकवचन नपुंसकलिंगी चे नाम गमन</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: गमनम्</span><span class="bl-mr lang-mr">या श्लोकात: गमनम्</span></div>
+  <p class="word-meaning lang-en">going, departure</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>गमन; प्रस्थान</p>
+  <div class="word-usage">
+    <div class="deva">रामस्य वनगमनम् दृष्ट्वा प्रजाः अरुदन्।</div>
+    <div class="usage-iast">rāmasya vanagamanam dṛṣṭvā prajāḥ arudan.</div>
+    <div class="usage-meaning lang-en">Seeing Rama&#x27;s departure for the forest, the people wept.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>रामाचे वनप्रस्थान पाहून प्रजा रडली.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">हरणम्</span>
+    <span class="word-iast">haraṇam</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">acc. sg. of n. noun हरण</span><span class="bl-mr lang-mr">द्वितीया एकवचन नपुंसकलिंगी चे नाम हरण</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: हरणम्</span><span class="bl-mr lang-mr">या श्लोकात: हरणम्</span></div>
+  <p class="word-meaning lang-en">abduction, carrying away (Sita&#x27;s abduction)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>अपहरण (सीतेचे अपहरण)</p>
+  <div class="word-usage">
+    <div class="deva">रावणेन सीतायाः हरणम् कृतम्।</div>
+    <div class="usage-iast">rāvaṇena sītāyāḥ haraṇam kṛtam.</div>
+    <div class="usage-meaning lang-en">The abduction of Sita was carried out by Ravana.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>रावणाने सीतेचे अपहरण केले.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">मरणम्</span>
+    <span class="word-iast">maraṇam</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">acc. sg. of n. noun मरण</span><span class="bl-mr lang-mr">द्वितीया एकवचन नपुंसकलिंगी चे नाम मरण</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: मरणम्</span><span class="bl-mr lang-mr">या श्लोकात: मरणम्</span></div>
+  <p class="word-meaning lang-en">death (Jatayu&#x27;s death)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>मृत्यू (जटायूचा मृत्यू)</p>
+  <div class="word-usage">
+    <div class="deva">जटायोः मरणम् श्रुत्वा रामः अशोचत्।</div>
+    <div class="usage-iast">jaṭāyoḥ maraṇam śrutvā rāmaḥ aśocat.</div>
+    <div class="usage-meaning lang-en">Hearing of Jatayu&#x27;s death, Rama grieved.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>जटायूच्या मृत्यूची बातमी ऐकून राम दुःखी झाला.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">आदि</span>
+    <span class="word-iast">ādi</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">m. noun (here as first member of tapovana-ādi, &#x27;beginning with&#x27;)</span><span class="bl-mr lang-mr">पुल्लिंगी नाम (येथे म्हणून प्रथम घटक tapovana-ādi चे, 'आरंभ सह')</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: आदि</span><span class="bl-mr lang-mr">या श्लोकात: आदि</span></div>
+  <p class="word-meaning lang-en">beginning; (in compounds) &#x27;and so on, et cetera&#x27;</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>आदि; सुरुवात (समासात &#x27;इत्यादी&#x27; अर्थाने)</p>
+  <div class="word-usage">
+    <div class="deva">ग्रन्थस्य आदौ मङ्गलाचरणम् भवति।</div>
+    <div class="usage-iast">granthasya ādau maṅgalācaraṇam bhavati.</div>
+    <div class="usage-meaning lang-en">At the beginning of a book there is an auspicious invocation.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>ग्रंथाच्या सुरुवातीला मंगलाचरण असते.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">कुम्भकर्ण</span>
+    <span class="word-iast">kumbhakarṇa</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">proper noun (masculine)</span><span class="bl-mr lang-mr">विशेषनाम (पुल्लिंगी)</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: कुम्भकर्ण</span><span class="bl-mr lang-mr">या श्लोकात: कुम्भकर्ण</span></div>
+  <p class="word-meaning lang-en">Kumbhakarṇa — giant brother of Rāvaṇa</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>कुंभकर्ण — रावणाचा भाऊ</p>
+  <div class="word-usage">
+    <div class="deva">कुम्भकर्णः रामेण हतः।</div>
+    <div class="usage-iast">kumbhakarṇaḥ rāmeṇa hataḥ.</div>
+    <div class="usage-meaning lang-en">Kumbhakarna was slain by Rama.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>कुंभकर्ण रामाने मारला.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">जटायु</span>
+    <span class="word-iast">jaṭāyu</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">proper noun (masculine)</span><span class="bl-mr lang-mr">विशेषनाम (पुल्लिंगी)</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: जटायु</span><span class="bl-mr lang-mr">या श्लोकात: जटायु</span></div>
+  <p class="word-meaning lang-en">Jaṭāyu — the vulture king who fought Rāvaṇa</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>जटायू — गृध्रराज</p>
+  <div class="word-usage">
+    <div class="deva">जटायुः सीतां ररक्ष।</div>
+    <div class="usage-iast">jaṭāyuḥ sītāṁ rarakṣa.</div>
+    <div class="usage-meaning lang-en">Jatayu protected Sita.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>जटायूने सीतेचे रक्षण केले.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">तपोवन</span>
+    <span class="word-iast">tapovana</span>
+  </div>
+  <div><span class="word-grammar">neuter noun (तपस् + वन), prior member</span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: तपोवन</span><span class="bl-mr lang-mr">या श्लोकात: तपोवन</span></div>
+  <p class="word-meaning lang-en">forest of austerities, hermitage grove</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>तपोवन</p>
+  <div class="word-usage">
+    <div class="deva">मुनिः तपोवने वसति।</div>
+    <div class="usage-iast">muniḥ tapovane vasati.</div>
+    <div class="usage-meaning lang-en">The sage dwells in the forest of austerity.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>मुनी तपोवनात राहतो.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">पश्चात्</span>
+    <span class="word-iast">paścāt</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">indeclinable</span><span class="bl-mr lang-mr">अव्यय</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: पश्चात्</span><span class="bl-mr lang-mr">या श्लोकात: पश्चात्</span></div>
+  <p class="word-meaning lang-en">afterwards, behind, later</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>नंतर, मागे</p>
+  <div class="word-usage">
+    <div class="deva">पश्चात् सः आगच्छत्।</div>
+    <div class="usage-iast">paścāt saḥ āgacchat.</div>
+    <div class="usage-meaning lang-en">He came afterwards.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>तो नंतर आला.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">लङ्का</span>
+    <span class="word-iast">laṅkā</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">proper noun (feminine)</span><span class="bl-mr lang-mr">विशेषनाम (स्त्रीलिंगी)</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: लङ्का</span><span class="bl-mr lang-mr">या श्लोकात: लङ्का</span></div>
+  <p class="word-meaning lang-en">Laṅkā — island kingdom of Rāvaṇa</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>लंका</p>
+  <div class="word-usage">
+    <div class="deva">लङ्का समुद्रे अस्ति।</div>
+    <div class="usage-iast">laṅkā samudre asti.</div>
+    <div class="usage-meaning lang-en">Lanka is in the ocean.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>लंका समुद्रात आहे.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">वालिन्</span>
+    <span class="word-iast">vālin</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">proper noun (masculine)</span><span class="bl-mr lang-mr">विशेषनाम (पुल्लिंगी)</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: वालिन्</span><span class="bl-mr lang-mr">या श्लोकात: वालिन्</span></div>
+  <p class="word-meaning lang-en">Vālin — monkey king slain by Rāma</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>वाली — वानरराजा</p>
+  <div class="word-usage">
+    <div class="deva">वाली सुग्रीवस्य भ्राता आसीत्।</div>
+    <div class="usage-iast">vālī sugrīvasya bhrātā āsīt.</div>
+    <div class="usage-meaning lang-en">Vali was Sugriva&#x27;s brother.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>वाली सुग्रीवाचा भाऊ होता.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">वैदेही</span>
+    <span class="word-iast">vaidehī</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">proper noun (feminine)</span><span class="bl-mr lang-mr">विशेषनाम (स्त्रीलिंगी)</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: वैदेही</span><span class="bl-mr lang-mr">या श्लोकात: वैदेही</span></div>
+  <p class="word-meaning lang-en">Vaidehī — Sītā, princess of Videha</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>वैदेही — सीता</p>
+  <div class="word-usage">
+    <div class="deva">वैदेही रामस्य पत्नी।</div>
+    <div class="usage-iast">vaidehī rāmasya patnī.</div>
+    <div class="usage-meaning lang-en">Vaidehi is Rama&#x27;s wife.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>वैदेही रामाची पत्नी आहे.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">समुद्र</span>
+    <span class="word-iast">samudra</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">masculine noun</span><span class="bl-mr lang-mr">पुल्लिंगी नाम</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: समुद्र</span><span class="bl-mr lang-mr">या श्लोकात: समुद्र</span></div>
+  <p class="word-meaning lang-en">ocean, sea</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>समुद्र</p>
+  <div class="word-usage">
+    <div class="deva">समुद्रः गम्भीरः अस्ति।</div>
+    <div class="usage-iast">samudraḥ gambhīraḥ asti.</div>
+    <div class="usage-meaning lang-en">The ocean is deep.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>समुद्र खोल आहे.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">सुग्रीव</span>
+    <span class="word-iast">sugrīva</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">proper noun (masculine)</span><span class="bl-mr lang-mr">विशेषनाम (पुल्लिंगी)</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: सुग्रीव</span><span class="bl-mr lang-mr">या श्लोकात: सुग्रीव</span></div>
+  <p class="word-meaning lang-en">Sugrīva — monkey king, Rāma&#x27;s ally</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>सुग्रीव</p>
+  <div class="word-usage">
+    <div class="deva">सुग्रीवः रामस्य मित्रम्।</div>
+    <div class="usage-iast">sugrīvaḥ rāmasya mitram.</div>
+    <div class="usage-meaning lang-en">Sugriva is Rama&#x27;s friend.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>सुग्रीव रामाचा मित्र आहे.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">हि</span>
+    <span class="word-iast">hi</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">indeclinable emphatic particle</span><span class="bl-mr lang-mr">अव्यय भारवाचक निपात</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: हि</span><span class="bl-mr lang-mr">या श्लोकात: हि</span></div>
+  <p class="word-meaning lang-en">indeed, surely; for, because</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>खरोखर; कारण</p>
+  <div class="word-usage">
+    <div class="deva">विद्या हि परमं बलम्।</div>
+    <div class="usage-iast">vidyā hi paramaṃ balam.</div>
+    <div class="usage-meaning lang-en">Knowledge indeed is the highest strength.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>विद्या हेच सर्वोच्च बळ आहे.</div>
+  </div>
+  <div class="word-xref"><span class="bl-en lang-en">Common word · same meaning in every verse.</span><span class="bl-mr lang-mr">सामान्य शब्द · अर्थ प्रत्येक श्लोकात तोच.</span></div>
+</article>
+
+<h2><span class="bl-en lang-en">Spiritual meaning</span><span class="bl-mr lang-mr">आध्यात्मिक अर्थ</span></h2>
+<div class="lang-en"><div class="trans-label">English</div><p>The verse walks the whole epic in two lines: the going to the forest, the slaying of the golden deer, Sītā&#x27;s abduction, Jaṭāyu&#x27;s death, the meeting with Sugrīva; the felling of Vālin, the crossing of the ocean, the burning of Laṅkā; and finally the slaying of Rāvaṇa and Kumbhakarṇa — &#x27;and this, indeed, is the Rāmāyaṇa.&#x27; The spiritual reading is biographical: every life contains a forest-exile, a golden temptation, a loss, a faithful friend, an ocean to cross, and a final battle — and the verse teaches that all of it, held together and addressed to Rāma, is one sacred story.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>हा श्लोक दोन ओळींत संपूर्ण महाकाव्य चालतो — वनवास, सुवर्णमृगाचा वध, सीताहरण, जटायूचे मरण, सुग्रीवाशी भेट; वालीचा वध, समुद्रतरण, लंकादहन; आणि शेवटी रावण-कुंभकर्णाचा वध — &#x27;आणि हेच, खरोखर, रामायण आहे.&#x27; आध्यात्मिक वाचन चरित्रात्मक आहे — प्रत्येक आयुष्यात वनवास असतो, सुवर्ण मोह असतो, हानी असते, विश्वासू मित्र असतो, पार करायचा समुद्र असतो, आणि शेवटचे युद्ध असते — आणि श्लोक शिकवतो की हे सर्व एकत्र धरून रामाला संबोधले तर एक पवित्र कथा बनते.</p></div>
+
+<h2><span class="bl-en lang-en">Commentaries</span><span class="bl-mr lang-mr">टीका</span></h2>
+<div class="commentary"><div class="src"><span class="bl-en lang-en">Devotional (bhakti) reading</span><span class="bl-mr lang-mr">भक्तिपर (भक्ती) वाचन</span></div><div class="lang-en"><p>The devotee who cannot read the twenty-four thousand verses reads one — and the tradition promises the same fruit. The opening &#x27;rāma&#x27; is a vocative, not a narration: the devotee speaks the whole epic TO Rāma, to his face. Bhakti here is trust that the Lord hears his own story gladly, even in thirty-two syllables.</p></div></div><div class="commentary"><div class="src"><span class="bl-en lang-en">Philosophical (vedānta) reading</span><span class="bl-mr lang-mr">तात्त्विक (वेदान्त) वाचन</span></div><div class="lang-en"><p>The verse is a demonstration of sūtra-nyāya: maximum meaning in minimum syllables. Each compound names a kāṇḍa&#x27;s turning point — exile, abduction, alliance, battle, return — so that the one śloka functions as a mnemonic index to the whole epic. Compression is itself a Vedāntic exercise: the many resolved into the one.</p></div></div>
+
+<div class="pagenav"><a href="#stotra-eka-sloki-ramayanam"><div class="lbl"><span class="bl-en lang-en">← Back</span><span class="bl-mr lang-mr">← मागे</span></div><div><span class="bl-en lang-en">Index</span><span class="bl-mr lang-mr">सूची</span></div></a><a class="next" href="#stotra-eka-sloki-ramayanam"><div class="lbl"><span class="bl-en lang-en">Next →</span><span class="bl-mr lang-mr">पुढील →</span></div><div><span class="bl-en lang-en">Index</span><span class="bl-mr lang-mr">सूची</span></div></a></div>
+</section>
+<div class="jayjay end deva">॥ श्रीगुरुभ्यो नमः ॥</div>
+<div class="footer"><span class="bl-en lang-en">Sanskrit Stotras · a local library — works offline, no internet needed.</span><span class="bl-mr lang-mr">संस्कृत स्तोत्रे · स्थानिक ग्रंथालय — ऑफलाइन चालते, इंटरनेट लागत नाही.</span></div>
+</div>
+
+<script>
+(function(){
+  var LANG_KEY = 'stotra-lang';
+  function applyLang(l){
+    document.body.setAttribute('data-lang', l);
+    var btns = document.querySelectorAll('[data-setlang]');
+    for(var i = 0; i < btns.length; i++)
+      btns[i].classList.toggle('on', btns[i].getAttribute('data-setlang') === l);
+    try { localStorage.setItem(LANG_KEY, l); } catch(e) {}
+  }
+  var initLang = 'both';
+  try { initLang = localStorage.getItem(LANG_KEY) || 'both'; } catch(e) {}
+  applyLang(initLang);
+  document.addEventListener('click', function(e){
+    var b = e.target.closest ? e.target.closest('[data-setlang]') : null;
+    if(b) applyLang(b.getAttribute('data-setlang'));
+  });
+  function route(){
+    var h = location.hash || '';
+    var m, el = null;
+    if((m = h.match(/^#verse-([A-Za-z0-9-]+)-([0-9]+)$/))){
+      el = document.getElementById('verse-' + m[1] + '-' + m[2]);
+    } else if((m = h.match(/^#stotra-([A-Za-z0-9-]+)$/))){
+      el = document.getElementById('stotra-' + m[1]);
+    }
+    if(!el) el = document.querySelector('.view.active') || document.querySelector('.view');
+    var views = document.querySelectorAll('.view');
+    for(var i = 0; i < views.length; i++) views[i].classList.remove('active');
+    if(el){
+      el.classList.add('active');
+      document.title = el.getAttribute('data-title') || 'Sanskrit Stotras';
+    }
+    window.scrollTo(0, 0);
+  }
+  window.addEventListener('hashchange', route);
+  route();
+  var notes = document.querySelectorAll('textarea[data-notes]');
+  for(var i = 0; i < notes.length; i++)(function(ta){
+    var key = 'stotra-notes|' + ta.getAttribute('data-notes');
+    try { ta.value = localStorage.getItem(key) || ''; } catch(e) {}
+    var saved = ta.parentElement.querySelector('.notes-saved');
+    ta.addEventListener('input', function(){
+      try { localStorage.setItem(key, ta.value); } catch(e) {}
+      if(saved){ saved.textContent = 'Saved \u2713';
+        clearTimeout(ta._t); ta._t = setTimeout(function(){ saved.textContent=''; }, 1500); }
+    });
+  })(notes[i]);
+})();
+</script>
+
+</body>
+</html>

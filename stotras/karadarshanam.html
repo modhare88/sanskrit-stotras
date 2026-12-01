@@ -1,0 +1,482 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Karadarshanam — Sanskrit Stotras: “कराग्रे वसते लक्ष्मीः करमध्ये सरस्वती ।” — English and Marathi translation, word-by-word analysis and commentary. Sanskrit Stotras Study.">
+<title>Karadarshanam — Sanskrit Stotras</title>
+<style>:root{
+  --paper:#faf6ee; --ink:#2b241c; --muted:#6f6355;
+  --accent:#9a3b1e; --accent-soft:#f5e7d2; --card:#fffdf8;
+  --border:#e5d9c3; --gold:#a8791f;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);
+  font-family:Georgia,'Times New Roman','Noto Serif Devanagari','Tiro Devanagari Sanskrit',serif;
+  line-height:1.7;font-size:17px}
+.deva{font-family:'Tiro Devanagari Sanskrit','Noto Sans Devanagari','Noto Serif Devanagari','Kokila','Mangal',serif}
+.wrap{max-width:780px;margin:0 auto;padding:1.25rem 1.25rem 4rem}
+a{color:var(--accent)}
+.view{display:none}
+.view.active{display:block}
+.view:target{display:block}
+.apphead{display:flex;align-items:center;justify-content:space-between;gap:.6rem;
+  padding:.9rem 0;border-bottom:1px solid var(--border);margin-bottom:1.2rem}
+.apphead a.brand{text-decoration:none;color:var(--ink);font-weight:bold;font-size:1.1rem}
+.apphead a.brand span{color:var(--accent)}
+.topbar{display:flex;align-items:center;gap:.6rem;flex-wrap:wrap;
+  font-size:.95rem;margin-bottom:.6rem}
+.topbar .crumb{color:var(--muted);text-decoration:none}
+.topbar .crumb:hover{color:var(--accent)}
+.topbar .here{font-weight:bold}
+.verse-block{background:var(--card);border:1px solid var(--border);border-radius:12px;
+  padding:1.75rem 1.5rem;text-align:center;margin:1.5rem 0;box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.verse-deva{font-size:1.65rem;line-height:2.1;color:var(--ink)}
+.verse-iast{font-style:italic;color:var(--muted);margin-top:.9rem;line-height:1.9}
+.verse-trans{margin-top:1rem;padding-top:1rem;border-top:1px dashed var(--border);
+  font-size:1.05rem;text-align:left}
+.verse-vigraha{margin-top:.9rem;padding:.8rem 1rem;background:#f7f1e3;border-radius:8px;text-align:left}
+.verse-vigraha .lbl{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.3rem}
+.verse-vigraha .deva{font-size:1.15rem;line-height:2}
+.vig-iast{font-style:italic;color:var(--muted);font-size:.9rem;margin-top:.3rem}
+.trans-label{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.2rem}
+.lang-mr{margin-top:.7rem}
+body[data-lang="en"] .lang-mr{display:none}
+body[data-lang="mr"] .lang-en{display:none}
+.langset{display:flex;gap:.25rem;background:var(--accent-soft);border-radius:20px;padding:.2rem}
+.langset button{border:0;background:transparent;border-radius:14px;padding:.25rem .7rem;
+  font-size:.8rem;cursor:pointer;color:var(--muted);font-family:inherit}
+.langset button.on{background:var(--card);color:var(--accent);font-weight:bold;
+  box-shadow:0 1px 3px rgba(0,0,0,.12)}
+h1{font-size:1.9rem;margin:.4rem 0 .2rem}
+h2{font-size:1.3rem;color:var(--accent);margin:2.2rem 0 .8rem;
+  padding-bottom:.3rem;border-bottom:2px solid var(--accent-soft)}
+.meta{color:var(--muted);font-size:.95rem}
+.word{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.1rem;margin:0 0 .9rem}
+.word-head{display:flex;align-items:baseline;gap:.8rem;flex-wrap:wrap}
+.word-deva{font-size:1.35rem;font-weight:bold;color:var(--accent)}
+.word-iast{font-style:italic;color:var(--muted)}
+.word-grammar{display:inline-block;font-size:.8rem;background:var(--accent-soft);
+  color:#7a4a12;border-radius:20px;padding:.1rem .7rem;margin:.5rem 0}
+.word-meaning{margin:.4rem 0}
+.word-form{font-size:.85rem;color:var(--muted);font-style:italic}
+.word-usage{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin-top:.7rem}
+.word-usage .deva{font-size:1.1rem}
+.usage-iast{font-style:italic;color:var(--muted);font-size:.92rem}
+.usage-meaning{font-size:.95rem}
+.word-xref{font-size:.85rem;color:var(--muted);margin-top:.5rem}
+.commentary{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.2rem;margin:0 0 .9rem}
+.commentary .src{font-weight:bold;color:var(--accent);font-size:.95rem;
+  text-transform:uppercase;letter-spacing:.04em}
+.stotra-card{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:12px;padding:1.4rem;margin:0 0 1rem;text-decoration:none;color:var(--ink);
+  box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.stotra-card:hover{border-color:var(--accent)}
+.stotra-card h3{margin:0 0 .2rem;font-size:1.4rem;color:var(--accent)}
+.stotra-card .deva{font-size:1.2rem;color:var(--muted)}
+.verse-link{display:flex;gap:1rem;align-items:baseline;background:var(--card);
+  border:1px solid var(--border);border-radius:10px;padding:.9rem 1.1rem;
+  margin:0 0 .7rem;text-decoration:none;color:var(--ink)}
+.verse-link:hover{border-color:var(--accent)}
+.verse-num{font-weight:bold;color:var(--accent);min-width:4.5rem;flex-shrink:0}
+.verse-first{font-size:1.05rem}
+.pagenav{display:grid;grid-template-columns:1fr 1fr;gap:.8rem;margin-top:2.5rem}
+.pagenav a{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:10px;padding:.8rem 1rem;text-decoration:none;color:var(--ink)}
+.pagenav a:hover{border-color:var(--accent)}
+.pagenav .lbl{font-size:.8rem;color:var(--muted);text-transform:uppercase;letter-spacing:.05em}
+.pagenav .next{text-align:right}
+.footer{margin-top:3rem;padding-top:1rem;border-top:1px solid var(--border);
+  color:var(--muted);font-size:.85rem;text-align:center}
+.catch{font-size:1.25rem;color:var(--accent);margin:2.2rem 0 .7rem;
+  padding-bottom:.25rem;border-bottom:2px solid var(--accent-soft)}
+.libsearch{position:sticky;top:0;background:var(--paper);padding:.7rem 0 .4rem;z-index:5}
+.libsearch input{width:100%;font-family:inherit;font-size:1.05rem;padding:.7rem 1rem;
+  border:1px solid var(--border);border-radius:24px;background:var(--card);color:var(--ink)}
+.libsearch input:focus{outline:none;border-color:var(--accent)}
+.librow{display:flex;align-items:center;gap:.6rem;margin-top:.5rem;flex-wrap:wrap}
+.libfilters{display:flex;gap:.5rem;flex-wrap:wrap;margin-top:.5rem}
+.libfilters select{font-family:inherit;font-size:.9rem;padding:.4rem .6rem;
+  border:1px solid var(--border);border-radius:16px;background:var(--card);color:var(--ink)}
+.libfilters select:focus{outline:none;border-color:var(--accent)}
+.libcount{font-size:.85rem;color:var(--muted)}
+.libclear{border:1px solid var(--border);background:var(--card);border-radius:16px;
+  padding:.25rem .8rem;font-size:.85rem;cursor:pointer;color:var(--muted);font-family:inherit}
+.libclear:hover{color:var(--accent);border-color:var(--accent)}
+.catchips{display:flex;flex-wrap:wrap;gap:.45rem;margin:.9rem 0 .4rem}
+.catchips a{font-size:.85rem;text-decoration:none;color:var(--ink);background:var(--card);
+  border:1px solid var(--border);border-radius:18px;padding:.28rem .8rem}
+.catchips a:hover{border-color:var(--accent);color:var(--accent)}
+.catchips a .n{color:var(--muted);font-size:.78rem}
+.catdesc{font-size:.92rem;color:var(--muted);margin:-.4rem 0 .8rem}
+.libnoresults{display:none;background:var(--card);border:1px solid var(--border);
+  border-radius:12px;padding:1.5rem;text-align:center;color:var(--muted);margin-top:1rem}
+.hide{display:none!important}
+@media (max-width:600px){ .verse-deva{font-size:1.35rem} h1{font-size:1.5rem} }
+@media print{ .apphead,.pagenav{display:none} }
+.jayjay{text-align:center;color:var(--accent);font-size:1.2rem;letter-spacing:.02em;margin:.2rem 0 1.1rem}
+.jayjay.end{margin:2rem 0 1rem}
+.goto{display:flex;gap:.5rem;align-items:center;flex-wrap:wrap;margin:.9rem 0 .4rem;font-size:.92rem;color:var(--muted)}
+.goto select,.goto input{font:inherit;font-size:.92rem;padding:.2rem .5rem;border:1px solid var(--border);border-radius:8px;background:var(--card);color:var(--ink)}
+.goto input{width:4.5rem}.goto button{font:inherit;font-size:.88rem;border:0;border-radius:14px;padding:.25rem .9rem;background:var(--accent);color:#fff;cursor:pointer}
+body[data-lang="both"] .goto .bl-mr{display:inline;margin:0}body[data-lang="both"] .goto .bl-mr::before{content:" / ";opacity:.6}
+body[data-lang="both"] .verse-num .bl-mr,body[data-lang="both"] .meta .bl-mr{display:inline;margin-top:0}
+body[data-lang="both"] .verse-num .bl-mr::before,body[data-lang="both"] .meta .bl-mr::before{content:" / ";font-weight:normal;opacity:.6}
+body[data-lang="both"] .tag .bl-mr,body[data-lang="both"] .toc a .bl-mr{display:inline;margin:0}
+body[data-lang="both"] .tag .bl-mr::before,body[data-lang="both"] .toc a .bl-mr::before{content:" / ";opacity:.6}
+body[data-lang="both"] .verse-link{flex-wrap:wrap;row-gap:.3rem}body[data-lang="both"] .verse-link .verse-num{min-width:0}
+body[data-lang="both"] .verse-link>span:last-child{flex:1 1 16rem}
+/*CSS-POLISH-2*/body[data-lang="both"] .bl-mr{display:block;margin-top:.12em}/*CSS-BLOCK*/</style>
+</head>
+<body data-lang="both">
+<div class="wrap">
+<div class="apphead">
+  <a class="brand" href="../index.html"><span>&#x1FA94;</span> <span class="bl-en lang-en">Sanskrit Stotras</span><span class="bl-mr lang-mr">संस्कृत स्तोत्रे</span></a>
+  <div class="langset" role="group" aria-label="Language">
+    <button type="button" data-setlang="en">EN</button><button type="button" data-setlang="both" class="on">EN + मराठी</button><button type="button" data-setlang="mr">मराठी</button>
+  </div>
+</div>
+<div class="jayjay deva">॥ श्रीगुरुभ्यो नमः ॥</div>
+
+<section class="view active" id="stotra-karadarshanam" data-title="Karadarshanam — Sanskrit Stotras">
+<div class="topbar">
+  <a class="crumb" href="../index.html"><span class="bl-en lang-en">Library</span><span class="bl-mr lang-mr">ग्रंथालय</span></a><span>&rsaquo;</span>
+  <span class="here"><span class="bl-en lang-en">Karadarshanam</span><span class="bl-mr lang-mr">करदर्शनम्</span></span>
+</div>
+<h1><span class="bl-en lang-en">Karadarshanam</span><span class="bl-mr lang-mr">करदर्शनम्</span></h1>
+<div class="deva" style="font-size:1.4rem;color:var(--muted)">करदर्शनम्</div>
+<p class="meta"><span class="bl-en lang-en">Morning &amp; Daily Essentials · Source: Traditional morning verse · 1 verses</span><span class="bl-mr lang-mr">सकाळची आणि दैनंदिन स्तोत्रे · स्रोत: Traditional morning verse · 1 श्लोक</span></p>
+<p>Karadarshanam — &#x27;the beholding of the hands&#x27; — is the first prayer of the Hindu day, recited the moment one wakes, while gazing at one&#x27;s own open palms. In a single verse it seats three deities in the hands — Lakṣmī at the fingertips, Sarasvatī in the palm&#x27;s middle, Govinda at the wrist — so that every act of the coming day is dedicated before a single act is done.</p><p>The verse is less a hymn than a daily discipline: the hands are the instruments of all action, and by remembering the divine powers dwelling in them each morning, the reciter sanctifies work itself.</p>
+<h2 ><span class="lang-en">Verses</span><span class="lang-mr"><br>श्लोक</span></h2>
+
+<a class="verse-link" href="#verse-karadarshanam-1">
+  <span class="verse-num"><span class="bl-en lang-en">Verse 1</span><span class="bl-mr lang-mr">श्लोक 1</span></span>
+  <span class="deva verse-first">कराग्रे वसते लक्ष्मीः करमध्ये सरस्वती ।</span>
+</a>
+</section>
+
+<section class="view" id="verse-karadarshanam-1" data-title="Verse 1 — Karadarshanam">
+<div class="topbar">
+  <a class="crumb" href="../index.html"><span class="bl-en lang-en">Library</span><span class="bl-mr lang-mr">ग्रंथालय</span></a><span>&rsaquo;</span>
+  <a class="crumb" href="#stotra-karadarshanam"><span class="bl-en lang-en">Karadarshanam</span><span class="bl-mr lang-mr">करदर्स्हनम</span></a><span>&rsaquo;</span>
+  <span class="here"><span class="bl-en lang-en">Verse 1</span><span class="bl-mr lang-mr">श्लोक 1</span></span>
+</div>
+<h1><span class="bl-en lang-en">Verse 1</span><span class="bl-mr lang-mr">श्लोक 1</span> <span class="meta">of 1</span></h1>
+<div class="verse-block">
+  <div class="deva verse-deva">कराग्रे वसते लक्ष्मीः करमध्ये सरस्वती ।<br>करमूले तु गोविन्दः प्रभाते करदर्शनम् ॥</div>
+  <div class="verse-iast">karāgre vasate lakṣmīḥ karamadhye sarasvatī /<br>karamūle tu govindaḥ prabhāte karadarśanam //</div>
+  <div class="verse-vigraha"><div class="lbl"><span class="bl-en lang-en">सन्धिविग्रह · sandhi-vigraha (word by word)</span><span class="bl-mr lang-mr">सन्धिविग्रह · संधी सोडवून शब्दशः</span></div><div class="deva">कर-अग्रे वसते लक्ष्मीः कर-मध्ये सरस्वती ।<br>कर-मूले तु गोविन्दः प्रभाते कर-दर्शनम् ॥</div><div class="vig-iast">kara-agre vasate lakṣmīḥ kara-madhye sarasvatī /<br>kara-mūle tu govindaḥ prabhāte kara-darśanam //</div></div>
+  <div class="verse-vigraha"><div class="lbl"><span class="bl-en lang-en">अन्वय · anvaya (prose order)</span><span class="bl-mr lang-mr">अन्वय · गद्य क्रम</span></div><div class="deva">कर-अग्रे वसते लक्ष्मीः कर-मध्ये सरस्वती । कर-मूले तु गोविन्दः प्रभाते कर-दर्शनम् ।</div><div class="vig-iast">kara-agre vasate lakṣmīḥ kara-madhye sarasvatī । kara-mūle tu govindaḥ prabhāte kara-darśanam ।</div></div>
+  <div class="verse-trans"><div class="lang-en"><div class="trans-label">English</div><p>Lakṣmī dwells at the tips of the hands; Sarasvatī in the middle of the hands; Govinda at the base of the hands. Therefore, in the morning, behold your hands.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>हातांच्या टोकांवर लक्ष्मी वास करते; हातांच्या मध्यभागी सरस्वती; हातांच्या मुळाशी गोविंद. म्हणून सकाळी आपल्या हातांचे दर्शन घ्यावे.</p></div></div>
+</div>
+
+<h2><span class="bl-en lang-en">Word by word</span><span class="bl-mr lang-mr">शब्दार्थ</span></h2>
+
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">कराग्रम्</span>
+    <span class="word-iast">karāgram</span>
+  </div>
+  <div><span class="word-grammar">noun · neuter · locative singular; compound of कर (&#x27;hand&#x27;) + अग्र (&#x27;tip, front, foremost part&#x27;)</span></div>
+  
+  <p class="word-meaning lang-en">the tip of the hand, the fingertips</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>हाताचे टोक, बोटांची टोके</p>
+  <div class="word-usage">
+    <div class="deva">बालकः कराग्रेण चित्रं लिखति।</div>
+    <div class="usage-iast">bālakaḥ karāgreṇa citraṃ likhati.</div>
+    <div class="usage-meaning lang-en">The child draws a picture with his fingertips.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>मूल बोटांच्या टोकांनी चित्र काढते.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">वसते</span>
+    <span class="word-iast">vasate</span>
+  </div>
+  <div><span class="word-grammar">verb · 3rd person singular · present middle (ātmanepada), from √वस् (&#x27;to dwell, reside&#x27;)</span></div>
+  
+  <p class="word-meaning lang-en">dwells, resides, abides</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>वास करते, राहते</p>
+  <div class="word-usage">
+    <div class="deva">पक्षिणः वृक्षे वसन्ति।</div>
+    <div class="usage-iast">pakṣiṇaḥ vṛkṣe vasanti.</div>
+    <div class="usage-meaning lang-en">Birds dwell in the tree.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>पक्षी झाडावर राहतात.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">लक्ष्मीः</span>
+    <span class="word-iast">lakṣmīḥ</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">noun · feminine · nominative singular</span><span class="bl-mr lang-mr">नाम · स्त्रीलिंगी · प्रथमा एकवचन</span></span></div>
+  
+  <p class="word-meaning lang-en">Lakṣmī — goddess of prosperity, fortune and auspiciousness</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>लक्ष्मी — समृद्धी, ऐश्वर्य आणि मंगलाची देवी</p>
+  <div class="word-usage">
+    <div class="deva">भक्ताः लक्ष्मीं पूजयन्ति।</div>
+    <div class="usage-iast">bhaktāḥ lakṣmīṃ pūjayanti.</div>
+    <div class="usage-meaning lang-en">Devotees worship Lakṣmī.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>भक्त लक्ष्मीची पूजा करतात.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">करमध्यम्</span>
+    <span class="word-iast">karamadhyam</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">noun · neuter · locative singular; compound of कर (&#x27;hand&#x27;) + मध्य (&#x27;middle, centre&#x27;)</span><span class="bl-mr lang-mr">नाम · नपुंसकलिंगी · सप्तमी एकवचन; समास कर चे ('हात') + मध्य ('आत्मनेपदी, centre')</span></span></div>
+  
+  <p class="word-meaning lang-en">the middle of the hand, the palm</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>हाताचा मध्यभाग, तळहात</p>
+  <div class="word-usage">
+    <div class="deva">गुरुः करमध्ये फलं धारयति।</div>
+    <div class="usage-iast">guruḥ karamadhye phalaṃ dhārayati.</div>
+    <div class="usage-meaning lang-en">The teacher holds a fruit in the middle of his hand.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>गुरु तळहातात फळ धरतात.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">सरस्वती</span>
+    <span class="word-iast">sarasvatī</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">noun · feminine · nominative singular</span><span class="bl-mr lang-mr">नाम · स्त्रीलिंगी · प्रथमा एकवचन</span></span></div>
+  
+  <p class="word-meaning lang-en">Sarasvatī — goddess of knowledge, speech, music and learning</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>सरस्वती — ज्ञान, वाणी, संगीत आणि विद्येची देवी</p>
+  <div class="word-usage">
+    <div class="deva">छात्राः सरस्वतीं वन्दन्ते।</div>
+    <div class="usage-iast">chātrāḥ sarasvatīṃ vandante.</div>
+    <div class="usage-meaning lang-en">Students revere Sarasvatī.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>विद्यार्थी सरस्वतीला वंदन करतात.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">करमूलम्</span>
+    <span class="word-iast">karamūlam</span>
+  </div>
+  <div><span class="word-grammar">noun · neuter · locative singular; compound of कर (&#x27;hand&#x27;) + मूल (&#x27;root, base&#x27;)</span></div>
+  
+  <p class="word-meaning lang-en">the root/base of the hand, the wrist</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>हाताचे मूळ, मनगट</p>
+  <div class="word-usage">
+    <div class="deva">साधकः करमूले कङ्कणं धारयति।</div>
+    <div class="usage-iast">sādhakaḥ karamūle kaṅkaṇaṃ dhārayati.</div>
+    <div class="usage-meaning lang-en">The aspirant wears a bracelet at the wrist.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>साधक मनगटावर कडे घालतो.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">तु</span>
+    <span class="word-iast">tu</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">indeclinable (avyaya)</span><span class="bl-mr lang-mr">अव्यय (avyaya)</span></span></div>
+  
+  <p class="word-meaning lang-en">but, and, however — here a gentle contrastive particle (&#x27;whereas&#x27;)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>पण, तर; येथे सौम्य विरोधदर्शक अव्यय</p>
+  <div class="word-usage">
+    <div class="deva">रामः गच्छति, सीता तु तिष्ठति।</div>
+    <div class="usage-iast">rāmaḥ gacchati, sītā tu tiṣṭhati.</div>
+    <div class="usage-meaning lang-en">Rāma goes, but Sītā stays.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>राम जातो, पण सीता थांबते.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">गोविन्दः</span>
+    <span class="word-iast">govindaḥ</span>
+  </div>
+  <div><span class="word-grammar">noun · masculine · nominative singular; epithet of Viṣṇu/Kṛṣṇa, from गो (&#x27;cow, earth&#x27;) + विन्द (&#x27;finder, protector&#x27;)</span></div>
+  
+  <p class="word-meaning lang-en">Govinda — &#x27;finder and protector of cows (and of the earth)&#x27;; a name of Lord Viṣṇu/Kṛṣṇa</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>गोविंद — &#x27;गायींचा (आणि पृथ्वीचा) शोधक व रक्षक&#x27;; भगवान विष्णू/कृष्णाचे नाव</p>
+  <div class="word-usage">
+    <div class="deva">भक्ताः गोविन्दं भजन्ति।</div>
+    <div class="usage-iast">bhaktāḥ govindaṃ bhajanti.</div>
+    <div class="usage-meaning lang-en">Devotees sing the glories of Govinda.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>भक्त गोविंदाचे भजन करतात.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">प्रभातम्</span>
+    <span class="word-iast">prabhātam</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">noun · neuter · locative singular, from प्र + √भा (&#x27;to shine&#x27;)</span><span class="bl-mr lang-mr">नाम · नपुंसकलिंगी · सप्तमी एकवचन, प्र + √भा पासून ('प्रकाशणे')</span></span></div>
+  
+  <p class="word-meaning lang-en">in the morning, at daybreak — literally &#x27;at the shining-forth (of day)&#x27;</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>सकाळी, पहाटे — शब्दशः &#x27;(दिवसाच्या) उजाडण्याच्या वेळी&#x27;</p>
+  <div class="word-usage">
+    <div class="deva">प्रभाते पक्षिणः कूजन्ति।</div>
+    <div class="usage-iast">prabhāte pakṣiṇaḥ kūjanti.</div>
+    <div class="usage-meaning lang-en">In the morning the birds sing.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>सकाळी पक्षी किलबिल करतात.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">करदर्शनम्</span>
+    <span class="word-iast">karadarśanam</span>
+  </div>
+  <div><span class="word-grammar">noun · neuter · nominative singular; compound of कर (&#x27;hand&#x27;) + दर्शन (&#x27;seeing, beholding&#x27;)</span></div>
+  
+  <p class="word-meaning lang-en">the beholding of the hands — gazing at one&#x27;s own (joined) palms</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>हातांचे दर्शन — स्वतःच्या (जोडलेल्या) तळहातांकडे पाहणे</p>
+  <div class="word-usage">
+    <div class="deva">साधकः प्रभाते करदर्शनं करोति।</div>
+    <div class="usage-iast">sādhakaḥ prabhāte karadarśanaṃ karoti.</div>
+    <div class="usage-meaning lang-en">The aspirant beholds his hands in the morning.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>साधक सकाळी करदर्शन करतो.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">करः</span>
+    <span class="word-iast">karaḥ</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">noun · masculine · nominative singular (stem form, used as first member of compounds); from √कृ (&#x27;to do, make&#x27;)</span><span class="bl-mr lang-mr">नाम · पुल्लिंगी · प्रथमा एकवचन (प्रातिपदिक रूप, वापरलेले म्हणून प्रथम घटक समास चे); √कृ पासून ('करणे, घडवणे')</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: कर</span><span class="bl-mr lang-mr">या श्लोकात: कर</span></div>
+  <p class="word-meaning lang-en">the hand — &#x27;the doer&#x27;, the instrument by which action is done; also &#x27;ray, beam of light&#x27;</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>हात — &#x27;करणारा&#x27;, ज्याद्वारे कृती केली जाते ते अंग; तसेच &#x27;किरण&#x27;</p>
+  <div class="word-usage">
+    <div class="deva">बालकः करेण मातरं स्पृशति।</div>
+    <div class="usage-iast">bālakaḥ kareṇa mātaraṃ spṛśati.</div>
+    <div class="usage-meaning lang-en">The child touches his mother with his hand.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>मूल हाताने आईला स्पर्श करते.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">दर्शनम्</span>
+    <span class="word-iast">darśanam</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">noun · neuter · nominative singular; from √दृश् (&#x27;to see&#x27;) + -अन suffix</span><span class="bl-mr lang-mr">नाम · नपुंसकलिंगी · प्रथमा एकवचन; √दृश् पासून ('पाहणे') + -अन प्रत्यय</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: दर्शनम्</span><span class="bl-mr lang-mr">या श्लोकात: दर्शनम्</span></div>
+  <p class="word-meaning lang-en">seeing, beholding, sight; a sacred glimpse, audience of a deity (darśana)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>पाहणे, अवलोकन; पवित्र झलक, देवदर्शन</p>
+  <div class="word-usage">
+    <div class="deva">भक्तः देवालये देवस्य दर्शनं करोति।</div>
+    <div class="usage-iast">bhaktaḥ devālaye devasya darśanaṃ karoti.</div>
+    <div class="usage-meaning lang-en">The devotee has darśan of the deity at the temple.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>भक्त देवळात देवाचे दर्शन करतो.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">प्रभातम्</span>
+    <span class="word-iast">prabhātam</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">noun · neuter · locative singular, from प्र + √भा (&#x27;to shine&#x27;)</span><span class="bl-mr lang-mr">नाम · नपुंसकलिंगी · सप्तमी एकवचन, प्र + √भा पासून ('प्रकाशणे')</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: प्रभाते</span><span class="bl-mr lang-mr">या श्लोकात: प्रभाते</span></div>
+  <p class="word-meaning lang-en">in the morning, at daybreak — literally &#x27;at the shining-forth (of day)&#x27;</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>सकाळी, पहाटे — शब्दशः &#x27;(दिवसाच्या) उजाडण्याच्या वेळी&#x27;</p>
+  <div class="word-usage">
+    <div class="deva">प्रभाते पक्षिणः कूजन्ति।</div>
+    <div class="usage-iast">prabhāte pakṣiṇaḥ kūjanti.</div>
+    <div class="usage-meaning lang-en">In the morning the birds sing.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>सकाळी पक्षी किलबिल करतात.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">अग्रे</span>
+    <span class="word-iast">agre</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">locative singular of agra, used as indeclinable</span><span class="bl-mr lang-mr">सप्तमी एकवचन agra चे, वापरलेले म्हणून अव्यय</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: अग्रे</span><span class="bl-mr lang-mr">या श्लोकात: अग्रे</span></div>
+  <p class="word-meaning lang-en">in front, before; at first, formerly</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>समोर; आधी</p>
+  <div class="word-usage">
+    <div class="deva">बालकाः पितुरग्रे क्रीडन्ति</div>
+    <div class="usage-iast">bālakāḥ pitur agre krīḍanti</div>
+    <div class="usage-meaning lang-en">The children play in front of their father.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>मुले वडिलांसमोर खेळतात.</div>
+  </div>
+  <div class="word-xref"><span class="bl-en lang-en">Common word · same meaning in every verse.</span><span class="bl-mr lang-mr">सामान्य शब्द · अर्थ प्रत्येक श्लोकात तोच.</span></div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">मध्य</span>
+    <span class="word-iast">madhya</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">neuter noun; मध्ये = locative singular, used as a postposition</span><span class="bl-mr lang-mr">नपुंसकलिंगी नाम; मध्ये = सप्तमी एकवचन, वापरलेले म्हणून शब्दयोगी अव्यय</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: मध्ये</span><span class="bl-mr lang-mr">या श्लोकात: मध्ये</span></div>
+  <p class="word-meaning lang-en">middle; in the middle of, among</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>मध्य; मध्ये, आत</p>
+  <div class="word-usage">
+    <div class="deva">वनस्य मध्ये सरः अस्ति।</div>
+    <div class="usage-iast">vanasya madhye saraḥ asti.</div>
+    <div class="usage-meaning lang-en">In the middle of the forest there is a lake.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>वनाच्या मध्ये एक सरोवर आहे.</div>
+  </div>
+  <div class="word-xref"><span class="bl-en lang-en">Common word · same meaning in every verse.</span><span class="bl-mr lang-mr">सामान्य शब्द · अर्थ प्रत्येक श्लोकात तोच.</span></div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">मूले</span>
+    <span class="word-iast">mūle</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">Locative singular of मूल (neuter)</span><span class="bl-mr lang-mr">मूल या शब्दाचे सप्तमी एकवचन रूप (नपुंसकलिंगी)</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: मूले</span><span class="bl-mr lang-mr">या श्लोकात: मूले</span></div>
+  <p class="word-meaning lang-en">at the root, at the base</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>मुळाशी</p>
+  <div class="word-usage">
+    <div class="deva">वृक्षस्य मूले जलं सिञ्चेत्।</div>
+    <div class="usage-iast">vṛkṣasya mūle jalaṃ siñcet.</div>
+    <div class="usage-meaning lang-en">One should pour water at the root of the tree.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>झाडाच्या मुळाशी पाणी घालावे.</div>
+  </div>
+  <div class="word-xref"><span class="bl-en lang-en">Common word · same meaning in every verse.</span><span class="bl-mr lang-mr">सामान्य शब्द · अर्थ प्रत्येक श्लोकात तोच.</span></div>
+</article>
+
+<h2><span class="bl-en lang-en">Spiritual meaning</span><span class="bl-mr lang-mr">आध्यात्मिक अर्थ</span></h2>
+<div class="lang-en"><div class="trans-label">English</div><p>This is the first prayer of the day, recited sitting up in bed before the feet ever touch the ground. The hands are the instruments of all action — the five karmendriyas in the Sāṅkhya count — and the verse maps the three great powers of life onto them: Lakṣmī (prosperity, the fruit of action) at the fingertips where work is done, Sarasvatī (knowledge, the guidance of action) in the palm&#x27;s centre, and Govinda (the Lord, the witness of all action) at the wrist, the root from which the hand moves.</p><p>By beholding the palms and remembering that every power needed for the day already dwells in them, the reciter sanctifies work before it begins: nothing the hands do today is merely one&#x27;s own — it is offered to the divine that resides in them.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>हा दिवसाचा पहिला प्रार्थना-मंत्र आहे — पाय जमिनीला स्पर्श करण्यापूर्वी बिछान्यात बसून म्हटला जाणारा. हात ही सर्व क्रियांची साधने आहेत — सांख्यमते पाच कर्मेंद्रिये — आणि हा श्लोक जीवनाच्या तीन महान शक्ती त्यांच्यावर नकाशित करतो: जेथे काम केले जाते त्या बोटांच्या टोकांवर लक्ष्मी (समृद्धी, क्रियेचे फळ), तळहाताच्या मध्यभागी सरस्वती (ज्ञान, क्रियेचे मार्गदर्शन), आणि मनगटाशी — जेथून हात हालतो त्या मुळाशी — गोविंद (भगवान, सर्व क्रियांचा साक्षी).</p><p>तळहात पाहून आणि दिवसासाठी आवश्यक असलेली प्रत्येक शक्ती त्यांच्यात आधीच वास करते हे स्मरून, पाठ करणारा कामाला सुरुवात होण्यापूर्वीच ते पवित्र करतो: आज हात जे काही करतील ते केवळ स्वतःचे नाही — ते त्यांच्यात वास करणाऱ्या दिव्य तत्त्वाला अर्पित आहे.</p></div>
+
+<h2><span class="bl-en lang-en">Commentaries</span><span class="bl-mr lang-mr">टीका</span></h2>
+<div class="commentary"><div class="src"><span class="bl-en lang-en">Traditional</span><span class="bl-mr lang-mr">पारंपरिक</span></div><div class="lang-en"><p>In the traditional morning routine (prātaḥ-kṛtya), kara-darśana comes before everything else — before bhūmi-vandanā, the apology to Mother Earth for stepping on her, and before rising from bed. The instruction is precise: look at the palms, not the backs of the hands, and recite slowly with the hands held before the face. Elders teach that the verse&#x27;s order — Lakṣmī, Sarasvatī, Govinda — mirrors the hand itself from fingertip to wrist, so the prayer can be &#x27;read&#x27; simply by looking down: wealth rightly earned through knowledge, and knowledge guided by devotion to the Lord.</p></div></div><div class="commentary"><div class="src"><span class="bl-en lang-en">Advaita Vedanta</span><span class="bl-mr lang-mr">अद्वैत वेदान्त</span></div><div class="lang-en"><p>For the Vedāntin this single verse is a complete karma-yoga in miniature. The hands stand for the kartā, the doer, and the three deities for the three conditions of right action: Lakṣmī for the prosperity that rightly-pursued action brings, Sarasvatī for the discriminating knowledge without which action is blind, and Govinda — placed at the root — for Īśvara, who is both the enabler of action and the one to whom its fruits belong. &#x27;Prabhāte kara-darśanam&#x27; is thus the daily renewal of consecrated action: act through the day, but know the true actor.</p></div></div>
+
+<div class="pagenav"><a href="#stotra-karadarshanam"><div class="lbl"><span class="bl-en lang-en">← Back</span><span class="bl-mr lang-mr">← मागे</span></div><div><span class="bl-en lang-en">Index</span><span class="bl-mr lang-mr">सूची</span></div></a><a class="next" href="#stotra-karadarshanam"><div class="lbl"><span class="bl-en lang-en">Next →</span><span class="bl-mr lang-mr">पुढील →</span></div><div><span class="bl-en lang-en">Index</span><span class="bl-mr lang-mr">सूची</span></div></a></div>
+</section>
+<div class="jayjay end deva">॥ श्रीगुरुभ्यो नमः ॥</div>
+<div class="footer"><span class="bl-en lang-en">Sanskrit Stotras · a local library — works offline, no internet needed.</span><span class="bl-mr lang-mr">संस्कृत स्तोत्रे · स्थानिक ग्रंथालय — ऑफलाइन चालते, इंटरनेट लागत नाही.</span></div>
+</div>
+
+<script>
+(function(){
+  var LANG_KEY = 'stotra-lang';
+  function applyLang(l){
+    document.body.setAttribute('data-lang', l);
+    var btns = document.querySelectorAll('[data-setlang]');
+    for(var i = 0; i < btns.length; i++)
+      btns[i].classList.toggle('on', btns[i].getAttribute('data-setlang') === l);
+    try { localStorage.setItem(LANG_KEY, l); } catch(e) {}
+  }
+  var initLang = 'both';
+  try { initLang = localStorage.getItem(LANG_KEY) || 'both'; } catch(e) {}
+  applyLang(initLang);
+  document.addEventListener('click', function(e){
+    var b = e.target.closest ? e.target.closest('[data-setlang]') : null;
+    if(b) applyLang(b.getAttribute('data-setlang'));
+  });
+  function route(){
+    var h = location.hash || '';
+    var m, el = null;
+    if((m = h.match(/^#verse-([A-Za-z0-9-]+)-([0-9]+)$/))){
+      el = document.getElementById('verse-' + m[1] + '-' + m[2]);
+    } else if((m = h.match(/^#stotra-([A-Za-z0-9-]+)$/))){
+      el = document.getElementById('stotra-' + m[1]);
+    }
+    if(!el) el = document.querySelector('.view.active') || document.querySelector('.view');
+    var views = document.querySelectorAll('.view');
+    for(var i = 0; i < views.length; i++) views[i].classList.remove('active');
+    if(el){
+      el.classList.add('active');
+      document.title = el.getAttribute('data-title') || 'Sanskrit Stotras';
+    }
+    window.scrollTo(0, 0);
+  }
+  window.addEventListener('hashchange', route);
+  route();
+  var notes = document.querySelectorAll('textarea[data-notes]');
+  for(var i = 0; i < notes.length; i++)(function(ta){
+    var key = 'stotra-notes|' + ta.getAttribute('data-notes');
+    try { ta.value = localStorage.getItem(key) || ''; } catch(e) {}
+    var saved = ta.parentElement.querySelector('.notes-saved');
+    ta.addEventListener('input', function(){
+      try { localStorage.setItem(key, ta.value); } catch(e) {}
+      if(saved){ saved.textContent = 'Saved \u2713';
+        clearTimeout(ta._t); ta._t = setTimeout(function(){ saved.textContent=''; }, 1500); }
+    });
+  })(notes[i]);
+})();
+</script>
+
+</body>
+</html>

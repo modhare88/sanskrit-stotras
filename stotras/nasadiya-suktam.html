@@ -1,0 +1,2327 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Nasadiya Sukta — Sanskrit Stotras: “नासदासीन्नो सदासीत्तदानीं नासीद्रजो नो व्योमा परो यत् ।” — English and Marathi translation, word-by-word analysis and commentary. Sanskrit Stotras Study.">
+<title>Nasadiya Sukta — Sanskrit Stotras</title>
+<style>:root{
+  --paper:#faf6ee; --ink:#2b241c; --muted:#6f6355;
+  --accent:#9a3b1e; --accent-soft:#f5e7d2; --card:#fffdf8;
+  --border:#e5d9c3; --gold:#a8791f;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);
+  font-family:Georgia,'Times New Roman','Noto Serif Devanagari','Tiro Devanagari Sanskrit',serif;
+  line-height:1.7;font-size:17px}
+.deva{font-family:'Tiro Devanagari Sanskrit','Noto Sans Devanagari','Noto Serif Devanagari','Kokila','Mangal',serif}
+.wrap{max-width:780px;margin:0 auto;padding:1.25rem 1.25rem 4rem}
+a{color:var(--accent)}
+.view{display:none}
+.view.active{display:block}
+.view:target{display:block}
+.apphead{display:flex;align-items:center;justify-content:space-between;gap:.6rem;
+  padding:.9rem 0;border-bottom:1px solid var(--border);margin-bottom:1.2rem}
+.apphead a.brand{text-decoration:none;color:var(--ink);font-weight:bold;font-size:1.1rem}
+.apphead a.brand span{color:var(--accent)}
+.topbar{display:flex;align-items:center;gap:.6rem;flex-wrap:wrap;
+  font-size:.95rem;margin-bottom:.6rem}
+.topbar .crumb{color:var(--muted);text-decoration:none}
+.topbar .crumb:hover{color:var(--accent)}
+.topbar .here{font-weight:bold}
+.verse-block{background:var(--card);border:1px solid var(--border);border-radius:12px;
+  padding:1.75rem 1.5rem;text-align:center;margin:1.5rem 0;box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.verse-deva{font-size:1.65rem;line-height:2.1;color:var(--ink)}
+.verse-iast{font-style:italic;color:var(--muted);margin-top:.9rem;line-height:1.9}
+.verse-trans{margin-top:1rem;padding-top:1rem;border-top:1px dashed var(--border);
+  font-size:1.05rem;text-align:left}
+.verse-vigraha{margin-top:.9rem;padding:.8rem 1rem;background:#f7f1e3;border-radius:8px;text-align:left}
+.verse-vigraha .lbl{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.3rem}
+.verse-vigraha .deva{font-size:1.15rem;line-height:2}
+.vig-iast{font-style:italic;color:var(--muted);font-size:.9rem;margin-top:.3rem}
+.trans-label{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.2rem}
+.lang-mr{margin-top:.7rem}
+body[data-lang="en"] .lang-mr{display:none}
+body[data-lang="mr"] .lang-en{display:none}
+.langset{display:flex;gap:.25rem;background:var(--accent-soft);border-radius:20px;padding:.2rem}
+.langset button{border:0;background:transparent;border-radius:14px;padding:.25rem .7rem;
+  font-size:.8rem;cursor:pointer;color:var(--muted);font-family:inherit}
+.langset button.on{background:var(--card);color:var(--accent);font-weight:bold;
+  box-shadow:0 1px 3px rgba(0,0,0,.12)}
+h1{font-size:1.9rem;margin:.4rem 0 .2rem}
+h2{font-size:1.3rem;color:var(--accent);margin:2.2rem 0 .8rem;
+  padding-bottom:.3rem;border-bottom:2px solid var(--accent-soft)}
+.meta{color:var(--muted);font-size:.95rem}
+.word{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.1rem;margin:0 0 .9rem}
+.word-head{display:flex;align-items:baseline;gap:.8rem;flex-wrap:wrap}
+.word-deva{font-size:1.35rem;font-weight:bold;color:var(--accent)}
+.word-iast{font-style:italic;color:var(--muted)}
+.word-grammar{display:inline-block;font-size:.8rem;background:var(--accent-soft);
+  color:#7a4a12;border-radius:20px;padding:.1rem .7rem;margin:.5rem 0}
+.word-meaning{margin:.4rem 0}
+.word-form{font-size:.85rem;color:var(--muted);font-style:italic}
+.word-usage{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin-top:.7rem}
+.word-usage .deva{font-size:1.1rem}
+.usage-iast{font-style:italic;color:var(--muted);font-size:.92rem}
+.usage-meaning{font-size:.95rem}
+.word-xref{font-size:.85rem;color:var(--muted);margin-top:.5rem}
+.commentary{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.2rem;margin:0 0 .9rem}
+.commentary .src{font-weight:bold;color:var(--accent);font-size:.95rem;
+  text-transform:uppercase;letter-spacing:.04em}
+.stotra-card{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:12px;padding:1.4rem;margin:0 0 1rem;text-decoration:none;color:var(--ink);
+  box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.stotra-card:hover{border-color:var(--accent)}
+.stotra-card h3{margin:0 0 .2rem;font-size:1.4rem;color:var(--accent)}
+.stotra-card .deva{font-size:1.2rem;color:var(--muted)}
+.verse-link{display:flex;gap:1rem;align-items:baseline;background:var(--card);
+  border:1px solid var(--border);border-radius:10px;padding:.9rem 1.1rem;
+  margin:0 0 .7rem;text-decoration:none;color:var(--ink)}
+.verse-link:hover{border-color:var(--accent)}
+.verse-num{font-weight:bold;color:var(--accent);min-width:4.5rem;flex-shrink:0}
+.verse-first{font-size:1.05rem}
+.pagenav{display:grid;grid-template-columns:1fr 1fr;gap:.8rem;margin-top:2.5rem}
+.pagenav a{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:10px;padding:.8rem 1rem;text-decoration:none;color:var(--ink)}
+.pagenav a:hover{border-color:var(--accent)}
+.pagenav .lbl{font-size:.8rem;color:var(--muted);text-transform:uppercase;letter-spacing:.05em}
+.pagenav .next{text-align:right}
+.footer{margin-top:3rem;padding-top:1rem;border-top:1px solid var(--border);
+  color:var(--muted);font-size:.85rem;text-align:center}
+.catch{font-size:1.25rem;color:var(--accent);margin:2.2rem 0 .7rem;
+  padding-bottom:.25rem;border-bottom:2px solid var(--accent-soft)}
+.libsearch{position:sticky;top:0;background:var(--paper);padding:.7rem 0 .4rem;z-index:5}
+.libsearch input{width:100%;font-family:inherit;font-size:1.05rem;padding:.7rem 1rem;
+  border:1px solid var(--border);border-radius:24px;background:var(--card);color:var(--ink)}
+.libsearch input:focus{outline:none;border-color:var(--accent)}
+.librow{display:flex;align-items:center;gap:.6rem;margin-top:.5rem;flex-wrap:wrap}
+.libfilters{display:flex;gap:.5rem;flex-wrap:wrap;margin-top:.5rem}
+.libfilters select{font-family:inherit;font-size:.9rem;padding:.4rem .6rem;
+  border:1px solid var(--border);border-radius:16px;background:var(--card);color:var(--ink)}
+.libfilters select:focus{outline:none;border-color:var(--accent)}
+.libcount{font-size:.85rem;color:var(--muted)}
+.libclear{border:1px solid var(--border);background:var(--card);border-radius:16px;
+  padding:.25rem .8rem;font-size:.85rem;cursor:pointer;color:var(--muted);font-family:inherit}
+.libclear:hover{color:var(--accent);border-color:var(--accent)}
+.catchips{display:flex;flex-wrap:wrap;gap:.45rem;margin:.9rem 0 .4rem}
+.catchips a{font-size:.85rem;text-decoration:none;color:var(--ink);background:var(--card);
+  border:1px solid var(--border);border-radius:18px;padding:.28rem .8rem}
+.catchips a:hover{border-color:var(--accent);color:var(--accent)}
+.catchips a .n{color:var(--muted);font-size:.78rem}
+.catdesc{font-size:.92rem;color:var(--muted);margin:-.4rem 0 .8rem}
+.libnoresults{display:none;background:var(--card);border:1px solid var(--border);
+  border-radius:12px;padding:1.5rem;text-align:center;color:var(--muted);margin-top:1rem}
+.hide{display:none!important}
+@media (max-width:600px){ .verse-deva{font-size:1.35rem} h1{font-size:1.5rem} }
+@media print{ .apphead,.pagenav{display:none} }
+.jayjay{text-align:center;color:var(--accent);font-size:1.2rem;letter-spacing:.02em;margin:.2rem 0 1.1rem}
+.jayjay.end{margin:2rem 0 1rem}
+.goto{display:flex;gap:.5rem;align-items:center;flex-wrap:wrap;margin:.9rem 0 .4rem;font-size:.92rem;color:var(--muted)}
+.goto select,.goto input{font:inherit;font-size:.92rem;padding:.2rem .5rem;border:1px solid var(--border);border-radius:8px;background:var(--card);color:var(--ink)}
+.goto input{width:4.5rem}.goto button{font:inherit;font-size:.88rem;border:0;border-radius:14px;padding:.25rem .9rem;background:var(--accent);color:#fff;cursor:pointer}
+body[data-lang="both"] .goto .bl-mr{display:inline;margin:0}body[data-lang="both"] .goto .bl-mr::before{content:" / ";opacity:.6}
+body[data-lang="both"] .verse-num .bl-mr,body[data-lang="both"] .meta .bl-mr{display:inline;margin-top:0}
+body[data-lang="both"] .verse-num .bl-mr::before,body[data-lang="both"] .meta .bl-mr::before{content:" / ";font-weight:normal;opacity:.6}
+body[data-lang="both"] .tag .bl-mr,body[data-lang="both"] .toc a .bl-mr{display:inline;margin:0}
+body[data-lang="both"] .tag .bl-mr::before,body[data-lang="both"] .toc a .bl-mr::before{content:" / ";opacity:.6}
+body[data-lang="both"] .verse-link{flex-wrap:wrap;row-gap:.3rem}body[data-lang="both"] .verse-link .verse-num{min-width:0}
+body[data-lang="both"] .verse-link>span:last-child{flex:1 1 16rem}
+/*CSS-POLISH-2*/body[data-lang="both"] .bl-mr{display:block;margin-top:.12em}/*CSS-BLOCK*/</style>
+</head>
+<body data-lang="both">
+<div class="wrap">
+<div class="apphead">
+  <a class="brand" href="../index.html"><span>&#x1FA94;</span> <span class="bl-en lang-en">Sanskrit Stotras</span><span class="bl-mr lang-mr">संस्कृत स्तोत्रे</span></a>
+  <div class="langset" role="group" aria-label="Language">
+    <button type="button" data-setlang="en">EN</button><button type="button" data-setlang="both" class="on">EN + मराठी</button><button type="button" data-setlang="mr">मराठी</button>
+  </div>
+</div>
+<div class="jayjay deva">॥ श्रीगुरुभ्यो नमः ॥</div>
+
+<section class="view active" id="stotra-nasadiya-suktam" data-title="Nasadiya Sukta — Sanskrit Stotras">
+<div class="topbar">
+  <a class="crumb" href="../index.html"><span class="bl-en lang-en">Library</span><span class="bl-mr lang-mr">ग्रंथालय</span></a><span>&rsaquo;</span>
+  <span class="here"><span class="bl-en lang-en">Nasadiya Sukta</span><span class="bl-mr lang-mr">नासदीयसूक्तम्</span></span>
+</div>
+<h1><span class="bl-en lang-en">Nasadiya Sukta</span><span class="bl-mr lang-mr">नासदीयसूक्तम्</span></h1>
+<div class="deva" style="font-size:1.4rem;color:var(--muted)">नासदीयसूक्तम्</div>
+<p class="meta"><span class="bl-en lang-en">Vedic Suktas &amp; Samhita Hymns · Source: Rigveda 10.129 (the Creation Hymn); svara marks stripped per library convention · 7 verses</span><span class="bl-mr lang-mr">वैदिक सूक्ते आणि संहिता · स्रोत: Rigveda 10.129 (the Creation Hymn); svara marks stripped per library convention · 7 श्लोक</span></p>
+<p>The Nasadiya Sukta (RV 10.129), attributed to the rishi Prajapati Parameshthin, is the Rigveda&#x27;s great hymn of creation — and of the limits of knowledge about creation. It opens by negating every category (neither being nor non-being, neither death nor immortality, neither night nor day), posits the One breathing by its own power, traces desire (kāma) as the first seed of mind, and closes with the famous doubt: the overseer in the highest heaven knows whence creation came — &#x27;or perhaps he does not know.&#x27; The text follows the standard published saṃhitā recension; svara marks stripped per library convention.</p>
+<h2 ><span class="lang-en">Verses</span><span class="lang-mr"><br>श्लोक</span></h2>
+
+<a class="verse-link" href="#verse-nasadiya-suktam-1">
+  <span class="verse-num"><span class="bl-en lang-en">Verse 1</span><span class="bl-mr lang-mr">श्लोक 1</span></span>
+  <span class="deva verse-first">नासदासीन्नो सदासीत्तदानीं नासीद्रजो नो व्योमा परो यत् ।</span>
+</a>
+<a class="verse-link" href="#verse-nasadiya-suktam-2">
+  <span class="verse-num"><span class="bl-en lang-en">Verse 2</span><span class="bl-mr lang-mr">श्लोक 2</span></span>
+  <span class="deva verse-first">न मृत्युरासीदमृतं न तर्हि न रात्र्या अह्न आसीत्प्रकेतः ।</span>
+</a>
+<a class="verse-link" href="#verse-nasadiya-suktam-3">
+  <span class="verse-num"><span class="bl-en lang-en">Verse 3</span><span class="bl-mr lang-mr">श्लोक 3</span></span>
+  <span class="deva verse-first">तम आसीत्तमसा गूळ्हमग्रेऽप्रकेतं सलिलं सर्वमा इदम् ।</span>
+</a>
+<a class="verse-link" href="#verse-nasadiya-suktam-4">
+  <span class="verse-num"><span class="bl-en lang-en">Verse 4</span><span class="bl-mr lang-mr">श्लोक 4</span></span>
+  <span class="deva verse-first">कामस्तदग्रे समवर्तताधि मनसो रेतः प्रथमं यदासीत् ।</span>
+</a>
+<a class="verse-link" href="#verse-nasadiya-suktam-5">
+  <span class="verse-num"><span class="bl-en lang-en">Verse 5</span><span class="bl-mr lang-mr">श्लोक 5</span></span>
+  <span class="deva verse-first">तिरश्चीनो विततो रश्मिरेषामधः स्विदासीदुपरि स्विदासीत् ।</span>
+</a>
+<a class="verse-link" href="#verse-nasadiya-suktam-6">
+  <span class="verse-num"><span class="bl-en lang-en">Verse 6</span><span class="bl-mr lang-mr">श्लोक 6</span></span>
+  <span class="deva verse-first">को अद्धा वेद क इह प्र वोचत्कुत आजाता कुत इयं विसृष्टिः ।</span>
+</a>
+<a class="verse-link" href="#verse-nasadiya-suktam-7">
+  <span class="verse-num"><span class="bl-en lang-en">Verse 7</span><span class="bl-mr lang-mr">श्लोक 7</span></span>
+  <span class="deva verse-first">इयं विसृष्टिर्यत आबभूव यदि वा दधे यदि वा न ।</span>
+</a>
+</section>
+
+<section class="view" id="verse-nasadiya-suktam-1" data-title="Verse 1 — Nasadiya Sukta">
+<div class="topbar">
+  <a class="crumb" href="../index.html"><span class="bl-en lang-en">Library</span><span class="bl-mr lang-mr">ग्रंथालय</span></a><span>&rsaquo;</span>
+  <a class="crumb" href="#stotra-nasadiya-suktam"><span class="bl-en lang-en">Nasadiya Sukta</span><span class="bl-mr lang-mr">नसदिय सुक्त</span></a><span>&rsaquo;</span>
+  <span class="here"><span class="bl-en lang-en">Verse 1</span><span class="bl-mr lang-mr">श्लोक 1</span></span>
+</div>
+<h1><span class="bl-en lang-en">Verse 1</span><span class="bl-mr lang-mr">श्लोक 1</span> <span class="meta">of 7</span></h1>
+<div class="verse-block">
+  <div class="deva verse-deva">नासदासीन्नो सदासीत्तदानीं नासीद्रजो नो व्योमा परो यत् ।<br>किमावरीवः कुह कस्य शर्मन्नम्भः किमासीद्गहनं गभीरम् ॥</div>
+  <div class="verse-iast">nāsad āsīn no sad āsīt tadānīṃ nāsīd rajo no vyomā paro yat /<br>kim āvarīvaḥ kuha kasya śarmann ambhaḥ kim āsīd gahanaṃ gabhīram //</div>
+  <div class="verse-vigraha"><div class="lbl"><span class="bl-en lang-en">सन्धिविग्रह · sandhi-vigraha (word by word)</span><span class="bl-mr lang-mr">सन्धिविग्रह · संधी सोडवून शब्दशः</span></div><div class="deva">न असत् आसीत् नो सत् आसीत् तदानीम् न आसीत् रजः नो व्योम परः यत् ।<br>किम् आवरीवः कुह कस्य शर्मन् अम्भः किम् आसीत् गहनम् गभीरम् ॥</div><div class="vig-iast">na asat āsīt no sat āsīt tadānīm na āsīt rajaḥ no vyoma paraḥ yat /<br>kim āvarīvaḥ kuha kasya śarman ambhaḥ kim āsīt gahanam gabhīram //</div></div>
+  <div class="verse-vigraha"><div class="lbl"><span class="bl-en lang-en">अन्वय · anvaya (prose order)</span><span class="bl-mr lang-mr">अन्वय · गद्य क्रम</span></div><div class="deva">न असत् आसीत् नो सत् आसीत् तदानीम् न आसीत् रजः नो व्योम परः यत् । किम् आवरीवः कुह कस्य शर्मन् अम्भः किम् आसीत् गहनम् गभीरम् ।</div><div class="vig-iast">na asat āsīt no sat āsīt tadānīm na āsīt rajaḥ no vyoma paraḥ yat । kim āvarīvaḥ kuha kasya śarman ambhaḥ kim āsīt gahanam gabhīram ।</div></div>
+  <div class="verse-trans"><div class="lang-en"><div class="trans-label">English</div><p>Then there was neither non-being nor being; there was no dust, no sky beyond. What covered it? Where? In whose shelter? What were the deep, impenetrable, profound waters?</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>तेव्हा ना असत् होते ना सत् होते; ना धूळ होती ना पलीकडचे आकाश. कशाने ते आच्छादले? कुठे? कोणाच्या आश्रयात? गहन, अगम्य, गंभीर जल काय होती?</p></div></div>
+</div>
+
+<h2><span class="bl-en lang-en">Word by word</span><span class="bl-mr lang-mr">शब्दार्थ</span></h2>
+
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">न</span>
+    <span class="word-iast">na</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">indeclinable (negative particle)</span><span class="bl-mr lang-mr">अव्यय (निषेधार्थक निपात)</span></span></div>
+  
+  <p class="word-meaning lang-en">not, neither, nor</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>नाही, ना</p>
+  <div class="word-usage">
+    <div class="deva">न गच्छति ।</div>
+    <div class="usage-iast">na gacchati.</div>
+    <div class="usage-meaning lang-en">He does not go.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>तो जात नाही.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">असत्</span>
+    <span class="word-iast">asat</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">pronoun/adjective · neuter · nominative singular of असत् (&#x27;non-being, the unmanifest&#x27;)</span><span class="bl-mr lang-mr">असत् (non-being, अव्यक्त) चे सर्वनाम/विशेषण · नपुंसकलिंगी · प्रथमा एकवचन रूप</span></span></div>
+  
+  <p class="word-meaning lang-en">non-being, the unmanifest — what has not come into existence</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>असत्, अव्यक्त — जे अस्तित्वात आले नाही</p>
+  <div class="word-usage">
+    <div class="deva">असतः सत् जायते ।</div>
+    <div class="usage-iast">asataḥ sat jāyate.</div>
+    <div class="usage-meaning lang-en">From non-being, being arises.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>असतापासून सत् उत्पन्न होते.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">आसीत्</span>
+    <span class="word-iast">āsīt</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">verb · 3rd person singular imperfect (parasmaipada) of √अस् (&#x27;to be&#x27;)</span><span class="bl-mr lang-mr">√अस् (''असणे'') चे क्रियापद · तृतीय पुरुष एकवचन अनद्यतन भूतकाळ (परस्मैपद)</span></span></div>
+  
+  <p class="word-meaning lang-en">was, existed</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>होते, अस्तित्वात होते</p>
+  <div class="word-usage">
+    <div class="deva">तदा राजा आसीत् ।</div>
+    <div class="usage-iast">tadā rājā āsīt.</div>
+    <div class="usage-meaning lang-en">Then there was a king.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>तेव्हा एक राजा होता.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">नो</span>
+    <span class="word-iast">no</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">pronoun · neuter · nominative singular of नो? (Vedic enclitic)</span><span class="bl-mr lang-mr">नो? ('वैदिक संलग्न') चे सर्वनाम · नपुंसकलिंगी · प्रथमा एकवचन रूप</span></span></div>
+  
+  <p class="word-meaning lang-en">not (Vedic negative enclitic, = na + u)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>नाही (वैदिक नकारात्मक अव्यय)</p>
+  <div class="word-usage">
+    <div class="deva">नो सदासीत् ।</div>
+    <div class="usage-iast">no sadāsīt.</div>
+    <div class="usage-meaning lang-en">Nor was there being.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>सत् ही नव्हते.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">सत्</span>
+    <span class="word-iast">sat</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">pronoun/adjective · neuter · nominative singular of सत् (&#x27;being, the existent&#x27;)</span><span class="bl-mr lang-mr">सत् (असणारा, अस्तित्वात) चे सर्वनाम/विशेषण · नपुंसकलिंगी · प्रथमा एकवचन रूप</span></span></div>
+  
+  <p class="word-meaning lang-en">being, the existent — what has come into manifestation</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>सत्, अस्तित्ववान — जे प्रकट झाले आहे</p>
+  <div class="word-usage">
+    <div class="deva">सत् नित्यम् ।</div>
+    <div class="usage-iast">sat nityam.</div>
+    <div class="usage-meaning lang-en">Being is eternal.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>सत् नित्य आहे.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">तदानीम्</span>
+    <span class="word-iast">tadānīm</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">indeclinable (adverb of time)</span><span class="bl-mr lang-mr">अव्यय (कालवाचक क्रियाविशेषण)</span></span></div>
+  
+  <p class="word-meaning lang-en">then, at that time</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>तेव्हा, त्या वेळी</p>
+  <div class="word-usage">
+    <div class="deva">तदानीं न कोऽपि आसीत् ।</div>
+    <div class="usage-iast">tadānīṃ na ko&#x27;pi āsīt.</div>
+    <div class="usage-meaning lang-en">Then no one existed.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>तेव्हा कोणीही नव्हते.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">रजः</span>
+    <span class="word-iast">rajaḥ</span>
+  </div>
+  <div><span class="word-grammar">noun · neuter · nominative singular of रजस् (&#x27;dust, atmosphere, the mid-region&#x27;)</span></div>
+  
+  <p class="word-meaning lang-en">dust, the atmospheric region, the mid-space</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>धूळ, अंतरिक्ष, मध्यलोक</p>
+  <div class="word-usage">
+    <div class="deva">रजः अन्तरिक्षम् ।</div>
+    <div class="usage-iast">rajaḥ antarikṣam.</div>
+    <div class="usage-meaning lang-en">The mid-region is the atmosphere.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>अंतरिक्ष हेच रजस् आहे.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">व्योम</span>
+    <span class="word-iast">vyoma</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">noun · neuter · nominative singular of व्योमन् (&#x27;sky, heaven&#x27;)</span><span class="bl-mr lang-mr">व्योमन् (आकाश, स्वर्ग) चे नाम · नपुंसकलिंगी · प्रथमा एकवचन रूप</span></span></div>
+  
+  <p class="word-meaning lang-en">the sky, the firmament beyond</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>आकाश, पलीकडचे गगन</p>
+  <div class="word-usage">
+    <div class="deva">व्योम परः ।</div>
+    <div class="usage-iast">vyoma paraḥ.</div>
+    <div class="usage-meaning lang-en">The sky beyond.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>पलीकडचे आकाश.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">परः</span>
+    <span class="word-iast">paraḥ</span>
+  </div>
+  <div><span class="word-grammar">adjective · neuter · nominative singular of पर (&#x27;beyond, higher&#x27;)</span></div>
+  
+  <p class="word-meaning lang-en">beyond, higher, further</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>पलीकडचे, वरचे</p>
+  <div class="word-usage">
+    <div class="deva">परः लोकः ।</div>
+    <div class="usage-iast">paraḥ lokaḥ.</div>
+    <div class="usage-meaning lang-en">The world beyond.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>पलीकडचे जग.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">यत्</span>
+    <span class="word-iast">yat</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">pronoun · neuter · nominative singular of यद् (&#x27;which&#x27;)</span><span class="bl-mr lang-mr">यद् (जो) चे सर्वनाम · नपुंसकलिंगी · प्रथमा एकवचन रूप</span></span></div>
+  
+  <p class="word-meaning lang-en">which</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>जे</p>
+  <div class="word-usage">
+    <div class="deva">यत् सत्यम् ।</div>
+    <div class="usage-iast">yat satyam.</div>
+    <div class="usage-meaning lang-en">Which is true.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>जे सत्य आहे.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">किम्</span>
+    <span class="word-iast">kim</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">pronoun · neuter · nominative/accusative singular of किम् (&#x27;what&#x27;)</span><span class="bl-mr lang-mr">किम् (काय) चे सर्वनाम · नपुंसकलिंगी · प्रथमा/द्वितीया एकवचन रूप</span></span></div>
+  
+  <p class="word-meaning lang-en">what?</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>काय?</p>
+  <div class="word-usage">
+    <div class="deva">किम् आसीत् ।</div>
+    <div class="usage-iast">kim āsīt.</div>
+    <div class="usage-meaning lang-en">What was there?</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>काय होते?</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">आवरीवः</span>
+    <span class="word-iast">āvarīvaḥ</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">verb · 3rd person singular aorist of आ + √वृ (&#x27;to cover&#x27;)</span><span class="bl-mr lang-mr">क्रियापद · तृतीय पुरुष एकवचन अद्यतन भूतकाळ आ चे + √वृ ('झाकणे')</span></span></div>
+  
+  <p class="word-meaning lang-en">covered, enveloped (what covered?)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>आच्छादले (कशाने आच्छादले?)</p>
+  <div class="word-usage">
+    <div class="deva">मेघः सूर्यम् आवरीवः ।</div>
+    <div class="usage-iast">meghaḥ sūryam āvarīvaḥ.</div>
+    <div class="usage-meaning lang-en">The cloud covered the sun.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>मेघाने सूर्याला आच्छादले.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">कुह</span>
+    <span class="word-iast">kuha</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">indeclinable (interrogative adverb)</span><span class="bl-mr lang-mr">अव्यय (प्रश्नार्थक क्रियाविशेषण)</span></span></div>
+  
+  <p class="word-meaning lang-en">where?</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>कुठे?</p>
+  <div class="word-usage">
+    <div class="deva">कुह गच्छसि ।</div>
+    <div class="usage-iast">kuha gacchasi.</div>
+    <div class="usage-meaning lang-en">Where are you going?</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>तू कुठे जातोस?</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">कस्य</span>
+    <span class="word-iast">kasya</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">pronoun · masculine/neuter · genitive singular of किम् (&#x27;whose, of whom&#x27;)</span><span class="bl-mr lang-mr">किम् (ज्याचा, ज्याला'चे') चे सर्वनाम · पुल्लिंगी/नपुंसकलिंगी · षष्ठी एकवचन रूप</span></span></div>
+  
+  <p class="word-meaning lang-en">whose? of whom?</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>कोणाचे?</p>
+  <div class="word-usage">
+    <div class="deva">कस्य गृहम् ।</div>
+    <div class="usage-iast">kasya gṛham.</div>
+    <div class="usage-meaning lang-en">Whose house?</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>कोणाचे घर?</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">शर्मन्</span>
+    <span class="word-iast">śarman</span>
+  </div>
+  <div><span class="word-grammar">noun · neuter · locative singular of शर्मन् (&#x27;shelter, refuge, protection&#x27;)</span></div>
+  
+  <p class="word-meaning lang-en">in whose shelter, in what refuge</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>कोणाच्या आश्रयात</p>
+  <div class="word-usage">
+    <div class="deva">देवस्य शर्मणि वसति ।</div>
+    <div class="usage-iast">devasya śarmaṇi vasati.</div>
+    <div class="usage-meaning lang-en">He dwells in God&#x27;s shelter.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>तो देवाच्या आश्रयात राहतो.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">अम्भः</span>
+    <span class="word-iast">ambhaḥ</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">noun · neuter · nominative singular of अम्भस् (&#x27;water&#x27;)</span><span class="bl-mr lang-mr">अम्भस् (पाणी) चे नाम · नपुंसकलिंगी · प्रथमा एकवचन रूप</span></span></div>
+  
+  <p class="word-meaning lang-en">water — the primeval waters</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>जल — आद्य जल</p>
+  <div class="word-usage">
+    <div class="deva">अम्भः गभीरम् ।</div>
+    <div class="usage-iast">ambhaḥ gabhīram.</div>
+    <div class="usage-meaning lang-en">The water is profound.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>जल गंभीर आहे.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">गहनम्</span>
+    <span class="word-iast">gahanam</span>
+  </div>
+  <div><span class="word-grammar">adjective · neuter · nominative singular of गहन (&#x27;deep, dense, impenetrable&#x27;)</span></div>
+  
+  <p class="word-meaning lang-en">deep, impenetrable, unfathomable</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>गहन, अगम्य, अथांग</p>
+  <div class="word-usage">
+    <div class="deva">गहनं रहस्यम् ।</div>
+    <div class="usage-iast">gahanaṃ rahasyam.</div>
+    <div class="usage-meaning lang-en">An impenetrable mystery.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>अगम्य रहस्य.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">गभीरम्</span>
+    <span class="word-iast">gabhīram</span>
+  </div>
+  <div><span class="word-grammar">adjective · neuter · nominative singular of गभीर (&#x27;profound, deep&#x27;)</span></div>
+  
+  <p class="word-meaning lang-en">profound, deep</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>गंभीर, खोल</p>
+  <div class="word-usage">
+    <div class="deva">गभीरं ज्ञानम् ।</div>
+    <div class="usage-iast">gabhīraṃ jñānam.</div>
+    <div class="usage-meaning lang-en">Profound knowledge.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>गंभीर ज्ञान.</div>
+  </div>
+  
+</article>
+
+<h2><span class="bl-en lang-en">Spiritual meaning</span><span class="bl-mr lang-mr">आध्यात्मिक अर्थ</span></h2>
+<div class="lang-en"><div class="trans-label">English</div><p>The hymn&#x27;s first move is total negation — a clearing of the conceptual ground. Neither being nor non-being, neither the dust of earth nor the sky beyond, neither covering nor shelter named. The questions hang unanswered: what covered? where? whose shelter? The primeval waters were &#x27;deep, impenetrable, profound&#x27; — the mystery is stated before any answer is attempted, because the mystery itself is the teaching.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>स्तोत्राची पहिली चाल म्हणजे पूर्ण नकार — संकल्पनात्मक भूमीची स्वच्छता. ना सत् ना असत्, ना पृथ्वीची धूळ ना पलीकडचे आकाश, ना आच्छादन ना आश्रयाचे नाव. प्रश्न अनुत्तरित लटकतात: काय आच्छादले? कुठे? कोणाचा आश्रय? आद्य जल &#x27;गहन, अगम्य, गंभीर&#x27; होती — कोणतेही उत्तर देण्याआधी रहस्य मांडले जाते, कारण रहस्यच शिकवण आहे.</p></div>
+
+<h2><span class="bl-en lang-en">Commentaries</span><span class="bl-mr lang-mr">टीका</span></h2>
+<div class="commentary"><div class="src"><span class="bl-en lang-en">Sayana (Vedic commentary tradition)</span><span class="bl-mr lang-mr">सायण (वैदिक टीकापरंपरा)</span></div><div class="lang-en"><p>Sayana explains the opening negations as the state before creation when name-and-form (nāmarūpa) had not yet manifested: &#x27;asat&#x27; is the unmanifest cause, &#x27;sat&#x27; the manifest effect — neither label applied, since manifestation had not begun. &#x27;Rajas&#x27; is the intermediate space, &#x27;vyoma&#x27; the sky; &#x27;ambhas&#x27; the primeval waters. The verse&#x27;s questions (kim, kuha, kasya) are not answered here — they frame the inquiry the whole hymn pursues.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>सायण प्रारंभिक नकारांना सृष्टीपूर्वीची अवस्था म्हणून स्पष्ट करतात जेव्हा नामरूप प्रकट झाले नव्हते: &#x27;असत्&#x27; म्हणजे अव्यक्त कारण, &#x27;सत्&#x27; म्हणजे व्यक्त कार्य — प्रकटीकरण सुरू झाले नसल्याने कोणताही शब्द लागू होत नव्हता. &#x27;रजस्&#x27; म्हणजे मध्यवर्ती अवकाश, &#x27;व्योमन्&#x27; आकाश; &#x27;अम्भस्&#x27; आद्य जल. मंत्राचे प्रश्न (किम्, कुह, कस्य) येथे उत्तरले जात नाहीत — ते संपूर्ण स्तोत्र ज्या चौकशीचा पाठपुरावा करते त्याची चौकट तयार करतात.</p></div></div><div class="commentary"><div class="src"><span class="bl-en lang-en">Sri Aurobindo (Vedic reading)</span><span class="bl-mr lang-mr">श्रीअरविंद (वैदिक वाचन)</span></div><div class="lang-en"><p>For Aurobindo the verse describes the supreme indeterminate — neither sat nor asat because both are determinations of the mind. The &#x27;deep and profound&#x27; (gahanaṃ gabhīram) waters are the subconscient ocean out of which the world rises. The questions are the soul&#x27;s first awakening to the mystery: before any answer, there must be the capacity to ask.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>श्रीअरविंदांसाठी हा मंत्र परम अनिर्धारिताचे वर्णन करतो — ना सत् ना असत् कारण दोन्ही मनाची निर्धारणे आहेत. &#x27;गहन गंभीर&#x27; (गहनं गभीरम्) जल म्हणजे ज्यातून जग वर येते तो अवचेतन महासागर. प्रश्न हे आत्म्याचे रहस्याकडे पहिले जागरण आहे: कोणत्याही उत्तराआधी प्रश्न विचारण्याची क्षमता असली पाहिजे.</p></div></div><div class="commentary"><div class="src"><span class="bl-en lang-en">Modern scholarly reading</span><span class="bl-mr lang-mr">आधुनिक विद्वत्तापूर्ण वाचन</span></div><div class="lang-en"><p>Scholars note the hymn&#x27;s philosophical daring: it begins in apophatic theology — saying what was not — two millennia before similar moves in Greek and Christian thought. The verse deliberately exhausts the categories of the Vedic cosmos (earth&#x27;s dust, sky, waters, day, night) to clear the ground for the radical claim of verse 2: that the One existed, breathing, before any of them.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>विद्वान स्तोत्राच्या तात्त्विक धाडसाकडे लक्ष वेधतात: ग्रीक आणि ख्रिश्चन विचारातील तत्सम पावलांच्या दोन सहस्रके आधी ते निषेधात्मक धर्मशास्त्राने सुरू होते — जे नव्हते ते सांगून. मंत्र वैदिक विश्वाच्या श्रेणी (पृथ्वीची धूळ, आकाश, जल, दिवस, रात्र) जाणीवपूर्वक संपवतो जेणेकरून मंत्र 2 च्या क्रांतिकारी दाव्यासाठी जागा मोकळी होईल: त्या सर्वांआधी एकच अस्तित्वात होते, श्वास घेत.</p></div></div>
+
+<div class="pagenav"><a href="#stotra-nasadiya-suktam"><div class="lbl"><span class="bl-en lang-en">← Back</span><span class="bl-mr lang-mr">← मागे</span></div><div><span class="bl-en lang-en">Index</span><span class="bl-mr lang-mr">सूची</span></div></a><a class="next" href="#verse-nasadiya-suktam-2"><div class="lbl"><span class="bl-en lang-en">Next →</span><span class="bl-mr lang-mr">पुढील →</span></div><div><span class="bl-en lang-en">Verse 2</span><span class="bl-mr lang-mr">श्लोक 2</span></div></a></div>
+</section>
+<section class="view" id="verse-nasadiya-suktam-2" data-title="Verse 2 — Nasadiya Sukta">
+<div class="topbar">
+  <a class="crumb" href="../index.html"><span class="bl-en lang-en">Library</span><span class="bl-mr lang-mr">ग्रंथालय</span></a><span>&rsaquo;</span>
+  <a class="crumb" href="#stotra-nasadiya-suktam"><span class="bl-en lang-en">Nasadiya Sukta</span><span class="bl-mr lang-mr">नसदिय सुक्त</span></a><span>&rsaquo;</span>
+  <span class="here"><span class="bl-en lang-en">Verse 2</span><span class="bl-mr lang-mr">श्लोक 2</span></span>
+</div>
+<h1><span class="bl-en lang-en">Verse 2</span><span class="bl-mr lang-mr">श्लोक 2</span> <span class="meta">of 7</span></h1>
+<div class="verse-block">
+  <div class="deva verse-deva">न मृत्युरासीदमृतं न तर्हि न रात्र्या अह्न आसीत्प्रकेतः ।<br>आनीदवातं स्वधया तदेकं तस्माद्धान्यन्न परः किं चनास ॥</div>
+  <div class="verse-iast">na mṛtyur āsīd amṛtaṃ na tarhi na rātryā ahna āsīt praketaḥ /<br>ānīd avātaṃ svadhayā tad ekaṃ tasmād dhānyan na paraḥ kiṃ canāsa //</div>
+  <div class="verse-vigraha"><div class="lbl"><span class="bl-en lang-en">सन्धिविग्रह · sandhi-vigraha (word by word)</span><span class="bl-mr lang-mr">सन्धिविग्रह · संधी सोडवून शब्दशः</span></div><div class="deva">न मृत्युः आसीत् अमृतम् न तर्हि न रात्र्याः अह्नः आसीत् प्रकेतः ।<br>आनीत् अवातम् स्वधया तत् एकम् तस्मात् ध अन्यत् न परः किम् चन आस ॥</div><div class="vig-iast">na mṛtyuḥ āsīt amṛtam na tarhi na rātryāḥ ahnaḥ āsīt praketaḥ /<br>ānīt avātam svadhayā tat ekam tasmāt dha anyat na paraḥ kim cana āsa //</div></div>
+  <div class="verse-vigraha"><div class="lbl"><span class="bl-en lang-en">अन्वय · anvaya (prose order)</span><span class="bl-mr lang-mr">अन्वय · गद्य क्रम</span></div><div class="deva">न मृत्युः आसीत् अमृतम् न तर्हि न रात्र्याः अह्नः आसीत् प्रकेतः । आनीत् अवातम् स्वधया तत् एकम् तस्मात् ध अन्यत् न परः किम् चन आस ।</div><div class="vig-iast">na mṛtyuḥ āsīt amṛtam na tarhi na rātryāḥ ahnaḥ āsīt praketaḥ । ānīt avātam svadhayā tat ekam tasmāt dha anyat na paraḥ kim cana āsa ।</div></div>
+  <div class="verse-trans"><div class="lang-en"><div class="trans-label">English</div><p>There was then neither death nor immortality; there was no distinguishing mark of night or day. That One breathed, windless, by its own power. Beyond That, nothing else whatsoever existed.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>तेव्हा ना मृत्यू होता ना अमृत; रात्र किंवा दिवस यांचे कोणतेही भेदचिन्ह नव्हते. ते एक वायूविना, स्वतःच्या शक्तीने श्वास घेत होते. त्यापलीकडे दुसरे काहीही अस्तित्वात नव्हते.</p></div></div>
+</div>
+
+<h2><span class="bl-en lang-en">Word by word</span><span class="bl-mr lang-mr">शब्दार्थ</span></h2>
+
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">न</span>
+    <span class="word-iast">na</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">indeclinable (negative particle)</span><span class="bl-mr lang-mr">अव्यय (निषेधार्थक निपात)</span></span></div>
+  
+  <p class="word-meaning lang-en">not, neither, nor</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>नाही, ना</p>
+  <div class="word-usage">
+    <div class="deva">न गच्छति ।</div>
+    <div class="usage-iast">na gacchati.</div>
+    <div class="usage-meaning lang-en">He does not go.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>तो जात नाही.</div>
+  </div>
+  <div class="word-xref"><span class="bl-en lang-en">Also appears in</span><span class="bl-mr lang-mr">येथेही आढळतो</span> <a href="#verse-nasadiya-suktam-1"><span class="bl-en lang-en">Verse 1</span><span class="bl-mr lang-mr">श्लोक 1</span></a>; first explained there.</div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">मृत्युः</span>
+    <span class="word-iast">mṛtyuḥ</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">noun · masculine · nominative singular of मृत्यु (&#x27;death&#x27;)</span><span class="bl-mr lang-mr">मृत्यु (मृत्यू) चे नाम · पुल्लिंगी · प्रथमा एकवचन रूप</span></span></div>
+  
+  <p class="word-meaning lang-en">death</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>मृत्यू</p>
+  <div class="word-usage">
+    <div class="deva">मृत्युः सर्वेषाम् ।</div>
+    <div class="usage-iast">mṛtyuḥ sarveṣām.</div>
+    <div class="usage-meaning lang-en">Death comes to all.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>मृत्यू सर्वांना येतो.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">आसीत्</span>
+    <span class="word-iast">āsīt</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">verb · 3rd person singular imperfect (parasmaipada) of √अस् (&#x27;to be&#x27;)</span><span class="bl-mr lang-mr">√अस् (''असणे'') चे क्रियापद · तृतीय पुरुष एकवचन अनद्यतन भूतकाळ (परस्मैपद)</span></span></div>
+  
+  <p class="word-meaning lang-en">was, existed</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>होते, अस्तित्वात होते</p>
+  <div class="word-usage">
+    <div class="deva">तदा राजा आसीत् ।</div>
+    <div class="usage-iast">tadā rājā āsīt.</div>
+    <div class="usage-meaning lang-en">Then there was a king.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>तेव्हा एक राजा होता.</div>
+  </div>
+  <div class="word-xref"><span class="bl-en lang-en">Also appears in</span><span class="bl-mr lang-mr">येथेही आढळतो</span> <a href="#verse-nasadiya-suktam-1"><span class="bl-en lang-en">Verse 1</span><span class="bl-mr lang-mr">श्लोक 1</span></a>; first explained there.</div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">अमृतम्</span>
+    <span class="word-iast">amṛtam</span>
+  </div>
+  <div><span class="word-grammar">noun · neuter · nominative singular of अमृत (&#x27;immortality, the deathless&#x27;)</span></div>
+  
+  <p class="word-meaning lang-en">immortality, the deathless state</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>अमृत, अमरत्व</p>
+  <div class="word-usage">
+    <div class="deva">अमृतं न मृत्युः ।</div>
+    <div class="usage-iast">amṛtaṃ na mṛtyuḥ.</div>
+    <div class="usage-meaning lang-en">Immortality is not death.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>अमृत म्हणजे मृत्यू नाही.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">तर्हि</span>
+    <span class="word-iast">tarhi</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">indeclinable (adverb of time)</span><span class="bl-mr lang-mr">अव्यय (कालवाचक क्रियाविशेषण)</span></span></div>
+  
+  <p class="word-meaning lang-en">then, at that time</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>तेव्हा</p>
+  <div class="word-usage">
+    <div class="deva">तर्हि न कोऽपि ।</div>
+    <div class="usage-iast">tarhi na ko&#x27;pi.</div>
+    <div class="usage-meaning lang-en">Then there was no one.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>तेव्हा कोणी नव्हते.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">रात्र्याः</span>
+    <span class="word-iast">rātryāḥ</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">noun · feminine · genitive/ablative singular of रात्रि (&#x27;night&#x27;)</span><span class="bl-mr lang-mr">रात्रि (रात्र) चे नाम · स्त्रीलिंगी · षष्ठी/पंचमी एकवचन रूप</span></span></div>
+  
+  <p class="word-meaning lang-en">of night</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>रात्रीची</p>
+  <div class="word-usage">
+    <div class="deva">रात्र्याः अन्धकारः ।</div>
+    <div class="usage-iast">rātryāḥ andhakāraḥ.</div>
+    <div class="usage-meaning lang-en">The darkness of night.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>रात्रीचा अंधार.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">अह्नः</span>
+    <span class="word-iast">ahnaḥ</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">noun · neuter · genitive/ablative singular of अहन् (&#x27;day&#x27;)</span><span class="bl-mr lang-mr">अहन् (दिवस) चे नाम · नपुंसकलिंगी · षष्ठी/पंचमी एकवचन रूप</span></span></div>
+  
+  <p class="word-meaning lang-en">of day</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>दिवसाचा</p>
+  <div class="word-usage">
+    <div class="deva">अह्नः प्रकाशः ।</div>
+    <div class="usage-iast">ahnaḥ prakāśaḥ.</div>
+    <div class="usage-meaning lang-en">The light of day.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>दिवसाचा प्रकाश.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">प्रकेतः</span>
+    <span class="word-iast">praketaḥ</span>
+  </div>
+  <div><span class="word-grammar">noun · masculine · nominative singular of प्रकेत (&#x27;distinguishing sign, mark&#x27;)</span></div>
+  
+  <p class="word-meaning lang-en">distinguishing mark, sign by which things are told apart</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>भेदचिन्ह, ओळखीचे चिन्ह</p>
+  <div class="word-usage">
+    <div class="deva">प्रकेतः न आसीत् ।</div>
+    <div class="usage-iast">praketaḥ na āsīt.</div>
+    <div class="usage-meaning lang-en">There was no distinguishing mark.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>कोणतेही भेदचिन्ह नव्हते.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">आनीत्</span>
+    <span class="word-iast">ānīt</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">verb · 3rd person singular imperfect of आ + √अन् (&#x27;to breathe&#x27;)</span><span class="bl-mr lang-mr">क्रियापद · तृतीय पुरुष एकवचन अनद्यतन भूतकाळ आ चे + √अन् ('श्वास घेणे')</span></span></div>
+  
+  <p class="word-meaning lang-en">breathed — the One&#x27;s self-sustained breathing, without air</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>श्वास घेतला — एकाचा वायूविना स्वयंसिद्ध श्वास</p>
+  <div class="word-usage">
+    <div class="deva">तदेकम् आनीत् ।</div>
+    <div class="usage-iast">tadekam ānīt.</div>
+    <div class="usage-meaning lang-en">That One breathed.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>ते एक श्वास घेत होते.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">अवातम्</span>
+    <span class="word-iast">avātam</span>
+  </div>
+  <div><span class="word-grammar">adjective · neuter · accusative singular (a + vāta, &#x27;windless&#x27;)</span></div>
+  
+  <p class="word-meaning lang-en">windless, without air or breath-medium</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>वायूविना, श्वासमाध्यमाविना</p>
+  <div class="word-usage">
+    <div class="deva">अवातम् आनीत् ।</div>
+    <div class="usage-iast">avātam ānīt.</div>
+    <div class="usage-meaning lang-en">It breathed, windless.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>त्याने वायूविना श्वास घेतला.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">स्वधया</span>
+    <span class="word-iast">svadhayā</span>
+  </div>
+  <div><span class="word-grammar">noun · feminine · instrumental singular of स्वधा (&#x27;own power, inherent nature&#x27;)</span></div>
+  
+  <p class="word-meaning lang-en">by its own power, by its inherent nature</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>स्वतःच्या शक्तीने, स्वभावाने</p>
+  <div class="word-usage">
+    <div class="deva">स्वधया तिष्ठति ।</div>
+    <div class="usage-iast">svadhayā tiṣṭhati.</div>
+    <div class="usage-meaning lang-en">It stands by its own power.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>ते स्वतःच्या शक्तीने उभे आहे.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">तत्</span>
+    <span class="word-iast">tat</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">pronoun · neuter · nominative singular of तद् (&#x27;that&#x27;)</span><span class="bl-mr lang-mr">तद् (ते) चे सर्वनाम · नपुंसकलिंगी · प्रथमा एकवचन रूप</span></span></div>
+  
+  <p class="word-meaning lang-en">That — the Absolute</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>ते — परमतत्त्व</p>
+  <div class="word-usage">
+    <div class="deva">तत् एकम् ।</div>
+    <div class="usage-iast">tat ekam.</div>
+    <div class="usage-meaning lang-en">That is One.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>ते एक आहे.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">एकम्</span>
+    <span class="word-iast">ekam</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">adjective · neuter · nominative singular of एक (&#x27;one&#x27;)</span><span class="bl-mr lang-mr">एक (एक) चे विशेषण · नपुंसकलिंगी · प्रथमा एकवचन रूप</span></span></div>
+  
+  <p class="word-meaning lang-en">one — the sole existent</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>एक — एकमेव अस्तित्व</p>
+  <div class="word-usage">
+    <div class="deva">एकम् एव अद्वितीयम् ।</div>
+    <div class="usage-iast">ekam eva advitīyam.</div>
+    <div class="usage-meaning lang-en">One only, without a second.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>एकच, अद्वितीय.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">तस्मात्</span>
+    <span class="word-iast">tasmāt</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">pronoun · neuter · ablative singular of तद् (&#x27;beyond that&#x27;)</span><span class="bl-mr lang-mr">तद् (पलीकडे ते) चे सर्वनाम · नपुंसकलिंगी · पंचमी एकवचन रूप</span></span></div>
+  
+  <p class="word-meaning lang-en">beyond that, apart from that</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>त्यापलीकडे, त्याव्यतिरिक्त</p>
+  <div class="word-usage">
+    <div class="deva">तस्मात् परं नास्ति ।</div>
+    <div class="usage-iast">tasmāt paraṃ nāsti.</div>
+    <div class="usage-meaning lang-en">Beyond that there is nothing.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>त्यापलीकडे काही नाही.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">ध</span>
+    <span class="word-iast">dha</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">indeclinable particle (emphatic)</span><span class="bl-mr lang-mr">अव्यय निपात (भारवाचक)</span></span></div>
+  
+  <p class="word-meaning lang-en">indeed, surely (Vedic emphatic particle)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>खरोखरच (वैदिक बलदायक अव्यय)</p>
+  <div class="word-usage">
+    <div class="deva">तस्माद्धा नान्यत् ।</div>
+    <div class="usage-iast">tasmāddhā nānyat.</div>
+    <div class="usage-meaning lang-en">Beyond that, indeed, nothing else.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>त्यापलीकडे खरोखरच दुसरे काही नाही.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">अन्यत्</span>
+    <span class="word-iast">anyat</span>
+  </div>
+  <div><span class="word-grammar">pronoun/adjective · neuter · nominative singular of अन्य (&#x27;other, else&#x27;)</span></div>
+  
+  <p class="word-meaning lang-en">other, else</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>दुसरे</p>
+  <div class="word-usage">
+    <div class="deva">अन्यत् किमपि न ।</div>
+    <div class="usage-iast">anyat kimapi na.</div>
+    <div class="usage-meaning lang-en">Nothing else whatsoever.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>दुसरे काहीही नाही.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">परः</span>
+    <span class="word-iast">paraḥ</span>
+  </div>
+  <div><span class="word-grammar">adjective · neuter · nominative singular of पर (&#x27;beyond, higher&#x27;)</span></div>
+  
+  <p class="word-meaning lang-en">beyond, higher, further</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>पलीकडचे, वरचे</p>
+  <div class="word-usage">
+    <div class="deva">परः लोकः ।</div>
+    <div class="usage-iast">paraḥ lokaḥ.</div>
+    <div class="usage-meaning lang-en">The world beyond.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>पलीकडचे जग.</div>
+  </div>
+  <div class="word-xref"><span class="bl-en lang-en">Also appears in</span><span class="bl-mr lang-mr">येथेही आढळतो</span> <a href="#verse-nasadiya-suktam-1"><span class="bl-en lang-en">Verse 1</span><span class="bl-mr lang-mr">श्लोक 1</span></a>; first explained there.</div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">किम्</span>
+    <span class="word-iast">kim</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">pronoun · neuter · nominative/accusative singular of किम् (&#x27;what&#x27;)</span><span class="bl-mr lang-mr">किम् (काय) चे सर्वनाम · नपुंसकलिंगी · प्रथमा/द्वितीया एकवचन रूप</span></span></div>
+  
+  <p class="word-meaning lang-en">what?</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>काय?</p>
+  <div class="word-usage">
+    <div class="deva">किम् आसीत् ।</div>
+    <div class="usage-iast">kim āsīt.</div>
+    <div class="usage-meaning lang-en">What was there?</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>काय होते?</div>
+  </div>
+  <div class="word-xref"><span class="bl-en lang-en">Also appears in</span><span class="bl-mr lang-mr">येथेही आढळतो</span> <a href="#verse-nasadiya-suktam-1"><span class="bl-en lang-en">Verse 1</span><span class="bl-mr lang-mr">श्लोक 1</span></a>; first explained there.</div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">चन</span>
+    <span class="word-iast">cana</span>
+  </div>
+  <div><span class="word-grammar">indeclinable particle (with किम्: &#x27;whatsoever, at all&#x27;)</span></div>
+  
+  <p class="word-meaning lang-en">(with interrogatives) -ever, at all, whatsoever</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>(प्रश्नार्थकांसोबत) ही, सुद्धा</p>
+  <div class="word-usage">
+    <div class="deva">किं चन ।</div>
+    <div class="usage-iast">kiṃ cana.</div>
+    <div class="usage-meaning lang-en">Anything at all.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>काहीही.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">आस</span>
+    <span class="word-iast">āsa</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">verb · 3rd person singular perfect (parasmaipada) of √अस् (&#x27;to be&#x27;)</span><span class="bl-mr lang-mr">√अस् (''असणे'') चे क्रियापद · तृतीय पुरुष एकवचन परोक्ष भूतकाळ (परस्मैपद)</span></span></div>
+  
+  <p class="word-meaning lang-en">was, has been</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>होते</p>
+  <div class="word-usage">
+    <div class="deva">न किमपि आस ।</div>
+    <div class="usage-iast">na kimapi āsa.</div>
+    <div class="usage-meaning lang-en">Nothing was.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>काहीही नव्हते.</div>
+  </div>
+  
+</article>
+
+<h2><span class="bl-en lang-en">Spiritual meaning</span><span class="bl-mr lang-mr">आध्यात्मिक अर्थ</span></h2>
+<div class="lang-en"><div class="trans-label">English</div><p>From negation the hymn moves to the single affirmation on which everything rests: &#x27;tad ekam&#x27; — That One. It breathed without air, by its own power (svadhayā) — existence needing nothing outside itself to be alive. Death and immortality, night and day, are pairs belonging to the manifested world; That is prior to all pairs. &#x27;Beyond That, nothing else whatsoever existed&#x27; — the Veda&#x27;s first statement of absolute non-duality.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>नकारातून स्तोत्र त्या एका सकारात्मक विधानाकडे जाते ज्यावर सर्व काही उभे आहे: &#x27;तदेकम्&#x27; — ते एक. त्याने वायूविना श्वास घेतला, स्वतःच्या शक्तीने (स्वधया) — अस्तित्वाला सजीव राहण्यासाठी स्वतःबाहेरील कशाचीही गरज नाही. मृत्यू आणि अमृत, रात्र आणि दिवस, ही व्यक्त जगातील द्वंद्वे आहेत; ते सर्व द्वंद्वांआधीचे आहे. &#x27;त्यापलीकडे दुसरे काहीही अस्तित्वात नव्हते&#x27; — परम अद्वैताचे वेदांचे पहिले विधान.</p></div>
+
+<h2><span class="bl-en lang-en">Commentaries</span><span class="bl-mr lang-mr">टीका</span></h2>
+<div class="commentary"><div class="src"><span class="bl-en lang-en">Sayana (Vedic commentary tradition)</span><span class="bl-mr lang-mr">सायण (वैदिक टीकापरंपरा)</span></div><div class="lang-en"><p>Sayana glosses &#x27;tad ekam&#x27; as the Supreme Brahman before creation, &#x27;ānīd avātam&#x27; as its self-sustained &#x27;breathing&#x27; without air — the first throb of cosmic life. &#x27;Svadhayā&#x27; is by its own inherent power (svābhāvikī śakti). &#x27;Tasmād dhānyan na paraḥ kiṃ canāsa&#x27; — beyond That, nothing else whatsoever existed: a strict non-dualism at the very opening of the Vedic account.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>सायण &#x27;तदेकम्&#x27; म्हणजे सृष्टीपूर्वीचे परब्रह्म, &#x27;आनीदवातम्&#x27; म्हणजे वायूविना त्याचा स्वयंसिद्ध &#x27;श्वास&#x27; — वैश्विक जीवनाची पहिली स्पंदने असे स्पष्ट करतात. &#x27;स्वधया&#x27; म्हणजे त्याच्या स्वतःच्या अंतर्निहित शक्तीने (स्वाभाविकी शक्ति). &#x27;तस्माद्धान्यन्न परः किं चनास&#x27; — त्यापलीकडे दुसरे काहीही अस्तित्वात नव्हते: वैदिक वृत्तांताच्या अगदी सुरुवातीलाच कठोर अद्वैत.</p></div></div><div class="commentary"><div class="src"><span class="bl-en lang-en">Sri Aurobindo (Vedic reading)</span><span class="bl-mr lang-mr">श्रीअरविंद (वैदिक वाचन)</span></div><div class="lang-en"><p>For Aurobindo this is the central mystical datum of the hymn: the One &#x27;breathed without breath&#x27; — pure existence aware of itself, self-moving without any medium. The negation of death and immortality together is crucial: both are relative terms belonging to the manifested world; That is beyond the pair. This is the Vedic intuition of the Absolute later systematized as Nirguna Brahman.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>श्रीअरविंदांसाठी हे स्तोत्राचे केंद्रीय गूढ तथ्य आहे: एकाने &#x27;श्वासाविना श्वास घेतला&#x27; — स्वतःला जाणणारे शुद्ध अस्तित्व, कोणत्याही माध्यमाविना स्वयंचलित. मृत्यू आणि अमृत दोन्हींचा एकत्र नकार महत्त्वाचा आहे: दोन्ही व्यक्त जगातील सापेक्ष शब्द आहेत; ते द्वंद्वापलीकडे आहे. हीच निर्गुण ब्रह्म म्हणून नंतर व्यवस्थित केलेली वैदिक अनुभूती आहे.</p></div></div><div class="commentary"><div class="src"><span class="bl-en lang-en">Modern scholarly reading</span><span class="bl-mr lang-mr">आधुनिक विद्वत्तापूर्ण वाचन</span></div><div class="lang-en"><p>Scholars observe that verse 2 answers verse 1&#x27;s questions with a paradox rather than a picture: what existed was &#x27;That One&#x27; — deliberately unnamed. The verb ānīt (&#x27;breathed&#x27;) is the hymn&#x27;s first positive verb, and strikingly, it is reflexive: the One&#x27;s only act before creation was its own aliveness. &#x27;Na paraḥ kiṃ canāsa&#x27; anticipates the Upanishadic &#x27;neha nānāsti kiṃcana&#x27; — there is no multiplicity here whatsoever.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>विद्वान पाहतात की मंत्र 2 मंत्र 1 च्या प्रश्नांना चित्राऐवजी विरोधाभासाने उत्तर देतो: जे अस्तित्वात होते ते &#x27;तदेकम्&#x27; — जाणीवपूर्वक अनामिक. आनीत् (&#x27;श्वास घेतला&#x27;) हे स्तोत्राचे पहिले सकारात्मक क्रियापद आहे, आणि लक्षणीय म्हणजे ते आत्मपर आहे: सृष्टीपूर्वी एकाची एकमेव कृती त्याची स्वतःची सजीवता होती. &#x27;न परः किं चनास&#x27; हे औपनिषदिक &#x27;नेह नानास्ति किंचन&#x27; चे पूर्वसूचन आहे — येथे कोणतीही अनेकता नाही.</p></div></div>
+
+<div class="pagenav"><a href="#verse-nasadiya-suktam-1"><div class="lbl"><span class="bl-en lang-en">← Previous</span><span class="bl-mr lang-mr">← मागील</span></div><div><span class="bl-en lang-en">Verse 1</span><span class="bl-mr lang-mr">श्लोक 1</span></div></a><a class="next" href="#verse-nasadiya-suktam-3"><div class="lbl"><span class="bl-en lang-en">Next →</span><span class="bl-mr lang-mr">पुढील →</span></div><div><span class="bl-en lang-en">Verse 3</span><span class="bl-mr lang-mr">श्लोक 3</span></div></a></div>
+</section>
+<section class="view" id="verse-nasadiya-suktam-3" data-title="Verse 3 — Nasadiya Sukta">
+<div class="topbar">
+  <a class="crumb" href="../index.html"><span class="bl-en lang-en">Library</span><span class="bl-mr lang-mr">ग्रंथालय</span></a><span>&rsaquo;</span>
+  <a class="crumb" href="#stotra-nasadiya-suktam"><span class="bl-en lang-en">Nasadiya Sukta</span><span class="bl-mr lang-mr">नसदिय सुक्त</span></a><span>&rsaquo;</span>
+  <span class="here"><span class="bl-en lang-en">Verse 3</span><span class="bl-mr lang-mr">श्लोक 3</span></span>
+</div>
+<h1><span class="bl-en lang-en">Verse 3</span><span class="bl-mr lang-mr">श्लोक 3</span> <span class="meta">of 7</span></h1>
+<div class="verse-block">
+  <div class="deva verse-deva">तम आसीत्तमसा गूळ्हमग्रेऽप्रकेतं सलिलं सर्वमा इदम् ।<br>तुच्छ्येनाभ्वपिहितं यदासीत्तपसस्तन्महिनाजायतैकम् ॥</div>
+  <div class="verse-iast">tama āsīt tamasā gūḷham agre &#x27;praketaṃ salilaṃ sarvam ā idam /<br>tucchyenābhv apihitaṃ yad āsīt tapasas tan mahinājāyataikam //</div>
+  <div class="verse-vigraha"><div class="lbl"><span class="bl-en lang-en">सन्धिविग्रह · sandhi-vigraha (word by word)</span><span class="bl-mr lang-mr">सन्धिविग्रह · संधी सोडवून शब्दशः</span></div><div class="deva">तमः आसीत् तमसा गूढम् अग्रे अप्रकेतम् सलिलम् सर्वम् आ इदम् ।<br>तुच्छ्येन आभु अपिहितम् यत् आसीत् तपसः तत् महिना अजायत एकम् ॥</div><div class="vig-iast">tamaḥ āsīt tamasā gūḍham agre apraketam salilam sarvam ā idam /<br>tucchyena ābhu apihitam yat āsīt tapasaḥ tat mahinā ajāyata ekam //</div></div>
+  <div class="verse-vigraha"><div class="lbl"><span class="bl-en lang-en">अन्वय · anvaya (prose order)</span><span class="bl-mr lang-mr">अन्वय · गद्य क्रम</span></div><div class="deva">तमः आसीत् तमसा गूढम् अग्रे अप्रकेतम् सलिलम् सर्वम् आ इदम् । तुच्छ्येन आभु अपिहितम् यत् आसीत् तपसः तत् महिना अजायत एकम् ।</div><div class="vig-iast">tamaḥ āsīt tamasā gūḍham agre apraketam salilam sarvam ā idam । tucchyena ābhu apihitam yat āsīt tapasaḥ tat mahinā ajāyata ekam ।</div></div>
+  <div class="verse-trans"><div class="lang-en"><div class="trans-label">English</div><p>Darkness there was, by darkness hidden in the beginning — indistinguishable, all this was water. That which was covered by the void, That One was born through the power of heat.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>अंधार होता, सुरुवातीला अंधारानेच लपवलेला — अभेद्य, हे सर्व जल होते. जे शून्याने आच्छादलेले होते, ते एक तापाच्या शक्तीने जन्माला आले.</p></div></div>
+</div>
+
+<h2><span class="bl-en lang-en">Word by word</span><span class="bl-mr lang-mr">शब्दार्थ</span></h2>
+
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">तमः</span>
+    <span class="word-iast">tamaḥ</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">noun · neuter · nominative singular of तमस् (&#x27;darkness&#x27;)</span><span class="bl-mr lang-mr">तमस् (अंधार) चे नाम · नपुंसकलिंगी · प्रथमा एकवचन रूप</span></span></div>
+  
+  <p class="word-meaning lang-en">darkness — the unmanifest, latent state</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>अंधार — अव्यक्त, सुप्त अवस्था</p>
+  <div class="word-usage">
+    <div class="deva">तमः अज्ञानम् ।</div>
+    <div class="usage-iast">tamaḥ ajñānam.</div>
+    <div class="usage-meaning lang-en">Darkness is ignorance.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>अंधार म्हणजे अज्ञान.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">आसीत्</span>
+    <span class="word-iast">āsīt</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">verb · 3rd person singular imperfect (parasmaipada) of √अस् (&#x27;to be&#x27;)</span><span class="bl-mr lang-mr">√अस् (''असणे'') चे क्रियापद · तृतीय पुरुष एकवचन अनद्यतन भूतकाळ (परस्मैपद)</span></span></div>
+  
+  <p class="word-meaning lang-en">was, existed</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>होते, अस्तित्वात होते</p>
+  <div class="word-usage">
+    <div class="deva">तदा राजा आसीत् ।</div>
+    <div class="usage-iast">tadā rājā āsīt.</div>
+    <div class="usage-meaning lang-en">Then there was a king.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>तेव्हा एक राजा होता.</div>
+  </div>
+  <div class="word-xref"><span class="bl-en lang-en">Also appears in</span><span class="bl-mr lang-mr">येथेही आढळतो</span> <a href="#verse-nasadiya-suktam-1"><span class="bl-en lang-en">Verse 1</span><span class="bl-mr lang-mr">श्लोक 1</span></a>; first explained there.</div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">तमसा</span>
+    <span class="word-iast">tamasā</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">noun · neuter · instrumental singular of तमस् (&#x27;darkness&#x27;)</span><span class="bl-mr lang-mr">तमस् (अंधार) चे नाम · नपुंसकलिंगी · तृतीया एकवचन रूप</span></span></div>
+  
+  <p class="word-meaning lang-en">by darkness</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>अंधाराने</p>
+  <div class="word-usage">
+    <div class="deva">तमसा गूढम् ।</div>
+    <div class="usage-iast">tamasā gūḍham.</div>
+    <div class="usage-meaning lang-en">Hidden by darkness.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>अंधाराने लपवलेले.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">गूढम्</span>
+    <span class="word-iast">gūḍham</span>
+  </div>
+  <div><span class="word-grammar">adjective · neuter · nominative singular of गूढ (&#x27;hidden, concealed&#x27;)</span></div>
+  
+  <p class="word-meaning lang-en">hidden, concealed, veiled</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>लपवलेले, आच्छादलेले</p>
+  <div class="word-usage">
+    <div class="deva">गूढं रहस्यम् ।</div>
+    <div class="usage-iast">gūḍhaṃ rahasyam.</div>
+    <div class="usage-meaning lang-en">A hidden mystery.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>लपवलेले रहस्य.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">अग्रे</span>
+    <span class="word-iast">agre</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">indeclinable (locative adverb)</span><span class="bl-mr lang-mr">अव्यय (सप्तमी क्रियाविशेषण)</span></span></div>
+  
+  <p class="word-meaning lang-en">in the beginning, at first</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>सुरुवातीला, प्रथम</p>
+  <div class="word-usage">
+    <div class="deva">अग्रे आसीत् तमः ।</div>
+    <div class="usage-iast">agre āsīt tamaḥ.</div>
+    <div class="usage-meaning lang-en">In the beginning there was darkness.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>सुरुवातीला अंधार होता.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">अप्रकेतम्</span>
+    <span class="word-iast">apraketam</span>
+  </div>
+  <div><span class="word-grammar">adjective · neuter · nominative singular (a + praketa, &#x27;indistinguishable&#x27;)</span></div>
+  
+  <p class="word-meaning lang-en">indistinguishable, without distinguishing marks</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>अभेद्य, भेदचिन्हरहित</p>
+  <div class="word-usage">
+    <div class="deva">अप्रकेतं जलम् ।</div>
+    <div class="usage-iast">apraketaṃ jalam.</div>
+    <div class="usage-meaning lang-en">Indistinguishable water.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>अभेद्य जल.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">सलिलम्</span>
+    <span class="word-iast">salilam</span>
+  </div>
+  <div><span class="word-grammar">noun · neuter · nominative singular of सलिल (&#x27;water, flood&#x27;)</span></div>
+  
+  <p class="word-meaning lang-en">water — the undifferentiated primeval flood</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>जल — अविभक्त आद्य पूर</p>
+  <div class="word-usage">
+    <div class="deva">सलिलं सर्वम् ।</div>
+    <div class="usage-iast">salilaṃ sarvam.</div>
+    <div class="usage-meaning lang-en">All was water.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>सर्व जल होते.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">सर्वम्</span>
+    <span class="word-iast">sarvam</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">adjective · neuter · nominative singular of सर्व (&#x27;all&#x27;)</span><span class="bl-mr lang-mr">सर्व (सर्व) चे विशेषण · नपुंसकलिंगी · प्रथमा एकवचन रूप</span></span></div>
+  
+  <p class="word-meaning lang-en">all, the whole</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>सर्व, संपूर्ण</p>
+  <div class="word-usage">
+    <div class="deva">सर्वम् इदम् ।</div>
+    <div class="usage-iast">sarvam idam.</div>
+    <div class="usage-meaning lang-en">All this.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>हे सर्व.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">आ</span>
+    <span class="word-iast">ā</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">indeclinable particle</span><span class="bl-mr lang-mr">अव्यय निपात</span></span></div>
+  
+  <p class="word-meaning lang-en">(emphatic/intensive particle, here strengthening sarvam)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>(बलदायक अव्यय, येथे सर्वम् ला बळ देणारे)</p>
+  <div class="word-usage">
+    <div class="deva">सर्वमा इदम् ।</div>
+    <div class="usage-iast">sarvamā idam.</div>
+    <div class="usage-meaning lang-en">All this entirely.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>हे सर्व पूर्णपणे.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">इदम्</span>
+    <span class="word-iast">idam</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">pronoun · neuter · nominative singular of इदम् (&#x27;this&#x27;)</span><span class="bl-mr lang-mr">इदम् (हे) चे सर्वनाम · नपुंसकलिंगी · प्रथमा एकवचन रूप</span></span></div>
+  
+  <p class="word-meaning lang-en">this</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>हे</p>
+  <div class="word-usage">
+    <div class="deva">इदं जगत् ।</div>
+    <div class="usage-iast">idaṃ jagat.</div>
+    <div class="usage-meaning lang-en">This world.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>हे जग.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">तुच्छ्येन</span>
+    <span class="word-iast">tucchyena</span>
+  </div>
+  <div><span class="word-grammar">noun · neuter · instrumental singular of तुच्छ्य (&#x27;voidness, emptiness&#x27;)</span></div>
+  
+  <p class="word-meaning lang-en">by the void, by emptiness</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>शून्याने, रिकामेपणाने</p>
+  <div class="word-usage">
+    <div class="deva">तुच्छ्येन आवृतम् ।</div>
+    <div class="usage-iast">tucchyena āvṛtam.</div>
+    <div class="usage-meaning lang-en">Covered by the void.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>शून्याने आच्छादलेले.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">आभु</span>
+    <span class="word-iast">ābhu</span>
+  </div>
+  <div><span class="word-grammar">noun · neuter · nominative singular of आभू (&#x27;non-being, the void&#x27;)</span></div>
+  
+  <p class="word-meaning lang-en">the void, non-becoming — what does not come into being</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>शून्य, अभवन — जे उत्पन्न होत नाही</p>
+  <div class="word-usage">
+    <div class="deva">आभु तुच्छ्यम् ।</div>
+    <div class="usage-iast">ābhu tucchyam.</div>
+    <div class="usage-meaning lang-en">The void is emptiness.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>शून्य म्हणजे रिकामेपणा.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">अपिहितम्</span>
+    <span class="word-iast">apihitam</span>
+  </div>
+  <div><span class="word-grammar">adjective · neuter · nominative singular of अपिहित (past participle of अपि + √धा, &#x27;covered&#x27;)</span></div>
+  
+  <p class="word-meaning lang-en">covered, veiled</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>आच्छादलेले</p>
+  <div class="word-usage">
+    <div class="deva">मेघेन अपिहितम् ।</div>
+    <div class="usage-iast">meghena apihitam.</div>
+    <div class="usage-meaning lang-en">Covered by cloud.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>मेघाने आच्छादलेले.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">यत्</span>
+    <span class="word-iast">yat</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">pronoun · neuter · nominative singular of यद् (&#x27;which&#x27;)</span><span class="bl-mr lang-mr">यद् (जो) चे सर्वनाम · नपुंसकलिंगी · प्रथमा एकवचन रूप</span></span></div>
+  
+  <p class="word-meaning lang-en">which</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>जे</p>
+  <div class="word-usage">
+    <div class="deva">यत् सत्यम् ।</div>
+    <div class="usage-iast">yat satyam.</div>
+    <div class="usage-meaning lang-en">Which is true.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>जे सत्य आहे.</div>
+  </div>
+  <div class="word-xref"><span class="bl-en lang-en">Also appears in</span><span class="bl-mr lang-mr">येथेही आढळतो</span> <a href="#verse-nasadiya-suktam-1"><span class="bl-en lang-en">Verse 1</span><span class="bl-mr lang-mr">श्लोक 1</span></a>; first explained there.</div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">तपसः</span>
+    <span class="word-iast">tapasaḥ</span>
+  </div>
+  <div><span class="word-grammar">noun · neuter · ablative singular of तपस् (&#x27;heat, creative fervor, austerity&#x27;)</span></div>
+  
+  <p class="word-meaning lang-en">by/through heat — creative fervor, tapas</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>तापाने — सर्जनशील ताप, तपस्या</p>
+  <div class="word-usage">
+    <div class="deva">तपसः सृष्टिः ।</div>
+    <div class="usage-iast">tapasaḥ sṛṣṭiḥ.</div>
+    <div class="usage-meaning lang-en">Creation through tapas.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>तपस्येद्वारे सृष्टी.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">तत्</span>
+    <span class="word-iast">tat</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">pronoun · neuter · nominative singular of तद् (&#x27;that&#x27;)</span><span class="bl-mr lang-mr">तद् (ते) चे सर्वनाम · नपुंसकलिंगी · प्रथमा एकवचन रूप</span></span></div>
+  
+  <p class="word-meaning lang-en">That — the Absolute</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>ते — परमतत्त्व</p>
+  <div class="word-usage">
+    <div class="deva">तत् एकम् ।</div>
+    <div class="usage-iast">tat ekam.</div>
+    <div class="usage-meaning lang-en">That is One.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>ते एक आहे.</div>
+  </div>
+  <div class="word-xref"><span class="bl-en lang-en">Also appears in</span><span class="bl-mr lang-mr">येथेही आढळतो</span> <a href="#verse-nasadiya-suktam-2"><span class="bl-en lang-en">Verse 2</span><span class="bl-mr lang-mr">श्लोक 2</span></a>; first explained there.</div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">महिना</span>
+    <span class="word-iast">mahinā</span>
+  </div>
+  <div><span class="word-grammar">noun · masculine · instrumental singular of महिमन् (&#x27;greatness, majesty&#x27;)</span></div>
+  
+  <p class="word-meaning lang-en">by greatness, through majesty and power</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>महत्त्वाने, महिम्याने</p>
+  <div class="word-usage">
+    <div class="deva">महिना अजायत ।</div>
+    <div class="usage-iast">mahinā ajāyata.</div>
+    <div class="usage-meaning lang-en">It was born through greatness.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>ते महत्त्वाने जन्माला आले.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">अजायत</span>
+    <span class="word-iast">ajāyata</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">verb · 3rd person singular imperfect (ātmanepada) of √जन् (&#x27;to be born&#x27;)</span><span class="bl-mr lang-mr">√जन् (''जन्म घेणे'') चे क्रियापद · तृतीय पुरुष एकवचन अनद्यतन भूतकाळ (आत्मनेपद)</span></span></div>
+  
+  <p class="word-meaning lang-en">was born, came into being</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>जन्माला आले</p>
+  <div class="word-usage">
+    <div class="deva">एकम् अजायत ।</div>
+    <div class="usage-iast">ekam ajāyata.</div>
+    <div class="usage-meaning lang-en">The One was born.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>एक जन्माला आले.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">एकम्</span>
+    <span class="word-iast">ekam</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">adjective · neuter · nominative singular of एक (&#x27;one&#x27;)</span><span class="bl-mr lang-mr">एक (एक) चे विशेषण · नपुंसकलिंगी · प्रथमा एकवचन रूप</span></span></div>
+  
+  <p class="word-meaning lang-en">one — the sole existent</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>एक — एकमेव अस्तित्व</p>
+  <div class="word-usage">
+    <div class="deva">एकम् एव अद्वितीयम् ।</div>
+    <div class="usage-iast">ekam eva advitīyam.</div>
+    <div class="usage-meaning lang-en">One only, without a second.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>एकच, अद्वितीय.</div>
+  </div>
+  <div class="word-xref"><span class="bl-en lang-en">Also appears in</span><span class="bl-mr lang-mr">येथेही आढळतो</span> <a href="#verse-nasadiya-suktam-2"><span class="bl-en lang-en">Verse 2</span><span class="bl-mr lang-mr">श्लोक 2</span></a>; first explained there.</div>
+</article>
+
+<h2><span class="bl-en lang-en">Spiritual meaning</span><span class="bl-mr lang-mr">आध्यात्मिक अर्थ</span></h2>
+<div class="lang-en"><div class="trans-label">English</div><p>Darkness covering darkness: the pre-creation state as pure latency. All was &#x27;salila&#x27; — undifferentiated waters, no landmarks, no signs (&#x27;apraketam&#x27;). What veiled it was &#x27;tucchya&#x27; — voidness itself. And then the turn: &#x27;tapasas tan mahinā ajāyata ekam&#x27; — by the heat of tapas, by its own greatness, the One was born. Creation begins not with a command but with a concentration — the Absolute gathering itself in creative intensity.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>अंधाराने आच्छादलेला अंधार: सृष्टीपूर्व अवस्था म्हणजे शुद्ध सुप्तता. सर्व &#x27;सलिलम्&#x27; होते — अविभक्त जल, कोणतेही ठसे नाहीत, कोणतीही चिन्हे नाहीत (&#x27;अप्रकेतम्&#x27;). जे त्याला झाकत होते ते &#x27;तुच्छ्य&#x27; — शून्यताच. आणि मग वळण: &#x27;तपसस्तन्महिनाजायतैकम्&#x27; — तपस्येच्या तापाने, स्वतःच्या महत्त्वाने, एक जन्माला आले. सृष्टी आज्ञेने सुरू होत नाही तर एकाग्रतेने होते — परमतत्त्व सर्जनशील तीव्रतेत स्वतःला गोळा करते.</p></div>
+
+<h2><span class="bl-en lang-en">Commentaries</span><span class="bl-mr lang-mr">टीका</span></h2>
+<div class="commentary"><div class="src"><span class="bl-en lang-en">Sayana (Vedic commentary tradition)</span><span class="bl-mr lang-mr">सायण (वैदिक टीकापरंपरा)</span></div><div class="lang-en"><p>Sayana reads &#x27;tamas&#x27; as the unmanifest causal state (mūlaprakṛti) covering all like darkness, and &#x27;salilam&#x27; as the undifferentiated cause in which all distinctions were dissolved. &#x27;Tapasaḥ&#x27; is the Brahman&#x27;s resolve or creative heat — by its &#x27;mahinā&#x27; (greatness, power) the One (ekam) was born as the differentiated world. The verse thus moves from the One to the many through tapas.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>सायण &#x27;तमस्&#x27; म्हणजे सर्वांना अंधारासारखे आच्छादणारी अव्यक्त कारणावस्था (मूलप्रकृती), आणि &#x27;सलिलम्&#x27; म्हणजे ज्यात सर्व भेद विरघळले होते ते अविभक्त कारण असे वाचतात. &#x27;तपसः&#x27; म्हणजे ब्रह्माचा संकल्प किंवा सर्जनशील ताप — त्याच्या &#x27;महिना&#x27; (महत्त्व, शक्ती) ने एक (एकम्) विभक्त जग म्हणून जन्माला आले. अशा प्रकारे मंत्र एकाकडून अनेकाकडे तपस्येद्वारे जातो.</p></div></div><div class="commentary"><div class="src"><span class="bl-en lang-en">Sri Aurobindo (Vedic reading)</span><span class="bl-mr lang-mr">श्रीअरविंद (वैदिक वाचन)</span></div><div class="lang-en"><p>For Aurobindo &#x27;tamas&#x27; is the Inconscient — the night of being out of which creation emerges — and &#x27;tapas&#x27; is the concentration of conscious force that first stirs within it. &#x27;Tan mahinā ajāyata ekam&#x27; — by that greatness the One was born: the first birth is not of the world but of the conscious Being within the darkness, the divine emerging from its own night.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>श्रीअरविंदांसाठी &#x27;तमस्&#x27; म्हणजे अचेतन — ज्यातून सृष्टी उदय पावते ते अस्तित्वाची रात्र — आणि &#x27;तपस्&#x27; म्हणजे त्यात प्रथम हालचाल करणारी चेतन शक्तीची एकाग्रता. &#x27;तन्महिनाजायतैकम्&#x27; — त्या महत्त्वाने एक जन्माला आले: पहिला जन्म जगाचा नाही तर अंधारातील चेतन अस्तित्वाचा आहे, दिव्य त्याच्या स्वतःच्या रात्रीतून उदय पावते.</p></div></div><div class="commentary"><div class="src"><span class="bl-en lang-en">Modern scholarly reading</span><span class="bl-mr lang-mr">आधुनिक विद्वत्तापूर्ण वाचन</span></div><div class="lang-en"><p>Scholars note the verse&#x27;s cosmogonic sequence: darkness → undifferentiated waters → the void&#x27;s covering → birth through tapas. &#x27;Tucchya&#x27; (the void, emptiness) is a startlingly abstract term for the Veda — creation veiled by nothingness itself. The verse ends with the hymn&#x27;s second great affirmation after &#x27;tad ekam&#x27;: the One is born by its own greatness, needing no second cause.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>विद्वान मंत्राचा सृष्टिक्रम पाहतात: अंधार → अविभक्त जल → शून्याचे आच्छादन → तपस्येद्वारे जन्म. &#x27;तुच्छ्य&#x27; (शून्य, रिकामेपणा) हा वेदासाठी आश्चर्यकारकरीत्या अमूर्त शब्द आहे — शून्यतेचेच आच्छादन असलेली सृष्टी. मंत्र स्तोत्राच्या &#x27;तदेकम्&#x27; नंतरच्या दुसऱ्या महान सकारात्मक विधानाने संपतो: एक स्वतःच्या महत्त्वाने जन्माला येते, दुसऱ्या कारणाची गरज नाही.</p></div></div>
+
+<div class="pagenav"><a href="#verse-nasadiya-suktam-2"><div class="lbl"><span class="bl-en lang-en">← Previous</span><span class="bl-mr lang-mr">← मागील</span></div><div><span class="bl-en lang-en">Verse 2</span><span class="bl-mr lang-mr">श्लोक 2</span></div></a><a class="next" href="#verse-nasadiya-suktam-4"><div class="lbl"><span class="bl-en lang-en">Next →</span><span class="bl-mr lang-mr">पुढील →</span></div><div><span class="bl-en lang-en">Verse 4</span><span class="bl-mr lang-mr">श्लोक 4</span></div></a></div>
+</section>
+<section class="view" id="verse-nasadiya-suktam-4" data-title="Verse 4 — Nasadiya Sukta">
+<div class="topbar">
+  <a class="crumb" href="../index.html"><span class="bl-en lang-en">Library</span><span class="bl-mr lang-mr">ग्रंथालय</span></a><span>&rsaquo;</span>
+  <a class="crumb" href="#stotra-nasadiya-suktam"><span class="bl-en lang-en">Nasadiya Sukta</span><span class="bl-mr lang-mr">नसदिय सुक्त</span></a><span>&rsaquo;</span>
+  <span class="here"><span class="bl-en lang-en">Verse 4</span><span class="bl-mr lang-mr">श्लोक 4</span></span>
+</div>
+<h1><span class="bl-en lang-en">Verse 4</span><span class="bl-mr lang-mr">श्लोक 4</span> <span class="meta">of 7</span></h1>
+<div class="verse-block">
+  <div class="deva verse-deva">कामस्तदग्रे समवर्तताधि मनसो रेतः प्रथमं यदासीत् ।<br>सतो बन्धुमसति निरविन्दन्हृदि प्रतीष्या कवयो मनीषा ॥</div>
+  <div class="verse-iast">kāmas tad agre sam avartatādhi manaso retaḥ prathamaṃ yad āsīt /<br>sato bandhum asati nir avindan hṛdi pratīṣyā kavayo manīṣā //</div>
+  <div class="verse-vigraha"><div class="lbl"><span class="bl-en lang-en">सन्धिविग्रह · sandhi-vigraha (word by word)</span><span class="bl-mr lang-mr">सन्धिविग्रह · संधी सोडवून शब्दशः</span></div><div class="deva">कामः तत् अग्रे सम् अवर्तत अधि मनसः रेतः प्रथमम् यत् आसीत् ।<br>सतः बन्धुम् असति निः अविन्दन् हृदि प्रतीष्य कवयः मनीषा ॥</div><div class="vig-iast">kāmaḥ tat agre sam avartata adhi manasaḥ retaḥ prathamam yat āsīt /<br>sataḥ bandhum asati niḥ avindan hṛdi pratīṣyā kavayaḥ manīṣā //</div></div>
+  <div class="verse-vigraha"><div class="lbl"><span class="bl-en lang-en">अन्वय · anvaya (prose order)</span><span class="bl-mr lang-mr">अन्वय · गद्य क्रम</span></div><div class="deva">कामः तत् अग्रे सम् अवर्तत अधि मनसः रेतः प्रथमम् यत् आसीत् । सतः बन्धुम् असति निः अविन्दन् हृदि प्रतीष्य कवयः मनीषा ।</div><div class="vig-iast">kāmaḥ tat agre sam avartata adhi manasaḥ retaḥ prathamam yat āsīt । sataḥ bandhum asati niḥ avindan hṛdi pratīṣya kavayaḥ manīṣā ।</div></div>
+  <div class="verse-trans"><div class="lang-en"><div class="trans-label">English</div><p>Desire arose upon That in the beginning — desire, the first seed of mind. The bond of being in non-being the wise, seeking in the heart, found by wisdom.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>सुरुवातीला त्याच्यावर कामना उदय पावली — कामना, मनाचे पहिले बीज. असतातील सताचा बंध ज्ञानींनी हृदयात शोधून प्रज्ञेने शोधला.</p></div></div>
+</div>
+
+<h2><span class="bl-en lang-en">Word by word</span><span class="bl-mr lang-mr">शब्दार्थ</span></h2>
+
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">कामः</span>
+    <span class="word-iast">kāmaḥ</span>
+  </div>
+  <div><span class="word-grammar">noun · masculine · nominative singular of काम (&#x27;desire, will, love&#x27;)</span></div>
+  
+  <p class="word-meaning lang-en">desire — the primal will-to-become, first stirring of creation</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>कामना — आद्य भवनेच्छा, सृष्टीची पहिली हालचाल</p>
+  <div class="word-usage">
+    <div class="deva">कामः सृष्टेः बीजम् ।</div>
+    <div class="usage-iast">kāmaḥ sṛṣṭeḥ bījam.</div>
+    <div class="usage-meaning lang-en">Desire is the seed of creation.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>कामना ही सृष्टीचे बीज आहे.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">तत्</span>
+    <span class="word-iast">tat</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">pronoun · neuter · nominative singular of तद् (&#x27;that&#x27;)</span><span class="bl-mr lang-mr">तद् (ते) चे सर्वनाम · नपुंसकलिंगी · प्रथमा एकवचन रूप</span></span></div>
+  
+  <p class="word-meaning lang-en">That — the Absolute</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>ते — परमतत्त्व</p>
+  <div class="word-usage">
+    <div class="deva">तत् एकम् ।</div>
+    <div class="usage-iast">tat ekam.</div>
+    <div class="usage-meaning lang-en">That is One.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>ते एक आहे.</div>
+  </div>
+  <div class="word-xref"><span class="bl-en lang-en">Also appears in</span><span class="bl-mr lang-mr">येथेही आढळतो</span> <a href="#verse-nasadiya-suktam-2"><span class="bl-en lang-en">Verse 2</span><span class="bl-mr lang-mr">श्लोक 2</span></a>; first explained there.</div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">अग्रे</span>
+    <span class="word-iast">agre</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">indeclinable (locative adverb)</span><span class="bl-mr lang-mr">अव्यय (सप्तमी क्रियाविशेषण)</span></span></div>
+  
+  <p class="word-meaning lang-en">in the beginning, at first</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>सुरुवातीला, प्रथम</p>
+  <div class="word-usage">
+    <div class="deva">अग्रे आसीत् तमः ।</div>
+    <div class="usage-iast">agre āsīt tamaḥ.</div>
+    <div class="usage-meaning lang-en">In the beginning there was darkness.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>सुरुवातीला अंधार होता.</div>
+  </div>
+  <div class="word-xref"><span class="bl-en lang-en">Also appears in</span><span class="bl-mr lang-mr">येथेही आढळतो</span> <a href="#verse-nasadiya-suktam-3"><span class="bl-en lang-en">Verse 3</span><span class="bl-mr lang-mr">श्लोक 3</span></a>; first explained there.</div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">सम्</span>
+    <span class="word-iast">sam</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">indeclinable prefix</span><span class="bl-mr lang-mr">अव्यय उपसर्ग</span></span></div>
+  
+  <p class="word-meaning lang-en">together, completely</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>एकत्र, पूर्णपणे</p>
+  <div class="word-usage">
+    <div class="deva">सम् अवर्तत ।</div>
+    <div class="usage-iast">sam avartata.</div>
+    <div class="usage-meaning lang-en">It arose completely.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>ते पूर्णपणे उदय पावले.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">अवर्तत</span>
+    <span class="word-iast">avartata</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">verb · 3rd person singular imperfect (ātmanepada) of सम् + √वृत् (&#x27;to turn, arise&#x27;)</span><span class="bl-mr lang-mr">क्रियापद · तृतीय पुरुष एकवचन अनद्यतन भूतकाळ (आत्मनेपद) सम् चे + √वृत् ('वळणे, उत्पन्न होणे')</span></span></div>
+  
+  <p class="word-meaning lang-en">arose, came into being, turned itself</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>उदय पावले, उत्पन्न झाले</p>
+  <div class="word-usage">
+    <div class="deva">कामः अवर्तत ।</div>
+    <div class="usage-iast">kāmaḥ avartata.</div>
+    <div class="usage-meaning lang-en">Desire arose.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>कामना उदय पावली.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">अधि</span>
+    <span class="word-iast">adhi</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">indeclinable (preposition)</span><span class="bl-mr lang-mr">अव्यय (उपसर्ग)</span></span></div>
+  
+  <p class="word-meaning lang-en">upon, over, above</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>वर, वरील</p>
+  <div class="word-usage">
+    <div class="deva">तत् अधि ।</div>
+    <div class="usage-iast">tat adhi.</div>
+    <div class="usage-meaning lang-en">Upon That.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>त्याच्यावर.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">मनसः</span>
+    <span class="word-iast">manasaḥ</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">noun · neuter · genitive singular of मनस् (&#x27;mind&#x27;)</span><span class="bl-mr lang-mr">मनस् (मन) चे नाम · नपुंसकलिंगी · षष्ठी एकवचन रूप</span></span></div>
+  
+  <p class="word-meaning lang-en">of mind</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>मनाचे</p>
+  <div class="word-usage">
+    <div class="deva">मनसः रेतः ।</div>
+    <div class="usage-iast">manasaḥ retaḥ.</div>
+    <div class="usage-meaning lang-en">The seed of mind.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>मनाचे बीज.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">रेतः</span>
+    <span class="word-iast">retaḥ</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">noun · neuter · nominative singular of रेतस् (&#x27;seed, flow, essence&#x27;)</span><span class="bl-mr lang-mr">रेतस् (बीज, वाहणे, सार) चे नाम · नपुंसकलिंगी · प्रथमा एकवचन रूप</span></span></div>
+  
+  <p class="word-meaning lang-en">seed, seminal flow — the first germ of mind</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>बीज, वीर्य — मनाचा पहिला अंकुर</p>
+  <div class="word-usage">
+    <div class="deva">रेतसः प्रथमम् ।</div>
+    <div class="usage-iast">retasaḥ prathamam.</div>
+    <div class="usage-meaning lang-en">The first of seeds.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>बीजांतील पहिले.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">प्रथमम्</span>
+    <span class="word-iast">prathamam</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">adjective · neuter · nominative singular of प्रथम (&#x27;first&#x27;)</span><span class="bl-mr lang-mr">प्रथम (प्रथम) चे विशेषण · नपुंसकलिंगी · प्रथमा एकवचन रूप</span></span></div>
+  
+  <p class="word-meaning lang-en">first, foremost</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>पहिले</p>
+  <div class="word-usage">
+    <div class="deva">प्रथमं बीजम् ।</div>
+    <div class="usage-iast">prathamaṃ bījam.</div>
+    <div class="usage-meaning lang-en">The first seed.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>पहिले बीज.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">यत्</span>
+    <span class="word-iast">yat</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">pronoun · neuter · nominative singular of यद् (&#x27;which&#x27;)</span><span class="bl-mr lang-mr">यद् (जो) चे सर्वनाम · नपुंसकलिंगी · प्रथमा एकवचन रूप</span></span></div>
+  
+  <p class="word-meaning lang-en">which</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>जे</p>
+  <div class="word-usage">
+    <div class="deva">यत् सत्यम् ।</div>
+    <div class="usage-iast">yat satyam.</div>
+    <div class="usage-meaning lang-en">Which is true.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>जे सत्य आहे.</div>
+  </div>
+  <div class="word-xref"><span class="bl-en lang-en">Also appears in</span><span class="bl-mr lang-mr">येथेही आढळतो</span> <a href="#verse-nasadiya-suktam-1"><span class="bl-en lang-en">Verse 1</span><span class="bl-mr lang-mr">श्लोक 1</span></a>; first explained there.</div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">आसीत्</span>
+    <span class="word-iast">āsīt</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">verb · 3rd person singular imperfect (parasmaipada) of √अस् (&#x27;to be&#x27;)</span><span class="bl-mr lang-mr">√अस् (''असणे'') चे क्रियापद · तृतीय पुरुष एकवचन अनद्यतन भूतकाळ (परस्मैपद)</span></span></div>
+  
+  <p class="word-meaning lang-en">was, existed</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>होते, अस्तित्वात होते</p>
+  <div class="word-usage">
+    <div class="deva">तदा राजा आसीत् ।</div>
+    <div class="usage-iast">tadā rājā āsīt.</div>
+    <div class="usage-meaning lang-en">Then there was a king.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>तेव्हा एक राजा होता.</div>
+  </div>
+  <div class="word-xref"><span class="bl-en lang-en">Also appears in</span><span class="bl-mr lang-mr">येथेही आढळतो</span> <a href="#verse-nasadiya-suktam-1"><span class="bl-en lang-en">Verse 1</span><span class="bl-mr lang-mr">श्लोक 1</span></a>; first explained there.</div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">सतः</span>
+    <span class="word-iast">sataḥ</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">pronoun/adjective · masculine · genitive singular of सत् (&#x27;of being&#x27;)</span><span class="bl-mr lang-mr">सत् (असणारा'चे') चे सर्वनाम/विशेषण · पुल्लिंगी · षष्ठी एकवचन रूप</span></span></div>
+  
+  <p class="word-meaning lang-en">of being, of the existent</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>सताचे, अस्तित्ववानाचे</p>
+  <div class="word-usage">
+    <div class="deva">सतः बन्धुः ।</div>
+    <div class="usage-iast">sataḥ bandhuḥ.</div>
+    <div class="usage-meaning lang-en">The bond of being.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>सताचा बंध.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">बन्धुम्</span>
+    <span class="word-iast">bandhum</span>
+  </div>
+  <div><span class="word-grammar">noun · masculine · accusative singular of बन्धु (&#x27;bond, kin, connection&#x27;)</span></div>
+  
+  <p class="word-meaning lang-en">bond, kinship, connecting link</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>बंध, नाते, जोडणारा दुवा</p>
+  <div class="word-usage">
+    <div class="deva">बन्धुं विन्दति ।</div>
+    <div class="usage-iast">bandhuṃ vindati.</div>
+    <div class="usage-meaning lang-en">He finds the bond.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>तो बंध शोधतो.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">असति</span>
+    <span class="word-iast">asati</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">noun · neuter · locative singular of असत् (&#x27;in non-being&#x27;)</span><span class="bl-mr lang-mr">असत् (मध्ये non-being) चे नाम · नपुंसकलिंगी · सप्तमी एकवचन रूप</span></span></div>
+  
+  <p class="word-meaning lang-en">in non-being, in the unmanifest</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>असतात, अव्यक्तात</p>
+  <div class="word-usage">
+    <div class="deva">असति सतः बन्धुः ।</div>
+    <div class="usage-iast">asati sataḥ bandhuḥ.</div>
+    <div class="usage-meaning lang-en">In non-being is the bond of being.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>असतात सताचा बंध आहे.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">निः</span>
+    <span class="word-iast">niḥ</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">indeclinable prefix</span><span class="bl-mr lang-mr">अव्यय उपसर्ग</span></span></div>
+  
+  <p class="word-meaning lang-en">out, forth (with √vid: to find out, discover)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>बाहेर (√विद् सोबत: शोधून काढणे)</p>
+  <div class="word-usage">
+    <div class="deva">निः अविन्दत् ।</div>
+    <div class="usage-iast">niḥ avindat.</div>
+    <div class="usage-meaning lang-en">He discovered.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>त्याने शोधले.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">अविन्दन्</span>
+    <span class="word-iast">avindan</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">verb · 3rd person plural imperfect (parasmaipada) of निः + √विद् (&#x27;to find&#x27;)</span><span class="bl-mr lang-mr">क्रियापद · तृतीय पुरुष अनेकवचन अनद्यतन भूतकाळ (परस्मैपद) निः चे + √विद् ('मिळवणे')</span></span></div>
+  
+  <p class="word-meaning lang-en">they found, they discovered</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>त्यांनी शोधले</p>
+  <div class="word-usage">
+    <div class="deva">कवयः बन्धुम् अविन्दन् ।</div>
+    <div class="usage-iast">kavayaḥ bandhum avindan.</div>
+    <div class="usage-meaning lang-en">The seers found the bond.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>कवींनी बंध शोधला.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">हृदि</span>
+    <span class="word-iast">hṛdi</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">noun · neuter · locative singular of हृद् (&#x27;heart&#x27;)</span><span class="bl-mr lang-mr">हृद् (हृदय) चे नाम · नपुंसकलिंगी · सप्तमी एकवचन रूप</span></span></div>
+  
+  <p class="word-meaning lang-en">in the heart</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>हृदयात</p>
+  <div class="word-usage">
+    <div class="deva">हृदि प्रतीष्य ।</div>
+    <div class="usage-iast">hṛdi pratīṣyā.</div>
+    <div class="usage-meaning lang-en">Seeking in the heart.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>हृदयात शोधून.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">प्रतीष्य</span>
+    <span class="word-iast">pratīṣyā</span>
+  </div>
+  <div><span class="word-grammar">indeclinable (gerund of प्रति + √इष्, &#x27;having sought&#x27;)</span></div>
+  
+  <p class="word-meaning lang-en">having sought, seeking earnestly</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>शोधून, आतुरतेने शोधत</p>
+  <div class="word-usage">
+    <div class="deva">हृदि प्रतीष्य विन्दति ।</div>
+    <div class="usage-iast">hṛdi pratīṣyā vindati.</div>
+    <div class="usage-meaning lang-en">Seeking in the heart, he finds.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>हृदयात शोधून तो सापडतो.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">कवयः</span>
+    <span class="word-iast">kavayaḥ</span>
+  </div>
+  <div><span class="word-grammar">noun · masculine · nominative plural of कवि (&#x27;seer, wise poet&#x27;)</span></div>
+  
+  <p class="word-meaning lang-en">the seers, the wise</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>कवी, ज्ञानी द्रष्टे</p>
+  <div class="word-usage">
+    <div class="deva">कवयः सत्यं पश्यन्ति ।</div>
+    <div class="usage-iast">kavayaḥ satyaṃ paśyanti.</div>
+    <div class="usage-meaning lang-en">The seers see the truth.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>कवी सत्य पाहतात.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">मनीषा</span>
+    <span class="word-iast">manīṣā</span>
+  </div>
+  <div><span class="word-grammar">noun · feminine · instrumental singular of मनीषा (&#x27;wisdom, thoughtful insight&#x27;)</span></div>
+  
+  <p class="word-meaning lang-en">by wisdom, through thoughtful insight</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>प्रज्ञेने, विचारशील अंतर्दृष्टीने</p>
+  <div class="word-usage">
+    <div class="deva">मनीषा विन्दति ।</div>
+    <div class="usage-iast">manīṣā vindati.</div>
+    <div class="usage-meaning lang-en">He finds through wisdom.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>तो प्रज्ञेने शोधतो.</div>
+  </div>
+  
+</article>
+
+<h2><span class="bl-en lang-en">Spiritual meaning</span><span class="bl-mr lang-mr">आध्यात्मिक अर्थ</span></h2>
+<div class="lang-en"><div class="trans-label">English</div><p>Upon the One, desire arose — kāma, the first stirring toward otherness, &#x27;the first seed of mind.&#x27; Creation begins in will, not in mechanism. And the seers (kavayaḥ), seeking in the heart with wisdom (manīṣā), found the &#x27;bond&#x27; (bandhu) of being in non-being: the manifest world is not separate from the unmanifest — it is its expression. The way to the source is inward: hṛdi, in the heart.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>एकावर कामना उदय पावली — काम, अन्यत्वाकडची पहिली हालचाल, &#x27;मनाचे पहिले बीज.&#x27; सृष्टी यंत्रणेने सुरू होत नाही तर संकल्पाने होते. आणि कवींनी (कवयः), हृदयात प्रज्ञेने (मनीषा) शोधून, असतातील सताचा &#x27;बंध&#x27; (बंधु) शोधला: व्यक्त जग अव्यक्तापासून वेगळे नाही — ते त्याची अभिव्यक्ती आहे. स्रोताकडचा मार्ग अंतर्मुख आहे: हृदि, हृदयात.</p></div>
+
+<h2><span class="bl-en lang-en">Commentaries</span><span class="bl-mr lang-mr">टीका</span></h2>
+<div class="commentary"><div class="src"><span class="bl-en lang-en">Sayana (Vedic commentary tradition)</span><span class="bl-mr lang-mr">सायण (वैदिक टीकापरंपरा)</span></div><div class="lang-en"><p>Sayana reads &#x27;kāma&#x27; as the first mental modification — the will to create arising in the Supreme. &#x27;Manaso retaḥ&#x27; is the seed of mind, the subtle cause of all thought; &#x27;prathamaṃ&#x27; marks it as the very first product of creation. The &#x27;kavayaḥ&#x27; are the wise seers who, &#x27;seeking in the heart&#x27; (hṛdi pratīṣyā) by wisdom (manīṣā), found the bond (bandhu) between being and non-being — the causal link joining the manifest to the unmanifest.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>सायण &#x27;काम&#x27; म्हणजे पहिला मानसिक विकार — परमात उद्भवणारी सृष्टीची इच्छा असे वाचतात. &#x27;मनसो रेतः&#x27; म्हणजे मनाचे बीज, सर्व विचारांचे सूक्ष्म कारण; &#x27;प्रथमम्&#x27; ते सृष्टीचे अगदी पहिले उत्पादन असल्याचे दर्शवते. &#x27;कवयः&#x27; म्हणजे ज्ञानी द्रष्टे ज्यांनी हृदयात शोधून (हृदि प्रतीष्या) प्रज्ञेने (मनीषा) सत् आणि असत् यांच्यातील बंध (बंधु) शोधला — व्यक्ताला अव्यक्ताशी जोडणारा कारणसंबंध.</p></div></div><div class="commentary"><div class="src"><span class="bl-en lang-en">Sri Aurobindo (Vedic reading)</span><span class="bl-mr lang-mr">श्रीअरविंद (वैदिक वाचन)</span></div><div class="lang-en"><p>For Aurobindo kāma here is not sensual desire but the primal Delight of existence (ānanda) stirring toward self-expression — the first movement of the Absolute toward manifestation. &#x27;Sato bandhum asati&#x27; is the great Vedic discovery: the existent and the non-existent are not two separate realms but are bound together; the unmanifest is the secret source of the manifest, found by turning inward (hṛdi).</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>श्रीअरविंदांसाठी येथील काम म्हणजे इंद्रियवासना नाही तर आत्माभिव्यक्तीकडे वळणारा अस्तित्वाचा आद्य आनंद (आनंद) — प्रकटीकरणाकडे परमाची पहिली हालचाल. &#x27;सतो बंधुमसति&#x27; ही महान वैदिक शोध आहे: सत् आणि असत् ही दोन वेगळी क्षेत्रे नाहीत तर एकत्र बांधलेली आहेत; अव्यक्त हे व्यक्ताचे गुप्त स्रोत आहे, अंतर्मुख होऊन (हृदि) सापडणारे.</p></div></div><div class="commentary"><div class="src"><span class="bl-en lang-en">Modern scholarly reading</span><span class="bl-mr lang-mr">आधुनिक विद्वत्तापूर्ण वाचन</span></div><div class="lang-en"><p>Scholars note this verse&#x27;s answer to the mind-body question three thousand years early: desire (kāma) is declared the &#x27;first seed of mind&#x27; — consciousness and will emerge together, and the wise discover their unity by introspection (&#x27;in the heart, by wisdom&#x27;). The &#x27;bond&#x27; between sat and asat is an early statement of dependent causality: being and non-being are relational, not absolute opposites.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>विद्वान पाहतात की हा मंत्र मन-शरीर प्रश्नाचे तीन हजार वर्षे आधीचे उत्तर देतो: काम (इच्छा) ला &#x27;मनाचे पहिले बीज&#x27; घोषित केले आहे — चेतना आणि संकल्प एकत्र उदय पावतात, आणि ज्ञानी त्यांची एकता अंतर्दृष्टीने (&#x27;हृदयात, प्रज्ञेने&#x27;) शोधतात. सत् आणि असत् यांच्यातील &#x27;बंध&#x27; हे परावलंबी कारणतेचे प्रारंभिक विधान आहे: सत् आणि असत् संबंधात्मक आहेत, परम विरोधी नाहीत.</p></div></div>
+
+<div class="pagenav"><a href="#verse-nasadiya-suktam-3"><div class="lbl"><span class="bl-en lang-en">← Previous</span><span class="bl-mr lang-mr">← मागील</span></div><div><span class="bl-en lang-en">Verse 3</span><span class="bl-mr lang-mr">श्लोक 3</span></div></a><a class="next" href="#verse-nasadiya-suktam-5"><div class="lbl"><span class="bl-en lang-en">Next →</span><span class="bl-mr lang-mr">पुढील →</span></div><div><span class="bl-en lang-en">Verse 5</span><span class="bl-mr lang-mr">श्लोक 5</span></div></a></div>
+</section>
+<section class="view" id="verse-nasadiya-suktam-5" data-title="Verse 5 — Nasadiya Sukta">
+<div class="topbar">
+  <a class="crumb" href="../index.html"><span class="bl-en lang-en">Library</span><span class="bl-mr lang-mr">ग्रंथालय</span></a><span>&rsaquo;</span>
+  <a class="crumb" href="#stotra-nasadiya-suktam"><span class="bl-en lang-en">Nasadiya Sukta</span><span class="bl-mr lang-mr">नसदिय सुक्त</span></a><span>&rsaquo;</span>
+  <span class="here"><span class="bl-en lang-en">Verse 5</span><span class="bl-mr lang-mr">श्लोक 5</span></span>
+</div>
+<h1><span class="bl-en lang-en">Verse 5</span><span class="bl-mr lang-mr">श्लोक 5</span> <span class="meta">of 7</span></h1>
+<div class="verse-block">
+  <div class="deva verse-deva">तिरश्चीनो विततो रश्मिरेषामधः स्विदासीदुपरि स्विदासीत् ।<br>रेतोधा आसन्महिमान आसन्त्स्वधा अवस्तात्प्रयतिः परस्तात् ॥</div>
+  <div class="verse-iast">tiraścīno vitato raśmir eṣām adhaḥ svid āsīd upari svid āsīt /<br>retodhā āsan mahimāna āsan svadhā avastāt prayatiḥ parastāt //</div>
+  <div class="verse-vigraha"><div class="lbl"><span class="bl-en lang-en">सन्धिविग्रह · sandhi-vigraha (word by word)</span><span class="bl-mr lang-mr">सन्धिविग्रह · संधी सोडवून शब्दशः</span></div><div class="deva">तिरश्चीनः विततः रश्मिः एषाम् अधः स्वित् आसीत् उपरि स्वित् आसीत् ।<br>रेतोधाः आसन् महिमानः आसन् स्वधा अवस्तात् प्रयतिः परस्तात् ॥</div><div class="vig-iast">tiraścīnaḥ vitataḥ raśmiḥ eṣām adhaḥ svit āsīt upari svit āsīt /<br>retodhāḥ āsan mahimānaḥ āsan svadhā avastāt prayatiḥ parastāt //</div></div>
+  <div class="verse-vigraha"><div class="lbl"><span class="bl-en lang-en">अन्वय · anvaya (prose order)</span><span class="bl-mr lang-mr">अन्वय · गद्य क्रम</span></div><div class="deva">तिरश्चीनः विततः रश्मिः एषाम् अधः स्वित् आसीत् उपरि स्वित् आसीत् । रेतोधाः आसन् महिमानः आसन् स्वधा अवस्तात् (आसीत्) प्रयतिः परस्तात् (आसीत्) ।</div><div class="vig-iast">tiraścīnaḥ vitataḥ raśmiḥ eṣām adhaḥ svit āsīt upari svit āsīt । retodhāḥ āsan mahimānaḥ āsan svadhā avastāt (āsīt) prayatiḥ parastāt (āsīt) ।</div></div>
+  <div class="verse-trans"><div class="lang-en"><div class="trans-label">English</div><p>Crosswise was extended their ray — was it below, or was it above? There were placers of seed, there were greatnesses; below was the offering, above the striving.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>त्यांची रश्मि आडवी ताणली गेली — ती खाली होती की वर होती? बीज ठेवणारे होते, महत्त्वे होती; खाली स्वधा (अर्पण) होती, वर प्रयत्न होता.</p></div></div>
+</div>
+
+<h2><span class="bl-en lang-en">Word by word</span><span class="bl-mr lang-mr">शब्दार्थ</span></h2>
+
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">तिरश्चीनः</span>
+    <span class="word-iast">tiraścīnaḥ</span>
+  </div>
+  <div><span class="word-grammar">adjective · masculine · nominative singular of तिरश्चीन (&#x27;crosswise, transverse&#x27;)</span></div>
+  
+  <p class="word-meaning lang-en">crosswise, transverse, going across</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>आडवा, तिरपा</p>
+  <div class="word-usage">
+    <div class="deva">तिरश्चीनः रश्मिः ।</div>
+    <div class="usage-iast">tiraścīnaḥ raśmiḥ.</div>
+    <div class="usage-meaning lang-en">The crosswise ray.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>आडवी रश्मि.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">विततः</span>
+    <span class="word-iast">vitataḥ</span>
+  </div>
+  <div><span class="word-grammar">adjective · masculine · nominative singular of वितत (past participle of वि + √तन्, &#x27;extended&#x27;)</span></div>
+  
+  <p class="word-meaning lang-en">extended, stretched out</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>ताणलेला, पसरलेला</p>
+  <div class="word-usage">
+    <div class="deva">विततः रश्मिः ।</div>
+    <div class="usage-iast">vitataḥ raśmiḥ.</div>
+    <div class="usage-meaning lang-en">The extended ray.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>ताणलेली रश्मि.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">रश्मिः</span>
+    <span class="word-iast">raśmiḥ</span>
+  </div>
+  <div><span class="word-grammar">noun · masculine · nominative singular of रश्मि (&#x27;ray, cord, rein&#x27;)</span></div>
+  
+  <p class="word-meaning lang-en">ray, cord — the measuring line, the line of creation</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>रश्मि, दोरी — मापनाची रेषा, सृष्टीची रेषा</p>
+  <div class="word-usage">
+    <div class="deva">रश्मिः विततः ।</div>
+    <div class="usage-iast">raśmiḥ vitataḥ.</div>
+    <div class="usage-meaning lang-en">The cord is stretched.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>दोरी ताणली आहे.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">एषाम्</span>
+    <span class="word-iast">eṣām</span>
+  </div>
+  <div><span class="word-grammar">pronoun · masculine · genitive plural of इदम् (&#x27;of these, their&#x27;)</span></div>
+  
+  <p class="word-meaning lang-en">of these, their (the gods&#x27;)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>यांचे, त्यांचे (देवांचे)</p>
+  <div class="word-usage">
+    <div class="deva">एषां रश्मिः ।</div>
+    <div class="usage-iast">eṣāṃ raśmiḥ.</div>
+    <div class="usage-meaning lang-en">Their ray.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>त्यांची रश्मि.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">अधः</span>
+    <span class="word-iast">adhaḥ</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">indeclinable (adverb of place)</span><span class="bl-mr lang-mr">अव्यय (स्थानवाचक क्रियाविशेषण)</span></span></div>
+  
+  <p class="word-meaning lang-en">below, beneath</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>खाली</p>
+  <div class="word-usage">
+    <div class="deva">अधः स्वधा ।</div>
+    <div class="usage-iast">adhaḥ svadhā.</div>
+    <div class="usage-meaning lang-en">Below is the offering.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>खाली स्वधा आहे.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">स्वित्</span>
+    <span class="word-iast">svit</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">indeclinable particle (interrogative)</span><span class="bl-mr lang-mr">अव्यय निपात (प्रश्नार्थक)</span></span></div>
+  
+  <p class="word-meaning lang-en">whether? (marking a wondering question)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>की? (आश्चर्याच्या प्रश्नाचे चिन्ह)</p>
+  <div class="word-usage">
+    <div class="deva">अधः स्वित् ।</div>
+    <div class="usage-iast">adhaḥ svit.</div>
+    <div class="usage-meaning lang-en">Was it below?</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>ते खाली होते का?</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">आसीत्</span>
+    <span class="word-iast">āsīt</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">verb · 3rd person singular imperfect (parasmaipada) of √अस् (&#x27;to be&#x27;)</span><span class="bl-mr lang-mr">√अस् (''असणे'') चे क्रियापद · तृतीय पुरुष एकवचन अनद्यतन भूतकाळ (परस्मैपद)</span></span></div>
+  
+  <p class="word-meaning lang-en">was, existed</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>होते, अस्तित्वात होते</p>
+  <div class="word-usage">
+    <div class="deva">तदा राजा आसीत् ।</div>
+    <div class="usage-iast">tadā rājā āsīt.</div>
+    <div class="usage-meaning lang-en">Then there was a king.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>तेव्हा एक राजा होता.</div>
+  </div>
+  <div class="word-xref"><span class="bl-en lang-en">Also appears in</span><span class="bl-mr lang-mr">येथेही आढळतो</span> <a href="#verse-nasadiya-suktam-1"><span class="bl-en lang-en">Verse 1</span><span class="bl-mr lang-mr">श्लोक 1</span></a>; first explained there.</div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">उपरि</span>
+    <span class="word-iast">upari</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">indeclinable (adverb of place)</span><span class="bl-mr lang-mr">अव्यय (स्थानवाचक क्रियाविशेषण)</span></span></div>
+  
+  <p class="word-meaning lang-en">above, overhead</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>वर</p>
+  <div class="word-usage">
+    <div class="deva">उपरि प्रयतिः ।</div>
+    <div class="usage-iast">upari prayatiḥ.</div>
+    <div class="usage-meaning lang-en">Above is the striving.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>वर प्रयत्न आहे.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">रेतोधाः</span>
+    <span class="word-iast">retodhāḥ</span>
+  </div>
+  <div><span class="word-grammar">noun · masculine · nominative plural of रेतोधस् (&#x27;placer of seed&#x27;)</span></div>
+  
+  <p class="word-meaning lang-en">placers of seed — the inseminating powers, creators</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>बीज ठेवणारे — बीजरोपण करणाऱ्या शक्ती, स्रष्टे</p>
+  <div class="word-usage">
+    <div class="deva">रेतोधाः आसन् ।</div>
+    <div class="usage-iast">retodhāḥ āsan.</div>
+    <div class="usage-meaning lang-en">There were placers of seed.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>बीज ठेवणारे होते.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">आसन्</span>
+    <span class="word-iast">āsan</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">verb · 3rd person plural imperfect (parasmaipada) of √अस् (&#x27;to be&#x27;)</span><span class="bl-mr lang-mr">√अस् (''असणे'') चे क्रियापद · तृतीय पुरुष अनेकवचन अनद्यतन भूतकाळ (परस्मैपद)</span></span></div>
+  
+  <p class="word-meaning lang-en">they were, there were</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>ते होते</p>
+  <div class="word-usage">
+    <div class="deva">ते आसन् ।</div>
+    <div class="usage-iast">te āsan.</div>
+    <div class="usage-meaning lang-en">They were.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>ते होते.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">महिमानः</span>
+    <span class="word-iast">mahimānaḥ</span>
+  </div>
+  <div><span class="word-grammar">noun · masculine · nominative plural of महिमन् (&#x27;greatness, majesty&#x27;)</span></div>
+  
+  <p class="word-meaning lang-en">greatnesses, majestic powers</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>महत्त्वे, तेजस्वी शक्ती</p>
+  <div class="word-usage">
+    <div class="deva">महिमानः आसन् ।</div>
+    <div class="usage-iast">mahimānaḥ āsan.</div>
+    <div class="usage-meaning lang-en">There were greatnesses.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>महत्त्वे होती.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">स्वधा</span>
+    <span class="word-iast">svadhā</span>
+  </div>
+  <div><span class="word-grammar">noun · feminine · nominative singular of स्वधा (&#x27;offering, oblation to the fathers&#x27;)</span></div>
+  
+  <p class="word-meaning lang-en">svadhā — the offering, the ancestral oblation</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>स्वधा — अर्पण, पितरांना हवी</p>
+  <div class="word-usage">
+    <div class="deva">स्वधा पितृभ्यः ।</div>
+    <div class="usage-iast">svadhā pitṛbhyaḥ.</div>
+    <div class="usage-meaning lang-en">Svadhā to the fathers.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>पितरांना स्वधा.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">अवस्तात्</span>
+    <span class="word-iast">avastāt</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">indeclinable (adverb of place)</span><span class="bl-mr lang-mr">अव्यय (स्थानवाचक क्रियाविशेषण)</span></span></div>
+  
+  <p class="word-meaning lang-en">below, beneath</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>खाली</p>
+  <div class="word-usage">
+    <div class="deva">अवस्तात् स्वधा ।</div>
+    <div class="usage-iast">avastāt svadhā.</div>
+    <div class="usage-meaning lang-en">Below is the offering.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>खाली स्वधा आहे.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">प्रयतिः</span>
+    <span class="word-iast">prayatiḥ</span>
+  </div>
+  <div><span class="word-grammar">noun · feminine · nominative singular of प्रयति (&#x27;striving, effort&#x27;)</span></div>
+  
+  <p class="word-meaning lang-en">striving, effort, onward movement</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>प्रयत्न, श्रम</p>
+  <div class="word-usage">
+    <div class="deva">प्रयतिः उपरि ।</div>
+    <div class="usage-iast">prayatiḥ upari.</div>
+    <div class="usage-meaning lang-en">Striving is above.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>प्रयत्न वर आहे.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">परस्तात्</span>
+    <span class="word-iast">parastāt</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">indeclinable (adverb of place)</span><span class="bl-mr lang-mr">अव्यय (स्थानवाचक क्रियाविशेषण)</span></span></div>
+  
+  <p class="word-meaning lang-en">beyond, above, on the other side</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>पलीकडे, वर</p>
+  <div class="word-usage">
+    <div class="deva">परस्तात् प्रयतिः ।</div>
+    <div class="usage-iast">parastāt prayatiḥ.</div>
+    <div class="usage-meaning lang-en">Beyond is the striving.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>पलीकडे प्रयत्न आहे.</div>
+  </div>
+  
+</article>
+
+<h2><span class="bl-en lang-en">Spiritual meaning</span><span class="bl-mr lang-mr">आध्यात्मिक अर्थ</span></h2>
+<div class="lang-en"><div class="trans-label">English</div><p>The gods stretch the measuring cord across the void — creation as sacred geometry. But the rishi will not say whether the seed was placed below or above; the question is left open with &#x27;svid... svid&#x27; (whether... or). What is affirmed is the pattern: below, the offering (svadhā, the nourishment of the ancestors); above, the striving (prayatiḥ, the gods&#x27; effort); and in between, the placers of seed and the greatnesses. The cosmos is a field of reciprocal giving.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>देव शून्यात मापनाची दोरी ताणतात — पवित्र भूमिती म्हणून सृष्टी. पण ऋषी बीज खाली ठेवले की वर हे सांगणार नाही; प्रश्न &#x27;स्वित्... स्वित्&#x27; (की... की) ने उघडा ठेवला आहे. जे निश्चित केले आहे तो नमुना आहे: खाली अर्पण (स्वधा, पितरांचे पोषण); वर प्रयत्न (प्रयतिः, देवांचा श्रम); आणि मध्ये बीज ठेवणारे आणि महत्त्वे. विश्व हे परस्पर दानाचे क्षेत्र आहे.</p></div>
+
+<h2><span class="bl-en lang-en">Commentaries</span><span class="bl-mr lang-mr">टीका</span></h2>
+<div class="commentary"><div class="src"><span class="bl-en lang-en">Sayana (Vedic commentary tradition)</span><span class="bl-mr lang-mr">सायण (वैदिक टीकापरंपरा)</span></div><div class="lang-en"><p>Sayana reads the &#x27;ray&#x27; (raśmi) as the line of demarcation the gods stretched between the higher and lower creation — the act of cosmic measurement. &#x27;Was it below or above?&#x27; is the seers&#x27; wondering at the mystery of orientation in a universe just being formed. Retodhāḥ (placers of seed) are the creators, mahimānaḥ the great powers; svadhā below is the offering to the fathers, prayatiḥ above the striving of the gods.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>सायण &#x27;रश्मि&#x27; म्हणजे देवांनी उच्च आणि नीच सृष्टीमध्ये ताणलेली सीमारेषा — वैश्विक मापनाची कृती असे वाचतात. &#x27;ते खाली होते की वर?&#x27; हे नुकत्याच आकार घेत असलेल्या विश्वातील दिशेच्या रहस्यावर द्रष्ट्यांचे आश्चर्य आहे. रेतोधाः (बीज ठेवणारे) म्हणजे स्रष्टे, महिमानः म्हणजे महान शक्ती; खाली स्वधा म्हणजे पितरांना अर्पण, वर प्रयतिः म्हणजे देवांचा प्रयत्न.</p></div></div><div class="commentary"><div class="src"><span class="bl-en lang-en">Sri Aurobindo (Vedic reading)</span><span class="bl-mr lang-mr">श्रीअरविंद (वैदिक वाचन)</span></div><div class="lang-en"><p>For Aurobindo the crosswise-extended ray is the first extension of consciousness across the darkness — the horizontal line of the manifested worlds stretched between the verticals of above and below. The questions (&#x27;was it below? was it above?&#x27;) are the mind&#x27;s first attempt to map the Infinite; the answer is the pairing that follows: seed-placers and greatnesses, offering below and striving above — creation as a two-way traffic between the worlds.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>श्रीअरविंदांसाठी आडवी ताणलेली रश्मि म्हणजे अंधारात चेतनेचा पहिला विस्तार — वर आणि खाली या उभ्या रेषांमधील व्यक्त जगांची आडवी रेषा. प्रश्न (&#x27;ते खाली होते? वर होते?&#x27;) हे अनंताचे नकाशे काढण्याचा मनाचा पहिला प्रयत्न आहे; उत्तर म्हणजे पुढे येणारी जोडी: बीज ठेवणारे आणि महत्त्वे, खाली अर्पण आणि वर प्रयत्न — जगांमधील दुहेरी वाहतूक म्हणून सृष्टी.</p></div></div><div class="commentary"><div class="src"><span class="bl-en lang-en">Modern scholarly reading</span><span class="bl-mr lang-mr">आधुनिक विद्वत्तापूर्ण वाचन</span></div><div class="lang-en"><p>Scholars see in this verse the Vedic imagination at its most concrete: creation pictured as a surveyed field, with the gods stretching the measuring cord. The verse&#x27;s deliberate unanswered questions — svid... svid — keep the hymn&#x27;s agnostic temper: even the architecture of the cosmos is reported as wonder, not as dogma. It is cosmology held in the optative mood.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>विद्वान या मंत्रात वैदिक कल्पनाशक्ती तिच्या सर्वात साकार रूपात पाहतात: सृष्टी सर्वेक्षण केलेल्या शेतासारखी चित्रित — देव मापनाची दोरी ताणत आहेत. मंत्राचे जाणीवपूर्वक अनुत्तरित प्रश्न — स्वित्... स्वित् — स्तोत्राचा अज्ञेयवादी सूर टिकवतात: विश्वाची रचनासुद्धा आश्चर्य म्हणून सांगितली जाते, मत म्हणून नाही. ही इच्छावाचक भावातील विश्वशास्त्र आहे.</p></div></div>
+
+<div class="pagenav"><a href="#verse-nasadiya-suktam-4"><div class="lbl"><span class="bl-en lang-en">← Previous</span><span class="bl-mr lang-mr">← मागील</span></div><div><span class="bl-en lang-en">Verse 4</span><span class="bl-mr lang-mr">श्लोक 4</span></div></a><a class="next" href="#verse-nasadiya-suktam-6"><div class="lbl"><span class="bl-en lang-en">Next →</span><span class="bl-mr lang-mr">पुढील →</span></div><div><span class="bl-en lang-en">Verse 6</span><span class="bl-mr lang-mr">श्लोक 6</span></div></a></div>
+</section>
+<section class="view" id="verse-nasadiya-suktam-6" data-title="Verse 6 — Nasadiya Sukta">
+<div class="topbar">
+  <a class="crumb" href="../index.html"><span class="bl-en lang-en">Library</span><span class="bl-mr lang-mr">ग्रंथालय</span></a><span>&rsaquo;</span>
+  <a class="crumb" href="#stotra-nasadiya-suktam"><span class="bl-en lang-en">Nasadiya Sukta</span><span class="bl-mr lang-mr">नसदिय सुक्त</span></a><span>&rsaquo;</span>
+  <span class="here"><span class="bl-en lang-en">Verse 6</span><span class="bl-mr lang-mr">श्लोक 6</span></span>
+</div>
+<h1><span class="bl-en lang-en">Verse 6</span><span class="bl-mr lang-mr">श्लोक 6</span> <span class="meta">of 7</span></h1>
+<div class="verse-block">
+  <div class="deva verse-deva">को अद्धा वेद क इह प्र वोचत्कुत आजाता कुत इयं विसृष्टिः ।<br>अर्वाग्देवा अस्य विसर्जनेनाथा को वेद यत आबभूव ॥</div>
+  <div class="verse-iast">ko addhā veda ka iha pra vocat kuta ājātā kuta iyaṃ visṛṣṭiḥ /<br>arvāg devā asya visarjanenāthā ko veda yata ābabhūva //</div>
+  <div class="verse-vigraha"><div class="lbl"><span class="bl-en lang-en">सन्धिविग्रह · sandhi-vigraha (word by word)</span><span class="bl-mr lang-mr">सन्धिविग्रह · संधी सोडवून शब्दशः</span></div><div class="deva">कः अद्धा वेद कः इह प्र वोचत् कुतः आजाता कुतः इयम् विसृष्टिः ।<br>अर्वाक् देवाः अस्य विसर्जनेन अथ कः वेद यतः आबभूव ॥</div><div class="vig-iast">kaḥ addhā veda kaḥ iha pra vocat kutaḥ ājātā kutaḥ iyam visṛṣṭiḥ /<br>arvāk devāḥ asya visarjanena atha kaḥ veda yataḥ ābabhūva //</div></div>
+  <div class="verse-vigraha"><div class="lbl"><span class="bl-en lang-en">अन्वय · anvaya (prose order)</span><span class="bl-mr lang-mr">अन्वय · गद्य क्रम</span></div><div class="deva">कः अद्धा वेद कः इह प्र वोचत् कुतः आजाता कुतः इयम् विसृष्टिः । अर्वाक् देवाः अस्य विसर्जनेन (सन्ति) अथ कः वेद यतः आबभूव ।</div><div class="vig-iast">kaḥ addhā veda kaḥ iha pra vocat kutaḥ ājātā kutaḥ iyam visṛṣṭiḥ । arvāk devāḥ asya visarjanena (santi) atha kaḥ veda yataḥ ābabhūva ।</div></div>
+  <div class="verse-trans"><div class="lang-en"><div class="trans-label">English</div><p>Who truly knows? Who here can declare whence beings are born, whence this creation? The gods are on this side of its emission — who then knows whence it came into being?</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>खरोखर कोण जाणतो? प्राणी कुठून जन्माला आले, ही सृष्टी कुठून हे येथे कोण घोषित करू शकतो? देव तिच्या उत्सर्जनाच्या या बाजूला आहेत — मग ती कुठून उत्पन्न झाली हे कोण जाणतो?</p></div></div>
+</div>
+
+<h2><span class="bl-en lang-en">Word by word</span><span class="bl-mr lang-mr">शब्दार्थ</span></h2>
+
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">कः</span>
+    <span class="word-iast">kaḥ</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">pronoun · masculine · nominative singular of किम् (&#x27;who&#x27;)</span><span class="bl-mr lang-mr">किम् (जो) चे सर्वनाम · पुल्लिंगी · प्रथमा एकवचन रूप</span></span></div>
+  
+  <p class="word-meaning lang-en">who?</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>कोण?</p>
+  <div class="word-usage">
+    <div class="deva">कः वेद ।</div>
+    <div class="usage-iast">kaḥ veda.</div>
+    <div class="usage-meaning lang-en">Who knows?</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>कोण जाणतो?</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">अद्धा</span>
+    <span class="word-iast">addhā</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">indeclinable (adverb)</span><span class="bl-mr lang-mr">अव्यय (क्रियाविशेषण)</span></span></div>
+  
+  <p class="word-meaning lang-en">truly, certainly, indeed</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>खरोखर, नक्कीच</p>
+  <div class="word-usage">
+    <div class="deva">को अद्धा वेद ।</div>
+    <div class="usage-iast">ko addhā veda.</div>
+    <div class="usage-meaning lang-en">Who truly knows?</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>खरोखर कोण जाणतो?</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">वेद</span>
+    <span class="word-iast">veda</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">verb · 3rd person singular perfect (parasmaipada) of √विद् (&#x27;to know&#x27;)</span><span class="bl-mr lang-mr">√विद् (''जाणणे'') चे क्रियापद · तृतीय पुरुष एकवचन परोक्ष भूतकाळ (परस्मैपद)</span></span></div>
+  
+  <p class="word-meaning lang-en">knows</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>जाणतो</p>
+  <div class="word-usage">
+    <div class="deva">स वेद ।</div>
+    <div class="usage-iast">sa veda.</div>
+    <div class="usage-meaning lang-en">He knows.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>तो जाणतो.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">इह</span>
+    <span class="word-iast">iha</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">indeclinable (adverb of place)</span><span class="bl-mr lang-mr">अव्यय (स्थानवाचक क्रियाविशेषण)</span></span></div>
+  
+  <p class="word-meaning lang-en">here, in this world</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>येथे, या जगात</p>
+  <div class="word-usage">
+    <div class="deva">क इह वोचत् ।</div>
+    <div class="usage-iast">ka iha vocat.</div>
+    <div class="usage-meaning lang-en">Who here can declare?</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>येथे कोण घोषित करू शकतो?</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">प्र</span>
+    <span class="word-iast">pra</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">indeclinable prefix</span><span class="bl-mr lang-mr">अव्यय उपसर्ग</span></span></div>
+  
+  <p class="word-meaning lang-en">forth (with √vac: to declare, proclaim)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>पुढे (√वच् सोबत: घोषित करणे)</p>
+  <div class="word-usage">
+    <div class="deva">प्र वोचत् ।</div>
+    <div class="usage-iast">pra vocat.</div>
+    <div class="usage-meaning lang-en">Let him declare forth.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>तो पुढे घोषित करो.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">वोचत्</span>
+    <span class="word-iast">vocat</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">verb · 3rd person singular aorist (injunctive) of √वच् (&#x27;to speak&#x27;)</span><span class="bl-mr lang-mr">√वच् (''बोलणे'') चे क्रियापद · तृतीय पुरुष एकवचन अद्यतन भूतकाळ (निर्देशक)</span></span></div>
+  
+  <p class="word-meaning lang-en">may declare, can proclaim</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>घोषित करो, सांगू शकेल</p>
+  <div class="word-usage">
+    <div class="deva">कः प्र वोचत् ।</div>
+    <div class="usage-iast">kaḥ pra vocat.</div>
+    <div class="usage-meaning lang-en">Who can declare?</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>कोण घोषित करू शकतो?</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">कुतः</span>
+    <span class="word-iast">kutaḥ</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">indeclinable (interrogative adverb)</span><span class="bl-mr lang-mr">अव्यय (प्रश्नार्थक क्रियाविशेषण)</span></span></div>
+  
+  <p class="word-meaning lang-en">whence? from where?</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>कुठून?</p>
+  <div class="word-usage">
+    <div class="deva">कुतः आजाता ।</div>
+    <div class="usage-iast">kutaḥ ājātā.</div>
+    <div class="usage-meaning lang-en">Whence are they born?</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>ते कुठून जन्माला आले?</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">आजाता</span>
+    <span class="word-iast">ājātā</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">adjective · masculine · nominative plural (past participle of आ + √जन्, &#x27;born&#x27;)</span><span class="bl-mr lang-mr">विशेषण · पुल्लिंगी · प्रथमा अनेकवचन (भूतकाळ कृदंत आ चे + √जन्, 'जन्मलेला')</span></span></div>
+  
+  <p class="word-meaning lang-en">born, produced</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>जन्माला आलेले</p>
+  <div class="word-usage">
+    <div class="deva">कुतः आजाताः प्राणिनः ।</div>
+    <div class="usage-iast">kutaḥ ājātāḥ prāṇinaḥ.</div>
+    <div class="usage-meaning lang-en">Whence are beings born?</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>प्राणी कुठून जन्माला आले?</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">इदम्</span>
+    <span class="word-iast">idam</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">pronoun · neuter · nominative singular of इदम् (&#x27;this&#x27;)</span><span class="bl-mr lang-mr">इदम् (हे) चे सर्वनाम · नपुंसकलिंगी · प्रथमा एकवचन रूप</span></span></div>
+  
+  <p class="word-meaning lang-en">this</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>हे</p>
+  <div class="word-usage">
+    <div class="deva">इदं जगत् ।</div>
+    <div class="usage-iast">idaṃ jagat.</div>
+    <div class="usage-meaning lang-en">This world.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>हे जग.</div>
+  </div>
+  <div class="word-xref"><span class="bl-en lang-en">Also appears in</span><span class="bl-mr lang-mr">येथेही आढळतो</span> <a href="#verse-nasadiya-suktam-3"><span class="bl-en lang-en">Verse 3</span><span class="bl-mr lang-mr">श्लोक 3</span></a>; first explained there.</div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">विसृष्टिः</span>
+    <span class="word-iast">visṛṣṭiḥ</span>
+  </div>
+  <div><span class="word-grammar">noun · feminine · nominative singular of विसृष्टि (&#x27;creation, emission, sending forth&#x27;)</span></div>
+  
+  <p class="word-meaning lang-en">creation — the emission, the sending-forth of the world</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>सृष्टी — उत्सर्जन, जगाचे प्रेषण</p>
+  <div class="word-usage">
+    <div class="deva">इयं विसृष्टिः ।</div>
+    <div class="usage-iast">iyaṃ visṛṣṭiḥ.</div>
+    <div class="usage-meaning lang-en">This creation.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>ही सृष्टी.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">अर्वाक्</span>
+    <span class="word-iast">arvāk</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">indeclinable (adverb)</span><span class="bl-mr lang-mr">अव्यय (क्रियाविशेषण)</span></span></div>
+  
+  <p class="word-meaning lang-en">hither, on this side, later (in time)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>इकडे, या बाजूला, नंतर (काळात)</p>
+  <div class="word-usage">
+    <div class="deva">अर्वाक् देवाः ।</div>
+    <div class="usage-iast">arvāk devāḥ.</div>
+    <div class="usage-meaning lang-en">The gods are on this side (later).</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>देव या बाजूला (नंतरचे) आहेत.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">देवाः</span>
+    <span class="word-iast">devāḥ</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">noun · masculine · nominative plural of देव (&#x27;god&#x27;)</span><span class="bl-mr lang-mr">देव (देव) चे नाम · पुल्लिंगी · प्रथमा अनेकवचन रूप</span></span></div>
+  
+  <p class="word-meaning lang-en">the gods</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>देव</p>
+  <div class="word-usage">
+    <div class="deva">अर्वाक् देवाः ।</div>
+    <div class="usage-iast">arvāk devāḥ.</div>
+    <div class="usage-meaning lang-en">The gods are later.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>देव नंतरचे आहेत.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">अस्य</span>
+    <span class="word-iast">asya</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">pronoun · masculine · genitive singular of इदम् (&#x27;of this&#x27;)</span><span class="bl-mr lang-mr">इदम् (हे'चे') चे सर्वनाम · पुल्लिंगी · षष्ठी एकवचन रूप</span></span></div>
+  
+  <p class="word-meaning lang-en">of this, its</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>याचे, तिचे</p>
+  <div class="word-usage">
+    <div class="deva">अस्य विसर्जनम् ।</div>
+    <div class="usage-iast">asya visarjanam.</div>
+    <div class="usage-meaning lang-en">Its emission.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>तिचे उत्सर्जन.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">विसर्जनेन</span>
+    <span class="word-iast">visarjanena</span>
+  </div>
+  <div><span class="word-grammar">noun · neuter · instrumental singular of विसर्जन (&#x27;emission, letting forth, creation&#x27;)</span></div>
+  
+  <p class="word-meaning lang-en">by its emission, through its being sent forth</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>तिच्या उत्सर्जनाने</p>
+  <div class="word-usage">
+    <div class="deva">विसर्जनेन अर्वाक् ।</div>
+    <div class="usage-iast">visarjanena arvāk.</div>
+    <div class="usage-meaning lang-en">Later than the emission.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>उत्सर्जनानंतरचे.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">अथ</span>
+    <span class="word-iast">atha</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">indeclinable (conjunction)</span><span class="bl-mr lang-mr">अव्यय (उभयान्वयी अव्यय)</span></span></div>
+  
+  <p class="word-meaning lang-en">then, and, now</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>मग, आणि</p>
+  <div class="word-usage">
+    <div class="deva">अथ कः वेद ।</div>
+    <div class="usage-iast">atha kaḥ veda.</div>
+    <div class="usage-meaning lang-en">Who then knows?</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>मग कोण जाणतो?</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">यतः</span>
+    <span class="word-iast">yataḥ</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">pronoun · masculine · ablative singular of यद् (&#x27;whence&#x27;)</span><span class="bl-mr lang-mr">यद् (कुठून) चे सर्वनाम · पुल्लिंगी · पंचमी एकवचन रूप</span></span></div>
+  
+  <p class="word-meaning lang-en">whence, from which</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>जेथून</p>
+  <div class="word-usage">
+    <div class="deva">यतः आबभूव ।</div>
+    <div class="usage-iast">yataḥ ābabhūva.</div>
+    <div class="usage-meaning lang-en">Whence it came into being.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>जेथून ते उत्पन्न झाले.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">आबभूव</span>
+    <span class="word-iast">ābabhūva</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">verb · 3rd person singular perfect (parasmaipada) of आ + √भू (&#x27;to come into being&#x27;)</span><span class="bl-mr lang-mr">क्रियापद · तृतीय पुरुष एकवचन परोक्ष भूतकाळ (परस्मैपद) आ चे + √भू ('येणे मध्ये असणारा')</span></span></div>
+  
+  <p class="word-meaning lang-en">came into being, originated</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>उत्पन्न झाले</p>
+  <div class="word-usage">
+    <div class="deva">सृष्टिः आबभूव ।</div>
+    <div class="usage-iast">sṛṣṭiḥ ābabhūva.</div>
+    <div class="usage-meaning lang-en">Creation came into being.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>सृष्टी उत्पन्न झाली.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">एतद्</span>
+    <span class="word-iast">etad</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">demonstrative pronoun; अयम्/एषः = masculine nominative singular (&#x27;this&#x27;), इयम् = feminine nominative singular</span><span class="bl-mr lang-mr">दर्शक सर्वनाम; अयम्/एषः = पुल्लिंगी प्रथमा एकवचन ('हे'), इयम् = स्त्रीलिंगी प्रथमा एकवचन</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: इयम्</span><span class="bl-mr lang-mr">या श्लोकात: इयम्</span></div>
+  <p class="word-meaning lang-en">this (near the speaker)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>हा, ही, हे (जवळचे)</p>
+  <div class="word-usage">
+    <div class="deva">अयं ग्रन्थः ज्ञानं ददाति।</div>
+    <div class="usage-iast">ayaṁ granthaḥ jñānaṁ dadāti.</div>
+    <div class="usage-meaning lang-en">This book gives knowledge.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>हा ग्रंथ ज्ञान देतो.</div>
+  </div>
+  <div class="word-xref"><span class="bl-en lang-en">Common word · same meaning in every verse.</span><span class="bl-mr lang-mr">सामान्य शब्द · अर्थ प्रत्येक श्लोकात तोच.</span></div>
+</article>
+
+<h2><span class="bl-en lang-en">Spiritual meaning</span><span class="bl-mr lang-mr">आध्यात्मिक अर्थ</span></h2>
+<div class="lang-en"><div class="trans-label">English</div><p>The hymn turns from what happened to whether it can be known. &#x27;Who truly knows? Who here can declare it?&#x27; — ko addhā veda. The gods themselves are &#x27;arvāk,&#x27; on this side of creation, later than the emission they would explain. Whence beings are born, whence this creation — no witness was present. The verse does not deny knowledge; it denies hearsay about the origin, clearing the way for the direct knowing (or unknowing) of the last verse.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>स्तोत्र काय घडले याकडून ते ज्ञात होऊ शकते का याकडे वळते. &#x27;खरोखर कोण जाणतो? येथे कोण घोषित करू शकतो?&#x27; — को अद्धा वेद. देव स्वतः &#x27;अर्वाक्&#x27; आहेत, सृष्टीच्या या बाजूला, ज्या उत्सर्जनाचे ते स्पष्टीकरण देतील त्यानंतरचे. प्राणी कुठून जन्माला आले, ही सृष्टी कुठून — कोणताही साक्षीदार उपस्थित नव्हता. मंत्र ज्ञान नाकारत नाही; तो उत्पत्तीबद्दलची ऐकीव माहिती नाकारतो, शेवटच्या मंत्राच्या प्रत्यक्ष ज्ञानासाठी (किंवा अज्ञानासाठी) मार्ग मोकळा करतो.</p></div>
+
+<h2><span class="bl-en lang-en">Commentaries</span><span class="bl-mr lang-mr">टीका</span></h2>
+<div class="commentary"><div class="src"><span class="bl-en lang-en">Sayana (Vedic commentary tradition)</span><span class="bl-mr lang-mr">सायण (वैदिक टीकापरंपरा)</span></div><div class="lang-en"><p>Sayana explains &#x27;arvāg devāḥ&#x27; — the gods came later, after this creation (visarjana) — so they cannot know its origin, being products of it. &#x27;Kutaḥ&#x27; (whence) is repeated to stress the unknowability: neither the gods nor men witnessed the beginning. The verse thus prepares the final verse&#x27;s conclusion by eliminating every possible witness.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>सायण &#x27;अर्वाग्देवाः&#x27; स्पष्ट करतात — देव नंतर आले, या सृष्टी (विसर्जन) नंतर — म्हणून ते तिच्या उत्पत्तीला जाणू शकत नाहीत, कारण ते तिची उत्पादने आहेत. &#x27;कुतः&#x27; (कुठून) अज्ञेयतेवर भर देण्यासाठी पुनरावृत्त होते: देवांनी नाही किंवा मानवांनी नाही सुरुवात पाहिली. अशा प्रकारे मंत्र प्रत्येक संभाव्य साक्षीदाराला वगळून अंतिम मंत्राच्या निष्कर्षाची तयारी करतो.</p></div></div><div class="commentary"><div class="src"><span class="bl-en lang-en">Sri Aurobindo (Vedic reading)</span><span class="bl-mr lang-mr">श्रीअरविंद (वैदिक वाचन)</span></div><div class="lang-en"><p>For Aurobindo &#x27;arvāg devā asya visarjanena&#x27; is a profound psychological truth: the gods — the cosmic powers, and by analogy our own mental gods, the faculties — are subsequent to the act of creation; the mind cannot witness its own origin. The question &#x27;ko addhā veda&#x27; is asked not to despair but to turn the seeker from outer speculation to inner realization.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>श्रीअरविंदांसाठी &#x27;अर्वाग्देवा अस्य विसर्जनेन&#x27; हे एक गहन मानसशास्त्रीय सत्य आहे: देव — वैश्विक शक्ती, आणि उपमेने आपले स्वतःचे मानसिक देव, इंद्रिये — सृष्टीच्या कृतीनंतरचे आहेत; मन स्वतःच्या उत्पत्तीचे साक्षी होऊ शकत नाही. &#x27;को अद्धा वेद&#x27; हा प्रश्न निराशेसाठी नाही तर साधकाला बाह्य तर्कापासून आंतरिक साक्षात्काराकडे वळवण्यासाठी विचारला आहे.</p></div></div><div class="commentary"><div class="src"><span class="bl-en lang-en">Modern scholarly reading</span><span class="bl-mr lang-mr">आधुनिक विद्वत्तापूर्ण वाचन</span></div><div class="lang-en"><p>Scholars call this verse the hymn&#x27;s epistemological turn: from cosmology to the question of how cosmology could be known. By placing the gods themselves &#x27;on this side&#x27; (arvāk) of creation, the rishi democratizes ignorance — even the highest beings are fellow-questioners. It is one of the earliest statements of the problem of testimony about origins.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>विद्वान या मंत्राला स्तोत्राचे ज्ञानमीमांसात्मक वळण म्हणतात: विश्वशास्त्रापासून विश्वशास्त्र कसे ज्ञात होऊ शकेल या प्रश्नाकडे. देवांनासुद्धा सृष्टीच्या &#x27;या बाजूला&#x27; (अर्वाक्) ठेवून ऋषी अज्ञानाचे लोकशाहीकरण करतो — सर्वोच्च प्राणीसुद्धा सहप्रश्नकर्ते आहेत. उत्पत्तीबद्दलच्या साक्षीच्या समस्येच्या सर्वात प्रारंभिक विधानांपैकी हे एक आहे.</p></div></div>
+
+<div class="pagenav"><a href="#verse-nasadiya-suktam-5"><div class="lbl"><span class="bl-en lang-en">← Previous</span><span class="bl-mr lang-mr">← मागील</span></div><div><span class="bl-en lang-en">Verse 5</span><span class="bl-mr lang-mr">श्लोक 5</span></div></a><a class="next" href="#verse-nasadiya-suktam-7"><div class="lbl"><span class="bl-en lang-en">Next →</span><span class="bl-mr lang-mr">पुढील →</span></div><div><span class="bl-en lang-en">Verse 7</span><span class="bl-mr lang-mr">श्लोक 7</span></div></a></div>
+</section>
+<section class="view" id="verse-nasadiya-suktam-7" data-title="Verse 7 — Nasadiya Sukta">
+<div class="topbar">
+  <a class="crumb" href="../index.html"><span class="bl-en lang-en">Library</span><span class="bl-mr lang-mr">ग्रंथालय</span></a><span>&rsaquo;</span>
+  <a class="crumb" href="#stotra-nasadiya-suktam"><span class="bl-en lang-en">Nasadiya Sukta</span><span class="bl-mr lang-mr">नसदिय सुक्त</span></a><span>&rsaquo;</span>
+  <span class="here"><span class="bl-en lang-en">Verse 7</span><span class="bl-mr lang-mr">श्लोक 7</span></span>
+</div>
+<h1><span class="bl-en lang-en">Verse 7</span><span class="bl-mr lang-mr">श्लोक 7</span> <span class="meta">of 7</span></h1>
+<div class="verse-block">
+  <div class="deva verse-deva">इयं विसृष्टिर्यत आबभूव यदि वा दधे यदि वा न ।<br>यो अस्याध्यक्षः परमे व्योमन्त्सो अङ्ग वेद यदि वा न वेद ॥</div>
+  <div class="verse-iast">iyaṃ visṛṣṭir yata ābabhūva yadi vā dadhe yadi vā na /<br>yo asyādhyakṣaḥ parame vyoman so aṅga veda yadi vā na veda //</div>
+  <div class="verse-vigraha"><div class="lbl"><span class="bl-en lang-en">सन्धिविग्रह · sandhi-vigraha (word by word)</span><span class="bl-mr lang-mr">सन्धिविग्रह · संधी सोडवून शब्दशः</span></div><div class="deva">इयम् विसृष्टिः यतः आबभूव यदि वा दधे यदि वा न ।<br>यः अस्य अध्यक्षः परमे व्योमन् सः अङ्ग वेद यदि वा न वेद ॥</div><div class="vig-iast">iyam visṛṣṭiḥ yataḥ ābabhūva yadi vā dadhe yadi vā na /<br>yaḥ asya adhyakṣaḥ parame vyoman saḥ aṅga veda yadi vā na veda //</div></div>
+  <div class="verse-vigraha"><div class="lbl"><span class="bl-en lang-en">अन्वय · anvaya (prose order)</span><span class="bl-mr lang-mr">अन्वय · गद्य क्रम</span></div><div class="deva">इयम् विसृष्टिः यतः आबभूव यदि वा दधे यदि वा न । यः अस्य अध्यक्षः परमे व्योमन् (अस्ति) सः अङ्ग वेद यदि वा न वेद ।</div><div class="vig-iast">iyam visṛṣṭiḥ yataḥ ābabhūva yadi vā dadhe yadi vā na । yaḥ asya adhyakṣaḥ parame vyoman (asti) saḥ aṅga veda yadi vā na veda ।</div></div>
+  <div class="verse-trans"><div class="lang-en"><div class="trans-label">English</div><p>This creation — whence it came into being, whether he established it or not — he who is its overseer in the highest heaven, he indeed knows — or perhaps he does not know.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>ही सृष्टी — ती जेथून उत्पन्न झाली, त्याने ती स्थापन केली किंवा नाही — जो परम आकाशात तिचा अध्यक्ष आहे, तो खरोखर जाणतो — किंवा कदाचित तो जाणत नाही.</p></div></div>
+</div>
+
+<h2><span class="bl-en lang-en">Word by word</span><span class="bl-mr lang-mr">शब्दार्थ</span></h2>
+
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">इदम्</span>
+    <span class="word-iast">idam</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">pronoun · neuter · nominative singular of इदम् (&#x27;this&#x27;)</span><span class="bl-mr lang-mr">इदम् (हे) चे सर्वनाम · नपुंसकलिंगी · प्रथमा एकवचन रूप</span></span></div>
+  
+  <p class="word-meaning lang-en">this</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>हे</p>
+  <div class="word-usage">
+    <div class="deva">इदं जगत् ।</div>
+    <div class="usage-iast">idaṃ jagat.</div>
+    <div class="usage-meaning lang-en">This world.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>हे जग.</div>
+  </div>
+  <div class="word-xref"><span class="bl-en lang-en">Also appears in</span><span class="bl-mr lang-mr">येथेही आढळतो</span> <a href="#verse-nasadiya-suktam-3"><span class="bl-en lang-en">Verse 3</span><span class="bl-mr lang-mr">श्लोक 3</span></a>; first explained there.</div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">विसृष्टिः</span>
+    <span class="word-iast">visṛṣṭiḥ</span>
+  </div>
+  <div><span class="word-grammar">noun · feminine · nominative singular of विसृष्टि (&#x27;creation, emission, sending forth&#x27;)</span></div>
+  
+  <p class="word-meaning lang-en">creation — the emission, the sending-forth of the world</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>सृष्टी — उत्सर्जन, जगाचे प्रेषण</p>
+  <div class="word-usage">
+    <div class="deva">इयं विसृष्टिः ।</div>
+    <div class="usage-iast">iyaṃ visṛṣṭiḥ.</div>
+    <div class="usage-meaning lang-en">This creation.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>ही सृष्टी.</div>
+  </div>
+  <div class="word-xref"><span class="bl-en lang-en">Also appears in</span><span class="bl-mr lang-mr">येथेही आढळतो</span> <a href="#verse-nasadiya-suktam-6"><span class="bl-en lang-en">Verse 6</span><span class="bl-mr lang-mr">श्लोक 6</span></a>; first explained there.</div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">यतः</span>
+    <span class="word-iast">yataḥ</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">pronoun · masculine · ablative singular of यद् (&#x27;whence&#x27;)</span><span class="bl-mr lang-mr">यद् (कुठून) चे सर्वनाम · पुल्लिंगी · पंचमी एकवचन रूप</span></span></div>
+  
+  <p class="word-meaning lang-en">whence, from which</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>जेथून</p>
+  <div class="word-usage">
+    <div class="deva">यतः आबभूव ।</div>
+    <div class="usage-iast">yataḥ ābabhūva.</div>
+    <div class="usage-meaning lang-en">Whence it came into being.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>जेथून ते उत्पन्न झाले.</div>
+  </div>
+  <div class="word-xref"><span class="bl-en lang-en">Also appears in</span><span class="bl-mr lang-mr">येथेही आढळतो</span> <a href="#verse-nasadiya-suktam-6"><span class="bl-en lang-en">Verse 6</span><span class="bl-mr lang-mr">श्लोक 6</span></a>; first explained there.</div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">आबभूव</span>
+    <span class="word-iast">ābabhūva</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">verb · 3rd person singular perfect (parasmaipada) of आ + √भू (&#x27;to come into being&#x27;)</span><span class="bl-mr lang-mr">क्रियापद · तृतीय पुरुष एकवचन परोक्ष भूतकाळ (परस्मैपद) आ चे + √भू ('येणे मध्ये असणारा')</span></span></div>
+  
+  <p class="word-meaning lang-en">came into being, originated</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>उत्पन्न झाले</p>
+  <div class="word-usage">
+    <div class="deva">सृष्टिः आबभूव ।</div>
+    <div class="usage-iast">sṛṣṭiḥ ābabhūva.</div>
+    <div class="usage-meaning lang-en">Creation came into being.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>सृष्टी उत्पन्न झाली.</div>
+  </div>
+  <div class="word-xref"><span class="bl-en lang-en">Also appears in</span><span class="bl-mr lang-mr">येथेही आढळतो</span> <a href="#verse-nasadiya-suktam-6"><span class="bl-en lang-en">Verse 6</span><span class="bl-mr lang-mr">श्लोक 6</span></a>; first explained there.</div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">यदि</span>
+    <span class="word-iast">yadi</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">indeclinable (conditional conjunction)</span><span class="bl-mr lang-mr">अव्यय (संकेतार्थ उभयान्वयी अव्यय)</span></span></div>
+  
+  <p class="word-meaning lang-en">if, whether</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>जर, की</p>
+  <div class="word-usage">
+    <div class="deva">यदि वा ।</div>
+    <div class="usage-iast">yadi vā.</div>
+    <div class="usage-meaning lang-en">Whether or not.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>की नाही.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">वा</span>
+    <span class="word-iast">vā</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">indeclinable (disjunctive particle)</span><span class="bl-mr lang-mr">अव्यय (विकल्पवाचक निपात)</span></span></div>
+  
+  <p class="word-meaning lang-en">or</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>किंवा</p>
+  <div class="word-usage">
+    <div class="deva">यदि वा न ।</div>
+    <div class="usage-iast">yadi vā na.</div>
+    <div class="usage-meaning lang-en">Or whether not.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>किंवा नाही.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">दधे</span>
+    <span class="word-iast">dadhe</span>
+  </div>
+  <div><span class="word-grammar">verb · 3rd person singular perfect (ātmanepada) of √धा (&#x27;to place, establish, make&#x27;)</span></div>
+  
+  <p class="word-meaning lang-en">established, made, set in order</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>स्थापन केले, निर्माण केले</p>
+  <div class="word-usage">
+    <div class="deva">सः विश्वं दधे ।</div>
+    <div class="usage-iast">saḥ viśvaṃ dadhe.</div>
+    <div class="usage-meaning lang-en">He established the world.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>त्याने जग स्थापन केले.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">न</span>
+    <span class="word-iast">na</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">indeclinable (negative particle)</span><span class="bl-mr lang-mr">अव्यय (निषेधार्थक निपात)</span></span></div>
+  
+  <p class="word-meaning lang-en">not, neither, nor</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>नाही, ना</p>
+  <div class="word-usage">
+    <div class="deva">न गच्छति ।</div>
+    <div class="usage-iast">na gacchati.</div>
+    <div class="usage-meaning lang-en">He does not go.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>तो जात नाही.</div>
+  </div>
+  <div class="word-xref"><span class="bl-en lang-en">Also appears in</span><span class="bl-mr lang-mr">येथेही आढळतो</span> <a href="#verse-nasadiya-suktam-1"><span class="bl-en lang-en">Verse 1</span><span class="bl-mr lang-mr">श्लोक 1</span></a>; first explained there.</div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">यः</span>
+    <span class="word-iast">yaḥ</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">pronoun · masculine · nominative singular of यद् (&#x27;who&#x27;)</span><span class="bl-mr lang-mr">यद् (जो) चे सर्वनाम · पुल्लिंगी · प्रथमा एकवचन रूप</span></span></div>
+  
+  <p class="word-meaning lang-en">who, he who</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>जो</p>
+  <div class="word-usage">
+    <div class="deva">यः अध्यक्षः ।</div>
+    <div class="usage-iast">yaḥ adhyakṣaḥ.</div>
+    <div class="usage-meaning lang-en">He who is the overseer.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>जो अध्यक्ष आहे.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">अस्य</span>
+    <span class="word-iast">asya</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">pronoun · masculine · genitive singular of इदम् (&#x27;of this&#x27;)</span><span class="bl-mr lang-mr">इदम् (हे'चे') चे सर्वनाम · पुल्लिंगी · षष्ठी एकवचन रूप</span></span></div>
+  
+  <p class="word-meaning lang-en">of this, its</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>याचे, तिचे</p>
+  <div class="word-usage">
+    <div class="deva">अस्य विसर्जनम् ।</div>
+    <div class="usage-iast">asya visarjanam.</div>
+    <div class="usage-meaning lang-en">Its emission.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>तिचे उत्सर्जन.</div>
+  </div>
+  <div class="word-xref"><span class="bl-en lang-en">Also appears in</span><span class="bl-mr lang-mr">येथेही आढळतो</span> <a href="#verse-nasadiya-suktam-6"><span class="bl-en lang-en">Verse 6</span><span class="bl-mr lang-mr">श्लोक 6</span></a>; first explained there.</div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">अध्यक्षः</span>
+    <span class="word-iast">adhyakṣaḥ</span>
+  </div>
+  <div><span class="word-grammar">noun · masculine · nominative singular of अध्यक्ष (&#x27;overseer, supervisor, witness&#x27;)</span></div>
+  
+  <p class="word-meaning lang-en">overseer — the supreme witness and supervisor of creation</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>अध्यक्ष — सृष्टीचा परम साक्षी आणि नियंता</p>
+  <div class="word-usage">
+    <div class="deva">अध्यक्षः सर्वं पश्यति ।</div>
+    <div class="usage-iast">adhyakṣaḥ sarvaṃ paśyati.</div>
+    <div class="usage-meaning lang-en">The overseer sees all.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>अध्यक्ष सर्व पाहतो.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">परमे</span>
+    <span class="word-iast">parame</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">adjective · neuter · locative singular of परम (&#x27;highest, supreme&#x27;)</span><span class="bl-mr lang-mr">परम (सर्वोच्च, परम) चे विशेषण · नपुंसकलिंगी · सप्तमी एकवचन रूप</span></span></div>
+  
+  <p class="word-meaning lang-en">in the highest, in the supreme</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>परमात, सर्वोच्चात</p>
+  <div class="word-usage">
+    <div class="deva">परमे व्योमन् ।</div>
+    <div class="usage-iast">parame vyoman.</div>
+    <div class="usage-meaning lang-en">In the highest heaven.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>परम आकाशात.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">व्योमन्</span>
+    <span class="word-iast">vyoman</span>
+  </div>
+  <div><span class="word-grammar">noun · neuter · locative singular of व्योमन् (&#x27;sky, ether, heaven&#x27;)</span></div>
+  
+  <p class="word-meaning lang-en">in the sky, in the highest ether</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>आकाशात, परम व्योमात</p>
+  <div class="word-usage">
+    <div class="deva">परमे व्योमन् वसति ।</div>
+    <div class="usage-iast">parame vyoman vasati.</div>
+    <div class="usage-meaning lang-en">He dwells in the highest heaven.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>तो परम आकाशात राहतो.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">सः</span>
+    <span class="word-iast">saḥ</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">pronoun · masculine · nominative singular of तद् (&#x27;he, that one&#x27;)</span><span class="bl-mr lang-mr">तद् (he, ते एक) चे सर्वनाम · पुल्लिंगी · प्रथमा एकवचन रूप</span></span></div>
+  
+  <p class="word-meaning lang-en">he, that one</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>तो</p>
+  <div class="word-usage">
+    <div class="deva">सः वेद ।</div>
+    <div class="usage-iast">saḥ veda.</div>
+    <div class="usage-meaning lang-en">He knows.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>तो जाणतो.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">अङ्ग</span>
+    <span class="word-iast">aṅga</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">indeclinable particle (emphatic)</span><span class="bl-mr lang-mr">अव्यय निपात (भारवाचक)</span></span></div>
+  
+  <p class="word-meaning lang-en">indeed, surely (emphatic)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>खरोखरच</p>
+  <div class="word-usage">
+    <div class="deva">सो अङ्ग वेद ।</div>
+    <div class="usage-iast">so aṅga veda.</div>
+    <div class="usage-meaning lang-en">He indeed knows.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>तो खरोखर जाणतो.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">वेद</span>
+    <span class="word-iast">veda</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">verb · 3rd person singular perfect (parasmaipada) of √विद् (&#x27;to know&#x27;)</span><span class="bl-mr lang-mr">√विद् (''जाणणे'') चे क्रियापद · तृतीय पुरुष एकवचन परोक्ष भूतकाळ (परस्मैपद)</span></span></div>
+  
+  <p class="word-meaning lang-en">knows</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>जाणतो</p>
+  <div class="word-usage">
+    <div class="deva">स वेद ।</div>
+    <div class="usage-iast">sa veda.</div>
+    <div class="usage-meaning lang-en">He knows.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>तो जाणतो.</div>
+  </div>
+  <div class="word-xref"><span class="bl-en lang-en">Also appears in</span><span class="bl-mr lang-mr">येथेही आढळतो</span> <a href="#verse-nasadiya-suktam-6"><span class="bl-en lang-en">Verse 6</span><span class="bl-mr lang-mr">श्लोक 6</span></a>; first explained there.</div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">एतद्</span>
+    <span class="word-iast">etad</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">demonstrative pronoun; अयम्/एषः = masculine nominative singular (&#x27;this&#x27;), इयम् = feminine nominative singular</span><span class="bl-mr lang-mr">दर्शक सर्वनाम; अयम्/एषः = पुल्लिंगी प्रथमा एकवचन ('हे'), इयम् = स्त्रीलिंगी प्रथमा एकवचन</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: इयम्</span><span class="bl-mr lang-mr">या श्लोकात: इयम्</span></div>
+  <p class="word-meaning lang-en">this (near the speaker)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>हा, ही, हे (जवळचे)</p>
+  <div class="word-usage">
+    <div class="deva">अयं ग्रन्थः ज्ञानं ददाति।</div>
+    <div class="usage-iast">ayaṁ granthaḥ jñānaṁ dadāti.</div>
+    <div class="usage-meaning lang-en">This book gives knowledge.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>हा ग्रंथ ज्ञान देतो.</div>
+  </div>
+  <div class="word-xref"><span class="bl-en lang-en">Common word · same meaning in every verse.</span><span class="bl-mr lang-mr">सामान्य शब्द · अर्थ प्रत्येक श्लोकात तोच.</span></div>
+</article>
+
+<h2><span class="bl-en lang-en">Spiritual meaning</span><span class="bl-mr lang-mr">आध्यात्मिक अर्थ</span></h2>
+<div class="lang-en"><div class="trans-label">English</div><p>The hymn&#x27;s famous close: this creation — whence it came, whether he established it or not — &#x27;the overseer in the highest heaven, he indeed knows — or perhaps he does not know.&#x27; The aṅga (&#x27;indeed&#x27;) makes the doubt deliberate, not casual. After seven verses of ever-deeper inquiry, the Veda does not hand down an answer but a stance: before the ultimate origin, even the highest knower stands in wonder. Agnosticism here is not ignorance — it is reverence.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>स्तोत्राचा प्रसिद्ध शेवट: ही सृष्टी — ती जेथून आली, त्याने ती स्थापन केली किंवा नाही — &#x27;परम आकाशातील अध्यक्ष, तो खरोखर जाणतो — किंवा कदाचित तो जाणत नाही.&#x27; अङ्ग (&#x27;खरोखर&#x27;) संशय जाणीवपूर्वक बनवते, सहज नाही. सतत खोल जाणाऱ्या चौकशीच्या सात मंत्रांनंतर वेद उत्तर देत नाही तर भूमिका देतो: अंतिम उत्पत्तीसामोर सर्वोच्च ज्ञातासुद्धा आश्चर्यात उभा आहे. येथील अज्ञेयवाद अज्ञान नाही — तो आदर आहे.</p></div>
+
+<h2><span class="bl-en lang-en">Commentaries</span><span class="bl-mr lang-mr">टीका</span></h2>
+<div class="commentary"><div class="src"><span class="bl-en lang-en">Sayana (Vedic commentary tradition)</span><span class="bl-mr lang-mr">सायण (वैदिक टीकापरंपरा)</span></div><div class="lang-en"><p>Sayana reads the overseer (adhyakṣa) as the Supreme Lord in the highest heaven (parame vyoman), the witness of all. &#x27;Yadi vā dadhe yadi vā na&#x27; — whether he established it or not — acknowledges even the Lord&#x27;s freedom: creation may be his sport (līlā) or may simply be. The closing &#x27;yadi vā na veda&#x27; — &#x27;or perhaps he does not know&#x27; — Sayana takes as the rishi&#x27;s humble admission that the origin transcends even divine knowledge as ordinarily conceived.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>सायण अध्यक्षाला परम व्योमातील परमेश्वर, सर्वांचा साक्षी असे वाचतात. &#x27;यदि वा दधे यदि वा न&#x27; — त्याने ते स्थापन केले किंवा नाही — प्रभूच्या स्वातंत्र्याचीही कबुली देते: सृष्टी त्याची लीला असू शकते किंवा केवळ असू शकते. शेवटचे &#x27;यदि वा न वेद&#x27; — &#x27;किंवा कदाचित तो जाणत नाही&#x27; — सायण ऋषीची नम्र कबुली मानतात की उत्पत्ती सामान्यपणे कल्पिलेल्या दिव्य ज्ञानाच्याही पलीकडे आहे.</p></div></div><div class="commentary"><div class="src"><span class="bl-en lang-en">Sri Aurobindo (Vedic reading)</span><span class="bl-mr lang-mr">श्रीअरविंद (वैदिक वाचन)</span></div><div class="lang-en"><p>For Aurobindo this is the Veda&#x27;s supreme utterance: after ascending to the highest conceivable knower — the overseer in the supreme ether — the hymn dares to say &#x27;perhaps he does not know.&#x27; It is not atheism but the intuition that the Absolute exceeds even its own self-knowledge as creator; the origin is a mystery not because knowledge fails, but because the Knower and the known are one, and there is no standpoint outside from which to know.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>श्रीअरविंदांसाठी हे वेदांचे परम वचन आहे: सर्वोच्च कल्पनीय ज्ञात्यापर्यंत — परम आकाशातील अध्यक्षापर्यंत — चढून स्तोत्र &#x27;कदाचित तो जाणत नाही&#x27; म्हणण्याचे धाडस करते. हा नास्तिकवाद नाही तर अनुभूती आहे की परम स्रष्टा म्हणून स्वतःच्या आत्मज्ञानाच्याही पलीकडे आहे; उत्पत्ती रहस्य आहे कारण ज्ञान अपयशी होते म्हणून नाही, तर ज्ञाता आणि ज्ञेय एक आहेत आणि जेथून जाणता येईल असा बाह्य दृष्टिकोन नाही म्हणून.</p></div></div><div class="commentary"><div class="src"><span class="bl-en lang-en">Modern scholarly reading</span><span class="bl-mr lang-mr">आधुनिक विद्वत्तापूर्ण वाचन</span></div><div class="lang-en"><p>Scholars regard verse 7 as one of the most remarkable passages in world religious literature — a scripture ending its cosmogony in structured doubt. The conditionals (yadi vā... yadi vā) are not indecision but method: the hymn models intellectual honesty, holding both &#x27;he established it&#x27; and &#x27;he did not&#x27; without collapsing into either. It is the Vedic charter of the questioning spirit.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>विद्वान मंत्र 7 ला जागतिक धार्मिक साहित्यातील सर्वात उल्लेखनीय परिच्छेदांपैकी एक मानतात — एक धर्मग्रंथ आपल्या सृष्टिवर्णनाचा शेवट संरचित संशयात करतो. अटी (यदि वा... यदि वा) अनिर्णय नाहीत तर पद्धती आहे: स्तोत्र बौद्धिक प्रामाणिकपणाचे प्रतिरूप देते, &#x27;त्याने ते स्थापन केले&#x27; आणि &#x27;त्याने नाही&#x27; दोन्ही धरून, एकाहीत न कोसळता. हा प्रश्नशील भावनेचा वैदिक जाहीरनामा आहे.</p></div></div>
+
+<div class="pagenav"><a href="#verse-nasadiya-suktam-6"><div class="lbl"><span class="bl-en lang-en">← Previous</span><span class="bl-mr lang-mr">← मागील</span></div><div><span class="bl-en lang-en">Verse 6</span><span class="bl-mr lang-mr">श्लोक 6</span></div></a><a class="next" href="#stotra-nasadiya-suktam"><div class="lbl"><span class="bl-en lang-en">Next →</span><span class="bl-mr lang-mr">पुढील →</span></div><div><span class="bl-en lang-en">Index</span><span class="bl-mr lang-mr">सूची</span></div></a></div>
+</section>
+<div class="jayjay end deva">॥ श्रीगुरुभ्यो नमः ॥</div>
+<div class="footer"><span class="bl-en lang-en">Sanskrit Stotras · a local library — works offline, no internet needed.</span><span class="bl-mr lang-mr">संस्कृत स्तोत्रे · स्थानिक ग्रंथालय — ऑफलाइन चालते, इंटरनेट लागत नाही.</span></div>
+</div>
+
+<script>
+(function(){
+  var LANG_KEY = 'stotra-lang';
+  function applyLang(l){
+    document.body.setAttribute('data-lang', l);
+    var btns = document.querySelectorAll('[data-setlang]');
+    for(var i = 0; i < btns.length; i++)
+      btns[i].classList.toggle('on', btns[i].getAttribute('data-setlang') === l);
+    try { localStorage.setItem(LANG_KEY, l); } catch(e) {}
+  }
+  var initLang = 'both';
+  try { initLang = localStorage.getItem(LANG_KEY) || 'both'; } catch(e) {}
+  applyLang(initLang);
+  document.addEventListener('click', function(e){
+    var b = e.target.closest ? e.target.closest('[data-setlang]') : null;
+    if(b) applyLang(b.getAttribute('data-setlang'));
+  });
+  function route(){
+    var h = location.hash || '';
+    var m, el = null;
+    if((m = h.match(/^#verse-([A-Za-z0-9-]+)-([0-9]+)$/))){
+      el = document.getElementById('verse-' + m[1] + '-' + m[2]);
+    } else if((m = h.match(/^#stotra-([A-Za-z0-9-]+)$/))){
+      el = document.getElementById('stotra-' + m[1]);
+    }
+    if(!el) el = document.querySelector('.view.active') || document.querySelector('.view');
+    var views = document.querySelectorAll('.view');
+    for(var i = 0; i < views.length; i++) views[i].classList.remove('active');
+    if(el){
+      el.classList.add('active');
+      document.title = el.getAttribute('data-title') || 'Sanskrit Stotras';
+    }
+    window.scrollTo(0, 0);
+  }
+  window.addEventListener('hashchange', route);
+  route();
+  var notes = document.querySelectorAll('textarea[data-notes]');
+  for(var i = 0; i < notes.length; i++)(function(ta){
+    var key = 'stotra-notes|' + ta.getAttribute('data-notes');
+    try { ta.value = localStorage.getItem(key) || ''; } catch(e) {}
+    var saved = ta.parentElement.querySelector('.notes-saved');
+    ta.addEventListener('input', function(){
+      try { localStorage.setItem(key, ta.value); } catch(e) {}
+      if(saved){ saved.textContent = 'Saved \u2713';
+        clearTimeout(ta._t); ta._t = setTimeout(function(){ saved.textContent=''; }, 1500); }
+    });
+  })(notes[i]);
+})();
+</script>
+
+</body>
+</html>

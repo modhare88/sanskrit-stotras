@@ -1,0 +1,1112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Ekashloki Navagraha Stotram — Sanskrit Stotras: “आधारे प्रथमे सहस्रकिरणं ताराधवं स्वाश्रये” — English and Marathi translation, word-by-word analysis and commentary. Sanskrit Stotras Study.">
+<title>Ekashloki Navagraha Stotram — Sanskrit Stotras</title>
+<style>:root{
+  --paper:#faf6ee; --ink:#2b241c; --muted:#6f6355;
+  --accent:#9a3b1e; --accent-soft:#f5e7d2; --card:#fffdf8;
+  --border:#e5d9c3; --gold:#a8791f;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);
+  font-family:Georgia,'Times New Roman','Noto Serif Devanagari','Tiro Devanagari Sanskrit',serif;
+  line-height:1.7;font-size:17px}
+.deva{font-family:'Tiro Devanagari Sanskrit','Noto Sans Devanagari','Noto Serif Devanagari','Kokila','Mangal',serif}
+.wrap{max-width:780px;margin:0 auto;padding:1.25rem 1.25rem 4rem}
+a{color:var(--accent)}
+.view{display:none}
+.view.active{display:block}
+.view:target{display:block}
+.apphead{display:flex;align-items:center;justify-content:space-between;gap:.6rem;
+  padding:.9rem 0;border-bottom:1px solid var(--border);margin-bottom:1.2rem}
+.apphead a.brand{text-decoration:none;color:var(--ink);font-weight:bold;font-size:1.1rem}
+.apphead a.brand span{color:var(--accent)}
+.topbar{display:flex;align-items:center;gap:.6rem;flex-wrap:wrap;
+  font-size:.95rem;margin-bottom:.6rem}
+.topbar .crumb{color:var(--muted);text-decoration:none}
+.topbar .crumb:hover{color:var(--accent)}
+.topbar .here{font-weight:bold}
+.verse-block{background:var(--card);border:1px solid var(--border);border-radius:12px;
+  padding:1.75rem 1.5rem;text-align:center;margin:1.5rem 0;box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.verse-deva{font-size:1.65rem;line-height:2.1;color:var(--ink)}
+.verse-iast{font-style:italic;color:var(--muted);margin-top:.9rem;line-height:1.9}
+.verse-trans{margin-top:1rem;padding-top:1rem;border-top:1px dashed var(--border);
+  font-size:1.05rem;text-align:left}
+.verse-vigraha{margin-top:.9rem;padding:.8rem 1rem;background:#f7f1e3;border-radius:8px;text-align:left}
+.verse-vigraha .lbl{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.3rem}
+.verse-vigraha .deva{font-size:1.15rem;line-height:2}
+.vig-iast{font-style:italic;color:var(--muted);font-size:.9rem;margin-top:.3rem}
+.trans-label{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.2rem}
+.lang-mr{margin-top:.7rem}
+body[data-lang="en"] .lang-mr{display:none}
+body[data-lang="mr"] .lang-en{display:none}
+.langset{display:flex;gap:.25rem;background:var(--accent-soft);border-radius:20px;padding:.2rem}
+.langset button{border:0;background:transparent;border-radius:14px;padding:.25rem .7rem;
+  font-size:.8rem;cursor:pointer;color:var(--muted);font-family:inherit}
+.langset button.on{background:var(--card);color:var(--accent);font-weight:bold;
+  box-shadow:0 1px 3px rgba(0,0,0,.12)}
+h1{font-size:1.9rem;margin:.4rem 0 .2rem}
+h2{font-size:1.3rem;color:var(--accent);margin:2.2rem 0 .8rem;
+  padding-bottom:.3rem;border-bottom:2px solid var(--accent-soft)}
+.meta{color:var(--muted);font-size:.95rem}
+.word{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.1rem;margin:0 0 .9rem}
+.word-head{display:flex;align-items:baseline;gap:.8rem;flex-wrap:wrap}
+.word-deva{font-size:1.35rem;font-weight:bold;color:var(--accent)}
+.word-iast{font-style:italic;color:var(--muted)}
+.word-grammar{display:inline-block;font-size:.8rem;background:var(--accent-soft);
+  color:#7a4a12;border-radius:20px;padding:.1rem .7rem;margin:.5rem 0}
+.word-meaning{margin:.4rem 0}
+.word-form{font-size:.85rem;color:var(--muted);font-style:italic}
+.word-usage{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin-top:.7rem}
+.word-usage .deva{font-size:1.1rem}
+.usage-iast{font-style:italic;color:var(--muted);font-size:.92rem}
+.usage-meaning{font-size:.95rem}
+.word-xref{font-size:.85rem;color:var(--muted);margin-top:.5rem}
+.commentary{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.2rem;margin:0 0 .9rem}
+.commentary .src{font-weight:bold;color:var(--accent);font-size:.95rem;
+  text-transform:uppercase;letter-spacing:.04em}
+.stotra-card{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:12px;padding:1.4rem;margin:0 0 1rem;text-decoration:none;color:var(--ink);
+  box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.stotra-card:hover{border-color:var(--accent)}
+.stotra-card h3{margin:0 0 .2rem;font-size:1.4rem;color:var(--accent)}
+.stotra-card .deva{font-size:1.2rem;color:var(--muted)}
+.verse-link{display:flex;gap:1rem;align-items:baseline;background:var(--card);
+  border:1px solid var(--border);border-radius:10px;padding:.9rem 1.1rem;
+  margin:0 0 .7rem;text-decoration:none;color:var(--ink)}
+.verse-link:hover{border-color:var(--accent)}
+.verse-num{font-weight:bold;color:var(--accent);min-width:4.5rem;flex-shrink:0}
+.verse-first{font-size:1.05rem}
+.pagenav{display:grid;grid-template-columns:1fr 1fr;gap:.8rem;margin-top:2.5rem}
+.pagenav a{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:10px;padding:.8rem 1rem;text-decoration:none;color:var(--ink)}
+.pagenav a:hover{border-color:var(--accent)}
+.pagenav .lbl{font-size:.8rem;color:var(--muted);text-transform:uppercase;letter-spacing:.05em}
+.pagenav .next{text-align:right}
+.footer{margin-top:3rem;padding-top:1rem;border-top:1px solid var(--border);
+  color:var(--muted);font-size:.85rem;text-align:center}
+.catch{font-size:1.25rem;color:var(--accent);margin:2.2rem 0 .7rem;
+  padding-bottom:.25rem;border-bottom:2px solid var(--accent-soft)}
+.libsearch{position:sticky;top:0;background:var(--paper);padding:.7rem 0 .4rem;z-index:5}
+.libsearch input{width:100%;font-family:inherit;font-size:1.05rem;padding:.7rem 1rem;
+  border:1px solid var(--border);border-radius:24px;background:var(--card);color:var(--ink)}
+.libsearch input:focus{outline:none;border-color:var(--accent)}
+.librow{display:flex;align-items:center;gap:.6rem;margin-top:.5rem;flex-wrap:wrap}
+.libfilters{display:flex;gap:.5rem;flex-wrap:wrap;margin-top:.5rem}
+.libfilters select{font-family:inherit;font-size:.9rem;padding:.4rem .6rem;
+  border:1px solid var(--border);border-radius:16px;background:var(--card);color:var(--ink)}
+.libfilters select:focus{outline:none;border-color:var(--accent)}
+.libcount{font-size:.85rem;color:var(--muted)}
+.libclear{border:1px solid var(--border);background:var(--card);border-radius:16px;
+  padding:.25rem .8rem;font-size:.85rem;cursor:pointer;color:var(--muted);font-family:inherit}
+.libclear:hover{color:var(--accent);border-color:var(--accent)}
+.catchips{display:flex;flex-wrap:wrap;gap:.45rem;margin:.9rem 0 .4rem}
+.catchips a{font-size:.85rem;text-decoration:none;color:var(--ink);background:var(--card);
+  border:1px solid var(--border);border-radius:18px;padding:.28rem .8rem}
+.catchips a:hover{border-color:var(--accent);color:var(--accent)}
+.catchips a .n{color:var(--muted);font-size:.78rem}
+.catdesc{font-size:.92rem;color:var(--muted);margin:-.4rem 0 .8rem}
+.libnoresults{display:none;background:var(--card);border:1px solid var(--border);
+  border-radius:12px;padding:1.5rem;text-align:center;color:var(--muted);margin-top:1rem}
+.hide{display:none!important}
+@media (max-width:600px){ .verse-deva{font-size:1.35rem} h1{font-size:1.5rem} }
+@media print{ .apphead,.pagenav{display:none} }
+.jayjay{text-align:center;color:var(--accent);font-size:1.2rem;letter-spacing:.02em;margin:.2rem 0 1.1rem}
+.jayjay.end{margin:2rem 0 1rem}
+.goto{display:flex;gap:.5rem;align-items:center;flex-wrap:wrap;margin:.9rem 0 .4rem;font-size:.92rem;color:var(--muted)}
+.goto select,.goto input{font:inherit;font-size:.92rem;padding:.2rem .5rem;border:1px solid var(--border);border-radius:8px;background:var(--card);color:var(--ink)}
+.goto input{width:4.5rem}.goto button{font:inherit;font-size:.88rem;border:0;border-radius:14px;padding:.25rem .9rem;background:var(--accent);color:#fff;cursor:pointer}
+body[data-lang="both"] .goto .bl-mr{display:inline;margin:0}body[data-lang="both"] .goto .bl-mr::before{content:" / ";opacity:.6}
+body[data-lang="both"] .verse-num .bl-mr,body[data-lang="both"] .meta .bl-mr{display:inline;margin-top:0}
+body[data-lang="both"] .verse-num .bl-mr::before,body[data-lang="both"] .meta .bl-mr::before{content:" / ";font-weight:normal;opacity:.6}
+body[data-lang="both"] .tag .bl-mr,body[data-lang="both"] .toc a .bl-mr{display:inline;margin:0}
+body[data-lang="both"] .tag .bl-mr::before,body[data-lang="both"] .toc a .bl-mr::before{content:" / ";opacity:.6}
+body[data-lang="both"] .verse-link{flex-wrap:wrap;row-gap:.3rem}body[data-lang="both"] .verse-link .verse-num{min-width:0}
+body[data-lang="both"] .verse-link>span:last-child{flex:1 1 16rem}
+/*CSS-POLISH-2*/body[data-lang="both"] .bl-mr{display:block;margin-top:.12em}/*CSS-BLOCK*/</style>
+</head>
+<body data-lang="both">
+<div class="wrap">
+<div class="apphead">
+  <a class="brand" href="../index.html"><span>&#x1FA94;</span> <span class="bl-en lang-en">Sanskrit Stotras</span><span class="bl-mr lang-mr">संस्कृत स्तोत्रे</span></a>
+  <div class="langset" role="group" aria-label="Language">
+    <button type="button" data-setlang="en">EN</button><button type="button" data-setlang="both" class="on">EN + मराठी</button><button type="button" data-setlang="mr">मराठी</button>
+  </div>
+</div>
+<div class="jayjay deva">॥ श्रीगुरुभ्यो नमः ॥</div>
+
+<section class="view active" id="stotra-ekashloki-navagraha-stotram" data-title="Ekashloki Navagraha Stotram — Sanskrit Stotras">
+<div class="topbar">
+  <a class="crumb" href="../index.html"><span class="bl-en lang-en">Library</span><span class="bl-mr lang-mr">ग्रंथालय</span></a><span>&rsaquo;</span>
+  <span class="here"><span class="bl-en lang-en">Ekashloki Navagraha Stotram</span><span class="bl-mr lang-mr">एकश्लोकीनवग्रहस्तोत्रम्</span></span>
+</div>
+<h1><span class="bl-en lang-en">Ekashloki Navagraha Stotram</span><span class="bl-mr lang-mr">एकश्लोकीनवग्रहस्तोत्रम्</span></h1>
+<div class="deva" style="font-size:1.4rem;color:var(--muted)">एकश्लोकीनवग्रहस्तोत्रम्</div>
+<p class="meta"><span class="bl-en lang-en">Morning &amp; Daily Essentials · Source: Traditional (sanskritdocuments.org, doc_z_misc_navagraha) · 1 verses</span><span class="bl-mr lang-mr">सकाळची आणि दैनंदिन स्तोत्रे · स्रोत: Traditional (sanskritdocuments.org, doc_z_misc_navagraha) · 1 श्लोक</span></p>
+<p>The Ekashloki Navagraha Stotram packs the whole nine-planet propitiation into one verse — the shortest complete navagraha stotra in the tradition, and a classic of the morning round. Instead of painting each planet, it seats each one in a centre of the subtle body: the Sun at the mūlādhāra, the Moon at the svādhiṣṭhāna, Mars at the maṇipūra, Mercury in the heart, Jupiter at the throat, Venus between the brows, Saturn at the cranial apex, and Rāhu, Ketu and Gulika in the vital points of the channels — and then bows to them all, every day, for the sake of long life.</p><p>The nine are named through descriptive epithets rather than their common names — the thousand-rayed one (Sun), the husband of the stars (Moon), the earth-born (Mars), the lord of speech (Jupiter), the delight of Bhṛgu (Venus), the son of the day-jewel (Saturn) — a naming style straight from jyotiṣa, where planets are invoked by what they are, not merely what they are called. The closing &#x27;nityaṃ namāmy āyuṣe&#x27; — I bow always, for long life — makes its purpose explicit: this is a daily protective salutation, one breath long.</p>
+<h2 ><span class="lang-en">Verses</span><span class="lang-mr"><br>श्लोक</span></h2>
+
+<a class="verse-link" href="#verse-ekashloki-navagraha-stotram-1">
+  <span class="verse-num"><span class="bl-en lang-en">Verse 1</span><span class="bl-mr lang-mr">श्लोक 1</span></span>
+  <span class="deva verse-first">आधारे प्रथमे सहस्रकिरणं ताराधवं स्वाश्रये</span>
+</a>
+</section>
+
+<section class="view" id="verse-ekashloki-navagraha-stotram-1" data-title="Verse 1 — Ekashloki Navagraha Stotram">
+<div class="topbar">
+  <a class="crumb" href="../index.html"><span class="bl-en lang-en">Library</span><span class="bl-mr lang-mr">ग्रंथालय</span></a><span>&rsaquo;</span>
+  <a class="crumb" href="#stotra-ekashloki-navagraha-stotram"><span class="bl-en lang-en">Ekashloki Navagraha Stotram</span><span class="bl-mr lang-mr">एकस्ह्लोकि नवग्रह स्तोत्रम</span></a><span>&rsaquo;</span>
+  <span class="here"><span class="bl-en lang-en">Verse 1</span><span class="bl-mr lang-mr">श्लोक 1</span></span>
+</div>
+<h1><span class="bl-en lang-en">Verse 1</span><span class="bl-mr lang-mr">श्लोक 1</span> <span class="meta">of 1</span></h1>
+<div class="verse-block">
+  <div class="deva verse-deva">आधारे प्रथमे सहस्रकिरणं ताराधवं स्वाश्रये<br>माहेयं मणिपूरके हृदि बुधं कण्ठे च वाचस्पतिम् ।<br>भ्रूमध्ये भृगुनन्दनं दिनमणेः पुत्रं त्रिकूटस्थले<br>नाडीमर्मसु राहु-केतु-गुलिकान्नित्यं नमाम्यायुषे ॥</div>
+  <div class="verse-iast">ādhāre prathame sahasra-kiraṇaṃ tārādhavaṃ svāśraye<br>māheyaṃ maṇi-pūrake hṛdi budhaṃ kaṇṭhe cha vāchas-patim |<br>bhrū-madhye bhṛigu-nandanaṃ dina-maṇeḥ putraṃ trikūṭa-sthale<br>nāḍī-marmasu rāhu-ketu-gulikān nityaṃ namāmy āyuṣe ||</div>
+  <div class="verse-vigraha"><div class="lbl"><span class="bl-en lang-en">सन्धिविग्रह · sandhi-vigraha (word by word)</span><span class="bl-mr lang-mr">सन्धिविग्रह · संधी सोडवून शब्दशः</span></div><div class="deva">आधारे प्रथमे सहस्र-किरणं तारा-धवं स्व-आश्रये<br>माहेयं मणि-पूरके हृदि बुधं कण्ठे च वाचः-पतिम् ।<br>भ्रू-मध्ये भृगु-नन्दनं दिन-मणेः पुत्रं त्रि-कूट-स्थले<br>नाडी-मर्मसु राहु-केतु-गुलिकान् नित्यं नमामि आयुषे ॥</div><div class="vig-iast">ādhāre prathame sahasra-kiraṇaṃ tārā-dhavaṃ sva-āśraye<br>māheyaṃ maṇi-pūrake hṛdi budhaṃ kaṇṭhe cha vāchaḥ-patim |<br>bhrū-madhye bhṛigu-nandanaṃ dina-maṇeḥ putraṃ tri-kūṭa-sthale<br>nāḍī-marmasu rāhu-ketu-gulikān nityaṃ namāmi āyuṣe ||</div></div>
+  <div class="verse-vigraha"><div class="lbl"><span class="bl-en lang-en">अन्वय · anvaya (prose order)</span><span class="bl-mr lang-mr">अन्वय · गद्य क्रम</span></div><div class="deva">आधारे प्रथमे सहस्र-किरणं तारा-धवं स्व-आश्रये माहेयं मणि-पूरके हृदि बुधं कण्ठे च वाचः-पतिम् । भ्रू-मध्ये भृगु-नन्दनं दिन-मणेः पुत्रं त्रि-कूट-स्थले नाडी-मर्मसु राहु-केतु-गुलिकान् नित्यं नमामि आयुषे ।</div><div class="vig-iast">ādhāre prathame sahasra-kiraṇaṃ tārā-dhavaṃ sva-āśraye māheyaṃ maṇi-pūrake hṛdi budhaṃ kaṇṭhe ca vācaḥ-patim । bhrū-madhye bhṛgu-nandanaṃ dina-maṇeḥ putraṃ tri-kūṭa-sthale nāḍī-marmasu rāhu-ketu-gulikān nityaṃ namāmi āyuṣe ।</div></div>
+  <div class="verse-trans"><div class="lang-en"><div class="trans-label">English</div><p>The thousand-rayed one at the first support, the husband of the stars in one&#x27;s own seat; the earth-born at the maṇipūra, Budha in the heart, and the lord of speech at the throat; the delight of Bhṛgu between the brows, the son of the day-jewel at the place of the three peaks; Rāhu, Ketu and Gulika in the vital points of the channels — to them I bow always, for the sake of long life.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>पहिल्या आधारात (मूलाधारात) सहस्रकिरणाला (सूर्याला), स्वाश्रयात (स्वाधिष्ठानात) ताराधवाला (चंद्राला); मणिपूरकात माहेयाला (मंगळाला), हृदयात बुधाला आणि कंठात वाचस्पतीला (गुरूला); भ्रूमध्ये भृगुनंदनाला (शुक्राला), त्रिकूटस्थली दिनमणीच्या पुत्राला (शनीला); नाडीमर्मांमध्ये राहू-केतू-गुलिकांना — त्यांना मी नित्य आयुष्यासाठी नमस्कार करतो.</p></div></div>
+</div>
+
+<h2><span class="bl-en lang-en">Word by word</span><span class="bl-mr lang-mr">शब्दार्थ</span></h2>
+
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">आधार</span>
+    <span class="word-iast">ādhāra</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">noun · masculine · locative singular</span><span class="bl-mr lang-mr">नाम · पुल्लिंगी · सप्तमी एकवचन</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: आधारे — locative singular; आ + √धृ (&#x27;to hold&#x27;) + घञ्</span><span class="bl-mr lang-mr">या श्लोकात: आधारे — locative singular; आ + √धृ (&#x27;to hold&#x27;) + घञ्</span></div>
+  <p class="word-meaning lang-en">support, seat, station — here the first of the subtle-body centres (mūlādhāra)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>आधार, स्थान — येथे सूक्ष्मशरीरातील पहिले केंद्र (मूलाधार)</p>
+  <div class="word-usage">
+    <div class="deva">योगशास्त्रे षट् आधाराः वर्णिताः सन्ति।</div>
+    <div class="usage-iast">yoga-śāstre ṣaṭ ādhārāḥ varṇitāḥ santi.</div>
+    <div class="usage-meaning lang-en">In the science of yoga six supports (chakras) are described.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>योगशास्त्रात सहा आधार (चक्रे) वर्णन केलेली आहेत.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">प्रथम</span>
+    <span class="word-iast">prathama</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">adjective · masculine · locative singular</span><span class="bl-mr lang-mr">विशेषण · पुल्लिंगी · सप्तमी एकवचन</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: प्रथमे — locative singular of प्रथम, agreeing with आधारे</span><span class="bl-mr lang-mr">या श्लोकात: प्रथमे — locative singular of प्रथम, agreeing with आधारे</span></div>
+  <p class="word-meaning lang-en">first, foremost</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>पहिला, प्रथम</p>
+  <div class="word-usage">
+    <div class="deva">प्रथमे वर्षे संस्कृतं पठति।</div>
+    <div class="usage-iast">prathame varṣe saṃskṛitaṃ paṭhati.</div>
+    <div class="usage-meaning lang-en">He studies Sanskrit in the first year.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>तो पहिल्या वर्षी संस्कृत शिकतो.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">सहस्रकिरण</span>
+    <span class="word-iast">sahasra-kiraṇa</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">adjective · masculine · accusative singular</span><span class="bl-mr lang-mr">विशेषण · पुल्लिंगी · द्वितीया एकवचन</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: सहस्रकिरणं — accusative singular; सहस्र (&#x27;thousand&#x27;) + किरण (&#x27;ray&#x27;)</span><span class="bl-mr lang-mr">या श्लोकात: सहस्रकिरणं — accusative singular; सहस्र (&#x27;thousand&#x27;) + किरण (&#x27;ray&#x27;)</span></div>
+  <p class="word-meaning lang-en">thousand-rayed — an epithet of Sūrya, the Sun</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>सहस्रकिरण — सूर्याचे विशेषण</p>
+  <div class="word-usage">
+    <div class="deva">प्रातःकाले सहस्रकिरणः उदेति।</div>
+    <div class="usage-iast">prātaḥ-kāle sahasra-kiraṇaḥ udeti.</div>
+    <div class="usage-meaning lang-en">In the morning the thousand-rayed one rises.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>सकाळी सहस्रकिरण उगवतो.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">ताराधव</span>
+    <span class="word-iast">tārā-dhava</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">noun · masculine · accusative singular</span><span class="bl-mr lang-mr">नाम · पुल्लिंगी · द्वितीया एकवचन</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: ताराधवं — accusative singular; तारा (&#x27;star&#x27;) + धव (&#x27;husband, lord&#x27;)</span><span class="bl-mr lang-mr">या श्लोकात: ताराधवं — accusative singular; तारा (&#x27;star&#x27;) + धव (&#x27;husband, lord&#x27;)</span></div>
+  <p class="word-meaning lang-en">husband/lord of the stars — an epithet of Chandra, the Moon</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>तारांचा पती — चंद्राचे विशेषण</p>
+  <div class="word-usage">
+    <div class="deva">रात्रौ ताराधवः आकाशे शोभते।</div>
+    <div class="usage-iast">rātrau tārādhavaḥ ākāśe śobhate.</div>
+    <div class="usage-meaning lang-en">At night the lord of the stars shines in the sky.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>रात्री ताराधव आकाशात शोभतो.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">स्वाश्रय</span>
+    <span class="word-iast">sva-āśraya</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">noun · masculine · locative singular</span><span class="bl-mr lang-mr">नाम · पुल्लिंगी · सप्तमी एकवचन</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: स्वाश्रये — locative singular; स्व (&#x27;own&#x27;) + आश्रय (&#x27;seat, abode&#x27;)</span><span class="bl-mr lang-mr">या श्लोकात: स्वाश्रये — locative singular; स्व (&#x27;own&#x27;) + आश्रय (&#x27;seat, abode&#x27;)</span></div>
+  <p class="word-meaning lang-en">one&#x27;s own seat/abode — the svādhiṣṭhāna centre, the Moon&#x27;s station</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>स्वतःचे स्थान — स्वाधिष्ठान चक्र, चंद्राचे स्थान</p>
+  <div class="word-usage">
+    <div class="deva">प्रत्येकः स्वाश्रये सुखी भवति।</div>
+    <div class="usage-iast">pratyekaḥ svāśraye sukhī bhavati.</div>
+    <div class="usage-meaning lang-en">Everyone is happy in his own abode.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>प्रत्येक जण स्वतःच्या ठिकाणी सुखी असतो.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">माहेय</span>
+    <span class="word-iast">māheya</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">noun · masculine · accusative singular</span><span class="bl-mr lang-mr">नाम · पुल्लिंगी · द्वितीया एकवचन</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: माहेयं — accusative singular; मही (&#x27;earth&#x27;) + ढेय् (suffix of descent)</span><span class="bl-mr lang-mr">या श्लोकात: माहेयं — accusative singular; मही (&#x27;earth&#x27;) + ढेय् (प्रत्यय descent चे)</span></div>
+  <p class="word-meaning lang-en">son of the earth — Maṅgala (Mars), born of Bhūmi</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>पृथ्वीचा पुत्र — मंगळ (भूमीपासून जन्मलेला)</p>
+  <div class="word-usage">
+    <div class="deva">माहेयः रक्तवर्णः इति ज्योतिषे उच्यते।</div>
+    <div class="usage-iast">māheyaḥ rakta-varṇaḥ iti jyotiṣe ucyate.</div>
+    <div class="usage-meaning lang-en">The earth-born is said in astrology to be red-coloured.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>ज्योतिषात माहेय तांबड्या रंगाचा म्हटला आहे.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">मणिपूरक</span>
+    <span class="word-iast">maṇi-pūraka</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">noun · masculine · locative singular</span><span class="bl-mr lang-mr">नाम · पुल्लिंगी · सप्तमी एकवचन</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: मणिपूरके — locative singular; मणि (&#x27;jewel&#x27;) + पूरक (&#x27;filling&#x27;)</span><span class="bl-mr lang-mr">या श्लोकात: मणिपूरके — locative singular; मणि (&#x27;jewel&#x27;) + पूरक (&#x27;filling&#x27;)</span></div>
+  <p class="word-meaning lang-en">the maṇipūra chakra, the navel-centre, Mars&#x27;s station</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>मणिपूर चक्र — नाभिकेंद्र, मंगळाचे स्थान</p>
+  <div class="word-usage">
+    <div class="deva">मणिपूरके वह्निः तिष्ठति इति योगिनः वदन्ति।</div>
+    <div class="usage-iast">maṇipūrake vahniḥ tiṣṭhati iti yoginaḥ vadanti.</div>
+    <div class="usage-meaning lang-en">The yogis say that fire dwells at the maṇipūra.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>योगी म्हणतात की मणिपूरकात अग्नी राहतो.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">हृद्</span>
+    <span class="word-iast">hṛid</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">noun · neuter · locative singular</span><span class="bl-mr lang-mr">नाम · नपुंसकलिंगी · सप्तमी एकवचन</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: हृदि — locative singular of हृद् (&#x27;heart&#x27;)</span><span class="bl-mr lang-mr">या श्लोकात: हृदि — locative singular of हृद् (&#x27;heart&#x27;)</span></div>
+  <p class="word-meaning lang-en">in the heart — the anāhata centre, Mercury&#x27;s station</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>हृदयात — अनाहत केंद्र, बुधाचे स्थान</p>
+  <div class="word-usage">
+    <div class="deva">हृदि प्रेम तिष्ठति।</div>
+    <div class="usage-iast">hṛidi prema tiṣṭhati.</div>
+    <div class="usage-meaning lang-en">Love dwells in the heart.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>हृदयात प्रेम राहते.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">बुध</span>
+    <span class="word-iast">budha</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">noun · masculine · accusative singular</span><span class="bl-mr lang-mr">नाम · पुल्लिंगी · द्वितीया एकवचन</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: बुधं — accusative singular</span><span class="bl-mr lang-mr">या श्लोकात: बुधं — accusative singular</span></div>
+  <p class="word-meaning lang-en">Budha — Mercury, the planet of intellect</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>बुध — बुद्धीचा ग्रह</p>
+  <div class="word-usage">
+    <div class="deva">बुधः बुद्धेः कारकः इति ज्योतिषम्।</div>
+    <div class="usage-iast">budhaḥ buddheḥ kārakaḥ iti jyotiṣam.</div>
+    <div class="usage-meaning lang-en">According to astrology, Mercury signifies intellect.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>ज्योतिषानुसार बुध बुद्धीचा कारक आहे.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">कण्ठ</span>
+    <span class="word-iast">kaṇṭha</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">noun · masculine · locative singular</span><span class="bl-mr lang-mr">नाम · पुल्लिंगी · सप्तमी एकवचन</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: कण्ठे — locative singular</span><span class="bl-mr lang-mr">या श्लोकात: कण्ठे — locative singular</span></div>
+  <p class="word-meaning lang-en">at the throat — the viśuddha centre, Jupiter&#x27;s station</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>कंठात — विशुद्ध केंद्र, गुरूचे स्थान</p>
+  <div class="word-usage">
+    <div class="deva">कण्ठे शब्दः उत्पद्यते।</div>
+    <div class="usage-iast">kaṇṭhe śabdaḥ utpadyate.</div>
+    <div class="usage-meaning lang-en">Sound is produced at the throat.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>कंठात शब्द निर्माण होतो.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">वाचस्पति</span>
+    <span class="word-iast">vāchas-pati</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">noun · masculine · accusative singular</span><span class="bl-mr lang-mr">नाम · पुल्लिंगी · द्वितीया एकवचन</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: वाचस्पतिम् — accusative singular; वाच् (&#x27;speech&#x27;) + पति (&#x27;lord&#x27;)</span><span class="bl-mr lang-mr">या श्लोकात: वाचस्पतिम् — accusative singular; वाच् (&#x27;speech&#x27;) + पति (&#x27;lord&#x27;)</span></div>
+  <p class="word-meaning lang-en">lord of speech — Bṛhaspati, Jupiter, the guru of the gods</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>वाणीचा स्वामी — बृहस्पती, गुरू, देवांचा गुरू</p>
+  <div class="word-usage">
+    <div class="deva">वाचस्पतिः देवानां गुरुः अस्ति।</div>
+    <div class="usage-iast">vāchas-patiḥ devānāṃ guruḥ asti.</div>
+    <div class="usage-meaning lang-en">The lord of speech is the guru of the gods.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>वाचस्पती हा देवांचा गुरू आहे.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">भ्रूमध्य</span>
+    <span class="word-iast">bhrū-madhya</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">noun · neuter · locative singular</span><span class="bl-mr lang-mr">नाम · नपुंसकलिंगी · सप्तमी एकवचन</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: भ्रूमध्ये — locative singular; भ्रू (&#x27;eyebrow&#x27;) + मध्य (&#x27;middle&#x27;)</span><span class="bl-mr lang-mr">या श्लोकात: भ्रूमध्ये — locative singular; भ्रू (&#x27;eyebrow&#x27;) + मध्य (&#x27;middle&#x27;)</span></div>
+  <p class="word-meaning lang-en">between the eyebrows — the ājñā centre, Venus&#x27;s station</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>भ्रूमध्ये — आज्ञा चक्र, शुक्राचे स्थान</p>
+  <div class="word-usage">
+    <div class="deva">ध्याने भ्रूमध्ये दृष्टिः स्थाप्यते।</div>
+    <div class="usage-iast">dhyāne bhrū-madhye dṛiṣṭiḥ sthāpyate.</div>
+    <div class="usage-meaning lang-en">In meditation the gaze is fixed between the brows.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>ध्यानात दृष्टी भ्रूमध्ये ठेवली जाते.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">भृगुनन्दन</span>
+    <span class="word-iast">bhṛigu-nandana</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">noun · masculine · accusative singular</span><span class="bl-mr lang-mr">नाम · पुल्लिंगी · द्वितीया एकवचन</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: भृगुनन्दनं — accusative singular; भृगु + नन्दन (&#x27;delight, son&#x27;)</span><span class="bl-mr lang-mr">या श्लोकात: भृगुनन्दनं — accusative singular; भृगु + नन्दन (&#x27;delight, son&#x27;)</span></div>
+  <p class="word-meaning lang-en">delight of Bhṛgu — Śukra (Venus), son of the sage Bhṛgu</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>भृगूंचा आनंद — शुक्र, भृगु ऋषींचा पुत्र</p>
+  <div class="word-usage">
+    <div class="deva">भृगुनन्दनः दैत्यानां गुरुः अस्ति।</div>
+    <div class="usage-iast">bhṛigu-nandanaḥ daityānāṃ guruḥ asti.</div>
+    <div class="usage-meaning lang-en">The delight of Bhṛgu is the guru of the asuras.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>भृगुनंदन हा दैत्यांचा गुरू आहे.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">दिनमणि</span>
+    <span class="word-iast">dina-maṇi</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">noun · masculine · genitive singular</span><span class="bl-mr lang-mr">नाम · पुल्लिंगी · षष्ठी एकवचन</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: दिनमणेः — genitive singular; दिन (&#x27;day&#x27;) + मणि (&#x27;jewel&#x27;)</span><span class="bl-mr lang-mr">या श्लोकात: दिनमणेः — genitive singular; दिन (&#x27;day&#x27;) + मणि (&#x27;jewel&#x27;)</span></div>
+  <p class="word-meaning lang-en">jewel of the day — the Sun; &#x27;son of the day-jewel&#x27; is Saturn</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>दिवसाचा मणी — सूर्य; &#x27;दिनमणीचा पुत्र&#x27; म्हणजे शनी</p>
+  <div class="word-usage">
+    <div class="deva">दिनमणिः उदयति अस्तं च गच्छति।</div>
+    <div class="usage-iast">dina-maṇiḥ udayati astaṃ cha gachchhati.</div>
+    <div class="usage-meaning lang-en">The jewel of the day rises and sets.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>दिनमणी उगवतो आणि मावळतो.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">पुत्र</span>
+    <span class="word-iast">putra</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">noun · masculine · accusative singular</span><span class="bl-mr lang-mr">नाम · पुल्लिंगी · द्वितीया एकवचन</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: पुत्रं — accusative singular</span><span class="bl-mr lang-mr">या श्लोकात: पुत्रं — accusative singular</span></div>
+  <p class="word-meaning lang-en">son — here Saturn, son of the Sun (and Chhāyā)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>पुत्र — येथे शनी, सूर्याचा पुत्र</p>
+  <div class="word-usage">
+    <div class="deva">सूर्यस्य पुत्रः शनिः अस्ति।</div>
+    <div class="usage-iast">sūryasya putraḥ śaniḥ asti.</div>
+    <div class="usage-meaning lang-en">Saturn is the son of the Sun.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>शनी हा सूर्याचा पुत्र आहे.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">त्रिकूटस्थल</span>
+    <span class="word-iast">tri-kūṭa-sthala</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">noun · neuter · locative singular</span><span class="bl-mr lang-mr">नाम · नपुंसकलिंगी · सप्तमी एकवचन</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: त्रिकूटस्थले — locative singular; त्रि (&#x27;three&#x27;) + कूट (&#x27;peak&#x27;) + स्थल (&#x27;place&#x27;)</span><span class="bl-mr lang-mr">या श्लोकात: त्रिकूटस्थले — locative singular; त्रि (&#x27;three&#x27;) + कूट (&#x27;peak&#x27;) + स्थल (&#x27;place&#x27;)</span></div>
+  <p class="word-meaning lang-en">the place of the three peaks — the cranial apex (sahasrāra region), Saturn&#x27;s station</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>तीन शिखरांचे स्थान — कपालशिखर (सहस्रार प्रदेश), शनीचे स्थान</p>
+  <div class="word-usage">
+    <div class="deva">त्रिकूटस्थले सहस्रदलपद्मं वर्तते।</div>
+    <div class="usage-iast">tri-kūṭa-sthale sahasra-dala-padmaṃ vartate.</div>
+    <div class="usage-meaning lang-en">At the place of the three peaks is the thousand-petalled lotus.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>त्रिकूटस्थली सहस्रदल कमळ आहे.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">नाडीमर्मन्</span>
+    <span class="word-iast">nāḍī-marman</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">noun · neuter · locative plural</span><span class="bl-mr lang-mr">नाम · नपुंसकलिंगी · सप्तमी अनेकवचन</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: नाडीमर्मसु — locative plural; नाडी (&#x27;channel&#x27;) + मर्मन् (&#x27;vital point&#x27;)</span><span class="bl-mr lang-mr">या श्लोकात: नाडीमर्मसु — locative plural; नाडी (&#x27;channel&#x27;) + मर्मन् (&#x27;vital point&#x27;)</span></div>
+  <p class="word-meaning lang-en">in the vital points of the channels — the sensitive junctions of the subtle body</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>नाड्यांच्या मर्मस्थानांमध्ये — सूक्ष्मशरीराच्या संवेदनशील संधी</p>
+  <div class="word-usage">
+    <div class="deva">नाडीमर्मसु प्राणः सञ्चरति।</div>
+    <div class="usage-iast">nāḍī-marmasu prāṇaḥ sañcharati.</div>
+    <div class="usage-meaning lang-en">The life-breath moves in the vital points of the channels.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>नाडीमर्मांमध्ये प्राण संचार करतो.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">राहु</span>
+    <span class="word-iast">rāhu</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">noun · masculine · accusative singular</span><span class="bl-mr lang-mr">नाम · पुल्लिंगी · द्वितीया एकवचन</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: राहु — accusative singular (unchanged stem)</span><span class="bl-mr lang-mr">या श्लोकात: राहु — accusative singular (unchanged प्रातिपदिक)</span></div>
+  <p class="word-meaning lang-en">Rāhu — the ascending lunar node, the shadow-planet</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>राहू — छायाग्रह, ग्रहणाचा कारक</p>
+  <div class="word-usage">
+    <div class="deva">राहुः ग्रहणस्य कारणं भवति।</div>
+    <div class="usage-iast">rāhuḥ grahaṇasya kāraṇaṃ bhavati.</div>
+    <div class="usage-meaning lang-en">Rahu is the cause of the eclipse.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>राहू हा ग्रहणाचे कारण असतो.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">केतु</span>
+    <span class="word-iast">ketu</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">noun · masculine · accusative singular</span><span class="bl-mr lang-mr">नाम · पुल्लिंगी · द्वितीया एकवचन</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: केतु — accusative singular (unchanged stem)</span><span class="bl-mr lang-mr">या श्लोकात: केतु — accusative singular (unchanged प्रातिपदिक)</span></div>
+  <p class="word-meaning lang-en">Ketu — the descending lunar node, the shadow-planet</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>केतू — छायाग्रह, मोक्षाचा कारक मानला जातो</p>
+  <div class="word-usage">
+    <div class="deva">केतुः मोक्षस्य कारकः इति मन्यते।</div>
+    <div class="usage-iast">ketuḥ mokṣasya kārakaḥ iti manyate.</div>
+    <div class="usage-meaning lang-en">Ketu is considered to signify liberation.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>केतू मोक्षाचा कारक मानला जातो.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">गुलिक</span>
+    <span class="word-iast">gulika</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">noun · masculine · accusative plural</span><span class="bl-mr lang-mr">नाम · पुल्लिंगी · द्वितीया अनेकवचन</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: गुलिकान् — accusative plural</span><span class="bl-mr lang-mr">या श्लोकात: गुलिकान् — accusative plural</span></div>
+  <p class="word-meaning lang-en">Gulika (Māndi) — the upagraha, son of Saturn, invoked alongside Rāhu and Ketu</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>गुलिक (मांदी) — उपग्रह, शनीचा पुत्र, राहू-केतूंसोबत नमस्कारला जातो</p>
+  <div class="word-usage">
+    <div class="deva">गुलिकः उपग्रहेषु गणयते।</div>
+    <div class="usage-iast">gulikaḥ upagraheṣu gaṇayate.</div>
+    <div class="usage-meaning lang-en">Gulika is counted among the sub-planets.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>गुलिक उपग्रहांमध्ये गणला जातो.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">नित्य</span>
+    <span class="word-iast">nitya</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">adverb</span><span class="bl-mr lang-mr">क्रियाविशेषण</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: नित्यं — accusative neuter singular used adverbially</span><span class="bl-mr lang-mr">या श्लोकात: नित्यं — accusative neuter singular used adverbially</span></div>
+  <p class="word-meaning lang-en">always, daily, constantly</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>नित्य, रोज, सतत</p>
+  <div class="word-usage">
+    <div class="deva">सः नित्यं व्यायामं करोति।</div>
+    <div class="usage-iast">saḥ nityaṃ vyāyāmaṃ karoti.</div>
+    <div class="usage-meaning lang-en">He exercises daily.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>तो नित्य व्यायाम करतो.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">नम्</span>
+    <span class="word-iast">nam</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">verb · present · first person singular</span><span class="bl-mr lang-mr">क्रियापद · वर्तमानकाळ · प्रथम पुरुष एकवचन</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: नमामि — present · first person singular of √नम् (&#x27;to bow&#x27;)</span><span class="bl-mr lang-mr">या श्लोकात: नमामि — present · first person singular of √नम् (&#x27;to bow&#x27;)</span></div>
+  <p class="word-meaning lang-en">I bow, I salute</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>मी नमस्कार करतो</p>
+  <div class="word-usage">
+    <div class="deva">अहं गुरवे नमामि।</div>
+    <div class="usage-iast">ahaṃ gurave namāmi.</div>
+    <div class="usage-meaning lang-en">I bow to the guru.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>मी गुरूंना नमस्कार करतो.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">आयुस्</span>
+    <span class="word-iast">āyus</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">noun · neuter · dative singular</span><span class="bl-mr lang-mr">नाम · नपुंसकलिंगी · चतुर्थी एकवचन</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: आयुषे — dative singular of आयुस् (&#x27;life, lifespan&#x27;)</span><span class="bl-mr lang-mr">या श्लोकात: आयुषे — dative singular of आयुस् (&#x27;life, lifespan&#x27;)</span></div>
+  <p class="word-meaning lang-en">for the sake of life, for longevity — the purpose of the daily salutation</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>आयुष्यासाठी, दीर्घायुष्यासाठी — नित्य नमस्काराचा हेतू</p>
+  <div class="word-usage">
+    <div class="deva">दीर्घायुषे औषधं सेव्यते।</div>
+    <div class="usage-iast">dīrghāyuṣe auṣadhaṃ sevyate.</div>
+    <div class="usage-meaning lang-en">Medicine is taken for the sake of long life.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>दीर्घायुष्यासाठी औषध घेतले जाते.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">आधारे</span>
+    <span class="word-iast">ādhāra</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">noun · masculine · locative singular</span><span class="bl-mr lang-mr">नाम · पुल्लिंगी · सप्तमी एकवचन</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: आधारे</span><span class="bl-mr lang-mr">या श्लोकात: आधारे</span></div>
+  <p class="word-meaning lang-en">support, seat, station — here the first of the subtle-body centres (mūlādhāra)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>आधार, स्थान — येथे सूक्ष्मशरीरातील पहिले केंद्र (मूलाधार)</p>
+  <div class="word-usage">
+    <div class="deva">योगशास्त्रे षट् आधाराः वर्णिताः सन्ति।</div>
+    <div class="usage-iast">yoga-śāstre ṣaṭ ādhārāḥ varṇitāḥ santi.</div>
+    <div class="usage-meaning lang-en">In the science of yoga six supports (chakras) are described.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>योगशास्त्रात सहा आधार (चक्रे) वर्णन केलेली आहेत.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">प्रथमे</span>
+    <span class="word-iast">prathama</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">adjective · masculine · locative singular</span><span class="bl-mr lang-mr">विशेषण · पुल्लिंगी · सप्तमी एकवचन</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: प्रथमे</span><span class="bl-mr lang-mr">या श्लोकात: प्रथमे</span></div>
+  <p class="word-meaning lang-en">first, foremost</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>पहिला, प्रथम</p>
+  <div class="word-usage">
+    <div class="deva">प्रथमे वर्षे संस्कृतं पठति।</div>
+    <div class="usage-iast">prathame varṣe saṃskṛitaṃ paṭhati.</div>
+    <div class="usage-meaning lang-en">He studies Sanskrit in the first year.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>तो पहिल्या वर्षी संस्कृत शिकतो.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">बुधं</span>
+    <span class="word-iast">budha</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">noun · masculine · accusative singular</span><span class="bl-mr lang-mr">नाम · पुल्लिंगी · द्वितीया एकवचन</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: बुधं</span><span class="bl-mr lang-mr">या श्लोकात: बुधं</span></div>
+  <p class="word-meaning lang-en">Budha — Mercury, the planet of intellect</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>बुध — बुद्धीचा ग्रह</p>
+  <div class="word-usage">
+    <div class="deva">बुधः बुद्धेः कारकः इति ज्योतिषम्।</div>
+    <div class="usage-iast">budhaḥ buddheḥ kārakaḥ iti jyotiṣam.</div>
+    <div class="usage-meaning lang-en">According to astrology, Mercury signifies intellect.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>ज्योतिषानुसार बुध बुद्धीचा कारक आहे.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">पुत्रं</span>
+    <span class="word-iast">putra</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">noun · masculine · accusative singular</span><span class="bl-mr lang-mr">नाम · पुल्लिंगी · द्वितीया एकवचन</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: पुत्रं</span><span class="bl-mr lang-mr">या श्लोकात: पुत्रं</span></div>
+  <p class="word-meaning lang-en">son — here Saturn, son of the Sun (and Chhāyā)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>पुत्र — येथे शनी, सूर्याचा पुत्र</p>
+  <div class="word-usage">
+    <div class="deva">सूर्यस्य पुत्रः शनिः अस्ति।</div>
+    <div class="usage-iast">sūryasya putraḥ śaniḥ asti.</div>
+    <div class="usage-meaning lang-en">Saturn is the son of the Sun.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>शनी हा सूर्याचा पुत्र आहे.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">कण्ठे</span>
+    <span class="word-iast">kaṇṭha</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">noun · masculine · locative singular</span><span class="bl-mr lang-mr">नाम · पुल्लिंगी · सप्तमी एकवचन</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: कण्ठे</span><span class="bl-mr lang-mr">या श्लोकात: कण्ठे</span></div>
+  <p class="word-meaning lang-en">at the throat — the viśuddha centre, Jupiter&#x27;s station</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>कंठात — विशुद्ध केंद्र, गुरूचे स्थान</p>
+  <div class="word-usage">
+    <div class="deva">कण्ठे शब्दः उत्पद्यते।</div>
+    <div class="usage-iast">kaṇṭhe śabdaḥ utpadyate.</div>
+    <div class="usage-meaning lang-en">Sound is produced at the throat.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>कंठात शब्द निर्माण होतो.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">गुलिकान्</span>
+    <span class="word-iast">gulika</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">noun · masculine · accusative plural</span><span class="bl-mr lang-mr">नाम · पुल्लिंगी · द्वितीया अनेकवचन</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: गुलिकान्</span><span class="bl-mr lang-mr">या श्लोकात: गुलिकान्</span></div>
+  <p class="word-meaning lang-en">Gulika (Māndi) — the upagraha, son of Saturn, invoked alongside Rāhu and Ketu</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>गुलिक (मांदी) — उपग्रह, शनीचा पुत्र, राहू-केतूंसोबत नमस्कारला जातो</p>
+  <div class="word-usage">
+    <div class="deva">गुलिकः उपग्रहेषु गणयते।</div>
+    <div class="usage-iast">gulikaḥ upagraheṣu gaṇayate.</div>
+    <div class="usage-meaning lang-en">Gulika is counted among the sub-planets.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>गुलिक उपग्रहांमध्ये गणला जातो.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">आयुषे</span>
+    <span class="word-iast">āyus</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">noun · neuter · dative singular</span><span class="bl-mr lang-mr">नाम · नपुंसकलिंगी · चतुर्थी एकवचन</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: आयुषे</span><span class="bl-mr lang-mr">या श्लोकात: आयुषे</span></div>
+  <p class="word-meaning lang-en">for the sake of life, for longevity — the purpose of the daily salutation</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>आयुष्यासाठी, दीर्घायुष्यासाठी — नित्य नमस्काराचा हेतू</p>
+  <div class="word-usage">
+    <div class="deva">दीर्घायुषे औषधं सेव्यते।</div>
+    <div class="usage-iast">dīrghāyuṣe auṣadhaṃ sevyate.</div>
+    <div class="usage-meaning lang-en">Medicine is taken for the sake of long life.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>दीर्घायुष्यासाठी औषध घेतले जाते.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">माहेयं</span>
+    <span class="word-iast">māheya</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">noun · masculine · accusative singular</span><span class="bl-mr lang-mr">नाम · पुल्लिंगी · द्वितीया एकवचन</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: माहेयं</span><span class="bl-mr lang-mr">या श्लोकात: माहेयं</span></div>
+  <p class="word-meaning lang-en">son of the earth — Maṅgala (Mars), born of Bhūmi</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>पृथ्वीचा पुत्र — मंगळ (भूमीपासून जन्मलेला)</p>
+  <div class="word-usage">
+    <div class="deva">माहेयः रक्तवर्णः इति ज्योतिषे उच्यते।</div>
+    <div class="usage-iast">māheyaḥ rakta-varṇaḥ iti jyotiṣe ucyate.</div>
+    <div class="usage-meaning lang-en">The earth-born is said in astrology to be red-coloured.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>ज्योतिषात माहेय तांबड्या रंगाचा म्हटला आहे.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">किरणं</span>
+    <span class="word-iast">kiraṇa</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">noun · masculine · accusative singular; second member of सहस्रकिरणं (&#x27;thousand-rayed&#x27;)</span><span class="bl-mr lang-mr">सहस्रकिरणं (thousand-rayed) चे नाम · पुल्लिंगी · द्वितीया एकवचन; द्वितीय घटक रूप</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: किरणं</span><span class="bl-mr lang-mr">या श्लोकात: किरणं</span></div>
+  <p class="word-meaning lang-en">a ray, a beam of light</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>किरण, प्रकाशाची शलाका</p>
+  <div class="word-usage">
+    <div class="deva">प्रातःकाले सूर्यस्य किरणाः धरां स्पृशन्ति।</div>
+    <div class="usage-iast">prātaḥ-kāle sūryasya kiraṇāḥ dharāṃ spṛiśanti.</div>
+    <div class="usage-meaning lang-en">In the morning the sun’s rays touch the earth.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>सकाळी सूर्याचे किरण पृथ्वीला स्पर्श करतात.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">तारा</span>
+    <span class="word-iast">tārā</span>
+  </div>
+  <div><span class="word-grammar">noun · feminine · stem form; first member of ताराधवं (&#x27;husband of the stars&#x27;, the Moon)</span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: तारा</span><span class="bl-mr lang-mr">या श्लोकात: तारा</span></div>
+  <p class="word-meaning lang-en">a star</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>तारा, नक्षत्र</p>
+  <div class="word-usage">
+    <div class="deva">रात्रौ आकाशे बहवः ताराः दृश्यन्ते।</div>
+    <div class="usage-iast">rātrau ākāśe bahavaḥ tārāḥ dṛiśyante.</div>
+    <div class="usage-meaning lang-en">At night many stars are seen in the sky.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>रात्री आकाशात अनेक तारे दिसतात.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">धवं</span>
+    <span class="word-iast">dhava</span>
+  </div>
+  <div><span class="word-grammar">noun · masculine · accusative singular; second member of ताराधवं (&#x27;husband of the stars&#x27;)</span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: धवं</span><span class="bl-mr lang-mr">या श्लोकात: धवं</span></div>
+  <p class="word-meaning lang-en">a husband, a lord — here the Moon as lord of the stars</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>पती, स्वामी — येथे तारांचा स्वामी असलेला चंद्र</p>
+  <div class="word-usage">
+    <div class="deva">धवः कुलस्य रक्षणं करोति।</div>
+    <div class="usage-iast">dhavaḥ kulasya rakṣaṇaṃ karoti.</div>
+    <div class="usage-meaning lang-en">The lord protects the family.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>स्वामी कुलाचे रक्षण करतो.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">पूरके</span>
+    <span class="word-iast">pūraka</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">noun · masculine · locative singular; second member of मणिपूरके (&#x27;at the jewel-filling&#x27;)</span><span class="bl-mr lang-mr">मणिपूरके (येथे jewel-filling) चे नाम · पुल्लिंगी · सप्तमी एकवचन; द्वितीय घटक रूप</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: पूरके</span><span class="bl-mr lang-mr">या श्लोकात: पूरके</span></div>
+  <p class="word-meaning lang-en">a filling, that which fills — here part of maṇipūra, the navel-centre</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>पूर्ण करणारा, पूरक — येथे मणिपूराचा भाग, नाभिकेंद्र</p>
+  <div class="word-usage">
+    <div class="deva">प्राणायामे पूरकः श्वासस्य पूर्वार्धम् उच्यते।</div>
+    <div class="usage-iast">prāṇāyāme pūrakaḥ śvāsasya pūrvārdham ucyate.</div>
+    <div class="usage-meaning lang-en">In prāṇāyāma, the inhalation is called the filling (pūraka).</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>प्राणायामात पूरक म्हणजे श्वासाचा पहिला भाग होय.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">वाचः</span>
+    <span class="word-iast">vāc</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">noun · feminine · genitive singular; first member of वाचस्पतिम् (&#x27;lord of speech&#x27;)</span><span class="bl-mr lang-mr">वाचस्पतिम् (स्वामी वाणी'चे') चे नाम · स्त्रीलिंगी · षष्ठी एकवचन; प्रथम घटक रूप</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: वाचः</span><span class="bl-mr lang-mr">या श्लोकात: वाचः</span></div>
+  <p class="word-meaning lang-en">of speech — here speech itself, whose lord is Bṛhaspati (Jupiter)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>वाणीची — येथे वाणी, जिचा स्वामी बृहस्पती (गुरू)</p>
+  <div class="word-usage">
+    <div class="deva">वाचः माधुर्येण जनाः प्रसन्नाः भवन्ति।</div>
+    <div class="usage-iast">vācaḥ mādhuryeṇa janāḥ prasannāḥ bhavanti.</div>
+    <div class="usage-meaning lang-en">People are pleased by the sweetness of speech.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>वाणीच्या मधुरतेने लोक प्रसन्न होतात.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">भ्रू</span>
+    <span class="word-iast">bhrū</span>
+  </div>
+  <div><span class="word-grammar">noun · feminine · stem form; first member of भ्रूमध्ये (&#x27;between the eyebrows&#x27;)</span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: भ्रू</span><span class="bl-mr lang-mr">या श्लोकात: भ्रू</span></div>
+  <p class="word-meaning lang-en">an eyebrow</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>भ्रू, भुई</p>
+  <div class="word-usage">
+    <div class="deva">क्रोधे भ्रुवौ संकोचिते भवतः।</div>
+    <div class="usage-iast">krodhe bhruvau saṃkocite bhavataḥ.</div>
+    <div class="usage-meaning lang-en">In anger the two eyebrows contract.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>रागात दोन्ही भ्रू आकुंचित होतात.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">भृगु</span>
+    <span class="word-iast">bhṛigu</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">proper noun · masculine · stem form; first member of भृगुनन्दनं (&#x27;delight of Bhṛgu&#x27;)</span><span class="bl-mr lang-mr">विशेषनाम · पुल्लिंगी · प्रातिपदिक रूप; प्रथम घटक भृगुनन्दनं चे ('आनंद Bhṛgu' चे)</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: भृगु</span><span class="bl-mr lang-mr">या श्लोकात: भृगु</span></div>
+  <p class="word-meaning lang-en">Bhṛgu — a great Vedic sage, father of Śukra (Venus)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>भृगु — महान वैदिक ऋषी, शुक्राचे पिता</p>
+  <div class="word-usage">
+    <div class="deva">भृगुः सप्तर्षिषु एकः अस्ति।</div>
+    <div class="usage-iast">bhṛiguḥ sapta-ṛṣiṣu ekaḥ asti.</div>
+    <div class="usage-meaning lang-en">Bhṛgu is one of the seven sages.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>भृगु सप्तर्षींपैकी एक आहेत.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">नन्दनं</span>
+    <span class="word-iast">nandana</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">noun · masculine · accusative singular; second member of भृगुनन्दनं (&#x27;delight of Bhṛgu&#x27;)</span><span class="bl-mr lang-mr">भृगुनन्दनं (आनंद Bhṛgu'चे') चे नाम · पुल्लिंगी · द्वितीया एकवचन; द्वितीय घटक रूप</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: नन्दनं</span><span class="bl-mr lang-mr">या श्लोकात: नन्दनं</span></div>
+  <p class="word-meaning lang-en">a son, a delight — here Śukra, the delight of Bhṛgu</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>पुत्र, आनंद — येथे शुक्र, भृगूंचा आनंद</p>
+  <div class="word-usage">
+    <div class="deva">पुत्रः पित्रोः नन्दनः भवति।</div>
+    <div class="usage-iast">putraḥ pitroḥ nandanaḥ bhavati.</div>
+    <div class="usage-meaning lang-en">A son is the delight of his parents.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>पुत्र हा आईवडिलांचा आनंद असतो.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">दिन</span>
+    <span class="word-iast">dina</span>
+  </div>
+  <div><span class="word-grammar">noun · masculine · stem form; first member of दिनमणेः (&#x27;of the jewel of the day&#x27;, the Sun)</span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: दिन</span><span class="bl-mr lang-mr">या श्लोकात: दिन</span></div>
+  <p class="word-meaning lang-en">a day</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>दिन, दिवस</p>
+  <div class="word-usage">
+    <div class="deva">सप्त दिनेषु एकं सप्ताहं भवति।</div>
+    <div class="usage-iast">sapta dineṣu ekaṃ saptāhaṃ bhavati.</div>
+    <div class="usage-meaning lang-en">Seven days make one week.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>सात दिवसांत एक आठवडा होतो.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">मणेः</span>
+    <span class="word-iast">maṇi</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">noun · feminine · genitive singular; second member of दिनमणेः (&#x27;of the day-jewel&#x27;, the Sun)</span><span class="bl-mr lang-mr">दिनमणेः ( चे day-jewel', सूर्य') चे नाम · स्त्रीलिंगी · षष्ठी एकवचन; द्वितीय घटक रूप</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: मणेः</span><span class="bl-mr lang-mr">या श्लोकात: मणेः</span></div>
+  <p class="word-meaning lang-en">of the jewel — here the day-jewel, the Sun, whose son is Saturn</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>मण्याची — येथे दिवसाचा मणी, सूर्य, ज्याचा पुत्र शनी</p>
+  <div class="word-usage">
+    <div class="deva">कण्ठे मणेः कान्तिः शोभते।</div>
+    <div class="usage-iast">kaṇṭhe maṇeḥ kāntiḥ śobhate.</div>
+    <div class="usage-meaning lang-en">The lustre of the jewel shines at the throat.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>गळ्यात मण्याची कांती शोभते.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">कूट</span>
+    <span class="word-iast">kūṭa</span>
+  </div>
+  <div><span class="word-grammar">noun · neuter · stem form; second member of त्रिकूटस्थले (&#x27;at the place of the three peaks&#x27;)</span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: कूट</span><span class="bl-mr lang-mr">या श्लोकात: कूट</span></div>
+  <p class="word-meaning lang-en">a peak, a summit</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>शिखर, कूट</p>
+  <div class="word-usage">
+    <div class="deva">हिमालयस्य कूटानि हिमेन आच्छादितानि।</div>
+    <div class="usage-iast">himālayasya kūṭāni himena ācchāditāni.</div>
+    <div class="usage-meaning lang-en">The peaks of the Himalayas are covered with snow.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>हिमालयाची शिखरे बर्फाने झाकलेली आहेत.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">स्थले</span>
+    <span class="word-iast">sthala</span>
+  </div>
+  <div><span class="word-grammar">noun · neuter · locative singular; third member of त्रिकूटस्थले (&#x27;at the place of the three peaks&#x27;)</span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: स्थले</span><span class="bl-mr lang-mr">या श्लोकात: स्थले</span></div>
+  <p class="word-meaning lang-en">at the place, the station — here the cranial apex, Saturn’s station</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>स्थानी — येथे कपालशिखर, शनीचे स्थान</p>
+  <div class="word-usage">
+    <div class="deva">तीर्थस्थले स्नानं पुण्यं भवति।</div>
+    <div class="usage-iast">tīrtha-sthale snānaṃ puṇyaṃ bhavati.</div>
+    <div class="usage-meaning lang-en">Bathing at a holy place brings merit.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>तीर्थस्थानी स्नान केल्याने पुण्य मिळते.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">नाडी</span>
+    <span class="word-iast">nāḍī</span>
+  </div>
+  <div><span class="word-grammar">noun · feminine · stem form; first member of नाडीमर्मसु (&#x27;in the vital points of the channels&#x27;)</span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: नाडी</span><span class="bl-mr lang-mr">या श्लोकात: नाडी</span></div>
+  <p class="word-meaning lang-en">a channel, a conduit — the subtle-body channels (iḍā, piṅgalā, suṣumnā)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>नाडी, सूक्ष्मशरीरातील प्राणवाहिनी (इडा, पिंगला, सुषुम्ना)</p>
+  <div class="word-usage">
+    <div class="deva">योगे नाडीशुद्धिः प्राणायामेन भवति।</div>
+    <div class="usage-iast">yoge nāḍī-śuddhiḥ prāṇāyāmena bhavati.</div>
+    <div class="usage-meaning lang-en">In yoga, purification of the channels comes through prāṇāyāma.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>योगात नाडीशुद्धी प्राणायामाने होते.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">मर्मसु</span>
+    <span class="word-iast">marman</span>
+  </div>
+  <div><span class="word-grammar">noun · neuter · locative plural; second member of नाडीमर्मसु (&#x27;in the vital points of the channels&#x27;)</span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: मर्मसु</span><span class="bl-mr lang-mr">या श्लोकात: मर्मसु</span></div>
+  <p class="word-meaning lang-en">in the vital points — the sensitive junctions of the body</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>मर्मस्थानांमध्ये — शरीराच्या संवेदनशील संधी</p>
+  <div class="word-usage">
+    <div class="deva">मर्मसु अभिघातः घातकः भवति।</div>
+    <div class="usage-iast">marmasu abhighātaḥ ghātakaḥ bhavati.</div>
+    <div class="usage-meaning lang-en">A blow to the vital points is fatal.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>मर्मस्थानांवर मार घातक ठरतो.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">केतु</span>
+    <span class="word-iast">ketu</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">proper noun (masculine)</span><span class="bl-mr lang-mr">विशेषनाम (पुल्लिंगी)</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: केतु</span><span class="bl-mr lang-mr">या श्लोकात: केतु</span></div>
+  <p class="word-meaning lang-en">Ketu — the descending lunar node (eclipse shadow)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>केतू</p>
+  <div class="word-usage">
+    <div class="deva">केतुः छायाग्रहः।</div>
+    <div class="usage-iast">ketuḥ chāyāgrahaḥ.</div>
+    <div class="usage-meaning lang-en">Ketu is a shadow planet.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>केतू छायाग्रह आहे.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">राहु</span>
+    <span class="word-iast">rāhu</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">proper noun (masculine)</span><span class="bl-mr lang-mr">विशेषनाम (पुल्लिंगी)</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: राहु</span><span class="bl-mr lang-mr">या श्लोकात: राहु</span></div>
+  <p class="word-meaning lang-en">Rāhu — the ascending lunar node (eclipse demon)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>राहू</p>
+  <div class="word-usage">
+    <div class="deva">राहुः सूर्यं ग्रसति।</div>
+    <div class="usage-iast">rāhuḥ sūryaṁ grasati.</div>
+    <div class="usage-meaning lang-en">Rahu swallows the sun.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>राहू सूर्याला गिळतो.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">सहस्र</span>
+    <span class="word-iast">sahasra</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">numeral adjective (neuter noun)</span><span class="bl-mr lang-mr">संख्यावाचक विशेषण (नपुंसकलिंगी नाम)</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: सहस्र</span><span class="bl-mr lang-mr">या श्लोकात: सहस्र</span></div>
+  <p class="word-meaning lang-en">thousand</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>हजार</p>
+  <div class="word-usage">
+    <div class="deva">सहस्रं नामानि विष्णोः सन्ति।</div>
+    <div class="usage-iast">sahasraṃ nāmāni viṣṇoḥ santi.</div>
+    <div class="usage-meaning lang-en">There are a thousand names of Vishnu.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>विष्णूची हजार नावे आहेत.</div>
+  </div>
+  <div class="word-xref"><span class="bl-en lang-en">Common word · same meaning in every verse.</span><span class="bl-mr lang-mr">सामान्य शब्द · अर्थ प्रत्येक श्लोकात तोच.</span></div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">स्व</span>
+    <span class="word-iast">sva</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">reflexive pronominal adjective</span><span class="bl-mr lang-mr">आत्मवाचक सर्वनामात्मक विशेषण</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: स्व</span><span class="bl-mr lang-mr">या श्लोकात: स्व</span></div>
+  <p class="word-meaning lang-en">own</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>स्वतःचा</p>
+  <div class="word-usage">
+    <div class="deva">स्वधर्मं पालय।</div>
+    <div class="usage-iast">svadharmaṃ pālaya.</div>
+    <div class="usage-meaning lang-en">Uphold your own dharma.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>स्वधर्माचे पालन कर.</div>
+  </div>
+  <div class="word-xref"><span class="bl-en lang-en">Common word · same meaning in every verse.</span><span class="bl-mr lang-mr">सामान्य शब्द · अर्थ प्रत्येक श्लोकात तोच.</span></div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">आश्रये</span>
+    <span class="word-iast">āśraye</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">Present, 1st person singular, middle, of आ+√श्रि</span><span class="bl-mr lang-mr">आ+√श्रि चे वर्तमानकाळ, प्रथम पुरुष एकवचन, आत्मनेपदी, रूप</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: आश्रये</span><span class="bl-mr lang-mr">या श्लोकात: आश्रये</span></div>
+  <p class="word-meaning lang-en">I take refuge</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>मी आश्रय घेतो</p>
+  <div class="word-usage">
+    <div class="deva">देवं शरणम् आश्रये।</div>
+    <div class="usage-iast">devaṃ śaraṇam āśraye.</div>
+    <div class="usage-meaning lang-en">I take refuge in God.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>मी देवाचा आश्रय घेतो.</div>
+  </div>
+  <div class="word-xref"><span class="bl-en lang-en">Common word · same meaning in every verse.</span><span class="bl-mr lang-mr">सामान्य शब्द · अर्थ प्रत्येक श्लोकात तोच.</span></div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">मणि</span>
+    <span class="word-iast">maṇi</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">masculine noun</span><span class="bl-mr lang-mr">पुल्लिंगी नाम</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: मणि</span><span class="bl-mr lang-mr">या श्लोकात: मणि</span></div>
+  <p class="word-meaning lang-en">jewel, gem, precious stone</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>मणी, रत्न</p>
+  <div class="word-usage">
+    <div class="deva">मुकुटे मणयः शोभन्ते।</div>
+    <div class="usage-iast">mukuṭe maṇayaḥ śobhante.</div>
+    <div class="usage-meaning lang-en">Gems shine in the crown.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>मुकुटात मणी शोभतात.</div>
+  </div>
+  <div class="word-xref"><span class="bl-en lang-en">Common word · same meaning in every verse.</span><span class="bl-mr lang-mr">सामान्य शब्द · अर्थ प्रत्येक श्लोकात तोच.</span></div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">हृदय</span>
+    <span class="word-iast">hṛdaya</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">neuter noun; locative singular (of hṛd/hṛdaya)</span><span class="bl-mr lang-mr">नपुंसकलिंगी नाम; सप्तमी एकवचन (hṛd/hṛdaya चे)</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: हृदि</span><span class="bl-mr lang-mr">या श्लोकात: हृदि</span></div>
+  <p class="word-meaning lang-en">in the heart</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>हृदयात</p>
+  <div class="word-usage">
+    <div class="deva">हृदि स्थितं देवं ध्यायेत्</div>
+    <div class="usage-iast">hṛdi sthitaṁ devaṁ dhyāyet</div>
+    <div class="usage-meaning lang-en">One should meditate on the God dwelling in the heart.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>हृदयात असलेल्या देवाचे ध्यान करावे.</div>
+  </div>
+  <div class="word-xref"><span class="bl-en lang-en">Common word · same meaning in every verse.</span><span class="bl-mr lang-mr">सामान्य शब्द · अर्थ प्रत्येक श्लोकात तोच.</span></div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">च</span>
+    <span class="word-iast">ca</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">indeclinable particle (conjunction)</span><span class="bl-mr lang-mr">अव्यय निपात (उभयान्वयी अव्यय)</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: च</span><span class="bl-mr lang-mr">या श्लोकात: च</span></div>
+  <p class="word-meaning lang-en">and; also</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>आणि; सुद्धा</p>
+  <div class="word-usage">
+    <div class="deva">गङ्गा यमुना च नद्यौ स्तः।</div>
+    <div class="usage-iast">gaṅgā yamunā ca nadyau staḥ.</div>
+    <div class="usage-meaning lang-en">Ganga and Yamuna are rivers.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>गंगा आणि यमुना या नद्या आहेत.</div>
+  </div>
+  <div class="word-xref"><span class="bl-en lang-en">Common word · same meaning in every verse.</span><span class="bl-mr lang-mr">सामान्य शब्द · अर्थ प्रत्येक श्लोकात तोच.</span></div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">पति</span>
+    <span class="word-iast">pati</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">masculine noun (i-stem); acc. sg.</span><span class="bl-mr lang-mr">पुल्लिंगी नाम (i-stem); द्वितीया एकवचन</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: पतिम्</span><span class="bl-mr lang-mr">या श्लोकात: पतिम्</span></div>
+  <p class="word-meaning lang-en">lord, husband, master</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>पती, स्वामी</p>
+  <div class="word-usage">
+    <div class="deva">सीता रामं पतिं वव्रे।</div>
+    <div class="usage-iast">sītā rāmaṃ patiṃ vavre.</div>
+    <div class="usage-meaning lang-en">Sita chose Rama as her husband.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>सीतेने रामाला पती म्हणून निवडले.</div>
+  </div>
+  <div class="word-xref"><span class="bl-en lang-en">Common word · same meaning in every verse.</span><span class="bl-mr lang-mr">सामान्य शब्द · अर्थ प्रत्येक श्लोकात तोच.</span></div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">मध्य</span>
+    <span class="word-iast">madhya</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">neuter noun; मध्ये = locative singular, used as a postposition</span><span class="bl-mr lang-mr">नपुंसकलिंगी नाम; मध्ये = सप्तमी एकवचन, वापरलेले म्हणून शब्दयोगी अव्यय</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: मध्ये</span><span class="bl-mr lang-mr">या श्लोकात: मध्ये</span></div>
+  <p class="word-meaning lang-en">middle; in the middle of, among</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>मध्य; मध्ये, आत</p>
+  <div class="word-usage">
+    <div class="deva">वनस्य मध्ये सरः अस्ति।</div>
+    <div class="usage-iast">vanasya madhye saraḥ asti.</div>
+    <div class="usage-meaning lang-en">In the middle of the forest there is a lake.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>वनाच्या मध्ये एक सरोवर आहे.</div>
+  </div>
+  <div class="word-xref"><span class="bl-en lang-en">Common word · same meaning in every verse.</span><span class="bl-mr lang-mr">सामान्य शब्द · अर्थ प्रत्येक श्लोकात तोच.</span></div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">त्रि</span>
+    <span class="word-iast">tri</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">numeral stem/prefix</span><span class="bl-mr lang-mr">संख्यावाचक प्रातिपदिक/उपसर्ग</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: त्रि</span><span class="bl-mr lang-mr">या श्लोकात: त्रि</span></div>
+  <p class="word-meaning lang-en">three</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>तीन</p>
+  <div class="word-usage">
+    <div class="deva">त्रिनेत्रः शिवः।</div>
+    <div class="usage-iast">trinetraḥ śivaḥ.</div>
+    <div class="usage-meaning lang-en">Three-eyed Shiva.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>त्रिनेत्र शिव.</div>
+  </div>
+  <div class="word-xref"><span class="bl-en lang-en">Common word · same meaning in every verse.</span><span class="bl-mr lang-mr">सामान्य शब्द · अर्थ प्रत्येक श्लोकात तोच.</span></div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">नित्य</span>
+    <span class="word-iast">nitya</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">adjective used adverbially (acc. sg. neuter)</span><span class="bl-mr lang-mr">विशेषण क्रियाविशेषण म्हणून वापरलेले (द्वितीया एकवचन नपुंसकलिंगी)</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: नित्यं</span><span class="bl-mr lang-mr">या श्लोकात: नित्यं</span></div>
+  <p class="word-meaning lang-en">constantly, daily, always</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>नेहमी, नित्य</p>
+  <div class="word-usage">
+    <div class="deva">नित्यम् ईश्वरं स्मरेत्।</div>
+    <div class="usage-iast">nityam īśvaraṃ smaret.</div>
+    <div class="usage-meaning lang-en">One should remember God daily.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>रोज ईश्वराचे स्मरण करावे.</div>
+  </div>
+  <div class="word-xref"><span class="bl-en lang-en">Common word · same meaning in every verse.</span><span class="bl-mr lang-mr">सामान्य शब्द · अर्थ प्रत्येक श्लोकात तोच.</span></div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">नमामि</span>
+    <span class="word-iast">namāmi</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">verb, present 1st singular of नम् (to bow)</span><span class="bl-mr lang-mr">नम् ('नमन करणे') चे क्रियापद रूप: वर्तमानकाळ प्रथम पुरुष एकवचन</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: नमामि</span><span class="bl-mr lang-mr">या श्लोकात: नमामि</span></div>
+  <p class="word-meaning lang-en">I bow, I bow down to</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>मी नमस्कार करतो</p>
+  <div class="word-usage">
+    <div class="deva">नमामि गङ्गाम्।</div>
+    <div class="usage-iast">namāmi gaṅgām.</div>
+    <div class="usage-meaning lang-en">I bow to Ganga.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>मी गंगेला नमन करतो.</div>
+  </div>
+  <div class="word-xref"><span class="bl-en lang-en">Common word · same meaning in every verse.</span><span class="bl-mr lang-mr">सामान्य शब्द · अर्थ प्रत्येक श्लोकात तोच.</span></div>
+</article>
+
+<h2><span class="bl-en lang-en">Spiritual meaning</span><span class="bl-mr lang-mr">आध्यात्मिक अर्थ</span></h2>
+<div class="lang-en"><div class="trans-label">English</div><p>The verse is a complete morning sādhanā in one breath. Each planet is placed in a centre of the practitioner&#x27;s own body — the Sun at the root, the Moon at the svādhiṣṭhāna, Mars at the navel, Mercury in the heart, Jupiter at the throat, Venus at the brow, Saturn at the crown — so that the bow is not to distant sky-bodies but to the forces seated within. Rāhu, Ketu and Gulika, the shadow-powers, are lodged in the nāḍī-marmas, the sensitive junctions where the winds gather — the places where affliction actually lands.</p><p>The final phrase, &#x27;nityaṃ namāmy āyuṣe&#x27; — I bow always, for long life — is the whole teaching: planetary propitiation here is not fear of fate but a daily alignment of the inner centres, asked for one simple human good — āyuṣ, life itself, lengthened and protected.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>हा श्लोक एका श्वासात पूर्ण सकाळची साधना आहे. प्रत्येक ग्रह साधकाच्या स्वतःच्या शरीरातील एका केंद्रात बसवला आहे — मूलाधारात सूर्य, स्वाधिष्ठानात चंद्र, नाभीत मंगळ, हृदयात बुध, कंठात गुरू, भ्रूमध्ये शुक्र, शिखरात शनी — जेणेकरून नमस्कार दूरच्या आकाशस्थ पिंडांना नसून आत बसलेल्या शक्तींना होतो. छायाशक्ती राहू, केतू आणि गुलिका नाडीमर्मांमध्ये ठेवल्या आहेत — जिथे वायू गोळा होतात आणि जिथे बाधा खरोखर बसते.</p><p>शेवटचे &#x27;नित्यं नमाम्यायुषे&#x27; — मी नित्य नमस्कार करतो, आयुष्यासाठी — हेच पूर्ण शिकवण आहे: येथील ग्रहशांती ही नशिबाची भीती नसून आंतरिक केंद्रांचे नित्य समन्वय आहे, आणि मागितलेले फळ एकच साधे मानवी हित — आयुष्य, दीर्घ आणि रक्षित.</p></div>
+
+<h2><span class="bl-en lang-en">Commentaries</span><span class="bl-mr lang-mr">टीका</span></h2>
+<div class="commentary"><div class="src"><span class="bl-en lang-en">Traditional</span><span class="bl-mr lang-mr">पारंपरिक</span></div><div class="lang-en"><p>The traditional understanding reads this verse as a nyāsa of the grahas on the body — each planet installed in its chakra before the day&#x27;s work begins. Ādhāra-prathama is the mūlādhāra, the &#x27;first support&#x27;; svāśraya is the svādhiṣṭhāna, the Moon&#x27;s own seat, since the Moon governs the waters and the mind seated there. The sequence rises exactly with the yogic ascent: root, own-seat, navel, heart, throat, brow, crown. Rāhu, Ketu and Gulika are not given chakras but the nāḍī-marmas — the vulnerable junctions — because the shadow-planets rule affliction, not function. To recite the verse is to acknowledge, centre by centre, that every cosmic force has its seat in the body, and to bow to it daily for āyuṣ.</p></div></div><div class="commentary"><div class="src"><span class="bl-en lang-en">Advaita Vedanta</span><span class="bl-mr lang-mr">अद्वैत वेदान्त</span></div><div class="lang-en"><p>The Advaita reading notices what the verse does not say: it never asks the planets for anything except āyuṣ — life — and never treats them as outside powers to be feared. By seating Sūrya at the mūlādhāra and Śani at the crown, it maps the entire graha-maṇḍala inside the one body, and the one who bows is the one in whom they sit. The nine &#x27;planets&#x27; are then the nine modes of the mind&#x27;s own movement — light, reflection, drive, discrimination, counsel, delight, delay, shadow and release — and the daily namaskāra is the witness acknowledging them without resistance. &#x27;Nityaṃ&#x27; is the key: not a one-time propitiation but the steady posture of the jñānī, for whom the grahas are no longer fate but phenomena within awareness.</p></div></div>
+
+<div class="pagenav"><a href="#stotra-ekashloki-navagraha-stotram"><div class="lbl"><span class="bl-en lang-en">← Back</span><span class="bl-mr lang-mr">← मागे</span></div><div><span class="bl-en lang-en">Index</span><span class="bl-mr lang-mr">सूची</span></div></a><a class="next" href="#stotra-ekashloki-navagraha-stotram"><div class="lbl"><span class="bl-en lang-en">Next →</span><span class="bl-mr lang-mr">पुढील →</span></div><div><span class="bl-en lang-en">Index</span><span class="bl-mr lang-mr">सूची</span></div></a></div>
+</section>
+<div class="jayjay end deva">॥ श्रीगुरुभ्यो नमः ॥</div>
+<div class="footer"><span class="bl-en lang-en">Sanskrit Stotras · a local library — works offline, no internet needed.</span><span class="bl-mr lang-mr">संस्कृत स्तोत्रे · स्थानिक ग्रंथालय — ऑफलाइन चालते, इंटरनेट लागत नाही.</span></div>
+</div>
+
+<script>
+(function(){
+  var LANG_KEY = 'stotra-lang';
+  function applyLang(l){
+    document.body.setAttribute('data-lang', l);
+    var btns = document.querySelectorAll('[data-setlang]');
+    for(var i = 0; i < btns.length; i++)
+      btns[i].classList.toggle('on', btns[i].getAttribute('data-setlang') === l);
+    try { localStorage.setItem(LANG_KEY, l); } catch(e) {}
+  }
+  var initLang = 'both';
+  try { initLang = localStorage.getItem(LANG_KEY) || 'both'; } catch(e) {}
+  applyLang(initLang);
+  document.addEventListener('click', function(e){
+    var b = e.target.closest ? e.target.closest('[data-setlang]') : null;
+    if(b) applyLang(b.getAttribute('data-setlang'));
+  });
+  function route(){
+    var h = location.hash || '';
+    var m, el = null;
+    if((m = h.match(/^#verse-([A-Za-z0-9-]+)-([0-9]+)$/))){
+      el = document.getElementById('verse-' + m[1] + '-' + m[2]);
+    } else if((m = h.match(/^#stotra-([A-Za-z0-9-]+)$/))){
+      el = document.getElementById('stotra-' + m[1]);
+    }
+    if(!el) el = document.querySelector('.view.active') || document.querySelector('.view');
+    var views = document.querySelectorAll('.view');
+    for(var i = 0; i < views.length; i++) views[i].classList.remove('active');
+    if(el){
+      el.classList.add('active');
+      document.title = el.getAttribute('data-title') || 'Sanskrit Stotras';
+    }
+    window.scrollTo(0, 0);
+  }
+  window.addEventListener('hashchange', route);
+  route();
+  var notes = document.querySelectorAll('textarea[data-notes]');
+  for(var i = 0; i < notes.length; i++)(function(ta){
+    var key = 'stotra-notes|' + ta.getAttribute('data-notes');
+    try { ta.value = localStorage.getItem(key) || ''; } catch(e) {}
+    var saved = ta.parentElement.querySelector('.notes-saved');
+    ta.addEventListener('input', function(){
+      try { localStorage.setItem(key, ta.value); } catch(e) {}
+      if(saved){ saved.textContent = 'Saved \u2713';
+        clearTimeout(ta._t); ta._t = setTimeout(function(){ saved.textContent=''; }, 1500); }
+    });
+  })(notes[i]);
+})();
+</script>
+
+</body>
+</html>

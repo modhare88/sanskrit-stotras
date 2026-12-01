@@ -1,0 +1,1607 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Vishnu Shatpadi Stotram — Sanskrit Stotras: “अविनयमपनय विष्णो दमय मनः शमय विषयमृगतृष्णाम् ।” — English and Marathi translation, word-by-word analysis and commentary. Sanskrit Stotras Study.">
+<title>Vishnu Shatpadi Stotram — Sanskrit Stotras</title>
+<style>:root{
+  --paper:#faf6ee; --ink:#2b241c; --muted:#6f6355;
+  --accent:#9a3b1e; --accent-soft:#f5e7d2; --card:#fffdf8;
+  --border:#e5d9c3; --gold:#a8791f;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);
+  font-family:Georgia,'Times New Roman','Noto Serif Devanagari','Tiro Devanagari Sanskrit',serif;
+  line-height:1.7;font-size:17px}
+.deva{font-family:'Tiro Devanagari Sanskrit','Noto Sans Devanagari','Noto Serif Devanagari','Kokila','Mangal',serif}
+.wrap{max-width:780px;margin:0 auto;padding:1.25rem 1.25rem 4rem}
+a{color:var(--accent)}
+.view{display:none}
+.view.active{display:block}
+.view:target{display:block}
+.apphead{display:flex;align-items:center;justify-content:space-between;gap:.6rem;
+  padding:.9rem 0;border-bottom:1px solid var(--border);margin-bottom:1.2rem}
+.apphead a.brand{text-decoration:none;color:var(--ink);font-weight:bold;font-size:1.1rem}
+.apphead a.brand span{color:var(--accent)}
+.topbar{display:flex;align-items:center;gap:.6rem;flex-wrap:wrap;
+  font-size:.95rem;margin-bottom:.6rem}
+.topbar .crumb{color:var(--muted);text-decoration:none}
+.topbar .crumb:hover{color:var(--accent)}
+.topbar .here{font-weight:bold}
+.verse-block{background:var(--card);border:1px solid var(--border);border-radius:12px;
+  padding:1.75rem 1.5rem;text-align:center;margin:1.5rem 0;box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.verse-deva{font-size:1.65rem;line-height:2.1;color:var(--ink)}
+.verse-iast{font-style:italic;color:var(--muted);margin-top:.9rem;line-height:1.9}
+.verse-trans{margin-top:1rem;padding-top:1rem;border-top:1px dashed var(--border);
+  font-size:1.05rem;text-align:left}
+.verse-vigraha{margin-top:.9rem;padding:.8rem 1rem;background:#f7f1e3;border-radius:8px;text-align:left}
+.verse-vigraha .lbl{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.3rem}
+.verse-vigraha .deva{font-size:1.15rem;line-height:2}
+.vig-iast{font-style:italic;color:var(--muted);font-size:.9rem;margin-top:.3rem}
+.trans-label{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.2rem}
+.lang-mr{margin-top:.7rem}
+body[data-lang="en"] .lang-mr{display:none}
+body[data-lang="mr"] .lang-en{display:none}
+.langset{display:flex;gap:.25rem;background:var(--accent-soft);border-radius:20px;padding:.2rem}
+.langset button{border:0;background:transparent;border-radius:14px;padding:.25rem .7rem;
+  font-size:.8rem;cursor:pointer;color:var(--muted);font-family:inherit}
+.langset button.on{background:var(--card);color:var(--accent);font-weight:bold;
+  box-shadow:0 1px 3px rgba(0,0,0,.12)}
+h1{font-size:1.9rem;margin:.4rem 0 .2rem}
+h2{font-size:1.3rem;color:var(--accent);margin:2.2rem 0 .8rem;
+  padding-bottom:.3rem;border-bottom:2px solid var(--accent-soft)}
+.meta{color:var(--muted);font-size:.95rem}
+.word{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.1rem;margin:0 0 .9rem}
+.word-head{display:flex;align-items:baseline;gap:.8rem;flex-wrap:wrap}
+.word-deva{font-size:1.35rem;font-weight:bold;color:var(--accent)}
+.word-iast{font-style:italic;color:var(--muted)}
+.word-grammar{display:inline-block;font-size:.8rem;background:var(--accent-soft);
+  color:#7a4a12;border-radius:20px;padding:.1rem .7rem;margin:.5rem 0}
+.word-meaning{margin:.4rem 0}
+.word-form{font-size:.85rem;color:var(--muted);font-style:italic}
+.word-usage{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin-top:.7rem}
+.word-usage .deva{font-size:1.1rem}
+.usage-iast{font-style:italic;color:var(--muted);font-size:.92rem}
+.usage-meaning{font-size:.95rem}
+.word-xref{font-size:.85rem;color:var(--muted);margin-top:.5rem}
+.commentary{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.2rem;margin:0 0 .9rem}
+.commentary .src{font-weight:bold;color:var(--accent);font-size:.95rem;
+  text-transform:uppercase;letter-spacing:.04em}
+.stotra-card{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:12px;padding:1.4rem;margin:0 0 1rem;text-decoration:none;color:var(--ink);
+  box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.stotra-card:hover{border-color:var(--accent)}
+.stotra-card h3{margin:0 0 .2rem;font-size:1.4rem;color:var(--accent)}
+.stotra-card .deva{font-size:1.2rem;color:var(--muted)}
+.verse-link{display:flex;gap:1rem;align-items:baseline;background:var(--card);
+  border:1px solid var(--border);border-radius:10px;padding:.9rem 1.1rem;
+  margin:0 0 .7rem;text-decoration:none;color:var(--ink)}
+.verse-link:hover{border-color:var(--accent)}
+.verse-num{font-weight:bold;color:var(--accent);min-width:4.5rem;flex-shrink:0}
+.verse-first{font-size:1.05rem}
+.pagenav{display:grid;grid-template-columns:1fr 1fr;gap:.8rem;margin-top:2.5rem}
+.pagenav a{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:10px;padding:.8rem 1rem;text-decoration:none;color:var(--ink)}
+.pagenav a:hover{border-color:var(--accent)}
+.pagenav .lbl{font-size:.8rem;color:var(--muted);text-transform:uppercase;letter-spacing:.05em}
+.pagenav .next{text-align:right}
+.footer{margin-top:3rem;padding-top:1rem;border-top:1px solid var(--border);
+  color:var(--muted);font-size:.85rem;text-align:center}
+.catch{font-size:1.25rem;color:var(--accent);margin:2.2rem 0 .7rem;
+  padding-bottom:.25rem;border-bottom:2px solid var(--accent-soft)}
+.libsearch{position:sticky;top:0;background:var(--paper);padding:.7rem 0 .4rem;z-index:5}
+.libsearch input{width:100%;font-family:inherit;font-size:1.05rem;padding:.7rem 1rem;
+  border:1px solid var(--border);border-radius:24px;background:var(--card);color:var(--ink)}
+.libsearch input:focus{outline:none;border-color:var(--accent)}
+.librow{display:flex;align-items:center;gap:.6rem;margin-top:.5rem;flex-wrap:wrap}
+.libfilters{display:flex;gap:.5rem;flex-wrap:wrap;margin-top:.5rem}
+.libfilters select{font-family:inherit;font-size:.9rem;padding:.4rem .6rem;
+  border:1px solid var(--border);border-radius:16px;background:var(--card);color:var(--ink)}
+.libfilters select:focus{outline:none;border-color:var(--accent)}
+.libcount{font-size:.85rem;color:var(--muted)}
+.libclear{border:1px solid var(--border);background:var(--card);border-radius:16px;
+  padding:.25rem .8rem;font-size:.85rem;cursor:pointer;color:var(--muted);font-family:inherit}
+.libclear:hover{color:var(--accent);border-color:var(--accent)}
+.catchips{display:flex;flex-wrap:wrap;gap:.45rem;margin:.9rem 0 .4rem}
+.catchips a{font-size:.85rem;text-decoration:none;color:var(--ink);background:var(--card);
+  border:1px solid var(--border);border-radius:18px;padding:.28rem .8rem}
+.catchips a:hover{border-color:var(--accent);color:var(--accent)}
+.catchips a .n{color:var(--muted);font-size:.78rem}
+.catdesc{font-size:.92rem;color:var(--muted);margin:-.4rem 0 .8rem}
+.libnoresults{display:none;background:var(--card);border:1px solid var(--border);
+  border-radius:12px;padding:1.5rem;text-align:center;color:var(--muted);margin-top:1rem}
+.hide{display:none!important}
+@media (max-width:600px){ .verse-deva{font-size:1.35rem} h1{font-size:1.5rem} }
+@media print{ .apphead,.pagenav{display:none} }
+.jayjay{text-align:center;color:var(--accent);font-size:1.2rem;letter-spacing:.02em;margin:.2rem 0 1.1rem}
+.jayjay.end{margin:2rem 0 1rem}
+.goto{display:flex;gap:.5rem;align-items:center;flex-wrap:wrap;margin:.9rem 0 .4rem;font-size:.92rem;color:var(--muted)}
+.goto select,.goto input{font:inherit;font-size:.92rem;padding:.2rem .5rem;border:1px solid var(--border);border-radius:8px;background:var(--card);color:var(--ink)}
+.goto input{width:4.5rem}.goto button{font:inherit;font-size:.88rem;border:0;border-radius:14px;padding:.25rem .9rem;background:var(--accent);color:#fff;cursor:pointer}
+body[data-lang="both"] .goto .bl-mr{display:inline;margin:0}body[data-lang="both"] .goto .bl-mr::before{content:" / ";opacity:.6}
+body[data-lang="both"] .verse-num .bl-mr,body[data-lang="both"] .meta .bl-mr{display:inline;margin-top:0}
+body[data-lang="both"] .verse-num .bl-mr::before,body[data-lang="both"] .meta .bl-mr::before{content:" / ";font-weight:normal;opacity:.6}
+body[data-lang="both"] .tag .bl-mr,body[data-lang="both"] .toc a .bl-mr{display:inline;margin:0}
+body[data-lang="both"] .tag .bl-mr::before,body[data-lang="both"] .toc a .bl-mr::before{content:" / ";opacity:.6}
+body[data-lang="both"] .verse-link{flex-wrap:wrap;row-gap:.3rem}body[data-lang="both"] .verse-link .verse-num{min-width:0}
+body[data-lang="both"] .verse-link>span:last-child{flex:1 1 16rem}
+/*CSS-POLISH-2*/body[data-lang="both"] .bl-mr{display:block;margin-top:.12em}/*CSS-BLOCK*/</style>
+</head>
+<body data-lang="both">
+<div class="wrap">
+<div class="apphead">
+  <a class="brand" href="../index.html"><span>&#x1FA94;</span> <span class="bl-en lang-en">Sanskrit Stotras</span><span class="bl-mr lang-mr">संस्कृत स्तोत्रे</span></a>
+  <div class="langset" role="group" aria-label="Language">
+    <button type="button" data-setlang="en">EN</button><button type="button" data-setlang="both" class="on">EN + मराठी</button><button type="button" data-setlang="mr">मराठी</button>
+  </div>
+</div>
+<div class="jayjay deva">॥ श्रीगुरुभ्यो नमः ॥</div>
+
+<section class="view active" id="stotra-vishnu-shatpadi-stotram" data-title="Vishnu Shatpadi Stotram — Sanskrit Stotras">
+<div class="topbar">
+  <a class="crumb" href="../index.html"><span class="bl-en lang-en">Library</span><span class="bl-mr lang-mr">ग्रंथालय</span></a><span>&rsaquo;</span>
+  <span class="here"><span class="bl-en lang-en">Vishnu Shatpadi Stotram</span><span class="bl-mr lang-mr">विष्णुषट्पदीस्तोत्रम्</span></span>
+</div>
+<h1><span class="bl-en lang-en">Vishnu Shatpadi Stotram</span><span class="bl-mr lang-mr">विष्णुषट्पदीस्तोत्रम्</span></h1>
+<div class="deva" style="font-size:1.4rem;color:var(--muted)">विष्णुषट्पदीस्तोत्रम्</div>
+<p class="meta"><span class="bl-en lang-en">Vishnu &amp; Rama Stotras · Source: sanskritdocuments.org/doc_vishhnu/vishnu6padi.pdf (observed 2026-10-01) · 7 verses</span><span class="bl-mr lang-mr">विष्णु आणि राम स्तोत्रे · स्रोत: sanskritdocuments.org/doc_vishhnu/vishnu6padi.pdf (observed 2026-10-01) · 7 श्लोक</span></p>
+<p>The Viṣṇu-ṣaṭpadī — &#x27;the six-footed (hymn) to Viṣṇu&#x27; — is a compact stotra of śaraṇāgati, total surrender to the Lord. It is traditionally attributed to Ādi Śaṅkarācārya; that attribution is traditional rather than historically certain, as with several short devotional hymns carried in the Śaṅkara corpus. The hymn moves from self-purification (verse 1) through praise of the Lord&#x27;s lotus feet (verses 2, 4–6) to its crown jewel, verse 3: &#x27;saty api bhedāpagame — even when all difference has vanished, O Lord, I am Thine; Thou art not mine; for the wave is of the ocean, and the ocean is never of the wave.&#x27; The closing phala-śloka asks only this as its fruit: that the six verses never leave the devotee&#x27;s lips.</p>
+<h2 ><span class="lang-en">Verses</span><span class="lang-mr"><br>श्लोक</span></h2>
+
+<a class="verse-link" href="#verse-vishnu-shatpadi-stotram-1">
+  <span class="verse-num"><span class="bl-en lang-en">Verse 1</span><span class="bl-mr lang-mr">श्लोक 1</span></span>
+  <span class="deva verse-first">अविनयमपनय विष्णो दमय मनः शमय विषयमृगतृष्णाम् ।</span>
+</a>
+<a class="verse-link" href="#verse-vishnu-shatpadi-stotram-2">
+  <span class="verse-num"><span class="bl-en lang-en">Verse 2</span><span class="bl-mr lang-mr">श्लोक 2</span></span>
+  <span class="deva verse-first">दिव्यधुनीमकरन्दे परिमलपरिभोगसच्चिदानन्दे ।</span>
+</a>
+<a class="verse-link" href="#verse-vishnu-shatpadi-stotram-3">
+  <span class="verse-num"><span class="bl-en lang-en">Verse 3</span><span class="bl-mr lang-mr">श्लोक 3</span></span>
+  <span class="deva verse-first">सत्यपि भेदापगमे नाथ तवाहं न मामकीनस्त्वम् ।</span>
+</a>
+<a class="verse-link" href="#verse-vishnu-shatpadi-stotram-4">
+  <span class="verse-num"><span class="bl-en lang-en">Verse 4</span><span class="bl-mr lang-mr">श्लोक 4</span></span>
+  <span class="deva verse-first">उद्धृतनग नगभिदनुज दनुजकुलामित्र मित्रशशिदृष्टे ।</span>
+</a>
+<a class="verse-link" href="#verse-vishnu-shatpadi-stotram-5">
+  <span class="verse-num"><span class="bl-en lang-en">Verse 5</span><span class="bl-mr lang-mr">श्लोक 5</span></span>
+  <span class="deva verse-first">मत्स्यादिभिरवतारैरवतारवताऽवता सदा वसुधाम् ।</span>
+</a>
+<a class="verse-link" href="#verse-vishnu-shatpadi-stotram-6">
+  <span class="verse-num"><span class="bl-en lang-en">Verse 6</span><span class="bl-mr lang-mr">श्लोक 6</span></span>
+  <span class="deva verse-first">दामोदर गुणमन्दिर सुन्दरवदनारविन्द गोविन्द ।</span>
+</a>
+<a class="verse-link" href="#verse-vishnu-shatpadi-stotram-7">
+  <span class="verse-num"><span class="bl-en lang-en">Verse 7</span><span class="bl-mr lang-mr">श्लोक 7</span></span>
+  <span class="deva verse-first">नारायण करुणामय शरणं करवाणि तावकौ चरणौ ।</span>
+</a>
+</section>
+
+<section class="view" id="verse-vishnu-shatpadi-stotram-1" data-title="Verse 1 — Vishnu Shatpadi Stotram">
+<div class="topbar">
+  <a class="crumb" href="../index.html"><span class="bl-en lang-en">Library</span><span class="bl-mr lang-mr">ग्रंथालय</span></a><span>&rsaquo;</span>
+  <a class="crumb" href="#stotra-vishnu-shatpadi-stotram"><span class="bl-en lang-en">Vishnu Shatpadi Stotram</span><span class="bl-mr lang-mr">विष्णुषट्पदीस्तोत्रम्</span></a><span>&rsaquo;</span>
+  <span class="here"><span class="bl-en lang-en">Verse 1</span><span class="bl-mr lang-mr">श्लोक 1</span></span>
+</div>
+<h1><span class="bl-en lang-en">Verse 1</span><span class="bl-mr lang-mr">श्लोक 1</span> <span class="meta">of 7</span></h1>
+<div class="verse-block">
+  <div class="deva verse-deva">अविनयमपनय विष्णो दमय मनः शमय विषयमृगतृष्णाम् ।<br>भूतदयां विस्तारय तारय संसारसागरतः ॥</div>
+  <div class="verse-iast">avinayam apanaya viṣṇo damaya manaḥ śamaya viṣaya-mṛgatṛṣṇām |<br>bhūtadayāṃ vistāraya tāraya saṃsāra-sāgarataḥ ||</div>
+  <div class="verse-vigraha"><div class="lbl"><span class="bl-en lang-en">सन्धिविग्रह · sandhi-vigraha (word by word)</span><span class="bl-mr lang-mr">सन्धिविग्रह · संधी सोडवून शब्दशः</span></div><div class="deva">अविनयम् । अपनय । विष्णो । दमय । मनः । शमय । विषयमृगतृष्णाम् ।<br>भूतदयाम् । विस्तारय । तारय । संसारसागरतः ॥</div><div class="vig-iast">avinayam | apanaya | viṣṇo | damaya | manaḥ | śamaya | viṣaya-mṛgatṛṣṇām |<br>bhūtadayām | vistāraya | tāraya | saṃsāra-sāgarataḥ ||</div></div>
+  <div class="verse-vigraha"><div class="lbl"><span class="bl-en lang-en">अन्वय · anvaya (prose order)</span><span class="bl-mr lang-mr">अन्वय · गद्य क्रम</span></div><div class="deva">अविनयम् अपनय विष्णो दमय मनः शमय विषयमृगतृष्णाम् भूतदयाम् विस्तारय तारय संसारसागरतः ।</div><div class="vig-iast">avinayam apanaya viṣṇo damaya manaḥ śamaya viṣayamṛgatṛṣṇām bhūtadayām vistāraya tāraya saṃsārasāgarataḥ ।</div></div>
+  <div class="verse-trans"><div class="lang-en"><div class="trans-label">English</div><p>Remove my insolence, O Viṣṇu; subdue the mind; quench the mirage-thirst for sense-objects. Extend compassion to all beings; ferry me across the ocean of transmigration.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>हे विष्णो, माझा अविनय दूर कर; मनाला आवर; विषयांच्या मृगतृष्णेला शांत कर. सर्व प्राण्यांवर दया विस्तारा; संसारसागरातून मला तार.</p></div></div>
+</div>
+
+<h2><span class="bl-en lang-en">Word by word</span><span class="bl-mr lang-mr">शब्दार्थ</span></h2>
+
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">अविनय</span>
+    <span class="word-iast">avinaya</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">m. noun, acc. sg.</span><span class="bl-mr lang-mr">पुल्लिंगी नाम, द्वितीया एकवचन</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: अविनयम् (अविनयमपनय = अविनयम् + अपनय)</span><span class="bl-mr lang-mr">या श्लोकात: अविनयम् (अविनयमपनय = अविनयम् + अपनय)</span></div>
+  <p class="word-meaning lang-en">indiscipline, insolence, bad conduct</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>अविनय, असभ्यता, वाईट वर्तन</p>
+  <div class="word-usage">
+    <div class="deva">अविनयं त्यज।</div>
+    <div class="usage-iast">avinayaṃ tyaja।</div>
+    <div class="usage-meaning lang-en">Abandon indiscipline.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>अविनय सोड.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">अपनय</span>
+    <span class="word-iast">apanaya</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">apa-√nī (to lead away), 2nd sg. imperative parasmaipada</span><span class="bl-mr lang-mr">apa-√nī (नेणे दूर), द्वितीय पुरुष एकवचन आज्ञार्थ परस्मैपद</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: अपनय</span><span class="bl-mr lang-mr">या श्लोकात: अपनय</span></div>
+  <p class="word-meaning lang-en">remove! take away!</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>दूर कर!</p>
+  <div class="word-usage">
+    <div class="deva">दुःखम् अपनय।</div>
+    <div class="usage-iast">duḥkham apanaya।</div>
+    <div class="usage-meaning lang-en">Remove the sorrow.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>दुःख दूर कर.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">विष्णु</span>
+    <span class="word-iast">viṣṇu</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">m. noun, voc. sg.</span><span class="bl-mr lang-mr">पुल्लिंगी नाम, संबोधन एकवचन</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: विष्णो</span><span class="bl-mr lang-mr">या श्लोकात: विष्णो</span></div>
+  <p class="word-meaning lang-en">O Viṣṇu</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>हे विष्णो</p>
+  <div class="word-usage">
+    <div class="deva">विष्णो रक्ष माम्।</div>
+    <div class="usage-iast">viṣṇo rakṣa mām।</div>
+    <div class="usage-meaning lang-en">O Viṣṇu, protect me.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>हे विष्णो, माझे रक्षण कर.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">मनस्</span>
+    <span class="word-iast">manas</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">n. noun, acc. sg.</span><span class="bl-mr lang-mr">नपुंसकलिंगी नाम, द्वितीया एकवचन</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: मनः</span><span class="bl-mr lang-mr">या श्लोकात: मनः</span></div>
+  <p class="word-meaning lang-en">the mind</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>मन</p>
+  <div class="word-usage">
+    <div class="deva">मनः शमय।</div>
+    <div class="usage-iast">manaḥ śamaya।</div>
+    <div class="usage-meaning lang-en">Quieten the mind.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>मन शांत कर.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">संसारसागर</span>
+    <span class="word-iast">saṃsārasāgara</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">m. compound (saṃsāra-sāgara), abl. sg.</span><span class="bl-mr lang-mr">पुल्लिंगी समास (saṃsāra-sāgara), पंचमी एकवचन</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: संसारसागरतः (abl. sg.)</span><span class="bl-mr lang-mr">या श्लोकात: संसारसागरतः (abl. sg.)</span></div>
+  <p class="word-meaning lang-en">from the ocean of transmigration</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>संसारसागरातून</p>
+  <div class="word-usage">
+    <div class="deva">संसारसागरात् तारय।</div>
+    <div class="usage-iast">saṃsārasāgarāt tāraya।</div>
+    <div class="usage-meaning lang-en">Ferry (me) across the ocean of transmigration.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>संसारसागरातून (मला) तार.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">दमय</span>
+    <span class="word-iast">damaya</span>
+  </div>
+  <div><span class="word-grammar">causative of √dam (to tame, subdue), 2nd sg. imperative parasmaipada</span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: दमय</span><span class="bl-mr lang-mr">या श्लोकात: दमय</span></div>
+  <p class="word-meaning lang-en">subdue! tame!</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>दमन कर! जिंक!</p>
+  <div class="word-usage">
+    <div class="deva">चित्तं दमय।</div>
+    <div class="usage-iast">cittaṃ damaya।</div>
+    <div class="usage-meaning lang-en">Subdue the mind.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>चित्ताचे दमन कर.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">शमय</span>
+    <span class="word-iast">śamaya</span>
+  </div>
+  <div><span class="word-grammar">causative of √śam (to grow calm), 2nd sg. imperative parasmaipada</span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: शमय</span><span class="bl-mr lang-mr">या श्लोकात: शमय</span></div>
+  <p class="word-meaning lang-en">calm! pacify! still!</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>शांत कर!</p>
+  <div class="word-usage">
+    <div class="deva">क्रोधं शमय।</div>
+    <div class="usage-iast">krodhaṃ śamaya।</div>
+    <div class="usage-meaning lang-en">Pacify your anger.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>क्रोध शांत कर.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">तारय</span>
+    <span class="word-iast">tāraya</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">causative of √tṛ (to cross over), 2nd sg. imperative parasmaipada</span><span class="bl-mr lang-mr">प्रयोजक √tṛ चे (ओलांडणे वर), द्वितीय पुरुष एकवचन आज्ञार्थ परस्मैपद</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: तारय</span><span class="bl-mr lang-mr">या श्लोकात: तारय</span></div>
+  <p class="word-meaning lang-en">ferry across! deliver! save!</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>तार! उद्धार कर!</p>
+  <div class="word-usage">
+    <div class="deva">मां संसारात् तारय।</div>
+    <div class="usage-iast">māṃ saṃsārāt tāraya।</div>
+    <div class="usage-meaning lang-en">Deliver me from transmigration.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>मला संसारातून तार.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">विस्तारय</span>
+    <span class="word-iast">vistāraya</span>
+  </div>
+  <div><span class="word-grammar">causative of vi-√stṛ (to spread out), 2nd sg. imperative parasmaipada</span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: विस्तारय</span><span class="bl-mr lang-mr">या श्लोकात: विस्तारय</span></div>
+  <p class="word-meaning lang-en">spread! expand! extend!</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>विस्तार कर! पसरव!</p>
+  <div class="word-usage">
+    <div class="deva">कीर्तिं विस्तारय।</div>
+    <div class="usage-iast">kīrtiṃ vistāraya।</div>
+    <div class="usage-meaning lang-en">Spread your fame.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>कीर्तीचा विस्तार कर.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">भूतदया</span>
+    <span class="word-iast">bhūtadayā</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">f. compound (bhūta + dayā), acc. sg.</span><span class="bl-mr lang-mr">स्त्रीलिंगी समास (bhūta + dayā), द्वितीया एकवचन</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: भूतदयाम्</span><span class="bl-mr lang-mr">या श्लोकात: भूतदयाम्</span></div>
+  <p class="word-meaning lang-en">compassion toward all beings</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>सर्व प्राण्यांविषयी दया</p>
+  <div class="word-usage">
+    <div class="deva">साधुः भूतदयां करोति।</div>
+    <div class="usage-iast">sādhuḥ bhūtadayāṃ karoti।</div>
+    <div class="usage-meaning lang-en">The good man shows compassion to all beings.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>साधू सर्व प्राण्यांवर दया करतो.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">विषयमृगतृष्णा</span>
+    <span class="word-iast">viṣayamṛgatṛṣṇā</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">f. compound (viṣaya + mṛgatṛṣṇā), acc. sg.</span><span class="bl-mr lang-mr">स्त्रीलिंगी समास (viṣaya + mṛgatṛṣṇā), द्वितीया एकवचन</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: विषयमृगतृष्णाम्</span><span class="bl-mr lang-mr">या श्लोकात: विषयमृगतृष्णाम्</span></div>
+  <p class="word-meaning lang-en">the mirage of sense-objects</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>विषयरूपी मृगजळ</p>
+  <div class="word-usage">
+    <div class="deva">विषयमृगतृष्णां शमय।</div>
+    <div class="usage-iast">viṣayamṛgatṛṣṇāṃ śamaya।</div>
+    <div class="usage-meaning lang-en">Still the mirage of sense-objects.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>विषयरूपी मृगजळ शांत कर.</div>
+  </div>
+  
+</article>
+
+<h2><span class="bl-en lang-en">Spiritual meaning</span><span class="bl-mr lang-mr">आध्यात्मिक अर्थ</span></h2>
+<div class="lang-en"><div class="trans-label">English</div><p>The hymn opens with self-purification before God-realization: the devotee asks first not for boons but for the removal of his own faults — avinaya (indiscipline), the restless mind, and thirst for sense-objects — and then for the one positive virtue, compassion toward all beings. Only after the vessel is cleaned does he ask to be ferried across saṃsāra. The order is the teaching: purification precedes grace.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>स्तोत्राची सुरुवात आत्मशुद्धीने होते — भक्त आधी वरदान मागत नाही, तर स्वतःच्या दोषांचे निवारण मागतो: अविनय, चंचल मन आणि विषयतृष्णा; आणि मग एकच सकारात्मक गुण — सर्व भूतांबद्दल दया. भांडे स्वच्छ झाल्यावरच तो संसारसागरातून तारण्याची प्रार्थना करतो. हाच क्रम हेच बोधन — कृपेपूर्वी शुद्धी.</p></div>
+
+<h2><span class="bl-en lang-en">Commentaries</span><span class="bl-mr lang-mr">टीका</span></h2>
+<div class="commentary"><div class="src"><span class="bl-en lang-en">Devotional (bhakti) reading</span><span class="bl-mr lang-mr">भक्तिपर (भक्ती) वाचन</span></div><div class="lang-en"><p>The bhakta&#x27;s first prayer is negative — apanaya, &#x27;take away.&#x27; He knows his own unworthiness blocks grace, so he begs Viṣṇu to act as surgeon before savior. Bhūtadayā — compassion toward all beings — is the single positive request: the devotee asks to be made kind, not merely to be saved. Tāraya is causative: &#x27;cause me to cross&#x27; — he cannot swim the ocean himself.</p></div></div><div class="commentary"><div class="src"><span class="bl-en lang-en">Philosophical (vedānta) reading</span><span class="bl-mr lang-mr">तात्त्विक (वेदान्त) वाचन</span></div><div class="lang-en"><p>&#x27;Damaya manaḥ&#x27; — subdue the mind: the whole of sādhanā in two words. Viṣaya-mṛgatṛṣṇā names desire precisely as mirage — real-looking, unreal; śamaya (quench) is the verb of vairāgya. Saṃsāra is a sāgara, an ocean: crossing needs a ferryman, and the tradition holds that the Lord Himself ferries — tāraya, not tara (cross thou), but &#x27;ferry me.&#x27;</p></div></div>
+
+<div class="pagenav"><a href="#stotra-vishnu-shatpadi-stotram"><div class="lbl"><span class="bl-en lang-en">← Back</span><span class="bl-mr lang-mr">← मागे</span></div><div><span class="bl-en lang-en">Index</span><span class="bl-mr lang-mr">सूची</span></div></a><a class="next" href="#verse-vishnu-shatpadi-stotram-2"><div class="lbl"><span class="bl-en lang-en">Next →</span><span class="bl-mr lang-mr">पुढील →</span></div><div><span class="bl-en lang-en">Verse 2</span><span class="bl-mr lang-mr">श्लोक 2</span></div></a></div>
+</section>
+<section class="view" id="verse-vishnu-shatpadi-stotram-2" data-title="Verse 2 — Vishnu Shatpadi Stotram">
+<div class="topbar">
+  <a class="crumb" href="../index.html"><span class="bl-en lang-en">Library</span><span class="bl-mr lang-mr">ग्रंथालय</span></a><span>&rsaquo;</span>
+  <a class="crumb" href="#stotra-vishnu-shatpadi-stotram"><span class="bl-en lang-en">Vishnu Shatpadi Stotram</span><span class="bl-mr lang-mr">विष्णुषट्पदीस्तोत्रम्</span></a><span>&rsaquo;</span>
+  <span class="here"><span class="bl-en lang-en">Verse 2</span><span class="bl-mr lang-mr">श्लोक 2</span></span>
+</div>
+<h1><span class="bl-en lang-en">Verse 2</span><span class="bl-mr lang-mr">श्लोक 2</span> <span class="meta">of 7</span></h1>
+<div class="verse-block">
+  <div class="deva verse-deva">दिव्यधुनीमकरन्दे परिमलपरिभोगसच्चिदानन्दे ।<br>श्रीपतिपदारविन्दे भवभयखेदच्छिदे वन्दे ॥</div>
+  <div class="verse-iast">divya-dhunī-makarande parimala-paribhoga-saccidānande |<br>śrīpati-padāravinde bhava-bhaya-kheda-cchide vande ||</div>
+  <div class="verse-vigraha"><div class="lbl"><span class="bl-en lang-en">सन्धिविग्रह · sandhi-vigraha (word by word)</span><span class="bl-mr lang-mr">सन्धिविग्रह · संधी सोडवून शब्दशः</span></div><div class="deva">दिव्यधुनीमकरन्दे । परिमलपरिभोगसच्चिदानन्दे ।<br>श्रीपतिपदारविन्दे । भवभयखेदच्छिदे । वन्दे ॥</div><div class="vig-iast">divya-dhunī-makarande | parimala-paribhoga-saccidānande |<br>śrīpati-padāravinde | bhava-bhaya-kheda-cchide | vande ||</div></div>
+  <div class="verse-vigraha"><div class="lbl"><span class="bl-en lang-en">अन्वय · anvaya (prose order)</span><span class="bl-mr lang-mr">अन्वय · गद्य क्रम</span></div><div class="deva">दिव्यधुनीमकरन्दे परिमलपरिभोगसच्चिदानन्दे श्रीपतिपदारविन्दे भवभयखेदच्छिदे वन्दे ।</div><div class="vig-iast">divyadhunīmakarande parimalaparibhogasaccidānande śrīpatipadāravinde bhavabhayakhedacchide vande ।</div></div>
+  <div class="verse-trans"><div class="lang-en"><div class="trans-label">English</div><p>I salute the lotus-foot of Śrīpati — the honey of the divine river, the bliss of pure being-consciousness enjoyed as fragrance, which cuts the anguish born of the fear of worldly existence.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>श्रीपतीच्या चरणकमलाला मी वंदन करतो — दिव्य नदीच्या मकरंदाला, सुगंधाप्रमाणे भोगल्या जाणाऱ्या सत्-चित्-आनंदरूपाला, भवभयापासून उत्पन्न खेद छेदणार्‍याला.</p></div></div>
+</div>
+
+<h2><span class="bl-en lang-en">Word by word</span><span class="bl-mr lang-mr">शब्दार्थ</span></h2>
+
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">दिव्यधुनी</span>
+    <span class="word-iast">divyadhunī</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">f. compound (divya-dhunī), in loc. sg. compound</span><span class="bl-mr lang-mr">स्त्रीलिंगी समास (divya-dhunī), मध्ये सप्तमी एकवचन समास</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: दिव्यधुनीमकरन्दे (loc. sg. of divyadhunī-makaranda)</span><span class="bl-mr lang-mr">या श्लोकात: दिव्यधुनीमकरन्दे (loc. sg. of divyadhunī-makaranda)</span></div>
+  <p class="word-meaning lang-en">the divine river (the Gaṅgā, flowing from Viṣṇu&#x27;s foot)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>दिव्य नदी (विष्णूच्या चरणातून वाहणारी गंगा)</p>
+  <div class="word-usage">
+    <div class="deva">दिव्यधुनी गङ्गा पावनी।</div>
+    <div class="usage-iast">divyadhunī gaṅgā pāvanī।</div>
+    <div class="usage-meaning lang-en">The divine river Gaṅgā is purifying.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>दिव्य नदी गंगा पावन करणारी आहे.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">मकरन्द</span>
+    <span class="word-iast">makaranda</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">m. noun, loc. sg. (in divyadhunī-makaranda)</span><span class="bl-mr lang-mr">पुल्लिंगी नाम, सप्तमी एकवचन (divyadhunī-makaranda या पदात)</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: मकरन्दे (loc. sg.)</span><span class="bl-mr lang-mr">या श्लोकात: मकरन्दे (loc. sg.)</span></div>
+  <p class="word-meaning lang-en">honey, nectar (of flowers)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>मध, मकरंद</p>
+  <div class="word-usage">
+    <div class="deva">पुष्पाणां मकरन्दः मधुरः।</div>
+    <div class="usage-iast">puṣpāṇāṃ makarandaḥ madhuraḥ।</div>
+    <div class="usage-meaning lang-en">The honey of flowers is sweet.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>फुलांचा मकरंद गोड असतो.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">परिमल</span>
+    <span class="word-iast">parimala</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">m. noun (in compound parimala-paribhoga-saccidānanda)</span><span class="bl-mr lang-mr">पुल्लिंगी नाम (मध्ये समास parimala-paribhoga-saccidānanda)</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: परिमलपरिभोगसच्चिदानन्दे</span><span class="bl-mr lang-mr">या श्लोकात: परिमलपरिभोगसच्चिदानन्दे</span></div>
+  <p class="word-meaning lang-en">fragrance, perfume</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>सुगंध, परिमल</p>
+  <div class="word-usage">
+    <div class="deva">पुष्पपरिमलः मनोहरः।</div>
+    <div class="usage-iast">puṣpaparimalaḥ manoharaḥ।</div>
+    <div class="usage-meaning lang-en">The fragrance of flowers is delightful.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>फुलांचा सुगंध मनोहर असतो.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">सच्चिदानन्द</span>
+    <span class="word-iast">saccidānanda</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">n. compound (sat-cit-ānanda), loc. sg.</span><span class="bl-mr lang-mr">नपुंसकलिंगी समास (sat-cit-ānanda), सप्तमी एकवचन</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: सच्चिदानन्दे (loc. sg.)</span><span class="bl-mr lang-mr">या श्लोकात: सच्चिदानन्दे (loc. sg.)</span></div>
+  <p class="word-meaning lang-en">being-consciousness-bliss (Brahman)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>सत्-चित्-आनंद (ब्रह्म)</p>
+  <div class="word-usage">
+    <div class="deva">सच्चिदानन्दं ब्रह्म।</div>
+    <div class="usage-iast">saccidānandaṃ brahma।</div>
+    <div class="usage-meaning lang-en">Brahman is being-consciousness-bliss.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>ब्रह्म सत्-चित्-आनंदरूप आहे.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">श्रीपति</span>
+    <span class="word-iast">śrīpati</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">m. compound (śrī-pati), in loc. sg. compound</span><span class="bl-mr lang-mr">पुल्लिंगी समास (śrī-pati), मध्ये सप्तमी एकवचन समास</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: श्रीपतिपदारविन्दे (loc. sg. of śrīpati-padāravinda)</span><span class="bl-mr lang-mr">या श्लोकात: श्रीपतिपदारविन्दे (loc. sg. of śrīpati-padāravinda)</span></div>
+  <p class="word-meaning lang-en">the Lord of Śrī (Viṣṇu)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>श्रीपती (विष्णू)</p>
+  <div class="word-usage">
+    <div class="deva">श्रीपतिं भज।</div>
+    <div class="usage-iast">śrīpatiṃ bhaja।</div>
+    <div class="usage-meaning lang-en">Worship the Lord of Śrī.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>श्रीपतीची भक्ती कर.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">भवभयखेदच्छिद</span>
+    <span class="word-iast">bhavabhayakhedacchida</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">m./n. compound (bhava + bhaya + kheda + cchida, from √chid to cut), loc. sg.</span><span class="bl-mr lang-mr">पुल्लिंगी/नपुंसकलिंगी समास (bhava + bhaya + kheda + cchida, √chid पासून कापणे), सप्तमी एकवचन</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: भवभयखेदच्छिदे</span><span class="bl-mr lang-mr">या श्लोकात: भवभयखेदच्छिदे</span></div>
+  <p class="word-meaning lang-en">in Him who cuts away the anguish of the fear of saṃsāra</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>संसारभयाच्या दुःखाचा नाश करणाऱ्यामध्ये</p>
+  <div class="word-usage">
+    <div class="deva">भवभयखेदच्छिदे विष्णौ रतिः।</div>
+    <div class="usage-iast">bhavabhayakhedacchide viṣṇau ratiḥ।</div>
+    <div class="usage-meaning lang-en">Devotion to Viṣṇu, who cuts away the anguish of the fear of saṃsāra.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>संसारभयाच्या दुःखाचा नाश करणाऱ्या विष्णूवर प्रेम.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">वन्दे</span>
+    <span class="word-iast">vande</span>
+  </div>
+  <div><span class="word-grammar">verb, present 1st singular ātmanepada of वन्द् (to salute)</span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: वन्दे</span><span class="bl-mr lang-mr">या श्लोकात: वन्दे</span></div>
+  <p class="word-meaning lang-en">I salute, I revere</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>मी नमन करतो</p>
+  <div class="word-usage">
+    <div class="deva">वन्दे मातरम्।</div>
+    <div class="usage-iast">vande mātaram.</div>
+    <div class="usage-meaning lang-en">I salute the Mother.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>मी मातेला नमन करतो.</div>
+  </div>
+  <div class="word-xref"><span class="bl-en lang-en">Common word · same meaning in every verse.</span><span class="bl-mr lang-mr">सामान्य शब्द · अर्थ प्रत्येक श्लोकात तोच.</span></div>
+</article>
+
+<h2><span class="bl-en lang-en">Spiritual meaning</span><span class="bl-mr lang-mr">आध्यात्मिक अर्थ</span></h2>
+<div class="lang-en"><div class="trans-label">English</div><p>The divine river (divya-dhunī, the Gaṅgā) flows from Viṣṇu&#x27;s foot; its honey (makaranda) is the sweetness of His presence. Parimala-paribhoga-saccidānanda — the bliss of being-consciousness enjoyed as fragrance — says God-experience is aesthetic enjoyment (bhoga) of the highest order. The same foot that gives this bliss also cuts (chide) the anguish of fear: delight and deliverance are one act.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>दिव्य नदी (दिव्यधुनी, गंगा) विष्णूच्या चरणातून वाहते; तिचा मकरंद म्हणजे त्याच्या सान्निध्याची गोडवा. परिमलपरिभोगसच्चिदानन्द — सुगंधाप्रमाणे भोगला जाणारा सत्-चित्-आनंद — ईश्वरानुभव हा सर्वोच्च प्रतीचा रसास्वाद आहे असे सांगतो. हाच आनंद देणारा चरण भयाचा खेदही छेदतो — आनंद आणि उद्धार एकच क्रिया आहे.</p></div>
+
+<h2><span class="bl-en lang-en">Commentaries</span><span class="bl-mr lang-mr">टीका</span></h2>
+<div class="commentary"><div class="src"><span class="bl-en lang-en">Devotional (bhakti) reading</span><span class="bl-mr lang-mr">भक्तिपर (भक्ती) वाचन</span></div><div class="lang-en"><p>The bhakta does not salute Viṣṇu in the abstract but His pada-aravinda, the lotus-foot — the most approachable, most worshipped part of the Lord, the part that touched the earth. Divya-dhunī-makaranda recalls that the Gaṅgā sprang from Viṣṇu&#x27;s foot: the devotee bows where the holy river itself begins.</p></div></div><div class="commentary"><div class="src"><span class="bl-en lang-en">Philosophical (vedānta) reading</span><span class="bl-mr lang-mr">तात्त्विक (वेदान्त) वाचन</span></div><div class="lang-en"><p>Saccidānanda is the classical definition of Brahman — sat (being), cit (consciousness), ānanda (bliss). Here it is parimala-paribhoga: bliss to be enjoyed as one enjoys fragrance — immediate, intimate, all-pervading. Bhava-bhaya-kheda-cchide: Brahman-knowledge cuts (chid) the anguish whose root is the fear of becoming — the Upaniṣadic &#x27;dvitīyād vai bhayaṃ bhavati.&#x27;</p></div></div>
+
+<div class="pagenav"><a href="#verse-vishnu-shatpadi-stotram-1"><div class="lbl"><span class="bl-en lang-en">← Previous</span><span class="bl-mr lang-mr">← मागील</span></div><div><span class="bl-en lang-en">Verse 1</span><span class="bl-mr lang-mr">श्लोक 1</span></div></a><a class="next" href="#verse-vishnu-shatpadi-stotram-3"><div class="lbl"><span class="bl-en lang-en">Next →</span><span class="bl-mr lang-mr">पुढील →</span></div><div><span class="bl-en lang-en">Verse 3</span><span class="bl-mr lang-mr">श्लोक 3</span></div></a></div>
+</section>
+<section class="view" id="verse-vishnu-shatpadi-stotram-3" data-title="Verse 3 — Vishnu Shatpadi Stotram">
+<div class="topbar">
+  <a class="crumb" href="../index.html"><span class="bl-en lang-en">Library</span><span class="bl-mr lang-mr">ग्रंथालय</span></a><span>&rsaquo;</span>
+  <a class="crumb" href="#stotra-vishnu-shatpadi-stotram"><span class="bl-en lang-en">Vishnu Shatpadi Stotram</span><span class="bl-mr lang-mr">विष्णुषट्पदीस्तोत्रम्</span></a><span>&rsaquo;</span>
+  <span class="here"><span class="bl-en lang-en">Verse 3</span><span class="bl-mr lang-mr">श्लोक 3</span></span>
+</div>
+<h1><span class="bl-en lang-en">Verse 3</span><span class="bl-mr lang-mr">श्लोक 3</span> <span class="meta">of 7</span></h1>
+<div class="verse-block">
+  <div class="deva verse-deva">सत्यपि भेदापगमे नाथ तवाहं न मामकीनस्त्वम् ।<br>सामुद्रो हि तरङ्गः क्वचन समुद्रो न तारङ्गः ॥</div>
+  <div class="verse-iast">saty api bhedāpagame nātha tavāhaṃ na māmakīnas tvam |<br>sāmudro hi taraṅgaḥ kvacana samudro na tārangaḥ ||</div>
+  <div class="verse-vigraha"><div class="lbl"><span class="bl-en lang-en">सन्धिविग्रह · sandhi-vigraha (word by word)</span><span class="bl-mr lang-mr">सन्धिविग्रह · संधी सोडवून शब्दशः</span></div><div class="deva">सति । अपि । भेदापगमे । नाथ । तव । अहम् । न । मामकीनः । त्वम् ।<br>सामुद्रः । हि । तरङ्गः । क्वचन । समुद्रः । न । तारङ्गः ॥</div><div class="vig-iast">sati | api | bhedāpagame | nātha | tava | aham | na | māmakīnaḥ | tvam |<br>sāmudraḥ | hi | taraṅgaḥ | kvacana | samudraḥ | na | tārangaḥ ||</div></div>
+  <div class="verse-vigraha"><div class="lbl"><span class="bl-en lang-en">अन्वय · anvaya (prose order)</span><span class="bl-mr lang-mr">अन्वय · गद्य क्रम</span></div><div class="deva">सति अपि भेदापगमे नाथ तव अहम् (अस्मि) । न मामकीनः त्वम् (असि) । सामुद्रः हि तरङ्गः (अस्ति) । क्वचन समुद्रः न तारङ्गः (अस्ति) ।</div><div class="vig-iast">sati api bhedāpagame nātha tava aham (asmi) । na māmakīnaḥ tvam (asi) । sāmudraḥ hi taraṅgaḥ (asti) । kvacana samudraḥ na tāraṅgaḥ (asti) ।</div></div>
+  <div class="verse-trans"><div class="lang-en"><div class="trans-label">English</div><p>Even when all difference has vanished, O Lord, I am Thine — Thou art not mine. For the wave belongs to the ocean; never is the ocean the wave&#x27;s.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>भेद नष्ट झाला तरीही, हे नाथा, मी तुझा आहे — तू माझा नाहीस. कारण तरंग समुद्राचा असतो; समुद्र कधीही तरंगाचा नसतो.</p></div></div>
+</div>
+
+<h2><span class="bl-en lang-en">Word by word</span><span class="bl-mr lang-mr">शब्दार्थ</span></h2>
+
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">भेद</span>
+    <span class="word-iast">bheda</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">m. noun (in compound bheda-apagama)</span><span class="bl-mr lang-mr">पुल्लिंगी नाम (मध्ये समास bheda-apagama)</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: भेदापगमे (loc. sg. of bhedāpagama)</span><span class="bl-mr lang-mr">या श्लोकात: भेदापगमे (loc. sg. of bhedāpagama)</span></div>
+  <p class="word-meaning lang-en">difference, distinction, duality</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>भेद, फरक</p>
+  <div class="word-usage">
+    <div class="deva">भेदः अज्ञानात्।</div>
+    <div class="usage-iast">bhedaḥ ajñānāt।</div>
+    <div class="usage-meaning lang-en">Distinction comes from ignorance.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>भेद अज्ञानातून येतो.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">अपगम</span>
+    <span class="word-iast">apagama</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">m. noun (apa-√gam), loc. sg.</span><span class="bl-mr lang-mr">पुल्लिंगी नाम (apa-√gam), सप्तमी एकवचन</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: अपगमे (loc. sg.)</span><span class="bl-mr lang-mr">या श्लोकात: अपगमे (loc. sg.)</span></div>
+  <p class="word-meaning lang-en">disappearance, passing away, removal</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>नाश, अपगमन, नाहीसे होणे</p>
+  <div class="word-usage">
+    <div class="deva">अज्ञानस्य अपगमे ज्ञानं भवति।</div>
+    <div class="usage-iast">ajñānasya apagame jñānaṃ bhavati।</div>
+    <div class="usage-meaning lang-en">When ignorance departs, knowledge arises.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>अज्ञान गेले की ज्ञान उत्पन्न होते.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">मामकीन</span>
+    <span class="word-iast">māmakīna</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">possessive adjective (from mama)</span><span class="bl-mr lang-mr">स्वामित्वदर्शक विशेषण (mama पासून)</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: मामकीनः (त्वम् understood)</span><span class="bl-mr lang-mr">या श्लोकात: मामकीनः (त्वम् understood)</span></div>
+  <p class="word-meaning lang-en">mine, belonging to me</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>माझा, माझ्या मालकीचा</p>
+  <div class="word-usage">
+    <div class="deva">अयं ग्रन्थः मामकीनः।</div>
+    <div class="usage-iast">ayaṃ granthaḥ māmakīnaḥ।</div>
+    <div class="usage-meaning lang-en">This book is mine.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>हा ग्रंथ माझा आहे.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">तरङ्ग</span>
+    <span class="word-iast">taraṅga</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">m. noun, nom. sg.</span><span class="bl-mr lang-mr">पुल्लिंगी नाम, प्रथमा एकवचन</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: तरङ्गः</span><span class="bl-mr lang-mr">या श्लोकात: तरङ्गः</span></div>
+  <p class="word-meaning lang-en">wave</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>लाट, तरंग</p>
+  <div class="word-usage">
+    <div class="deva">समुद्रे तरङ्गाः उच्छलन्ति।</div>
+    <div class="usage-iast">samudre taraṅgāḥ ucchalanti।</div>
+    <div class="usage-meaning lang-en">Waves rise in the ocean.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>समुद्रात लाटा उसळतात.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">समुद्र</span>
+    <span class="word-iast">samudra</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">m. noun, nom. sg.</span><span class="bl-mr lang-mr">पुल्लिंगी नाम, प्रथमा एकवचन</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: समुद्रः</span><span class="bl-mr lang-mr">या श्लोकात: समुद्रः</span></div>
+  <p class="word-meaning lang-en">ocean</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>समुद्र, सागर</p>
+  <div class="word-usage">
+    <div class="deva">समुद्रः गम्भीरः।</div>
+    <div class="usage-iast">samudraḥ gambhīraḥ।</div>
+    <div class="usage-meaning lang-en">The ocean is deep.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>समुद्र खोल आहे.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">क्वचन</span>
+    <span class="word-iast">kvacana</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">indefinite adverb</span><span class="bl-mr lang-mr">अनिश्चित क्रियाविशेषण</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: क्वचन</span><span class="bl-mr lang-mr">या श्लोकात: क्वचन</span></div>
+  <p class="word-meaning lang-en">anywhere, ever, in any respect</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>कुठेही, कधीही, कोणत्याही बाबतीत</p>
+  <div class="word-usage">
+    <div class="deva">सः क्वचन न गच्छति।</div>
+    <div class="usage-iast">saḥ kvacana na gacchati।</div>
+    <div class="usage-meaning lang-en">He never goes anywhere.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>तो कुठेही जात नाही.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">सामुद्र</span>
+    <span class="word-iast">sāmudra</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">m. adjective (vṛddhi derivative of samudra), nom. sg.</span><span class="bl-mr lang-mr">पुल्लिंगी विशेषण (vṛddhi साधित samudra चे), प्रथमा एकवचन</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: सामुद्रः</span><span class="bl-mr lang-mr">या श्लोकात: सामुद्रः</span></div>
+  <p class="word-meaning lang-en">belonging to the ocean; (as noun) the wave, as the ocean’s own</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>समुद्राचा, समुद्राशी संबंधित; (संज्ञा म्हणून) लाट</p>
+  <div class="word-usage">
+    <div class="deva">तरङ्गः सामुद्रः हि।</div>
+    <div class="usage-iast">taraṅgaḥ sāmudraḥ hi।</div>
+    <div class="usage-meaning lang-en">For the wave indeed belongs to the ocean.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>कारण लाट ही समुद्राचीच असते.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">तारङ्ग</span>
+    <span class="word-iast">tāraṅga</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">m. adjective (vṛddhi derivative of taraṅga), nom. sg.</span><span class="bl-mr lang-mr">पुल्लिंगी विशेषण (vṛddhi साधित taraṅga चे), प्रथमा एकवचन</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: तारङ्गः</span><span class="bl-mr lang-mr">या श्लोकात: तारङ्गः</span></div>
+  <p class="word-meaning lang-en">belonging to the wave, of the wave’s nature</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>लाटेचा, लाटेसारखा</p>
+  <div class="word-usage">
+    <div class="deva">समुद्रः न तारङ्गः।</div>
+    <div class="usage-iast">samudraḥ na tāraṅgaḥ।</div>
+    <div class="usage-meaning lang-en">The ocean is not (merely) of the wave’s nature.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>समुद्र हा केवळ लाटेसारखा नाही.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">सत्</span>
+    <span class="word-iast">sat</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">present participle of √as (to be), loc. sg. m./n.</span><span class="bl-mr lang-mr">वर्तमानकालवाचक कृदंत √as चे (असणे), सप्तमी एकवचन पुल्लिंगी/नपुंसकलिंगी</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: सति</span><span class="bl-mr lang-mr">या श्लोकात: सति</span></div>
+  <p class="word-meaning lang-en">being, existing; (in locative absolute) when there is</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>असताना, विद्यमान असताना</p>
+  <div class="word-usage">
+    <div class="deva">सति भेदापगमे।</div>
+    <div class="usage-iast">sati bhedāpagame।</div>
+    <div class="usage-meaning lang-en">When duality has passed away.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>भेद नाहीसा झाला असता.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">अपि</span>
+    <span class="word-iast">api</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">indeclinable particle</span><span class="bl-mr lang-mr">अव्यय निपात</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: अपि</span><span class="bl-mr lang-mr">या श्लोकात: अपि</span></div>
+  <p class="word-meaning lang-en">also, too; even</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>सुद्धा, देखील; एवढेच काय</p>
+  <div class="word-usage">
+    <div class="deva">त्वम् अपि आगच्छ।</div>
+    <div class="usage-iast">tvam api āgaccha.</div>
+    <div class="usage-meaning lang-en">You come too.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>तू सुद्धा ये.</div>
+  </div>
+  <div class="word-xref"><span class="bl-en lang-en">Common word · same meaning in every verse.</span><span class="bl-mr lang-mr">सामान्य शब्द · अर्थ प्रत्येक श्लोकात तोच.</span></div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">नाथ</span>
+    <span class="word-iast">nātha</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">masculine noun</span><span class="bl-mr lang-mr">पुल्लिंगी नाम</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: नाथ</span><span class="bl-mr lang-mr">या श्लोकात: नाथ</span></div>
+  <p class="word-meaning lang-en">lord, master, protector</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>नाथ, स्वामी, रक्षक</p>
+  <div class="word-usage">
+    <div class="deva">हे नाथ, पाहि माम्।</div>
+    <div class="usage-iast">he nātha, pāhi mām.</div>
+    <div class="usage-meaning lang-en">O Lord, protect me.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>हे नाथा, माझे रक्षण कर.</div>
+  </div>
+  <div class="word-xref"><span class="bl-en lang-en">Common word · same meaning in every verse.</span><span class="bl-mr lang-mr">सामान्य शब्द · अर्थ प्रत्येक श्लोकात तोच.</span></div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">त्वम्</span>
+    <span class="word-iast">tvam</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">personal pronoun, 2nd person: त्वम् (nom. sg.), त्वाम् (acc. sg.), तव (gen. sg.), त्वया (instr. sg.), त्वयि (loc. sg.), त्वत् (abl. sg.)</span><span class="bl-mr lang-mr">पुरुषवाचक सर्वनाम, द्वितीय पुरुष: त्वम् (प्रथमा एकवचन), त्वाम् (द्वितीया एकवचन), तव (षष्ठी एकवचन), त्वया (तृतीया एकवचन), त्वयि (सप्तमी एकवचन), त्वत् (पंचमी एकवचन)</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: तव</span><span class="bl-mr lang-mr">या श्लोकात: तव</span></div>
+  <p class="word-meaning lang-en">you; to you; of you</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>तू; तुला; तुझे</p>
+  <div class="word-usage">
+    <div class="deva">त्वं मम मित्रम्।</div>
+    <div class="usage-iast">tvaṃ mama mitram.</div>
+    <div class="usage-meaning lang-en">You are my friend.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>तू माझा मित्र आहेस.</div>
+  </div>
+  <div class="word-xref"><span class="bl-en lang-en">Common word · same meaning in every verse.</span><span class="bl-mr lang-mr">सामान्य शब्द · अर्थ प्रत्येक श्लोकात तोच.</span></div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">अहम्</span>
+    <span class="word-iast">aham</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">personal pronoun, 1st person: अहम्/अहं (nom. sg.), माम् (acc. sg.), मम/मे (gen./dat. sg. enclitic), मत् (abl. sg.)</span><span class="bl-mr lang-mr">पुरुषवाचक सर्वनाम, प्रथम पुरुष: अहम्/अहं (प्रथमा एकवचन), माम् (द्वितीया एकवचन), मम/मे (षष्ठी/चतुर्थी एकवचन संलग्न), मत् (पंचमी एकवचन)</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: अहम्</span><span class="bl-mr lang-mr">या श्लोकात: अहम्</span></div>
+  <p class="word-meaning lang-en">I; me; my, of me; to me</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>मी; मला; माझे; मला</p>
+  <div class="word-usage">
+    <div class="deva">अहं गच्छामि।</div>
+    <div class="usage-iast">ahaṃ gacchāmi.</div>
+    <div class="usage-meaning lang-en">I am going.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>मी जात आहे.</div>
+  </div>
+  <div class="word-xref"><span class="bl-en lang-en">Common word · same meaning in every verse.</span><span class="bl-mr lang-mr">सामान्य शब्द · अर्थ प्रत्येक श्लोकात तोच.</span></div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">न</span>
+    <span class="word-iast">na</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">indeclinable particle (negation)</span><span class="bl-mr lang-mr">अव्यय निपात (निषेध)</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: न</span><span class="bl-mr lang-mr">या श्लोकात: न</span></div>
+  <p class="word-meaning lang-en">not; no</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>नाही; न</p>
+  <div class="word-usage">
+    <div class="deva">अहं न गच्छामि।</div>
+    <div class="usage-iast">ahaṃ na gacchāmi.</div>
+    <div class="usage-meaning lang-en">I am not going.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>मी जात नाही.</div>
+  </div>
+  <div class="word-xref"><span class="bl-en lang-en">Common word · same meaning in every verse.</span><span class="bl-mr lang-mr">सामान्य शब्द · अर्थ प्रत्येक श्लोकात तोच.</span></div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">त्वम्</span>
+    <span class="word-iast">tvam</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">personal pronoun, 2nd person: त्वम् (nom. sg.), त्वाम् (acc. sg.), तव (gen. sg.), त्वया (instr. sg.), त्वयि (loc. sg.), त्वत् (abl. sg.)</span><span class="bl-mr lang-mr">पुरुषवाचक सर्वनाम, द्वितीय पुरुष: त्वम् (प्रथमा एकवचन), त्वाम् (द्वितीया एकवचन), तव (षष्ठी एकवचन), त्वया (तृतीया एकवचन), त्वयि (सप्तमी एकवचन), त्वत् (पंचमी एकवचन)</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: त्वम्</span><span class="bl-mr lang-mr">या श्लोकात: त्वम्</span></div>
+  <p class="word-meaning lang-en">you; to you; of you</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>तू; तुला; तुझे</p>
+  <div class="word-usage">
+    <div class="deva">त्वं मम मित्रम्।</div>
+    <div class="usage-iast">tvaṃ mama mitram.</div>
+    <div class="usage-meaning lang-en">You are my friend.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>तू माझा मित्र आहेस.</div>
+  </div>
+  <div class="word-xref"><span class="bl-en lang-en">Common word · same meaning in every verse.</span><span class="bl-mr lang-mr">सामान्य शब्द · अर्थ प्रत्येक श्लोकात तोच.</span></div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">हि</span>
+    <span class="word-iast">hi</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">indeclinable emphatic particle</span><span class="bl-mr lang-mr">अव्यय भारवाचक निपात</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: हि</span><span class="bl-mr lang-mr">या श्लोकात: हि</span></div>
+  <p class="word-meaning lang-en">indeed, surely; for, because</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>खरोखर; कारण</p>
+  <div class="word-usage">
+    <div class="deva">विद्या हि परमं बलम्।</div>
+    <div class="usage-iast">vidyā hi paramaṃ balam.</div>
+    <div class="usage-meaning lang-en">Knowledge indeed is the highest strength.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>विद्या हेच सर्वोच्च बळ आहे.</div>
+  </div>
+  <div class="word-xref"><span class="bl-en lang-en">Common word · same meaning in every verse.</span><span class="bl-mr lang-mr">सामान्य शब्द · अर्थ प्रत्येक श्लोकात तोच.</span></div>
+</article>
+
+<h2><span class="bl-en lang-en">Spiritual meaning</span><span class="bl-mr lang-mr">आध्यात्मिक अर्थ</span></h2>
+<div class="lang-en"><div class="trans-label">English</div><p>The crown-verse of the hymn — the wave/ocean analogy of qualified non-dualism. Even in the state where duality is dissolved (bhedāpagama), the devotee cherishes the relation: the jīva is the Lord&#x27;s, but the Lord is never the jīva&#x27;s possession. The wave has no being apart from the ocean, yet the relation runs one way. This preserves bhakti within advaita: identity of substance, asymmetry of relation.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>स्तोत्रातील मुकुटमणी श्लोक — विशिष्टाद्वैताचा तरंग/समुद्र दृष्टान्त. भेद नष्ट झालेल्या अवस्थेतही भक्त संबंध जपतो: जीव ईश्वराचा, पण ईश्वर कधीही जीवाची मालमत्ता नव्हे. समुद्रावाचून तरंगाला स्वतंत्र अस्तित्व नाही, तरी संबंध एकाच दिशेने वाहतो. अद्वैतात भक्ती जपली जाते — द्रव्याची एकता, संबंधाची विषमता.</p></div>
+
+<h2><span class="bl-en lang-en">Commentaries</span><span class="bl-mr lang-mr">टीका</span></h2>
+<div class="commentary"><div class="src"><span class="bl-en lang-en">Devotional (bhakti) reading</span><span class="bl-mr lang-mr">भक्तिपर (भक्ती) वाचन</span></div><div class="lang-en"><p>The bhakta refuses even liberation&#x27;s equality: &#x27;I am Yours, You are not mine.&#x27; Possession runs one way — the wave may belong to the ocean, but the ocean belongs to no wave. This is the perfection of dāsya-bhāva: the servant glories in belonging without owning, and counts even oneness as a reason for deeper surrender.</p></div></div><div class="commentary"><div class="src"><span class="bl-en lang-en">Philosophical (vedānta) reading</span><span class="bl-mr lang-mr">तात्त्विक (वेदान्त) वाचन</span></div><div class="lang-en"><p>Saty api bhedāpagame — &#x27;even if difference has gone&#x27;: the verse concedes the Advaitin&#x27;s summit, then keeps a foot in devotion. The wave is not other than the ocean (vivarta), yet the relation is of aṃśa to aṃśin, part to whole. Śaṅkara himself is made to sing that jñāna does not cancel śaraṇāgati — knowledge perfects, not abolishes, the refuge.</p></div></div>
+
+<div class="pagenav"><a href="#verse-vishnu-shatpadi-stotram-2"><div class="lbl"><span class="bl-en lang-en">← Previous</span><span class="bl-mr lang-mr">← मागील</span></div><div><span class="bl-en lang-en">Verse 2</span><span class="bl-mr lang-mr">श्लोक 2</span></div></a><a class="next" href="#verse-vishnu-shatpadi-stotram-4"><div class="lbl"><span class="bl-en lang-en">Next →</span><span class="bl-mr lang-mr">पुढील →</span></div><div><span class="bl-en lang-en">Verse 4</span><span class="bl-mr lang-mr">श्लोक 4</span></div></a></div>
+</section>
+<section class="view" id="verse-vishnu-shatpadi-stotram-4" data-title="Verse 4 — Vishnu Shatpadi Stotram">
+<div class="topbar">
+  <a class="crumb" href="../index.html"><span class="bl-en lang-en">Library</span><span class="bl-mr lang-mr">ग्रंथालय</span></a><span>&rsaquo;</span>
+  <a class="crumb" href="#stotra-vishnu-shatpadi-stotram"><span class="bl-en lang-en">Vishnu Shatpadi Stotram</span><span class="bl-mr lang-mr">विष्णुषट्पदीस्तोत्रम्</span></a><span>&rsaquo;</span>
+  <span class="here"><span class="bl-en lang-en">Verse 4</span><span class="bl-mr lang-mr">श्लोक 4</span></span>
+</div>
+<h1><span class="bl-en lang-en">Verse 4</span><span class="bl-mr lang-mr">श्लोक 4</span> <span class="meta">of 7</span></h1>
+<div class="verse-block">
+  <div class="deva verse-deva">उद्धृतनग नगभिदनुज दनुजकुलामित्र मित्रशशिदृष्टे ।<br>दृष्टे भवति प्रभवति न भवति किं भवतिरस्कारः ॥</div>
+  <div class="verse-iast">uddhṛta-naga nagabhid-anuja danuja-kulāmitra mitra-śaśi-dṛṣṭe |<br>dṛṣṭe bhavati prabhavati na bhavati kiṃ bhava-tiraskāraḥ ||</div>
+  <div class="verse-vigraha"><div class="lbl"><span class="bl-en lang-en">सन्धिविग्रह · sandhi-vigraha (word by word)</span><span class="bl-mr lang-mr">सन्धिविग्रह · संधी सोडवून शब्दशः</span></div><div class="deva">उद्धृतनग । नगभिदनुज । दनुजकुलामित्र । मित्रशशिदृष्टे ।<br>दृष्टे । भवति । प्रभवति । न । भवति । किम् । भवतिरस्कारः ॥</div><div class="vig-iast">uddhṛta-naga | nagabhid-anuja | danuja-kulāmitra | mitra-śaśi-dṛṣṭe |<br>dṛṣṭe | bhavati | prabhavati | na | bhavati | kim | bhava-tiraskāraḥ ||</div></div>
+  <div class="verse-vigraha"><div class="lbl"><span class="bl-en lang-en">अन्वय · anvaya (prose order)</span><span class="bl-mr lang-mr">अन्वय · गद्य क्रम</span></div><div class="deva">उद्धृतनग नगभिदनुज दनुजकुलामित्र मित्रशशिदृष्टे दृष्टे भवति प्रभवति । न भवति किम् भवतिरस्कारः ।</div><div class="vig-iast">uddhṛtanaga nagabhidanuja danujakulāmitra mitraśaśidṛṣṭe dṛṣṭe bhavati prabhavati । na bhavati kim bhavatiraskāraḥ ।</div></div>
+  <div class="verse-trans"><div class="lang-en"><div class="trans-label">English</div><p>O lifter of the mountain! O younger brother of the mountain-splitter! O foe of the Dānuja clan! O Thou whose eyes are the sun and the moon! When Thou art seen, the mighty Lord stands revealed — what scorn can worldly existence then offer?</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>हे पर्वत उचलणाऱ्या! हे पर्वतभेदकाच्या (इंद्राच्या) धाकट्या बंधो! हे दनुजकुलाच्या शत्रो! हे सूर्य-चंद्र नेत्र असणाऱ्या! तुझे दर्शन झाले की समर्थ प्रभू प्रकट होतो — मग भवाचा तिरस्कार तो काय?</p></div></div>
+</div>
+
+<h2><span class="bl-en lang-en">Word by word</span><span class="bl-mr lang-mr">शब्दार्थ</span></h2>
+
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">उद्धृत</span>
+    <span class="word-iast">uddhṛta</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">past passive participle of ud-√hṛ</span><span class="bl-mr lang-mr">भूतकालवाचक कर्मणि कृदंत ud-√hṛ चे</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: उद्धृतनग (voc. sg. of uddhṛta-naga)</span><span class="bl-mr lang-mr">या श्लोकात: उद्धृतनग (voc. sg. of uddhṛta-naga)</span></div>
+  <p class="word-meaning lang-en">lifted up, raised</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>उचललेला, वर उचललेला</p>
+  <div class="word-usage">
+    <div class="deva">कृष्णेन उद्धृतः नगः।</div>
+    <div class="usage-iast">kṛṣṇena uddhṛtaḥ nagaḥ।</div>
+    <div class="usage-meaning lang-en">The mountain was lifted by Kṛṣṇa.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>कृष्णाने पर्वत उचलला.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">नगभिद्</span>
+    <span class="word-iast">nagabhid</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">m. compound (naga-bhid), &#x27;mountain-splitter&#x27; = Indra</span><span class="bl-mr lang-mr">पुल्लिंगी समास (naga-bhid), 'mountain-splitter' = Indra</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: नगभिदनुज (voc. sg. of nagabhid-anuja)</span><span class="bl-mr lang-mr">या श्लोकात: नगभिदनुज (voc. sg. of nagabhid-anuja)</span></div>
+  <p class="word-meaning lang-en">the mountain-splitter (Indra, who clipped the mountains&#x27; wings)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>पर्वतभेदक (इंद्र)</p>
+  <div class="word-usage">
+    <div class="deva">नगभिद् इन्द्रः वज्री।</div>
+    <div class="usage-iast">nagabhid indraḥ vajrī।</div>
+    <div class="usage-meaning lang-en">Indra the mountain-splitter wields the thunderbolt.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>पर्वतभेदक इंद्र वज्रधारी आहे.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">अनुज</span>
+    <span class="word-iast">anuja</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">m. noun, voc. sg.</span><span class="bl-mr lang-mr">पुल्लिंगी नाम, संबोधन एकवचन</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: अनुज (voc. sg., in nagabhid-anuja = Upendra)</span><span class="bl-mr lang-mr">या श्लोकात: अनुज (voc. sg., in nagabhid-anuja = Upendra)</span></div>
+  <p class="word-meaning lang-en">younger brother (born after)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>धाकटा भाऊ</p>
+  <div class="word-usage">
+    <div class="deva">अनुजः ज्येष्ठं नमति।</div>
+    <div class="usage-iast">anujaḥ jyeṣṭhaṃ namati।</div>
+    <div class="usage-meaning lang-en">The younger brother bows to the elder.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>धाकटा भाऊ थोरल्याला नमस्कार करतो.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">दनुज</span>
+    <span class="word-iast">danuja</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">m. noun (danu-ja, &#x27;born of Danu&#x27;)</span><span class="bl-mr lang-mr">पुल्लिंगी नाम (danu-ja, 'जन्मलेला Danu' चे)</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: दनुजकुलामित्र (voc. sg. of danuja-kula-amitra)</span><span class="bl-mr lang-mr">या श्लोकात: दनुजकुलामित्र (voc. sg. of danuja-kula-amitra)</span></div>
+  <p class="word-meaning lang-en">a Dānuja, a demon (son of Danu)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>दनुज, दानव (दनूचा पुत्र)</p>
+  <div class="word-usage">
+    <div class="deva">विष्णुः दनुजान् जघान।</div>
+    <div class="usage-iast">viṣṇuḥ danujān jaghāna।</div>
+    <div class="usage-meaning lang-en">Viṣṇu slew the Dānujas.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>विष्णूने दनुजांचा वध केला.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">तिरस्कार</span>
+    <span class="word-iast">tiraskāra</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">m. noun, nom. sg. (in compound bhava-tiraskāra)</span><span class="bl-mr lang-mr">पुल्लिंगी नाम, प्रथमा एकवचन (मध्ये समास bhava-tiraskāra)</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: भवतिरस्कारः (nom. sg. of bhava-tiraskāra)</span><span class="bl-mr lang-mr">या श्लोकात: भवतिरस्कारः (nom. sg. of bhava-tiraskāra)</span></div>
+  <p class="word-meaning lang-en">scorn, insult, contempt</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>तिरस्कार, अवहेलना</p>
+  <div class="word-usage">
+    <div class="deva">साधोः तिरस्कारः न युक्तः।</div>
+    <div class="usage-iast">sādhoḥ tiraskāraḥ na yuktaḥ।</div>
+    <div class="usage-meaning lang-en">Scorning a holy man is not right.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>साधूचा तिरस्कार योग्य नाही.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">मित्रशशिदृष्टि</span>
+    <span class="word-iast">mitraśaśidṛṣṭi</span>
+  </div>
+  <div><span class="word-grammar">f. compound (mitra + śaśi + dṛṣṭi), loc. sg.</span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: मित्रशशिदृष्टे</span><span class="bl-mr lang-mr">या श्लोकात: मित्रशशिदृष्टे</span></div>
+  <p class="word-meaning lang-en">when (Your) glance, moonlike to friends, (falls)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>मित्रांना चंद्रासारखी (तुझी) दृष्टी (पडते) तेव्हा</p>
+  <div class="word-usage">
+    <div class="deva">मित्रशशिदृष्टे भयं नश्यति।</div>
+    <div class="usage-iast">mitraśaśidṛṣṭe bhayaṃ naśyati।</div>
+    <div class="usage-meaning lang-en">When His glance, moonlike to friends, falls, fear perishes.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>मित्रांना चंद्रासारखी त्याची दृष्टी पडताच भय नष्ट होते.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">दृष्टि</span>
+    <span class="word-iast">dṛṣṭi</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">f. noun (√dṛś), loc. sg.</span><span class="bl-mr lang-mr">स्त्रीलिंगी नाम (√dṛś), सप्तमी एकवचन</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: दृष्टे</span><span class="bl-mr lang-mr">या श्लोकात: दृष्टे</span></div>
+  <p class="word-meaning lang-en">on the sight, the glance; when (it) is seen</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>दृष्टीवर; पाहिल्यावर</p>
+  <div class="word-usage">
+    <div class="deva">गुरोः दृष्टे शिष्यः धन्यः।</div>
+    <div class="usage-iast">guroḥ dṛṣṭe śiṣyaḥ dhanyaḥ।</div>
+    <div class="usage-meaning lang-en">When the guru’s glance falls, the disciple is blessed.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>गुरूची दृष्टी पडताच शिष्य धन्य होतो.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">प्रभू</span>
+    <span class="word-iast">prabhū</span>
+  </div>
+  <div><span class="word-grammar">pra-√bhū (to come forth, prevail), 3rd sg. present parasmaipada</span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: प्रभवति</span><span class="bl-mr lang-mr">या श्लोकात: प्रभवति</span></div>
+  <p class="word-meaning lang-en">it comes into being, arises, prevails</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>उत्पन्न होते, प्रभावी ठरते</p>
+  <div class="word-usage">
+    <div class="deva">सत्यं प्रभवति।</div>
+    <div class="usage-iast">satyaṃ prabhavati।</div>
+    <div class="usage-meaning lang-en">Truth prevails.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>सत्य प्रभावी ठरते.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">भवति</span>
+    <span class="word-iast">bhavati</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">verb, present 3rd singular of भू (to become, be)</span><span class="bl-mr lang-mr">भू ('होणे, be') चे क्रियापद रूप: वर्तमानकाळ तृतीय पुरुष एकवचन</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: भवति</span><span class="bl-mr lang-mr">या श्लोकात: भवति</span></div>
+  <p class="word-meaning lang-en">becomes, comes to be; is</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>होते; आहे</p>
+  <div class="word-usage">
+    <div class="deva">सुखं धर्मात् भवति।</div>
+    <div class="usage-iast">sukhaṃ dharmāt bhavati.</div>
+    <div class="usage-meaning lang-en">Happiness comes from dharma.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>सुख धर्मापासून मिळते.</div>
+  </div>
+  <div class="word-xref"><span class="bl-en lang-en">Common word · same meaning in every verse.</span><span class="bl-mr lang-mr">सामान्य शब्द · अर्थ प्रत्येक श्लोकात तोच.</span></div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">न</span>
+    <span class="word-iast">na</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">indeclinable particle (negation)</span><span class="bl-mr lang-mr">अव्यय निपात (निषेध)</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: न</span><span class="bl-mr lang-mr">या श्लोकात: न</span></div>
+  <p class="word-meaning lang-en">not; no</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>नाही; न</p>
+  <div class="word-usage">
+    <div class="deva">अहं न गच्छामि।</div>
+    <div class="usage-iast">ahaṃ na gacchāmi.</div>
+    <div class="usage-meaning lang-en">I am not going.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>मी जात नाही.</div>
+  </div>
+  <div class="word-xref"><span class="bl-en lang-en">Common word · same meaning in every verse.</span><span class="bl-mr lang-mr">सामान्य शब्द · अर्थ प्रत्येक श्लोकात तोच.</span></div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">किम्</span>
+    <span class="word-iast">kim</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">interrogative pronoun, neuter nominative/accusative of किम्</span><span class="bl-mr lang-mr">किम् चे प्रश्नार्थक सर्वनाम, नपुंसकलिंगी प्रथमा/द्वितीया रूप</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: किम्</span><span class="bl-mr lang-mr">या श्लोकात: किम्</span></div>
+  <p class="word-meaning lang-en">what?</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>काय?</p>
+  <div class="word-usage">
+    <div class="deva">किं करोषि?</div>
+    <div class="usage-iast">kiṃ karoṣi?</div>
+    <div class="usage-meaning lang-en">What are you doing?</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>तू काय करतोस?</div>
+  </div>
+  <div class="word-xref"><span class="bl-en lang-en">Common word · same meaning in every verse.</span><span class="bl-mr lang-mr">सामान्य शब्द · अर्थ प्रत्येक श्लोकात तोच.</span></div>
+</article>
+
+<h2><span class="bl-en lang-en">Spiritual meaning</span><span class="bl-mr lang-mr">आध्यात्मिक अर्थ</span></h2>
+<div class="lang-en"><div class="trans-label">English</div><p>Four vocatives pile up Viṣṇu&#x27;s deeds and nature — Govardhana lifted, Upendra the dwarf-brother of Indra, slayer of the Dānujas, the cosmic-eyed one — and then the turn: dṛṣṭe, &#x27;when seen.&#x27; Darśana dissolves saṃsāra&#x27;s power to insult; bhava-tiraskāra — the scorn of mere becoming — cannot touch the one in whom the Lord has become manifest (prabhavati).</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>चार संबोधने विष्णूची कृत्ये आणि स्वरूप उभी करतात — गोवर्धन उचललेला, इंद्राचा धाकटा भाऊ उपेंद्र, दनुजांचा संहारक, विश्वनेत्र — आणि मग वळण: दृष्टे, &#x27;दर्शन झाले की&#x27;. दर्शन संसाराच्या अवहेलनेची शक्ती नष्ट करते; जिच्यात प्रभू प्रकट झाला (प्रभवति) तिला भवतिरस्कार — केवळ होण्याचा तिरस्कार — स्पर्श करू शकत नाही.</p></div>
+
+<h2><span class="bl-en lang-en">Commentaries</span><span class="bl-mr lang-mr">टीका</span></h2>
+<div class="commentary"><div class="src"><span class="bl-en lang-en">Devotional (bhakti) reading</span><span class="bl-mr lang-mr">भक्तिपर (भक्ती) वाचन</span></div><div class="lang-en"><p>The bhakta calls the Lord by His deeds — the Govardhana-lifter, the Dānuja-slayer — because deeds are what a devotee remembers in danger. Mitra-śaśi-dṛṣṭe, &#x27;sun-and-moon-eyed&#x27;: the whole cosmos looks out of His face. And the promise is absolute: dṛṣṭe — once seen — the Lord is present, and saṃsāra has nothing left with which to mock the seer.</p></div></div><div class="commentary"><div class="src"><span class="bl-en lang-en">Philosophical (vedānta) reading</span><span class="bl-mr lang-mr">तात्त्विक (वेदान्त) वाचन</span></div><div class="lang-en"><p>Dṛṣṭe is a locative absolute — &#x27;when (He is) seen&#x27;: darśana is the condition, prabhavati the consequence — the all-powerful (prabhu) becomes manifest. Na bhavati kiṃ bhava-tiraskāraḥ: a rhetorical question expecting &#x27;nothing.&#x27; Bhava, mere becoming, can offer only tiraskāra — scorn, the contempt of the transient for the transient — and before the seen Lord even that vanishes.</p></div></div>
+
+<div class="pagenav"><a href="#verse-vishnu-shatpadi-stotram-3"><div class="lbl"><span class="bl-en lang-en">← Previous</span><span class="bl-mr lang-mr">← मागील</span></div><div><span class="bl-en lang-en">Verse 3</span><span class="bl-mr lang-mr">श्लोक 3</span></div></a><a class="next" href="#verse-vishnu-shatpadi-stotram-5"><div class="lbl"><span class="bl-en lang-en">Next →</span><span class="bl-mr lang-mr">पुढील →</span></div><div><span class="bl-en lang-en">Verse 5</span><span class="bl-mr lang-mr">श्लोक 5</span></div></a></div>
+</section>
+<section class="view" id="verse-vishnu-shatpadi-stotram-5" data-title="Verse 5 — Vishnu Shatpadi Stotram">
+<div class="topbar">
+  <a class="crumb" href="../index.html"><span class="bl-en lang-en">Library</span><span class="bl-mr lang-mr">ग्रंथालय</span></a><span>&rsaquo;</span>
+  <a class="crumb" href="#stotra-vishnu-shatpadi-stotram"><span class="bl-en lang-en">Vishnu Shatpadi Stotram</span><span class="bl-mr lang-mr">विष्णुषट्पदीस्तोत्रम्</span></a><span>&rsaquo;</span>
+  <span class="here"><span class="bl-en lang-en">Verse 5</span><span class="bl-mr lang-mr">श्लोक 5</span></span>
+</div>
+<h1><span class="bl-en lang-en">Verse 5</span><span class="bl-mr lang-mr">श्लोक 5</span> <span class="meta">of 7</span></h1>
+<div class="verse-block">
+  <div class="deva verse-deva">मत्स्यादिभिरवतारैरवतारवताऽवता सदा वसुधाम् ।<br>परमेश्वर परिपाल्यो भवता भवतापभीतोऽहम् ॥</div>
+  <div class="verse-iast">matsyādibhir avatārair avatāravatāvatā sadā vasudhām |<br>parameśvara paripālyo bhavatā bhava-tāpa-bhīto &#x27;ham ||</div>
+  <div class="verse-vigraha"><div class="lbl"><span class="bl-en lang-en">सन्धिविग्रह · sandhi-vigraha (word by word)</span><span class="bl-mr lang-mr">सन्धिविग्रह · संधी सोडवून शब्दशः</span></div><div class="deva">मत्स्यादिभिः । अवतारैः । अवतारवता । अवता । सदा । वसुधाम् ।<br>परमेश्वर । परिपाल्यः । भवता । भवतापभीतः । अहम् ॥</div><div class="vig-iast">matsyādibhiḥ | avatāraiḥ | avatāravatā | avatā | sadā | vasudhām |<br>parameśvara | paripālyaḥ | bhavatā | bhavatāpa-bhītaḥ | aham ||</div></div>
+  <div class="verse-vigraha"><div class="lbl"><span class="bl-en lang-en">अन्वय · anvaya (prose order)</span><span class="bl-mr lang-mr">अन्वय · गद्य क्रम</span></div><div class="deva">मत्स्यादिभिः अवतारैः अवतारवता अवता सदा वसुधाम् । परमेश्वर परिपाल्यः भवता भवतापभीतः अहम् (अस्मि) ।</div><div class="vig-iast">matsyādibhiḥ avatāraiḥ avatāravatā avatā sadā vasudhām । parameśvara paripālyaḥ bhavatā bhavatāpabhītaḥ aham (asmi) ।</div></div>
+  <div class="verse-trans"><div class="lang-en"><div class="trans-label">English</div><p>By the Fish and the other descents, by Thee who hast descended, the earth is ever protected. O Supreme Lord, I — terrified of the fever of existence — am to be protected by Thee.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>मत्स्यादी अवतारांनी, अवतार घेतलेल्या तुझ्याकडून वसुधा सदैव रक्षित आहे. हे परमेश्वरा, भवतापाने भयभीत झालेला मी तुझ्याकडून रक्षणीय आहे.</p></div></div>
+</div>
+
+<h2><span class="bl-en lang-en">Word by word</span><span class="bl-mr lang-mr">शब्दार्थ</span></h2>
+
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">मत्स्य</span>
+    <span class="word-iast">matsya</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">m. noun, instr. pl. (in matsya-ādi)</span><span class="bl-mr lang-mr">पुल्लिंगी नाम, तृतीया अनेकवचन (matsya-ādi या पदात)</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: मत्स्यादिभिः (instr. pl. of matsyādi)</span><span class="bl-mr lang-mr">या श्लोकात: मत्स्यादिभिः (instr. pl. of matsyādi)</span></div>
+  <p class="word-meaning lang-en">fish (the Matsya avatāra)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>मत्स्य (मत्स्यावतार)</p>
+  <div class="word-usage">
+    <div class="deva">मत्स्यः वेदान् अरक्षत्।</div>
+    <div class="usage-iast">matsyaḥ vedān arakṣat।</div>
+    <div class="usage-meaning lang-en">The Fish protected the Vedas.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>मत्स्याने वेदांचे रक्षण केले.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">अवतार</span>
+    <span class="word-iast">avatāra</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">m. noun (ava-√tṝ), instr. pl.</span><span class="bl-mr lang-mr">पुल्लिंगी नाम (ava-√tṝ), तृतीया अनेकवचन</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: अवतारैः (instr. pl.)</span><span class="bl-mr lang-mr">या श्लोकात: अवतारैः (instr. pl.)</span></div>
+  <p class="word-meaning lang-en">descent, incarnation</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>अवतार</p>
+  <div class="word-usage">
+    <div class="deva">अवतारैः धर्मः स्थापितः।</div>
+    <div class="usage-iast">avatāraiḥ dharmaḥ sthāpitaḥ।</div>
+    <div class="usage-meaning lang-en">Dharma was established through the descents.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>अवतारांद्वारे धर्म स्थापित झाला.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">अव्</span>
+    <span class="word-iast">av</span>
+  </div>
+  <div><span class="word-grammar">√av (to protect, favor), 2nd sg. imperative parasmaipada</span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: अवता</span><span class="bl-mr lang-mr">या श्लोकात: अवता</span></div>
+  <p class="word-meaning lang-en">protect! (thou) guard!</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>रक्षण कर!</p>
+  <div class="word-usage">
+    <div class="deva">मां सदा अव।</div>
+    <div class="usage-iast">māṃ sadā ava।</div>
+    <div class="usage-meaning lang-en">Protect me always.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>माझे सदैव रक्षण कर.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">वसुधा</span>
+    <span class="word-iast">vasudhā</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">f. noun (vasu-dhā, &#x27;wealth-bearer&#x27;), acc. sg.</span><span class="bl-mr lang-mr">स्त्रीलिंगी नाम (vasu-dhā, 'wealth-bearer'), द्वितीया एकवचन</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: वसुधाम् (acc. sg.)</span><span class="bl-mr lang-mr">या श्लोकात: वसुधाम् (acc. sg.)</span></div>
+  <p class="word-meaning lang-en">the earth</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>पृथ्वी, वसुधा</p>
+  <div class="word-usage">
+    <div class="deva">वसुधां पालय।</div>
+    <div class="usage-iast">vasudhāṃ pālaya।</div>
+    <div class="usage-meaning lang-en">Protect the earth.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>पृथ्वीचे पालन कर.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">भवताप</span>
+    <span class="word-iast">bhavatāpa</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">m. compound (bhava-tāpa), in compound</span><span class="bl-mr lang-mr">पुल्लिंगी समास (bhava-tāpa), मध्ये समास</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: भवतापभीतः (in bhavatāpa-bhīta)</span><span class="bl-mr lang-mr">या श्लोकात: भवतापभीतः (in bhavatāpa-bhīta)</span></div>
+  <p class="word-meaning lang-en">the fever/anguish of worldly existence</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>संसाराचा ताप, भवरोग</p>
+  <div class="word-usage">
+    <div class="deva">भवतापः ज्ञानात् शाम्यति।</div>
+    <div class="usage-iast">bhavatāpaḥ jñānāt śāmyati।</div>
+    <div class="usage-meaning lang-en">The fever of existence is quenched by knowledge.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>भवताप ज्ञानाने शांत होतो.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">परिपाल्य</span>
+    <span class="word-iast">paripālya</span>
+  </div>
+  <div><span class="word-grammar">gerundive of pari-√pāl (to protect fully), nom. sg. m.</span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: परिपाल्यः</span><span class="bl-mr lang-mr">या श्लोकात: परिपाल्यः</span></div>
+  <p class="word-meaning lang-en">to be fully protected, worthy of protection</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>पूर्णपणे रक्षणीय, रक्षण करण्यायोग्य</p>
+  <div class="word-usage">
+    <div class="deva">धर्मः परिपाल्यः।</div>
+    <div class="usage-iast">dharmaḥ paripālyaḥ।</div>
+    <div class="usage-meaning lang-en">Dharma is to be protected.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>धर्माचे रक्षण केले पाहिजे.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">अवतारवत्</span>
+    <span class="word-iast">avatāravat</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">possessive adjective (avatāra + -vat), instr. sg. m.</span><span class="bl-mr lang-mr">स्वामित्वदर्शक विशेषण (avatāra + -vat), तृतीया एकवचन पुल्लिंगी</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: अवतारवता</span><span class="bl-mr lang-mr">या श्लोकात: अवतारवता</span></div>
+  <p class="word-meaning lang-en">by Him who has taken (many) descents</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>अवतार घेतलेल्याकडून</p>
+  <div class="word-usage">
+    <div class="deva">अवतारवता विष्णुना।</div>
+    <div class="usage-iast">avatāravatā viṣṇunā।</div>
+    <div class="usage-meaning lang-en">By Viṣṇu, who has taken descents.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>अवतार घेतलेल्या विष्णूकडून.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">परमेश्वर</span>
+    <span class="word-iast">parameśvara</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">m. noun, voc. sg.</span><span class="bl-mr lang-mr">पुल्लिंगी नाम, संबोधन एकवचन</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: परमेश्वर</span><span class="bl-mr lang-mr">या श्लोकात: परमेश्वर</span></div>
+  <p class="word-meaning lang-en">O Supreme Lord!</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>हे परमेश्वरा!</p>
+  <div class="word-usage">
+    <div class="deva">परमेश्वर पाहि माम्।</div>
+    <div class="usage-iast">parameśvara pāhi mām।</div>
+    <div class="usage-meaning lang-en">O Supreme Lord, protect me!</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>हे परमेश्वरा, माझे रक्षण कर!</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">सदा</span>
+    <span class="word-iast">sadā</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">indeclinable temporal adverb</span><span class="bl-mr lang-mr">अव्यय कालवाचक क्रियाविशेषण</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: सदा</span><span class="bl-mr lang-mr">या श्लोकात: सदा</span></div>
+  <p class="word-meaning lang-en">always</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>नेहमी, सदा</p>
+  <div class="word-usage">
+    <div class="deva">सदा सत्यं वद।</div>
+    <div class="usage-iast">sadā satyaṃ vada.</div>
+    <div class="usage-meaning lang-en">Always speak the truth.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>नेहमी सत्य बोल.</div>
+  </div>
+  <div class="word-xref"><span class="bl-en lang-en">Common word · same meaning in every verse.</span><span class="bl-mr lang-mr">सामान्य शब्द · अर्थ प्रत्येक श्लोकात तोच.</span></div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">भवत्</span>
+    <span class="word-iast">bhavat</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">honorific pronoun; the form is instrumental singular</span><span class="bl-mr lang-mr">आदरार्थी सर्वनाम; रूप आहे तृतीया एकवचन</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: भवता</span><span class="bl-mr lang-mr">या श्लोकात: भवता</span></div>
+  <p class="word-meaning lang-en">you (respectful); (form) by you</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>आपण (आदरार्थी); (रूप) आपल्याकडून</p>
+  <div class="word-usage">
+    <div class="deva">भवता कृतं कार्यम्।</div>
+    <div class="usage-iast">bhavatā kṛtaṃ kāryam.</div>
+    <div class="usage-meaning lang-en">The work was done by you.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>आपल्याकडून काम झाले।</div>
+  </div>
+  <div class="word-xref"><span class="bl-en lang-en">Common word · same meaning in every verse.</span><span class="bl-mr lang-mr">सामान्य शब्द · अर्थ प्रत्येक श्लोकात तोच.</span></div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">अहम्</span>
+    <span class="word-iast">aham</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">personal pronoun, 1st person: अहम्/अहं (nom. sg.), माम् (acc. sg.), मम/मे (gen./dat. sg. enclitic), मत् (abl. sg.)</span><span class="bl-mr lang-mr">पुरुषवाचक सर्वनाम, प्रथम पुरुष: अहम्/अहं (प्रथमा एकवचन), माम् (द्वितीया एकवचन), मम/मे (षष्ठी/चतुर्थी एकवचन संलग्न), मत् (पंचमी एकवचन)</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: अहम्</span><span class="bl-mr lang-mr">या श्लोकात: अहम्</span></div>
+  <p class="word-meaning lang-en">I; me; my, of me; to me</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>मी; मला; माझे; मला</p>
+  <div class="word-usage">
+    <div class="deva">अहं गच्छामि।</div>
+    <div class="usage-iast">ahaṃ gacchāmi.</div>
+    <div class="usage-meaning lang-en">I am going.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>मी जात आहे.</div>
+  </div>
+  <div class="word-xref"><span class="bl-en lang-en">Common word · same meaning in every verse.</span><span class="bl-mr lang-mr">सामान्य शब्द · अर्थ प्रत्येक श्लोकात तोच.</span></div>
+</article>
+
+<h2><span class="bl-en lang-en">Spiritual meaning</span><span class="bl-mr lang-mr">आध्यात्मिक अर्थ</span></h2>
+<div class="lang-en"><div class="trans-label">English</div><p>The avatāra doctrine as personal assurance: the same Lord who descended as the Fish and the rest to protect the earth is asked to protect the individual devotee. Avata — the blunt imperative of √av, &#x27;protect!&#x27; — is the whole prayer in one stroke: philosophy collapses into a cry. Bhava-tāpa, the fever of becoming, is the disease; the descending Lord is the medicine.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>अवतारसिद्धान्त हा वैयक्तिक आश्वासन म्हणून: ज्या प्रभूने पृथ्वीच्या रक्षणासाठी मत्स्यादी रूपांत अवतार घेतला, त्याच्याकडे वैयक्तिक भक्ताचे रक्षण मागितले आहे. अवत — √अव् धातूची थेट आज्ञा, &#x27;रक्षण कर!&#x27; — हीच एका झटक्यात संपूर्ण प्रार्थना: तत्त्वज्ञान आक्रोशात विलीन होते. भवताप हा रोग; अवतरणारा प्रभू हेच औषध.</p></div>
+
+<h2><span class="bl-en lang-en">Commentaries</span><span class="bl-mr lang-mr">टीका</span></h2>
+<div class="commentary"><div class="src"><span class="bl-en lang-en">Devotional (bhakti) reading</span><span class="bl-mr lang-mr">भक्तिपर (भक्ती) वाचन</span></div><div class="lang-en"><p>The bhakta argues from precedent: &#x27;Thou hast protected the whole earth through Thy descents — how much more, then, this one frightened soul?&#x27; Matsya is named first because the Fish saved the Vedas themselves from the deluge. Paripālyaḥ — &#x27;to be protected&#x27;: the devotee presents himself as a duty the Lord has already accepted.</p></div></div><div class="commentary"><div class="src"><span class="bl-en lang-en">Philosophical (vedānta) reading</span><span class="bl-mr lang-mr">तात्त्विक (वेदान्त) वाचन</span></div><div class="lang-en"><p>Avatāravatā — instrumental of avatāravat, &#x27;by the one characterized by descent&#x27;: the avatāra is not a past event but a standing attribute of Īśvara, who &#x27;ever&#x27; (sadā) protects. Avata, imperative of √av: the same root gives avatāra — the descent IS the protection. Bhava-tāpa-bhītaḥ: fear (bhīta) is the mark of saṃsāra; its cure is the protector, not the protected&#x27;s effort.</p></div></div>
+
+<div class="pagenav"><a href="#verse-vishnu-shatpadi-stotram-4"><div class="lbl"><span class="bl-en lang-en">← Previous</span><span class="bl-mr lang-mr">← मागील</span></div><div><span class="bl-en lang-en">Verse 4</span><span class="bl-mr lang-mr">श्लोक 4</span></div></a><a class="next" href="#verse-vishnu-shatpadi-stotram-6"><div class="lbl"><span class="bl-en lang-en">Next →</span><span class="bl-mr lang-mr">पुढील →</span></div><div><span class="bl-en lang-en">Verse 6</span><span class="bl-mr lang-mr">श्लोक 6</span></div></a></div>
+</section>
+<section class="view" id="verse-vishnu-shatpadi-stotram-6" data-title="Verse 6 — Vishnu Shatpadi Stotram">
+<div class="topbar">
+  <a class="crumb" href="../index.html"><span class="bl-en lang-en">Library</span><span class="bl-mr lang-mr">ग्रंथालय</span></a><span>&rsaquo;</span>
+  <a class="crumb" href="#stotra-vishnu-shatpadi-stotram"><span class="bl-en lang-en">Vishnu Shatpadi Stotram</span><span class="bl-mr lang-mr">विष्णुषट्पदीस्तोत्रम्</span></a><span>&rsaquo;</span>
+  <span class="here"><span class="bl-en lang-en">Verse 6</span><span class="bl-mr lang-mr">श्लोक 6</span></span>
+</div>
+<h1><span class="bl-en lang-en">Verse 6</span><span class="bl-mr lang-mr">श्लोक 6</span> <span class="meta">of 7</span></h1>
+<div class="verse-block">
+  <div class="deva verse-deva">दामोदर गुणमन्दिर सुन्दरवदनारविन्द गोविन्द ।<br>भवजलधिमथनमन्दर परमं दरमपनय त्वं मे ॥</div>
+  <div class="verse-iast">dāmodara guṇa-mandira sundara-vadanāravinda govinda |<br>bhava-jaladhi-mathana-mandara paramaṃ daram apanaya tvaṃ me ||</div>
+  <div class="verse-vigraha"><div class="lbl"><span class="bl-en lang-en">सन्धिविग्रह · sandhi-vigraha (word by word)</span><span class="bl-mr lang-mr">सन्धिविग्रह · संधी सोडवून शब्दशः</span></div><div class="deva">दामोदर । गुणमन्दिर । सुन्दरवदनारविन्द । गोविन्द ।<br>भवजलधिमथनमन्दर । परमम् । दरम् । अपनय । त्वम् । मे ॥</div><div class="vig-iast">dāmodara | guṇa-mandira | sundara-vadanāravinda | govinda |<br>bhava-jaladhi-mathana-mandara | paramam | daram | apanaya | tvaṃ | me ||</div></div>
+  <div class="verse-vigraha"><div class="lbl"><span class="bl-en lang-en">अन्वय · anvaya (prose order)</span><span class="bl-mr lang-mr">अन्वय · गद्य क्रम</span></div><div class="deva">दामोदर गुणमन्दिर सुन्दरवदनारविन्द गोविन्द भवजलधिमथनमन्दर परमम् दरम् अपनय त्वम् मे ।</div><div class="vig-iast">dāmodara guṇamandira sundaravadanāravinda govinda bhavajaladhimathanamandara paramam daram apanaya tvam me ।</div></div>
+  <div class="verse-trans"><div class="lang-en"><div class="trans-label">English</div><p>O Dāmodara! O temple of virtues! O Govinda of the beautiful lotus-face! O Mandara-mountain for churning the ocean of existence — remove my great fear!</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>हे दामोदरा! हे गुणमंदिरा! हे सुंदर मुखकमल असलेल्या गोविंदा! हे भवरूपी समुद्र मंथन करणाऱ्या मंदरपर्वता — माझा परम भय दूर कर!</p></div></div>
+</div>
+
+<h2><span class="bl-en lang-en">Word by word</span><span class="bl-mr lang-mr">शब्दार्थ</span></h2>
+
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">दामोदर</span>
+    <span class="word-iast">dāmodara</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">m. noun (dāma-udara), voc. sg.</span><span class="bl-mr lang-mr">पुल्लिंगी नाम (dāma-udara), संबोधन एकवचन</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: दामोदर (voc. sg.)</span><span class="bl-mr lang-mr">या श्लोकात: दामोदर (voc. sg.)</span></div>
+  <p class="word-meaning lang-en">Dāmodara (Kṛṣṇa, &#x27;rope-bellied&#x27; — bound by Yaśodā)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>दामोदर (यशोदेने दोरीने बांधलेला कृष्ण)</p>
+  <div class="word-usage">
+    <div class="deva">दामोदरं नमामि।</div>
+    <div class="usage-iast">dāmodaraṃ namāmi।</div>
+    <div class="usage-meaning lang-en">I bow to Dāmodara.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>मी दामोदराला नमस्कार करतो.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">गुण</span>
+    <span class="word-iast">guṇa</span>
+  </div>
+  <div><span class="word-grammar">m. noun (in compound guṇa-mandira, &#x27;temple of virtues&#x27;)</span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: गुणमन्दिर (voc. sg. of guṇa-mandira)</span><span class="bl-mr lang-mr">या श्लोकात: गुणमन्दिर (voc. sg. of guṇa-mandira)</span></div>
+  <p class="word-meaning lang-en">virtue, excellence, quality</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>गुण</p>
+  <div class="word-usage">
+    <div class="deva">गुणाः पूज्याः।</div>
+    <div class="usage-iast">guṇāḥ pūjyāḥ।</div>
+    <div class="usage-meaning lang-en">Virtues are worthy of honor.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>गुण सन्माननीय असतात.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">वदनारविन्द</span>
+    <span class="word-iast">vadanāravinda</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">n. compound (vadana-aravinda), voc. sg.</span><span class="bl-mr lang-mr">नपुंसकलिंगी समास (vadana-aravinda), संबोधन एकवचन</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: वदनारविन्द (in sundara-vadanāravinda, voc. sg.)</span><span class="bl-mr lang-mr">या श्लोकात: वदनारविन्द (in sundara-vadanāravinda, voc. sg.)</span></div>
+  <p class="word-meaning lang-en">lotus-face</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>मुखकमल</p>
+  <div class="word-usage">
+    <div class="deva">सुन्दरं वदनारविन्दम्।</div>
+    <div class="usage-iast">sundaraṃ vadanāravindam।</div>
+    <div class="usage-meaning lang-en">The beautiful lotus-face.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>सुंदर मुखकमल.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">भवजलधि</span>
+    <span class="word-iast">bhavajaladhi</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">m. compound (bhava-jaladhi), in voc. sg. compound</span><span class="bl-mr lang-mr">पुल्लिंगी समास (bhava-jaladhi), मध्ये संबोधन एकवचन समास</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: भवजलधिमथनमन्दर (voc. sg.)</span><span class="bl-mr lang-mr">या श्लोकात: भवजलधिमथनमन्दर (voc. sg.)</span></div>
+  <p class="word-meaning lang-en">the ocean of worldly existence</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>भवरूपी समुद्र, संसारसागर</p>
+  <div class="word-usage">
+    <div class="deva">भवजलधिं तर।</div>
+    <div class="usage-iast">bhavajaladhiṃ tara।</div>
+    <div class="usage-meaning lang-en">Cross the ocean of existence.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>भवसागर तर.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">दर</span>
+    <span class="word-iast">dara</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">m. noun, acc. sg.</span><span class="bl-mr lang-mr">पुल्लिंगी नाम, द्वितीया एकवचन</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: दरम् (acc. sg.)</span><span class="bl-mr lang-mr">या श्लोकात: दरम् (acc. sg.)</span></div>
+  <p class="word-meaning lang-en">fear, terror</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>भय</p>
+  <div class="word-usage">
+    <div class="deva">दरं जहिहि।</div>
+    <div class="usage-iast">daraṃ jahihi।</div>
+    <div class="usage-meaning lang-en">Abandon fear.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>भय सोड.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">गोविन्द</span>
+    <span class="word-iast">govinda</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">m. noun, voc. sg.</span><span class="bl-mr lang-mr">पुल्लिंगी नाम, संबोधन एकवचन</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: गोविन्द</span><span class="bl-mr lang-mr">या श्लोकात: गोविन्द</span></div>
+  <p class="word-meaning lang-en">O Govinda! (finder of cows; Kṛṣṇa)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>हे गोविंदा! (कृष्णा!)</p>
+  <div class="word-usage">
+    <div class="deva">गोविन्द दामोदर।</div>
+    <div class="usage-iast">govinda dāmodara।</div>
+    <div class="usage-meaning lang-en">O Govinda, O Dāmodara!</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>हे गोविंदा, हे दामोदरा!</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">सुन्दरवदनारविन्द</span>
+    <span class="word-iast">sundaravadanāravinda</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">n. compound (sundara + vadanāravinda), voc. sg.</span><span class="bl-mr lang-mr">नपुंसकलिंगी समास (sundara + vadanāravinda), संबोधन एकवचन</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: सुन्दरवदनारविन्द</span><span class="bl-mr lang-mr">या श्लोकात: सुन्दरवदनारविन्द</span></div>
+  <p class="word-meaning lang-en">O You whose face is a beautiful lotus!</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>हे सुंदर मुखकमल असणाऱ्या!</p>
+  <div class="word-usage">
+    <div class="deva">सुन्दरवदनारविन्द पश्य।</div>
+    <div class="usage-iast">sundaravadanāravinda paśya।</div>
+    <div class="usage-meaning lang-en">Behold Him whose face is a beautiful lotus!</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>सुंदर मुखकमल असणाऱ्याला पाहा!</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">अपनय</span>
+    <span class="word-iast">apanaya</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">apa-√nī (to lead away), 2nd sg. imperative parasmaipada</span><span class="bl-mr lang-mr">apa-√nī (नेणे दूर), द्वितीय पुरुष एकवचन आज्ञार्थ परस्मैपद</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: अपनय</span><span class="bl-mr lang-mr">या श्लोकात: अपनय</span></div>
+  <p class="word-meaning lang-en">remove! take away!</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>दूर कर!</p>
+  <div class="word-usage">
+    <div class="deva">दुःखम् अपनय।</div>
+    <div class="usage-iast">duḥkham apanaya।</div>
+    <div class="usage-meaning lang-en">Remove the sorrow.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>दुःख दूर कर.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">परम</span>
+    <span class="word-iast">parama</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">adjective; acc. sg. neuter of parama</span><span class="bl-mr lang-mr">parama चे विशेषण; द्वितीया एकवचन नपुंसकलिंगी रूप</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: परमम्</span><span class="bl-mr lang-mr">या श्लोकात: परमम्</span></div>
+  <p class="word-meaning lang-en">supreme, highest</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>परम, सर्वोच्च</p>
+  <div class="word-usage">
+    <div class="deva">साधकः परमं पदं प्राप्नोति।</div>
+    <div class="usage-iast">sādhakaḥ paramaṃ padaṃ prāpnoti.</div>
+    <div class="usage-meaning lang-en">The seeker attains the supreme state.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>साधक परम पद प्राप्त करतो.</div>
+  </div>
+  <div class="word-xref"><span class="bl-en lang-en">Common word · same meaning in every verse.</span><span class="bl-mr lang-mr">सामान्य शब्द · अर्थ प्रत्येक श्लोकात तोच.</span></div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">त्वम्</span>
+    <span class="word-iast">tvam</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">personal pronoun, 2nd person: त्वम् (nom. sg.), त्वाम् (acc. sg.), तव (gen. sg.), त्वया (instr. sg.), त्वयि (loc. sg.), त्वत् (abl. sg.)</span><span class="bl-mr lang-mr">पुरुषवाचक सर्वनाम, द्वितीय पुरुष: त्वम् (प्रथमा एकवचन), त्वाम् (द्वितीया एकवचन), तव (षष्ठी एकवचन), त्वया (तृतीया एकवचन), त्वयि (सप्तमी एकवचन), त्वत् (पंचमी एकवचन)</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: त्वम्</span><span class="bl-mr lang-mr">या श्लोकात: त्वम्</span></div>
+  <p class="word-meaning lang-en">you; to you; of you</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>तू; तुला; तुझे</p>
+  <div class="word-usage">
+    <div class="deva">त्वं मम मित्रम्।</div>
+    <div class="usage-iast">tvaṃ mama mitram.</div>
+    <div class="usage-meaning lang-en">You are my friend.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>तू माझा मित्र आहेस.</div>
+  </div>
+  <div class="word-xref"><span class="bl-en lang-en">Common word · same meaning in every verse.</span><span class="bl-mr lang-mr">सामान्य शब्द · अर्थ प्रत्येक श्लोकात तोच.</span></div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">अहम्</span>
+    <span class="word-iast">aham</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">personal pronoun, 1st person: अहम्/अहं (nom. sg.), माम् (acc. sg.), मम/मे (gen./dat. sg. enclitic), मत् (abl. sg.)</span><span class="bl-mr lang-mr">पुरुषवाचक सर्वनाम, प्रथम पुरुष: अहम्/अहं (प्रथमा एकवचन), माम् (द्वितीया एकवचन), मम/मे (षष्ठी/चतुर्थी एकवचन संलग्न), मत् (पंचमी एकवचन)</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: मे</span><span class="bl-mr lang-mr">या श्लोकात: मे</span></div>
+  <p class="word-meaning lang-en">I; me; my, of me; to me</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>मी; मला; माझे; मला</p>
+  <div class="word-usage">
+    <div class="deva">अहं गच्छामि।</div>
+    <div class="usage-iast">ahaṃ gacchāmi.</div>
+    <div class="usage-meaning lang-en">I am going.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>मी जात आहे.</div>
+  </div>
+  <div class="word-xref"><span class="bl-en lang-en">Common word · same meaning in every verse.</span><span class="bl-mr lang-mr">सामान्य शब्द · अर्थ प्रत्येक श्लोकात तोच.</span></div>
+</article>
+
+<h2><span class="bl-en lang-en">Spiritual meaning</span><span class="bl-mr lang-mr">आध्यात्मिक अर्थ</span></h2>
+<div class="lang-en"><div class="trans-label">English</div><p>The Lord is praised as Mandara — the churning-mountain. As the devas churned the milk-ocean with Mount Mandara to win amṛta, so the devotee asks the Lord to churn his bhava-jaladhi, the ocean of becoming, until fear (dara) is churned out of it. Dāmodara — &#x27;rope-bellied,&#x27; the child bound by Yaśodā — is invoked precisely as the intimate, approachable form: the cosmic churner is also the household child.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>प्रभूला मंदर म्हणून गौरवले आहे — मंथनपर्वत. देवांनी क्षीरसागराचे मंथन मंदरपर्वताने करून अमृत मिळवले, तसेच भक्त प्रभूला आपल्या भवजलधीचे — होण्याच्या समुद्राचे — मंथन करण्यास सांगतो, जोवर भय (दर) त्यातून बाहेर येत नाही. दामोदर — &#x27;दोरीने बांधलेले उदर असलेला&#x27;, यशोदेने बांधलेला बालक — हा जवळचा, सुलभ रूप म्हणूनच आवाहिला आहे: विश्वमंथक हाच घरचा बालक.</p></div>
+
+<h2><span class="bl-en lang-en">Commentaries</span><span class="bl-mr lang-mr">टीका</span></h2>
+<div class="commentary"><div class="src"><span class="bl-en lang-en">Devotional (bhakti) reading</span><span class="bl-mr lang-mr">भक्तिपर (भक्ती) वाचन</span></div><div class="lang-en"><p>The names ascend from the intimate to the cosmic: Dāmodara the bound child, Govinda the cowherd, and then suddenly Mandara the world-mountain. The bhakta holds both at once — the God he can picture in a courtyard and the God who churns oceans. Paramaṃ daram — &#x27;my great fear&#x27;: after all this praise, the prayer is disarmingly plain.</p></div></div><div class="commentary"><div class="src"><span class="bl-en lang-en">Philosophical (vedānta) reading</span><span class="bl-mr lang-mr">तात्त्विक (वेदान्त) वाचन</span></div><div class="lang-en"><p>Guṇa-mandira, &#x27;temple of virtues&#x27;: the Lord is the locus (āśraya) of all auspicious qualities — the Vedāntic saguṇa-Brahman. Bhava-jaladhi-mathana-mandara makes Him the instrument of the devotee&#x27;s own churning: sādhanā is manthana, and what rises from the churned ocean of becoming is not poison but the removal of fear — dara-apanaya.</p></div></div>
+
+<div class="pagenav"><a href="#verse-vishnu-shatpadi-stotram-5"><div class="lbl"><span class="bl-en lang-en">← Previous</span><span class="bl-mr lang-mr">← मागील</span></div><div><span class="bl-en lang-en">Verse 5</span><span class="bl-mr lang-mr">श्लोक 5</span></div></a><a class="next" href="#verse-vishnu-shatpadi-stotram-7"><div class="lbl"><span class="bl-en lang-en">Next →</span><span class="bl-mr lang-mr">पुढील →</span></div><div><span class="bl-en lang-en">Verse 7</span><span class="bl-mr lang-mr">श्लोक 7</span></div></a></div>
+</section>
+<section class="view" id="verse-vishnu-shatpadi-stotram-7" data-title="Verse 7 — Vishnu Shatpadi Stotram">
+<div class="topbar">
+  <a class="crumb" href="../index.html"><span class="bl-en lang-en">Library</span><span class="bl-mr lang-mr">ग्रंथालय</span></a><span>&rsaquo;</span>
+  <a class="crumb" href="#stotra-vishnu-shatpadi-stotram"><span class="bl-en lang-en">Vishnu Shatpadi Stotram</span><span class="bl-mr lang-mr">विष्णुषट्पदीस्तोत्रम्</span></a><span>&rsaquo;</span>
+  <span class="here"><span class="bl-en lang-en">Verse 7</span><span class="bl-mr lang-mr">श्लोक 7</span></span>
+</div>
+<h1><span class="bl-en lang-en">Verse 7</span><span class="bl-mr lang-mr">श्लोक 7</span> <span class="meta">of 7</span></h1>
+<div class="verse-block">
+  <div class="deva verse-deva">नारायण करुणामय शरणं करवाणि तावकौ चरणौ ।<br>इति षट्पदी मदीये वदनसरोजे सदा वसतु ॥</div>
+  <div class="verse-iast">nārāyaṇa karuṇāmaya śaraṇaṃ karavāṇi tāvakau caraṇau |<br>iti ṣaṭpadī madīye vadana-saroje sadā vasatu ||</div>
+  <div class="verse-vigraha"><div class="lbl"><span class="bl-en lang-en">सन्धिविग्रह · sandhi-vigraha (word by word)</span><span class="bl-mr lang-mr">सन्धिविग्रह · संधी सोडवून शब्दशः</span></div><div class="deva">नारायण । करुणामय । शरणम् । करवाणि । तावकौ । चरणौ ।<br>इति । षट्पदी । मदीये । वदनसरोजे । सदा । वसतु ॥</div><div class="vig-iast">nārāyaṇa | karuṇāmaya | śaraṇam | karavāṇi | tāvakau | caraṇau |<br>iti | ṣaṭpadī | madīye | vadana-saroje | sadā | vasatu ||</div></div>
+  <div class="verse-vigraha"><div class="lbl"><span class="bl-en lang-en">अन्वय · anvaya (prose order)</span><span class="bl-mr lang-mr">अन्वय · गद्य क्रम</span></div><div class="deva">नारायण करुणामय शरणम् करवाणि तावकौ चरणौ । इति षट्पदी मदीये वदनसरोजे सदा वसतु ।</div><div class="vig-iast">nārāyaṇa karuṇāmaya śaraṇam karavāṇi tāvakau caraṇau । iti ṣaṭpadī madīye vadanasaroje sadā vasatu ।</div></div>
+  <div class="verse-trans"><div class="lang-en"><div class="trans-label">English</div><p>O Nārāyaṇa, full of compassion! I make Thy two feet my refuge. May this ṣaṭpadī ever dwell in the lotus of my mouth.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>हे करुणामय नारायणा! तुझ्या दोन्ही चरणांना मी शरण करतो. ही षट्पदी माझ्या मुखकमलात सदैव वास करो.</p></div></div>
+</div>
+
+<h2><span class="bl-en lang-en">Word by word</span><span class="bl-mr lang-mr">शब्दार्थ</span></h2>
+
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">नारायण</span>
+    <span class="word-iast">nārāyaṇa</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">m. noun, voc. sg.</span><span class="bl-mr lang-mr">पुल्लिंगी नाम, संबोधन एकवचन</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: नारायण (voc. sg.)</span><span class="bl-mr lang-mr">या श्लोकात: नारायण (voc. sg.)</span></div>
+  <p class="word-meaning lang-en">Nārāyaṇa (Viṣṇu, &#x27;the refuge of men&#x27;)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>नारायण (विष्णू)</p>
+  <div class="word-usage">
+    <div class="deva">नारायणाय नमः।</div>
+    <div class="usage-iast">nārāyaṇāya namaḥ।</div>
+    <div class="usage-meaning lang-en">Homage to Nārāyaṇa.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>नारायणाला नमस्कार.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">करुणामय</span>
+    <span class="word-iast">karuṇāmaya</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">adjective (karuṇā + mayaṭ, &#x27;made of&#x27;)</span><span class="bl-mr lang-mr">विशेषण (karuṇā + mayaṭ, 'केलेले चे')</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: करुणामय (voc. sg.)</span><span class="bl-mr lang-mr">या श्लोकात: करुणामय (voc. sg.)</span></div>
+  <p class="word-meaning lang-en">full of compassion, made of mercy</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>करुणामय, दयेने भरलेला</p>
+  <div class="word-usage">
+    <div class="deva">करुणामयः प्रभुः।</div>
+    <div class="usage-iast">karuṇāmayaḥ prabhuḥ।</div>
+    <div class="usage-meaning lang-en">The Lord is full of compassion.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>प्रभू करुणामय आहे.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">शरण</span>
+    <span class="word-iast">śaraṇa</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">n. noun, acc. sg.</span><span class="bl-mr lang-mr">नपुंसकलिंगी नाम, द्वितीया एकवचन</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: शरणम् (acc. sg.; शरणं करवाणि = &#x27;I make [them] my refuge&#x27;)</span><span class="bl-mr lang-mr">या श्लोकात: शरणम् (acc. sg.; शरणं करवाणि = &#x27;I make [them] my refuge&#x27;)</span></div>
+  <p class="word-meaning lang-en">refuge, shelter</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>शरण, आश्रय</p>
+  <div class="word-usage">
+    <div class="deva">शरणं प्रपद्ये।</div>
+    <div class="usage-iast">śaraṇaṃ prapadye।</div>
+    <div class="usage-meaning lang-en">I take refuge.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>मी शरण जातो.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">तावक</span>
+    <span class="word-iast">tāvaka</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">possessive adjective (from tvam), acc. dual</span><span class="bl-mr lang-mr">स्वामित्वदर्शक विशेषण (tvam पासून), द्वितीया द्विवचन</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: तावकौ (acc. dual m.)</span><span class="bl-mr lang-mr">या श्लोकात: तावकौ (acc. dual m.)</span></div>
+  <p class="word-meaning lang-en">thy, thine (two)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>तुझा (दोन्ही)</p>
+  <div class="word-usage">
+    <div class="deva">तावकौ चरणौ वन्दे।</div>
+    <div class="usage-iast">tāvakau caraṇau vande।</div>
+    <div class="usage-meaning lang-en">I salute Thy two feet.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>मी तुझ्या दोन्ही चरणांना वंदन करतो.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">षट्पदी</span>
+    <span class="word-iast">ṣaṭpadī</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">f. noun (ṣaṭ-padī), nom. sg.</span><span class="bl-mr lang-mr">स्त्रीलिंगी नाम (ṣaṭ-padī), प्रथमा एकवचन</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: षट्पदी</span><span class="bl-mr lang-mr">या श्लोकात: षट्पदी</span></div>
+  <p class="word-meaning lang-en">a six-footed verse, a six-stanza hymn</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>षट्पदी (सहा चरणांचे स्तोत्र)</p>
+  <div class="word-usage">
+    <div class="deva">इयं षट्पदी मधुरा।</div>
+    <div class="usage-iast">iyaṃ ṣaṭpadī madhurā।</div>
+    <div class="usage-meaning lang-en">This ṣaṭpadī is sweet.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>ही षट्पदी गोड आहे.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">वदनसरोज</span>
+    <span class="word-iast">vadanasaroja</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">n. compound (vadana + saroja), loc. sg.</span><span class="bl-mr lang-mr">नपुंसकलिंगी समास (vadana + saroja), सप्तमी एकवचन</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: वदनसरोजे</span><span class="bl-mr lang-mr">या श्लोकात: वदनसरोजे</span></div>
+  <p class="word-meaning lang-en">in the lotus-mouth, on the lotus-like face</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>कमलमुखात, कमलासारख्या मुखावर</p>
+  <div class="word-usage">
+    <div class="deva">वदनसरोजे वसतु।</div>
+    <div class="usage-iast">vadanasaroje vasatu।</div>
+    <div class="usage-meaning lang-en">May it dwell in the lotus-mouth.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>ते कमलमुखात वसो.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">कृ</span>
+    <span class="word-iast">kṛ</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">√kṛ (to do, make), 1st sg. imperative (loṭ) parasmaipada</span><span class="bl-mr lang-mr">√kṛ (करणे, करणे), प्रथम पुरुष एकवचन आज्ञार्थ (loṭ) परस्मैपद</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: करवाणि</span><span class="bl-mr lang-mr">या श्लोकात: करवाणि</span></div>
+  <p class="word-meaning lang-en">let me make, I shall make</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>मी करो, करीन</p>
+  <div class="word-usage">
+    <div class="deva">शरणं करवाणि।</div>
+    <div class="usage-iast">śaraṇaṃ karavāṇi।</div>
+    <div class="usage-meaning lang-en">Let me make (it) my refuge.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>मी (त्याला) शरण जाईन.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">मदीय</span>
+    <span class="word-iast">madīya</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">possessive adjective (from aham), loc. sg. m./n.</span><span class="bl-mr lang-mr">स्वामित्वदर्शक विशेषण (aham पासून), सप्तमी एकवचन पुल्लिंगी/नपुंसकलिंगी</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: मदीये</span><span class="bl-mr lang-mr">या श्लोकात: मदीये</span></div>
+  <p class="word-meaning lang-en">in my, on mine</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>माझ्या (मध्ये)</p>
+  <div class="word-usage">
+    <div class="deva">मदीये हृदये।</div>
+    <div class="usage-iast">madīye hṛdaye।</div>
+    <div class="usage-meaning lang-en">In my heart.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>माझ्या हृदयात.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">चरण</span>
+    <span class="word-iast">caraṇa</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">m. noun (√car), acc. dual</span><span class="bl-mr lang-mr">पुल्लिंगी नाम (√car), द्वितीया द्विवचन</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: चरणौ</span><span class="bl-mr lang-mr">या श्लोकात: चरणौ</span></div>
+  <p class="word-meaning lang-en">the two feet</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>दोन्ही चरण</p>
+  <div class="word-usage">
+    <div class="deva">तावकौ चरणौ वन्दे।</div>
+    <div class="usage-iast">tāvakau caraṇau vande।</div>
+    <div class="usage-meaning lang-en">I salute Thy two feet.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>मी तुझ्या दोन्ही चरणांना वंदन करतो.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">वस्</span>
+    <span class="word-iast">vas</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">√vas (to dwell), 3rd sg. imperative (loṭ) parasmaipada</span><span class="bl-mr lang-mr">√vas (राहणे), तृतीय पुरुष एकवचन आज्ञार्थ (loṭ) परस्मैपद</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: वसतु</span><span class="bl-mr lang-mr">या श्लोकात: वसतु</span></div>
+  <p class="word-meaning lang-en">let it dwell, may it reside</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>वसो, राहो</p>
+  <div class="word-usage">
+    <div class="deva">षट्पदी वदने वसतु।</div>
+    <div class="usage-iast">ṣaṭpadī vadane vasatu।</div>
+    <div class="usage-meaning lang-en">May the six-versed hymn dwell on the lips.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>षट्पदी ओठांवर वसो.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">इति</span>
+    <span class="word-iast">iti</span>
+  </div>
+  <div><span class="word-grammar">indeclinable particle (marks quotation, thought, or conclusion)</span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: इति</span><span class="bl-mr lang-mr">या श्लोकात: इति</span></div>
+  <p class="word-meaning lang-en">thus; (marks quoted speech or &#x27;so it is&#x27;)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>असे; (अवतरण किंवा निष्कर्ष दर्शवते)</p>
+  <div class="word-usage">
+    <div class="deva">सः गतः इति वदति।</div>
+    <div class="usage-iast">saḥ gataḥ iti vadati.</div>
+    <div class="usage-meaning lang-en">He says, &#x27;he has gone.&#x27;</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>तो म्हणतो, &#x27;तो गेला.&#x27;</div>
+  </div>
+  <div class="word-xref"><span class="bl-en lang-en">Common word · same meaning in every verse.</span><span class="bl-mr lang-mr">सामान्य शब्द · अर्थ प्रत्येक श्लोकात तोच.</span></div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">सदा</span>
+    <span class="word-iast">sadā</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">indeclinable temporal adverb</span><span class="bl-mr lang-mr">अव्यय कालवाचक क्रियाविशेषण</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: सदा</span><span class="bl-mr lang-mr">या श्लोकात: सदा</span></div>
+  <p class="word-meaning lang-en">always</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>नेहमी, सदा</p>
+  <div class="word-usage">
+    <div class="deva">सदा सत्यं वद।</div>
+    <div class="usage-iast">sadā satyaṃ vada.</div>
+    <div class="usage-meaning lang-en">Always speak the truth.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>नेहमी सत्य बोल.</div>
+  </div>
+  <div class="word-xref"><span class="bl-en lang-en">Common word · same meaning in every verse.</span><span class="bl-mr lang-mr">सामान्य शब्द · अर्थ प्रत्येक श्लोकात तोच.</span></div>
+</article>
+
+<h2><span class="bl-en lang-en">Spiritual meaning</span><span class="bl-mr lang-mr">आध्यात्मिक अर्थ</span></h2>
+<div class="lang-en"><div class="trans-label">English</div><p>The phala is itself a prayer: the fruit of the six verses is that the six verses never leave the mouth. Vadana-saroja — the lotus of the mouth: the hymn asks to dwell where it was born, on the lips in constant recitation. Refuge (śaraṇa) taken at the feet is the last word before the fruit — the whole ṣaṭpadī is framed as śaraṇāgati, and its reward is its own unbroken remembrance.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>फलश्लोक हीच एक प्रार्थना आहे: सहा श्लोकांचे फळ हेच की ते सहा श्लोक मुखातून कधीही जाऊ नयेत. वदनसरोज — मुखकमल: स्तोत्र जिथे जन्मले तिथेच — सतत जपणाऱ्या ओठांवर — वास करण्याची मागणी करते. चरणांजवळ घेतलेले शरण हेच फळापूर्वीचे शेवटचे शब्द — संपूर्ण षट्पदी शरणागतीच्या चौकटीत आहे, आणि तिचे फळ म्हणजे तिचेच अखंड स्मरण.</p></div>
+
+<h2><span class="bl-en lang-en">Commentaries</span><span class="bl-mr lang-mr">टीका</span></h2>
+<div class="commentary"><div class="src"><span class="bl-en lang-en">Devotional (bhakti) reading</span><span class="bl-mr lang-mr">भक्तिपर (भक्ती) वाचन</span></div><div class="lang-en"><p>Karavāṇi — &#x27;I will make&#x27;: śaraṇāgati is a deliberate act, not a feeling. The bhakta takes the two feet (tāvakau caraṇau — dual, both feet, nothing held back) as his refuge, and then asks the hymn itself to stay: sadā vasatu, &#x27;may it ever dwell.&#x27; The devotee&#x27;s final desire is not heaven but the verse on his lips.</p></div></div><div class="commentary"><div class="src"><span class="bl-en lang-en">Philosophical (vedānta) reading</span><span class="bl-mr lang-mr">तात्त्विक (वेदान्त) वाचन</span></div><div class="lang-en"><p>The phala inverts the usual economy of phala-śrutis, which promise worldly fruits. Here the fruit is ajapā-like constancy: the ṣaṭpadī dwelling in the vadana-saroja, the lotus-mouth. Karuṇāmaya — &#x27;made of compassion&#x27;: the Lord&#x27;s very substance is the ground of the refuge, so the refuge cannot fail.</p></div></div>
+
+<div class="pagenav"><a href="#verse-vishnu-shatpadi-stotram-6"><div class="lbl"><span class="bl-en lang-en">← Previous</span><span class="bl-mr lang-mr">← मागील</span></div><div><span class="bl-en lang-en">Verse 6</span><span class="bl-mr lang-mr">श्लोक 6</span></div></a><a class="next" href="#stotra-vishnu-shatpadi-stotram"><div class="lbl"><span class="bl-en lang-en">Next →</span><span class="bl-mr lang-mr">पुढील →</span></div><div><span class="bl-en lang-en">Index</span><span class="bl-mr lang-mr">सूची</span></div></a></div>
+</section>
+<div class="jayjay end deva">॥ श्रीगुरुभ्यो नमः ॥</div>
+<div class="footer"><span class="bl-en lang-en">Sanskrit Stotras · a local library — works offline, no internet needed.</span><span class="bl-mr lang-mr">संस्कृत स्तोत्रे · स्थानिक ग्रंथालय — ऑफलाइन चालते, इंटरनेट लागत नाही.</span></div>
+</div>
+
+<script>
+(function(){
+  var LANG_KEY = 'stotra-lang';
+  function applyLang(l){
+    document.body.setAttribute('data-lang', l);
+    var btns = document.querySelectorAll('[data-setlang]');
+    for(var i = 0; i < btns.length; i++)
+      btns[i].classList.toggle('on', btns[i].getAttribute('data-setlang') === l);
+    try { localStorage.setItem(LANG_KEY, l); } catch(e) {}
+  }
+  var initLang = 'both';
+  try { initLang = localStorage.getItem(LANG_KEY) || 'both'; } catch(e) {}
+  applyLang(initLang);
+  document.addEventListener('click', function(e){
+    var b = e.target.closest ? e.target.closest('[data-setlang]') : null;
+    if(b) applyLang(b.getAttribute('data-setlang'));
+  });
+  function route(){
+    var h = location.hash || '';
+    var m, el = null;
+    if((m = h.match(/^#verse-([A-Za-z0-9-]+)-([0-9]+)$/))){
+      el = document.getElementById('verse-' + m[1] + '-' + m[2]);
+    } else if((m = h.match(/^#stotra-([A-Za-z0-9-]+)$/))){
+      el = document.getElementById('stotra-' + m[1]);
+    }
+    if(!el) el = document.querySelector('.view.active') || document.querySelector('.view');
+    var views = document.querySelectorAll('.view');
+    for(var i = 0; i < views.length; i++) views[i].classList.remove('active');
+    if(el){
+      el.classList.add('active');
+      document.title = el.getAttribute('data-title') || 'Sanskrit Stotras';
+    }
+    window.scrollTo(0, 0);
+  }
+  window.addEventListener('hashchange', route);
+  route();
+  var notes = document.querySelectorAll('textarea[data-notes]');
+  for(var i = 0; i < notes.length; i++)(function(ta){
+    var key = 'stotra-notes|' + ta.getAttribute('data-notes');
+    try { ta.value = localStorage.getItem(key) || ''; } catch(e) {}
+    var saved = ta.parentElement.querySelector('.notes-saved');
+    ta.addEventListener('input', function(){
+      try { localStorage.setItem(key, ta.value); } catch(e) {}
+      if(saved){ saved.textContent = 'Saved \u2713';
+        clearTimeout(ta._t); ta._t = setTimeout(function(){ saved.textContent=''; }, 1500); }
+    });
+  })(notes[i]);
+})();
+</script>
+
+</body>
+</html>

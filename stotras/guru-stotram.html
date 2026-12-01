@@ -1,0 +1,1247 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Guru Stotram — Sanskrit Stotras: “गुरुर्ब्रह्मा गुरुर्विष्णुर्गुरुर्देवो महेश्वरः ।” — English and Marathi translation, word-by-word analysis and commentary. Sanskrit Stotras Study.">
+<title>Guru Stotram — Sanskrit Stotras</title>
+<style>:root{
+  --paper:#faf6ee; --ink:#2b241c; --muted:#6f6355;
+  --accent:#9a3b1e; --accent-soft:#f5e7d2; --card:#fffdf8;
+  --border:#e5d9c3; --gold:#a8791f;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);
+  font-family:Georgia,'Times New Roman','Noto Serif Devanagari','Tiro Devanagari Sanskrit',serif;
+  line-height:1.7;font-size:17px}
+.deva{font-family:'Tiro Devanagari Sanskrit','Noto Sans Devanagari','Noto Serif Devanagari','Kokila','Mangal',serif}
+.wrap{max-width:780px;margin:0 auto;padding:1.25rem 1.25rem 4rem}
+a{color:var(--accent)}
+.view{display:none}
+.view.active{display:block}
+.view:target{display:block}
+.apphead{display:flex;align-items:center;justify-content:space-between;gap:.6rem;
+  padding:.9rem 0;border-bottom:1px solid var(--border);margin-bottom:1.2rem}
+.apphead a.brand{text-decoration:none;color:var(--ink);font-weight:bold;font-size:1.1rem}
+.apphead a.brand span{color:var(--accent)}
+.topbar{display:flex;align-items:center;gap:.6rem;flex-wrap:wrap;
+  font-size:.95rem;margin-bottom:.6rem}
+.topbar .crumb{color:var(--muted);text-decoration:none}
+.topbar .crumb:hover{color:var(--accent)}
+.topbar .here{font-weight:bold}
+.verse-block{background:var(--card);border:1px solid var(--border);border-radius:12px;
+  padding:1.75rem 1.5rem;text-align:center;margin:1.5rem 0;box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.verse-deva{font-size:1.65rem;line-height:2.1;color:var(--ink)}
+.verse-iast{font-style:italic;color:var(--muted);margin-top:.9rem;line-height:1.9}
+.verse-trans{margin-top:1rem;padding-top:1rem;border-top:1px dashed var(--border);
+  font-size:1.05rem;text-align:left}
+.verse-vigraha{margin-top:.9rem;padding:.8rem 1rem;background:#f7f1e3;border-radius:8px;text-align:left}
+.verse-vigraha .lbl{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.3rem}
+.verse-vigraha .deva{font-size:1.15rem;line-height:2}
+.vig-iast{font-style:italic;color:var(--muted);font-size:.9rem;margin-top:.3rem}
+.trans-label{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.2rem}
+.lang-mr{margin-top:.7rem}
+body[data-lang="en"] .lang-mr{display:none}
+body[data-lang="mr"] .lang-en{display:none}
+.langset{display:flex;gap:.25rem;background:var(--accent-soft);border-radius:20px;padding:.2rem}
+.langset button{border:0;background:transparent;border-radius:14px;padding:.25rem .7rem;
+  font-size:.8rem;cursor:pointer;color:var(--muted);font-family:inherit}
+.langset button.on{background:var(--card);color:var(--accent);font-weight:bold;
+  box-shadow:0 1px 3px rgba(0,0,0,.12)}
+h1{font-size:1.9rem;margin:.4rem 0 .2rem}
+h2{font-size:1.3rem;color:var(--accent);margin:2.2rem 0 .8rem;
+  padding-bottom:.3rem;border-bottom:2px solid var(--accent-soft)}
+.meta{color:var(--muted);font-size:.95rem}
+.word{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.1rem;margin:0 0 .9rem}
+.word-head{display:flex;align-items:baseline;gap:.8rem;flex-wrap:wrap}
+.word-deva{font-size:1.35rem;font-weight:bold;color:var(--accent)}
+.word-iast{font-style:italic;color:var(--muted)}
+.word-grammar{display:inline-block;font-size:.8rem;background:var(--accent-soft);
+  color:#7a4a12;border-radius:20px;padding:.1rem .7rem;margin:.5rem 0}
+.word-meaning{margin:.4rem 0}
+.word-form{font-size:.85rem;color:var(--muted);font-style:italic}
+.word-usage{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin-top:.7rem}
+.word-usage .deva{font-size:1.1rem}
+.usage-iast{font-style:italic;color:var(--muted);font-size:.92rem}
+.usage-meaning{font-size:.95rem}
+.word-xref{font-size:.85rem;color:var(--muted);margin-top:.5rem}
+.commentary{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.2rem;margin:0 0 .9rem}
+.commentary .src{font-weight:bold;color:var(--accent);font-size:.95rem;
+  text-transform:uppercase;letter-spacing:.04em}
+.stotra-card{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:12px;padding:1.4rem;margin:0 0 1rem;text-decoration:none;color:var(--ink);
+  box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.stotra-card:hover{border-color:var(--accent)}
+.stotra-card h3{margin:0 0 .2rem;font-size:1.4rem;color:var(--accent)}
+.stotra-card .deva{font-size:1.2rem;color:var(--muted)}
+.verse-link{display:flex;gap:1rem;align-items:baseline;background:var(--card);
+  border:1px solid var(--border);border-radius:10px;padding:.9rem 1.1rem;
+  margin:0 0 .7rem;text-decoration:none;color:var(--ink)}
+.verse-link:hover{border-color:var(--accent)}
+.verse-num{font-weight:bold;color:var(--accent);min-width:4.5rem;flex-shrink:0}
+.verse-first{font-size:1.05rem}
+.pagenav{display:grid;grid-template-columns:1fr 1fr;gap:.8rem;margin-top:2.5rem}
+.pagenav a{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:10px;padding:.8rem 1rem;text-decoration:none;color:var(--ink)}
+.pagenav a:hover{border-color:var(--accent)}
+.pagenav .lbl{font-size:.8rem;color:var(--muted);text-transform:uppercase;letter-spacing:.05em}
+.pagenav .next{text-align:right}
+.footer{margin-top:3rem;padding-top:1rem;border-top:1px solid var(--border);
+  color:var(--muted);font-size:.85rem;text-align:center}
+.catch{font-size:1.25rem;color:var(--accent);margin:2.2rem 0 .7rem;
+  padding-bottom:.25rem;border-bottom:2px solid var(--accent-soft)}
+.libsearch{position:sticky;top:0;background:var(--paper);padding:.7rem 0 .4rem;z-index:5}
+.libsearch input{width:100%;font-family:inherit;font-size:1.05rem;padding:.7rem 1rem;
+  border:1px solid var(--border);border-radius:24px;background:var(--card);color:var(--ink)}
+.libsearch input:focus{outline:none;border-color:var(--accent)}
+.librow{display:flex;align-items:center;gap:.6rem;margin-top:.5rem;flex-wrap:wrap}
+.libfilters{display:flex;gap:.5rem;flex-wrap:wrap;margin-top:.5rem}
+.libfilters select{font-family:inherit;font-size:.9rem;padding:.4rem .6rem;
+  border:1px solid var(--border);border-radius:16px;background:var(--card);color:var(--ink)}
+.libfilters select:focus{outline:none;border-color:var(--accent)}
+.libcount{font-size:.85rem;color:var(--muted)}
+.libclear{border:1px solid var(--border);background:var(--card);border-radius:16px;
+  padding:.25rem .8rem;font-size:.85rem;cursor:pointer;color:var(--muted);font-family:inherit}
+.libclear:hover{color:var(--accent);border-color:var(--accent)}
+.catchips{display:flex;flex-wrap:wrap;gap:.45rem;margin:.9rem 0 .4rem}
+.catchips a{font-size:.85rem;text-decoration:none;color:var(--ink);background:var(--card);
+  border:1px solid var(--border);border-radius:18px;padding:.28rem .8rem}
+.catchips a:hover{border-color:var(--accent);color:var(--accent)}
+.catchips a .n{color:var(--muted);font-size:.78rem}
+.catdesc{font-size:.92rem;color:var(--muted);margin:-.4rem 0 .8rem}
+.libnoresults{display:none;background:var(--card);border:1px solid var(--border);
+  border-radius:12px;padding:1.5rem;text-align:center;color:var(--muted);margin-top:1rem}
+.hide{display:none!important}
+@media (max-width:600px){ .verse-deva{font-size:1.35rem} h1{font-size:1.5rem} }
+@media print{ .apphead,.pagenav{display:none} }
+.jayjay{text-align:center;color:var(--accent);font-size:1.2rem;letter-spacing:.02em;margin:.2rem 0 1.1rem}
+.jayjay.end{margin:2rem 0 1rem}
+.goto{display:flex;gap:.5rem;align-items:center;flex-wrap:wrap;margin:.9rem 0 .4rem;font-size:.92rem;color:var(--muted)}
+.goto select,.goto input{font:inherit;font-size:.92rem;padding:.2rem .5rem;border:1px solid var(--border);border-radius:8px;background:var(--card);color:var(--ink)}
+.goto input{width:4.5rem}.goto button{font:inherit;font-size:.88rem;border:0;border-radius:14px;padding:.25rem .9rem;background:var(--accent);color:#fff;cursor:pointer}
+body[data-lang="both"] .goto .bl-mr{display:inline;margin:0}body[data-lang="both"] .goto .bl-mr::before{content:" / ";opacity:.6}
+body[data-lang="both"] .verse-num .bl-mr,body[data-lang="both"] .meta .bl-mr{display:inline;margin-top:0}
+body[data-lang="both"] .verse-num .bl-mr::before,body[data-lang="both"] .meta .bl-mr::before{content:" / ";font-weight:normal;opacity:.6}
+body[data-lang="both"] .tag .bl-mr,body[data-lang="both"] .toc a .bl-mr{display:inline;margin:0}
+body[data-lang="both"] .tag .bl-mr::before,body[data-lang="both"] .toc a .bl-mr::before{content:" / ";opacity:.6}
+body[data-lang="both"] .verse-link{flex-wrap:wrap;row-gap:.3rem}body[data-lang="both"] .verse-link .verse-num{min-width:0}
+body[data-lang="both"] .verse-link>span:last-child{flex:1 1 16rem}
+/*CSS-POLISH-2*/body[data-lang="both"] .bl-mr{display:block;margin-top:.12em}/*CSS-BLOCK*/</style>
+</head>
+<body data-lang="both">
+<div class="wrap">
+<div class="apphead">
+  <a class="brand" href="../index.html"><span>&#x1FA94;</span> <span class="bl-en lang-en">Sanskrit Stotras</span><span class="bl-mr lang-mr">संस्कृत स्तोत्रे</span></a>
+  <div class="langset" role="group" aria-label="Language">
+    <button type="button" data-setlang="en">EN</button><button type="button" data-setlang="both" class="on">EN + मराठी</button><button type="button" data-setlang="mr">मराठी</button>
+  </div>
+</div>
+<div class="jayjay deva">॥ श्रीगुरुभ्यो नमः ॥</div>
+
+<section class="view active" id="stotra-guru-stotram" data-title="Guru Stotram — Sanskrit Stotras">
+<div class="topbar">
+  <a class="crumb" href="../index.html"><span class="bl-en lang-en">Library</span><span class="bl-mr lang-mr">ग्रंथालय</span></a><span>&rsaquo;</span>
+  <span class="here"><span class="bl-en lang-en">Guru Stotram</span><span class="bl-mr lang-mr">गुरुस्तोत्रम्</span></span>
+</div>
+<h1><span class="bl-en lang-en">Guru Stotram</span><span class="bl-mr lang-mr">गुरुस्तोत्रम्</span></h1>
+<div class="deva" style="font-size:1.4rem;color:var(--muted)">गुरुस्तोत्रम्</div>
+<p class="meta"><span class="bl-en lang-en">General · Source: Guru Gita (Skanda Purana) · 4 verses</span><span class="bl-mr lang-mr">सामान्य · स्रोत: Guru Gita (Skanda Purana) · 4 श्लोक</span></p>
+<p>The Guru Stotram is among the most widely chanted hymns in the Sanskrit tradition. These four verses come from the Guru Gita, a section of the Skanda Purana presented as Śiva&#x27;s own teaching to Pārvatī on the glory of the guru.</p><p>Each verse ends with the same refrain — tasmai śrī-gurave namaḥ, &quot;to that revered guru, salutations&quot; — while the opening lines build a complete vision: the guru as the trimūrti and the Absolute, the revealer of the undivided whole, the physician who cures the blindness of ignorance, and the all-pervading presence in every corner of existence.</p>
+<h2 ><span class="lang-en">Verses</span><span class="lang-mr"><br>श्लोक</span></h2>
+
+<a class="verse-link" href="#verse-guru-stotram-1">
+  <span class="verse-num"><span class="bl-en lang-en">Verse 1</span><span class="bl-mr lang-mr">श्लोक 1</span></span>
+  <span class="deva verse-first">गुरुर्ब्रह्मा गुरुर्विष्णुर्गुरुर्देवो महेश्वरः ।</span>
+</a>
+<a class="verse-link" href="#verse-guru-stotram-2">
+  <span class="verse-num"><span class="bl-en lang-en">Verse 2</span><span class="bl-mr lang-mr">श्लोक 2</span></span>
+  <span class="deva verse-first">अखण्डमण्डलाकारं व्याप्तं येन चराचरम् ।</span>
+</a>
+<a class="verse-link" href="#verse-guru-stotram-3">
+  <span class="verse-num"><span class="bl-en lang-en">Verse 3</span><span class="bl-mr lang-mr">श्लोक 3</span></span>
+  <span class="deva verse-first">अज्ञानतिमिरान्धस्य ज्ञानाञ्जनशलाकया ।</span>
+</a>
+<a class="verse-link" href="#verse-guru-stotram-4">
+  <span class="verse-num"><span class="bl-en lang-en">Verse 4</span><span class="bl-mr lang-mr">श्लोक 4</span></span>
+  <span class="deva verse-first">स्थावरं जङ्गमं व्याप्तं यत्किञ्चित्सचराचरम् ।</span>
+</a>
+</section>
+
+<section class="view" id="verse-guru-stotram-1" data-title="Verse 1 — Guru Stotram">
+<div class="topbar">
+  <a class="crumb" href="../index.html"><span class="bl-en lang-en">Library</span><span class="bl-mr lang-mr">ग्रंथालय</span></a><span>&rsaquo;</span>
+  <a class="crumb" href="#stotra-guru-stotram"><span class="bl-en lang-en">Guru Stotram</span><span class="bl-mr lang-mr">गुरुस्तोत्रम्</span></a><span>&rsaquo;</span>
+  <span class="here"><span class="bl-en lang-en">Verse 1</span><span class="bl-mr lang-mr">श्लोक 1</span></span>
+</div>
+<h1><span class="bl-en lang-en">Verse 1</span><span class="bl-mr lang-mr">श्लोक 1</span> <span class="meta">of 4</span></h1>
+<div class="verse-block">
+  <div class="deva verse-deva">गुरुर्ब्रह्मा गुरुर्विष्णुर्गुरुर्देवो महेश्वरः ।<br>गुरुः साक्षात्परं ब्रह्म तस्मै श्रीगुरवे नमः ॥</div>
+  <div class="verse-iast">gurur brahmā gurur viṣṇur gurur devo maheśvaraḥ /<br>guruḥ sākṣāt paraṃ brahma tasmai śrī-gurave namaḥ //</div>
+  <div class="verse-vigraha"><div class="lbl"><span class="bl-en lang-en">सन्धिविग्रह · sandhi-vigraha (word by word)</span><span class="bl-mr lang-mr">सन्धिविग्रह · संधी सोडवून शब्दशः</span></div><div class="deva">गुरुः ब्रह्मा गुरुः विष्णुः गुरुः देवः महेश्वरः ।<br>गुरुः साक्षात् परम् ब्रह्म तस्मै श्रीगुरवे नमः ॥</div><div class="vig-iast">guruḥ brahmā guruḥ viṣṇuḥ guruḥ devaḥ maheśvaraḥ /<br>guruḥ sākṣāt param brahma tasmai śrīgurave namaḥ //</div></div>
+  <div class="verse-vigraha"><div class="lbl"><span class="bl-en lang-en">अन्वय · anvaya (prose order)</span><span class="bl-mr lang-mr">अन्वय · गद्य क्रम</span></div><div class="deva">गुरुः ब्रह्मा (अस्ति) । गुरुः विष्णुः (अस्ति) । गुरुः देवः महेश्वरः (अस्ति) । गुरुः साक्षात् परम् ब्रह्म (अस्ति) । तस्मै श्रीगुरवे नमः ।</div><div class="vig-iast">guruḥ brahmā (asti) । guruḥ viṣṇuḥ (asti) । guruḥ devaḥ maheśvaraḥ (asti) । guruḥ sākṣāt param brahma (asti) । tasmai śrīgurave namaḥ ।</div></div>
+  <div class="verse-trans"><div class="lang-en"><div class="trans-label">English</div><p>The Guru is Brahmā, the Guru is Viṣṇu, the Guru is the god Maheśvara. The Guru is, directly, the supreme Brahman itself. To that revered Guru — salutations.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>गुरु म्हणजे ब्रह्मा, गुरु म्हणजे विष्णू, गुरु म्हणजे देव महेश्वर. गुरु म्हणजे साक्षात् परब्रह्मच. त्या पूज्य गुरूंना — नमस्कार.</p></div></div>
+</div>
+
+<h2><span class="bl-en lang-en">Word by word</span><span class="bl-mr lang-mr">शब्दार्थ</span></h2>
+
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">गुरुः</span>
+    <span class="word-iast">guruḥ</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">noun · masculine · nominative singular</span><span class="bl-mr lang-mr">नाम · पुल्लिंगी · प्रथमा एकवचन</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: गुरु- in गुरुर्ब्रह्मा, गुरुर्विष्णुः, गुरुर्देवो (visarga becomes र् before voiced sounds)</span><span class="bl-mr lang-mr">या श्लोकात: गुरु- in गुरुर्ब्रह्मा, गुरुर्विष्णुः, गुरुर्देवो (visarga becomes र् before voiced sounds)</span></div>
+  <p class="word-meaning lang-en">guru — teacher, preceptor; literally &#x27;the weighty, venerable one&#x27; (from the root गॄ, &#x27;to praise, to be weighty&#x27;)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>गुरु — शिक्षक, उपदेशक; शब्दशः &#x27;गुरुत्वपूर्ण, पूजनीय&#x27; (मूळ धातू गॄ, &#x27;स्तुती करणे, गुरु असणे&#x27;)</p>
+  <div class="word-usage">
+    <div class="deva">गुरुः शिष्याय ज्ञानं ददाति।</div>
+    <div class="usage-iast">guruḥ śiṣyāya jñānaṃ dadāti.</div>
+    <div class="usage-meaning lang-en">The teacher gives knowledge to the student.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>शिक्षक विद्यार्थ्याला ज्ञान देतो.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">ब्रह्मा</span>
+    <span class="word-iast">brahmā</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">noun · masculine · nominative singular of ब्रह्मन्</span><span class="bl-mr lang-mr">ब्रह्मन् चे नाम · पुल्लिंगी · प्रथमा एकवचन रूप</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: ब्रह्मा in गुरुर्ब्रह्मा</span><span class="bl-mr lang-mr">या श्लोकात: ब्रह्मा in गुरुर्ब्रह्मा</span></div>
+  <p class="word-meaning lang-en">Brahmā — the Creator god of the trimūrti (distinct from neuter brahman, the Absolute)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>ब्रह्मा — त्रिमूर्तीतील स्रष्टा देव (नपुंसकलिंगी ब्रह्म म्हणजे परमतत्त्व याहून वेगळा)</p>
+  <div class="word-usage">
+    <div class="deva">ब्रह्मा जगतः स्रष्टा इति उच्यते।</div>
+    <div class="usage-iast">brahmā jagataḥ sraṣṭā iti ucyate.</div>
+    <div class="usage-meaning lang-en">Brahmā is said to be the creator of the world.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>ब्रह्मा हा जगाचा स्रष्टा आहे असे म्हणतात.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">विष्णुः</span>
+    <span class="word-iast">viṣṇuḥ</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">noun · masculine · nominative singular</span><span class="bl-mr lang-mr">नाम · पुल्लिंगी · प्रथमा एकवचन</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: विष्णुः in गुरुर्विष्णुः</span><span class="bl-mr lang-mr">या श्लोकात: विष्णुः in गुरुर्विष्णुः</span></div>
+  <p class="word-meaning lang-en">Viṣṇu — the Preserver god of the trimūrti</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>विष्णू — त्रिमूर्तीतील पालनकर्ता देव</p>
+  <div class="word-usage">
+    <div class="deva">विष्णुः धर्मस्य रक्षकः।</div>
+    <div class="usage-iast">viṣṇuḥ dharmasya rakṣakaḥ.</div>
+    <div class="usage-meaning lang-en">Viṣṇu is the protector of dharma.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>विष्णू हा धर्माचा रक्षक आहे.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">देवः</span>
+    <span class="word-iast">devaḥ</span>
+  </div>
+  <div><span class="word-grammar">noun · masculine · nominative singular of देव (&#x27;shining one&#x27;)</span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: देवो in गुरुर्देवो (visarga becomes ओ before voiced sounds)</span><span class="bl-mr lang-mr">या श्लोकात: देवो in गुरुर्देवो (visarga becomes ओ before voiced sounds)</span></div>
+  <p class="word-meaning lang-en">god, deity, divine being</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>देव, दिव्य प्राणी</p>
+  <div class="word-usage">
+    <div class="deva">देवाः स्वर्गे वसन्ति।</div>
+    <div class="usage-iast">devāḥ svarge vasanti.</div>
+    <div class="usage-meaning lang-en">The gods dwell in heaven.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>देव स्वर्गात राहतात.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">महेश्वरः</span>
+    <span class="word-iast">maheśvaraḥ</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">noun · masculine · nominative singular; compound of महा (&#x27;great&#x27;) + ईश्वर (&#x27;lord&#x27;)</span><span class="bl-mr lang-mr">नाम · पुल्लिंगी · प्रथमा एकवचन; समास महा चे ('महान') + ईश्वर ('स्वामी')</span></span></div>
+  
+  <p class="word-meaning lang-en">the Great Lord — an epithet of Śiva, the transformer of the trimūrti</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>महेश्वर — &#x27;महान स्वामी&#x27; हे शिवाचे विशेषण, त्रिमूर्तीतील परिवर्तनकर्ता</p>
+  <div class="word-usage">
+    <div class="deva">महेश्वरः कैलासे वसति इति श्रूयते।</div>
+    <div class="usage-iast">maheśvaraḥ kailāse vasati iti śrūyate.</div>
+    <div class="usage-meaning lang-en">It is traditionally heard that Maheśvara dwells on Mount Kailāsa.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>महेश्वर कैलास पर्वतावर राहतो असे परंपरेने ऐकले आहे.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">साक्षात्</span>
+    <span class="word-iast">sākṣāt</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">indeclinable (avyaya)</span><span class="bl-mr lang-mr">अव्यय (avyaya)</span></span></div>
+  
+  <p class="word-meaning lang-en">directly, in person, verily; before one&#x27;s very eyes</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>साक्षात्, प्रत्यक्ष, स्वतः डोळ्यांसमोर</p>
+  <div class="word-usage">
+    <div class="deva">भक्तः वदति — साक्षात् ईश्वरं पश्यामि।</div>
+    <div class="usage-iast">bhaktaḥ vadati — sākṣāt īśvaraṃ paśyāmi.</div>
+    <div class="usage-meaning lang-en">The devotee says: &#x27;I see God directly, before my eyes.&#x27;</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>भक्त म्हणतो — &#x27;मी ईश्वराला साक्षात्, डोळ्यांसमोर पाहतो.&#x27;</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">परम्</span>
+    <span class="word-iast">param</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">adjective · neuter · accusative singular of पर</span><span class="bl-mr lang-mr">पर चे विशेषण · नपुंसकलिंगी · द्वितीया एकवचन रूप</span></span></div>
+  
+  <p class="word-meaning lang-en">supreme, highest, ultimate, transcendent (agrees with ब्रह्म)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>परम, सर्वोच्च, अंतिम, पारलौकिक</p>
+  <div class="word-usage">
+    <div class="deva">परं पदं मोक्षः इति उच्यते।</div>
+    <div class="usage-iast">paraṃ padaṃ mokṣaḥ iti ucyate.</div>
+    <div class="usage-meaning lang-en">The supreme state is called liberation (mokṣa).</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>परम पद म्हणजेच मोक्ष असे म्हणतात.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">ब्रह्म</span>
+    <span class="word-iast">brahma</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">noun · neuter · accusative singular of ब्रह्मन्</span><span class="bl-mr lang-mr">ब्रह्मन् चे नाम · नपुंसकलिंगी · द्वितीया एकवचन रूप</span></span></div>
+  
+  <p class="word-meaning lang-en">Brahman — the Absolute, ultimate Reality (neuter; contrast masculine ब्रह्मा, the Creator god)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>ब्रह्म — परमतत्त्व, अंतिम सत्य (नपुंसकलिंगी; पुल्लिंगी ब्रह्मा म्हणजे स्रष्टा देव याहून वेगळे)</p>
+  <div class="word-usage">
+    <div class="deva">ब्रह्म सत्यं जगन्मिथ्या इति वेदान्तः।</div>
+    <div class="usage-iast">brahma satyaṃ jaganmithyā iti vedāntaḥ.</div>
+    <div class="usage-meaning lang-en">Vedānta declares: &#x27;Brahman is real; the world is appearance.&#x27;</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>वेदान्त सांगतो — &#x27;ब्रह्म सत्य आहे; जग हा केवळ भास आहे.&#x27;</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">तस्मै</span>
+    <span class="word-iast">tasmai</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">pronoun · masculine/neuter · dative singular of तत् (&#x27;that&#x27;)</span><span class="bl-mr lang-mr">तत् (ते) चे सर्वनाम · पुल्लिंगी/नपुंसकलिंगी · चतुर्थी एकवचन रूप</span></span></div>
+  
+  <p class="word-meaning lang-en">to him, to that (one)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>त्याला, त्याकरिता</p>
+  <div class="word-usage">
+    <div class="deva">तस्मै फलं देहि।</div>
+    <div class="usage-iast">tasmai phalaṃ dehi.</div>
+    <div class="usage-meaning lang-en">Give the fruit to him.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>त्याला फळ दे.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">श्रीगुरवे</span>
+    <span class="word-iast">śrīgurave</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">noun · masculine · dative singular; compound of श्री + गुरु</span><span class="bl-mr lang-mr">नाम · पुल्लिंगी · चतुर्थी एकवचन; समास श्री चे + गुरु</span></span></div>
+  
+  <p class="word-meaning lang-en">to the revered, illustrious guru (श्री is an honorific marking auspiciousness and reverence)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>पूज्य, तेजस्वी गुरूंना (श्री हे मंगलता आणि आदर दर्शवणारे सन्मानचिन्ह)</p>
+  <div class="word-usage">
+    <div class="deva">श्रीगुरवे नमस्कारं करोमि।</div>
+    <div class="usage-iast">śrīgurave namaskāraṃ karomi.</div>
+    <div class="usage-meaning lang-en">I offer salutation to the revered guru.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>मी पूज्य गुरूंना नमस्कार करतो.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">नमः</span>
+    <span class="word-iast">namaḥ</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">indeclinable (avyaya); governs the dative case</span><span class="bl-mr lang-mr">अव्यय (avyaya); नियंत्रित करते चतुर्थी विभक्ती</span></span></div>
+  
+  <p class="word-meaning lang-en">salutation, homage, reverent bowing; the act of surrender</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>नमस्कार, आदरपूर्वक नमन; समर्पणाची क्रिया</p>
+  <div class="word-usage">
+    <div class="deva">ॐ नमः शिवाय इति पञ्चाक्षरमन्त्रः।</div>
+    <div class="usage-iast">oṃ namaḥ śivāya iti pañcākṣaramantraḥ.</div>
+    <div class="usage-meaning lang-en">&#x27;Om namaḥ Śivāya&#x27; is the five-syllabled mantra.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>&#x27;ॐ नमः शिवाय&#x27; हा पञ्चाक्षर मंत्र आहे.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">गुरुः</span>
+    <span class="word-iast">guruḥ</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">masculine noun, nominative singular</span><span class="bl-mr lang-mr">पुल्लिंगी नाम, प्रथमा एकवचन</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: गुरुः</span><span class="bl-mr lang-mr">या श्लोकात: गुरुः</span></div>
+  <p class="word-meaning lang-en">teacher, preceptor; the Guru</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>गुरु</p>
+  <div class="word-usage">
+    <div class="deva">गुरुः ज्ञानं ददाति।</div>
+    <div class="usage-iast">guruḥ jñānaṁ dadāti.</div>
+    <div class="usage-meaning lang-en">The guru gives knowledge.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>गुरु ज्ञान देतो.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">ब्रह्मा</span>
+    <span class="word-iast">brahmā</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">masculine noun, nominative singular</span><span class="bl-mr lang-mr">पुल्लिंगी नाम, प्रथमा एकवचन</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: ब्रह्मा</span><span class="bl-mr lang-mr">या श्लोकात: ब्रह्मा</span></div>
+  <p class="word-meaning lang-en">Brahmā — the Creator god</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>ब्रह्मदेव</p>
+  <div class="word-usage">
+    <div class="deva">ब्रह्मा जगत् सृजति।</div>
+    <div class="usage-iast">brahmā jagat sṛjati.</div>
+    <div class="usage-meaning lang-en">Brahma creates the world.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>ब्रह्मदेव जग निर्माण करतो.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">विष्णुः</span>
+    <span class="word-iast">viṣṇuḥ</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">masculine proper noun, nominative singular</span><span class="bl-mr lang-mr">पुल्लिंगी विशेषनाम, प्रथमा एकवचन</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: विष्णुः</span><span class="bl-mr lang-mr">या श्लोकात: विष्णुः</span></div>
+  <p class="word-meaning lang-en">Viṣṇu — the Preserver god</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>विष्णू</p>
+  <div class="word-usage">
+    <div class="deva">विष्णुः जगत् पालयति।</div>
+    <div class="usage-iast">viṣṇuḥ jagat pālayati.</div>
+    <div class="usage-meaning lang-en">Vishnu protects the world.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>विष्णू जगाचे रक्षण करतो.</div>
+  </div>
+  
+</article>
+
+<h2><span class="bl-en lang-en">Spiritual meaning</span><span class="bl-mr lang-mr">आध्यात्मिक अर्थ</span></h2>
+<div class="lang-en"><div class="trans-label">English</div><p>The verse builds like a crescendo. It begins by enthroning the guru in the three cosmic offices — Brahmā the creator, Viṣṇu the preserver, Maheśvara the transformer — so that the student first meets the guru in familiar divine forms. Then, in the second line, it sweeps those forms aside: the guru is sākṣāt paraṃ brahma, the supreme Brahman itself, directly and without metaphor.</p><p>The repetition of guruḥ at the opening of each quarter is deliberate — a hammering insistence that leaves the mind no escape. And the verse closes with namaḥ in the dative: salutation as self-surrender, the ego bowing before what it cannot grasp. The whole movement of the verse is the whole movement of the spiritual path: from form to the formless, from reverence to surrender.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>हा श्लोक चढत्या क्रमाने बांधला गेला आहे. तो गुरूंना तीन वैश्विक पदांवर आरूढ करून सुरू होतो — स्रष्टा ब्रह्मा, पालनकर्ता विष्णू, परिवर्तनकर्ता महेश्वर — जेणेकरून शिष्य गुरूंना प्रथम परिचित दिव्य रूपांमध्ये भेटतो. मग दुसऱ्या ओळीत ती रूपे बाजूला सारतो: गुरु म्हणजे साक्षात् परं ब्रह्म, स्वतः परम ब्रह्म, प्रत्यक्ष आणि कोणत्याही रूपकाशिवाय.</p><p>प्रत्येक चरणाच्या सुरुवातीला गुरुः ची पुनरावृत्ती हेतुपूर्वक आहे — मनाला सुटकेचा मार्ग न देणारा ठाम आग्रह. आणि श्लोक नमः ने, चतुर्थी विभक्तीत संपतो: समर्पण म्हणून नमस्कार, न समजणाऱ्या तत्त्वासमोर अहंकाराचे नमन. श्लोकाची संपूर्ण गती हीच आध्यात्मिक मार्गाची संपूर्ण गती आहे: रूपाकडून अरूपाकडे, आदराकडून समर्पणाकडे.</p></div>
+
+<h2><span class="bl-en lang-en">Commentaries</span><span class="bl-mr lang-mr">टीका</span></h2>
+<div class="commentary"><div class="src">The Guru Gita tradition</div><div class="lang-en"><p>These verses are sung from the Guru Gita, presented as Śiva&#x27;s own teaching to Pārvatī on the glory of the guru. The tradition&#x27;s point is startling: the guru is not a middleman between the student and God. By equating the guru with the trimūrti and then with Parabrahman, the text collapses the distance — to approach the guru with devotion is already to approach the Absolute.</p></div></div><div class="commentary"><div class="src"><span class="bl-en lang-en">Advaita Vedanta reading</span><span class="bl-mr lang-mr">अद्वैत वेदान्त वाचन</span></div><div class="lang-en"><p>In Śaṅkara&#x27;s lineage, &#x27;guruḥ sākṣāt paraṃ brahma&#x27; is read almost as a mahāvākya, a great equation like &#x27;tat tvam asi&#x27; (thou art that). The outer guru — the teacher in human form — is the doorway; the inner guru is the Ātman, the Self. The verse therefore works in two directions at once: it demands total reverence for the teacher, and it promises that what the teacher points to is nothing other than your own innermost reality.</p></div></div><div class="commentary"><div class="src">On namaḥ — the practice</div><div class="lang-en"><p>Notice the grammar of devotion: tasmai (dative, &#x27;to him&#x27;) with namaḥ (&#x27;salutation&#x27;). In Sanskrit, namaḥ always takes the dative — you bow to someone. The commentarial tradition reads this as prapatti, self-surrender: the final quarter of every verse is not poetry but instruction. The teaching is sealed by bowing.</p></div></div>
+
+<div class="pagenav"><a href="#stotra-guru-stotram"><div class="lbl"><span class="bl-en lang-en">← Back</span><span class="bl-mr lang-mr">← मागे</span></div><div><span class="bl-en lang-en">Index</span><span class="bl-mr lang-mr">सूची</span></div></a><a class="next" href="#verse-guru-stotram-2"><div class="lbl"><span class="bl-en lang-en">Next →</span><span class="bl-mr lang-mr">पुढील →</span></div><div><span class="bl-en lang-en">Verse 2</span><span class="bl-mr lang-mr">श्लोक 2</span></div></a></div>
+</section>
+<section class="view" id="verse-guru-stotram-2" data-title="Verse 2 — Guru Stotram">
+<div class="topbar">
+  <a class="crumb" href="../index.html"><span class="bl-en lang-en">Library</span><span class="bl-mr lang-mr">ग्रंथालय</span></a><span>&rsaquo;</span>
+  <a class="crumb" href="#stotra-guru-stotram"><span class="bl-en lang-en">Guru Stotram</span><span class="bl-mr lang-mr">गुरुस्तोत्रम्</span></a><span>&rsaquo;</span>
+  <span class="here"><span class="bl-en lang-en">Verse 2</span><span class="bl-mr lang-mr">श्लोक 2</span></span>
+</div>
+<h1><span class="bl-en lang-en">Verse 2</span><span class="bl-mr lang-mr">श्लोक 2</span> <span class="meta">of 4</span></h1>
+<div class="verse-block">
+  <div class="deva verse-deva">अखण्डमण्डलाकारं व्याप्तं येन चराचरम् ।<br>तत्पदं दर्शितं येन तस्मै श्रीगुरवे नमः ॥</div>
+  <div class="verse-iast">akhaṇḍa-maṇḍalākāraṃ vyāptaṃ yena carācaram /<br>tat-padaṃ darśitaṃ yena tasmai śrī-gurave namaḥ //</div>
+  <div class="verse-vigraha"><div class="lbl"><span class="bl-en lang-en">सन्धिविग्रह · sandhi-vigraha (word by word)</span><span class="bl-mr lang-mr">सन्धिविग्रह · संधी सोडवून शब्दशः</span></div><div class="deva">अखण्ड-मण्डल-आकारम् व्याप्तम् येन चर-अचरम् ।<br>तत्-पदम् दर्शितम् येन तस्मै श्रीगुरवे नमः ॥</div><div class="vig-iast">akhaṇḍa-maṇḍala-ākāram vyāptam yena cara-acaram /<br>tat-padaṃ darśitaṃ yena tasmai śrīgurave namaḥ //</div></div>
+  <div class="verse-vigraha"><div class="lbl"><span class="bl-en lang-en">अन्वय · anvaya (prose order)</span><span class="bl-mr lang-mr">अन्वय · गद्य क्रम</span></div><div class="deva">अखण्ड-मण्डल-आकारम् (अस्ति) । व्याप्तम् येन चर-अचरम् तत्-पदम् दर्शितम् येन । तस्मै श्रीगुरवे नमः ।</div><div class="vig-iast">akhaṇḍa-maṇḍala-ākāram (asti) । vyāptam yena cara-acaram tat-padam darśitam yena । tasmai śrīgurave namaḥ ।</div></div>
+  <div class="verse-trans"><div class="lang-en"><div class="trans-label">English</div><p>Whose form is the undivided orb; by whom the moving and the unmoving world is pervaded; by whom that supreme state has been shown — to that revered Guru, salutations.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>ज्याचे स्वरूप अखंड मंडळ (न तुटलेला गोल) आहे; ज्याने चर आणि अचर जग व्यापले आहे; ज्याने ते परम पद दाखवले — त्या पूज्य गुरूंना नमस्कार.</p></div></div>
+</div>
+
+<h2><span class="bl-en lang-en">Word by word</span><span class="bl-mr lang-mr">शब्दार्थ</span></h2>
+
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">अखण्डमण्डलाकारम्</span>
+    <span class="word-iast">akhaṇḍa-maṇḍalākāram</span>
+  </div>
+  <div><span class="word-grammar">adjective · neuter · accusative singular; compound of अ (&#x27;not&#x27;) + खण्ड (&#x27;fragment&#x27;) + मण्डल (&#x27;orb, circle&#x27;) + आकार (&#x27;form&#x27;)</span></div>
+  
+  <p class="word-meaning lang-en">whose form is the undivided, seamless orb — the unbroken whole</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>ज्याचे स्वरूप अखंड, निर्भंग मंडळ (गोल) आहे — न तुटलेले संपूर्ण</p>
+  <div class="word-usage">
+    <div class="deva">अखण्डं ब्रह्म सर्वत्र विद्यते।</div>
+    <div class="usage-iast">akhaṇḍaṃ brahma sarvatra vidyate.</div>
+    <div class="usage-meaning lang-en">The undivided Brahman exists everywhere.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>अखंड ब्रह्म सर्वत्र विद्यमान आहे.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">व्याप्तम्</span>
+    <span class="word-iast">vyāptam</span>
+  </div>
+  <div><span class="word-grammar">past passive participle · neuter · accusative singular, from वि + √आप् (&#x27;to pervade, permeate&#x27;)</span></div>
+  
+  <p class="word-meaning lang-en">pervaded, permeated, filled through and through</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>व्यापलेले, पूर्णपणे भरून गेलेले</p>
+  <div class="word-usage">
+    <div class="deva">आकाशः सर्वत्र व्याप्तः अस्ति।</div>
+    <div class="usage-iast">ākāśaḥ sarvatra vyāptaḥ asti.</div>
+    <div class="usage-meaning lang-en">Space stands pervaded everywhere.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>आकाश सर्वत्र व्यापलेले आहे.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">येन</span>
+    <span class="word-iast">yena</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">pronoun · masculine/neuter · instrumental singular of यत् (&#x27;which&#x27;)</span><span class="bl-mr lang-mr">यत् (जो) चे सर्वनाम · पुल्लिंगी/नपुंसकलिंगी · तृतीया एकवचन रूप</span></span></div>
+  
+  <p class="word-meaning lang-en">by whom, by which, through whom</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>ज्याने, ज्याच्याद्वारे</p>
+  <div class="word-usage">
+    <div class="deva">येन मार्गेण गच्छसि तेन आगच्छ।</div>
+    <div class="usage-iast">yena mārgeṇa gacchasi tena āgaccha.</div>
+    <div class="usage-meaning lang-en">Come back by the same road you go by.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>ज्या रस्त्याने जातोस त्याच रस्त्याने परत ये.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">चराचरम्</span>
+    <span class="word-iast">carācaram</span>
+  </div>
+  <div><span class="word-grammar">noun · neuter · accusative singular; compound of चर (&#x27;moving&#x27;) + अचर (&#x27;unmoving&#x27;)</span></div>
+  
+  <p class="word-meaning lang-en">the moving and the unmoving — all animate and inanimate beings, the whole world</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>चर (हालचाल करणारे) आणि अचर (स्थिर) — सर्व सजीव व निर्जीव, संपूर्ण जग</p>
+  <div class="word-usage">
+    <div class="deva">चराचरं जगत् ईश्वरेण व्याप्तम्।</div>
+    <div class="usage-iast">carācaraṃ jagat īśvareṇa vyāptam.</div>
+    <div class="usage-meaning lang-en">The world of moving and unmoving things is pervaded by God.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>चर आणि अचरांचे जग ईश्वराने व्यापलेले आहे.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">तत्पदम्</span>
+    <span class="word-iast">tat-padam</span>
+  </div>
+  <div><span class="word-grammar">noun · neuter · accusative singular; compound of तत् (&#x27;that&#x27;) + पद (&#x27;state, station, abode&#x27;)</span></div>
+  
+  <p class="word-meaning lang-en">that state — the supreme state of Brahman, the goal</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>ते पद — ब्रह्माचे परम पद, ध्येय</p>
+  <div class="word-usage">
+    <div class="deva">तत्पदं प्राप्तुं योगी तपः तपति।</div>
+    <div class="usage-iast">tat-padaṃ prāptuṃ yogī tapaḥ tapati.</div>
+    <div class="usage-meaning lang-en">The yogi practices austerity to attain that supreme state.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>ते परम पद प्राप्त करण्यासाठी योगी तप करतो.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">दर्शितम्</span>
+    <span class="word-iast">darśitam</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">past passive participle · neuter · accusative singular, from the causative of √दृश् (&#x27;to see&#x27;)</span><span class="bl-mr lang-mr">√दृश् (पाहणे) चे भूतकालवाचक कर्मणि कृदंत · नपुंसकलिंगी · द्वितीया एकवचन, प्रयोजक पासून रूप</span></span></div>
+  
+  <p class="word-meaning lang-en">shown, revealed, pointed out, made visible</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>दाखवलेले, प्रकट केलेले, निदर्शनास आणलेले</p>
+  <div class="word-usage">
+    <div class="deva">गुरुणा शिष्याय मार्गः दर्शितः।</div>
+    <div class="usage-iast">guruṇā śiṣyāya mārgaḥ darśitaḥ.</div>
+    <div class="usage-meaning lang-en">The path was shown to the student by the guru.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>गुरूने शिष्याला मार्ग दाखवला.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">तस्मै</span>
+    <span class="word-iast">tasmai</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">pronoun · masculine/neuter · dative singular of तत् (&#x27;that&#x27;)</span><span class="bl-mr lang-mr">तत् (ते) चे सर्वनाम · पुल्लिंगी/नपुंसकलिंगी · चतुर्थी एकवचन रूप</span></span></div>
+  
+  <p class="word-meaning lang-en">to him, to that (one)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>त्याला, त्याकरिता</p>
+  <div class="word-usage">
+    <div class="deva">तस्मै फलं देहि।</div>
+    <div class="usage-iast">tasmai phalaṃ dehi.</div>
+    <div class="usage-meaning lang-en">Give the fruit to him.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>त्याला फळ दे.</div>
+  </div>
+  <div class="word-xref"><span class="bl-en lang-en">Also appears in</span><span class="bl-mr lang-mr">येथेही आढळतो</span> <a href="#verse-guru-stotram-1"><span class="bl-en lang-en">Verse 1</span><span class="bl-mr lang-mr">श्लोक 1</span></a>; first explained there.</div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">नमः</span>
+    <span class="word-iast">namaḥ</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">indeclinable (avyaya); governs the dative case</span><span class="bl-mr lang-mr">अव्यय (avyaya); नियंत्रित करते चतुर्थी विभक्ती</span></span></div>
+  
+  <p class="word-meaning lang-en">salutation, homage, reverent bowing; the act of surrender</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>नमस्कार, आदरपूर्वक नमन; समर्पणाची क्रिया</p>
+  <div class="word-usage">
+    <div class="deva">ॐ नमः शिवाय इति पञ्चाक्षरमन्त्रः।</div>
+    <div class="usage-iast">oṃ namaḥ śivāya iti pañcākṣaramantraḥ.</div>
+    <div class="usage-meaning lang-en">&#x27;Om namaḥ Śivāya&#x27; is the five-syllabled mantra.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>&#x27;ॐ नमः शिवाय&#x27; हा पञ्चाक्षर मंत्र आहे.</div>
+  </div>
+  <div class="word-xref"><span class="bl-en lang-en">Also appears in</span><span class="bl-mr lang-mr">येथेही आढळतो</span> <a href="#verse-guru-stotram-1"><span class="bl-en lang-en">Verse 1</span><span class="bl-mr lang-mr">श्लोक 1</span></a>; first explained there.</div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">चर</span>
+    <span class="word-iast">cara</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">adjective; from the root √car, to move, go</span><span class="bl-mr lang-mr">विशेषण; धातू पासून √car, हलणे, go</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: चर</span><span class="bl-mr lang-mr">या श्लोकात: चर</span></div>
+  <p class="word-meaning lang-en">moving, that which moves; the animate, moving part of the world (as in चराचर, all that moves and does not move)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>हालचाल करणारा, जंगम; चराचर या जोडीतील हालचाल करणारा भाग</p>
+  <div class="word-usage">
+    <div class="deva">चराः पशवः वनं गच्छन्ति।</div>
+    <div class="usage-iast">carāḥ paśavaḥ vanaṃ gacchanti.</div>
+    <div class="usage-meaning lang-en">The moving animals go to the forest.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>हालचाल करणारे प्राणी जंगलात जातात.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">अचरम्</span>
+    <span class="word-iast">acaram</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">adjective, accusative singular neuter of अचर (a + √car)</span><span class="bl-mr lang-mr">अचर या शब्दाचे द्वितीया एकवचन नपुंसकलिंगी रूप (विशेषण) (a + √car)</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: अचरम्</span><span class="bl-mr lang-mr">या श्लोकात: अचरम्</span></div>
+  <p class="word-meaning lang-en">the unmoving, inanimate; the still, motionless part of the world (as in चराचरम्, all that moves and does not move)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>स्थिर, अचल; चराचर या जोडीतील हालचाल न करणारा भाग</p>
+  <div class="word-usage">
+    <div class="deva">अचरं पर्वतं सर्वे जानन्ति।</div>
+    <div class="usage-iast">acaraṃ parvataṃ sarve jānanti.</div>
+    <div class="usage-meaning lang-en">Everyone knows the unmoving mountain.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>स्थिर पर्वत सर्वांना माहीत आहे.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">पदम्</span>
+    <span class="word-iast">padam</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">noun, neuter, accusative singular of पद</span><span class="bl-mr lang-mr">पद या शब्दाचे नपुंसकलिंगी द्वितीया एकवचन रूप (नाम)</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: पदम्</span><span class="bl-mr lang-mr">या श्लोकात: पदम्</span></div>
+  <p class="word-meaning lang-en">state, station, place; in तत्पदम्, That supreme state — the Absolute</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>अवस्था, स्थान, पद; तत्पदम् या शब्दात ते परमपद — परब्रह्माची अवस्था</p>
+  <div class="word-usage">
+    <div class="deva">योगी तत् पदम् आप्नोति।</div>
+    <div class="usage-iast">yogī tat padam āpnoti.</div>
+    <div class="usage-meaning lang-en">The yogi attains That state.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>योगी त्या अवस्थेला पोहोचतो.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">श्रीगुरवे</span>
+    <span class="word-iast">śrīgurave</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">masculine noun, dative singular</span><span class="bl-mr lang-mr">पुल्लिंगी नाम, चतुर्थी एकवचन</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: श्रीगुरवे</span><span class="bl-mr lang-mr">या श्लोकात: श्रीगुरवे</span></div>
+  <p class="word-meaning lang-en">to the revered Guru</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>श्रीगुरूंना</p>
+  <div class="word-usage">
+    <div class="deva">श्रीगुरवे नमः।</div>
+    <div class="usage-iast">śrīgurave namaḥ.</div>
+    <div class="usage-meaning lang-en">Salutation to the revered Guru!</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>श्रीगुरूंना नमस्कार!</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">अखण्ड</span>
+    <span class="word-iast">akhaṇḍa</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">adjective (a-khaṇḍa, &#x27;un-broken&#x27;)</span><span class="bl-mr lang-mr">विशेषण (a-khaṇḍa, 'un-broken')</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: अखण्ड</span><span class="bl-mr lang-mr">या श्लोकात: अखण्ड</span></div>
+  <p class="word-meaning lang-en">unbroken, undivided, whole</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>अखंड, अविभाज्य</p>
+  <div class="word-usage">
+    <div class="deva">अखण्डं ज्योतिः सर्वत्र भासते</div>
+    <div class="usage-iast">akhaṇḍaṁ jyotiḥ sarvatra bhāsate</div>
+    <div class="usage-meaning lang-en">The unbroken light shines everywhere.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>अखंड ज्योती सर्वत्र प्रकाशते.</div>
+  </div>
+  <div class="word-xref"><span class="bl-en lang-en">Common word · same meaning in every verse.</span><span class="bl-mr lang-mr">सामान्य शब्द · अर्थ प्रत्येक श्लोकात तोच.</span></div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">मण्डल</span>
+    <span class="word-iast">maṇḍala</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">neuter noun</span><span class="bl-mr lang-mr">नपुंसकलिंगी नाम</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: मण्डल</span><span class="bl-mr lang-mr">या श्लोकात: मण्डल</span></div>
+  <p class="word-meaning lang-en">circle, disc, orb; region</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>मंडल, वर्तुळ</p>
+  <div class="word-usage">
+    <div class="deva">सूर्यमण्डलं तेजसा पूर्णम्।</div>
+    <div class="usage-iast">sūryamaṇḍalaṁ tejasā pūrṇam.</div>
+    <div class="usage-meaning lang-en">The sun&#x27;s orb is full of radiance.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>सूर्यमंडल तेजाने परिपूर्ण आहे.</div>
+  </div>
+  <div class="word-xref"><span class="bl-en lang-en">Common word · same meaning in every verse.</span><span class="bl-mr lang-mr">सामान्य शब्द · अर्थ प्रत्येक श्लोकात तोच.</span></div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">आकार</span>
+    <span class="word-iast">ākāra</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">masculine noun; the form is accusative singular</span><span class="bl-mr lang-mr">पुल्लिंगी नाम; रूप आहे द्वितीया एकवचन</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: आकारम्</span><span class="bl-mr lang-mr">या श्लोकात: आकारम्</span></div>
+  <p class="word-meaning lang-en">form, shape</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>आकार, रूप</p>
+  <div class="word-usage">
+    <div class="deva">देवस्य आकारं ध्यायामि।</div>
+    <div class="usage-iast">devasyākāraṃ dhyāyāmi.</div>
+    <div class="usage-meaning lang-en">I meditate on the Lord&#x27;s form.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>मी देवाच्या रूपाचे ध्यान करतो।</div>
+  </div>
+  <div class="word-xref"><span class="bl-en lang-en">Common word · same meaning in every verse.</span><span class="bl-mr lang-mr">सामान्य शब्द · अर्थ प्रत्येक श्लोकात तोच.</span></div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">तत्</span>
+    <span class="word-iast">tat</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">demonstrative pronoun तद्: तत् (nom./acc. neut. sg.), तम् (acc. masc. sg.), ताम् (acc. fem. sg.), सः/सा/स (nom. masc./fem.), तस्मै (dat. sg.), तस्य (gen. sg.), तेन (instr. sg.)</span><span class="bl-mr lang-mr">दर्शक सर्वनाम तद्: तत् (प्रथमा/द्वितीया नपुंसकलिंगी एकवचन), तम् (द्वितीया पुल्लिंगी एकवचन), ताम् (द्वितीया स्त्रीलिंगी एकवचन), सः/सा/स (प्रथमा पुल्लिंगी/स्त्रीलिंगी), तस्मै (चतुर्थी एकवचन), तस्य (षष्ठी एकवचन), तेन (तृतीया एकवचन)</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: तत्</span><span class="bl-mr lang-mr">या श्लोकात: तत्</span></div>
+  <p class="word-meaning lang-en">that; he, she, it</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>ते; तो, ती, ते</p>
+  <div class="word-usage">
+    <div class="deva">तत् सत्यम् अस्ति।</div>
+    <div class="usage-iast">tat satyam asti.</div>
+    <div class="usage-meaning lang-en">That is true.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>ते सत्य आहे.</div>
+  </div>
+  <div class="word-xref"><span class="bl-en lang-en">Common word · same meaning in every verse.</span><span class="bl-mr lang-mr">सामान्य शब्द · अर्थ प्रत्येक श्लोकात तोच.</span></div>
+</article>
+
+<h2><span class="bl-en lang-en">Spiritual meaning</span><span class="bl-mr lang-mr">आध्यात्मिक अर्थ</span></h2>
+<div class="lang-en"><div class="trans-label">English</div><p>If the first verse declares who the guru is, the second declares what the guru does: reveals. Akhaṇḍa-maṇḍalākāram — &#x27;whose form is the undivided orb&#x27; — pictures reality as one seamless sphere with no cracks, no inside and outside. The moving and the unmoving world (carācaram) is already pervaded (vyāptam) by it; nothing needs to be added.</p><p>What is missing is only sight — and that is what the guru gives: darśitam, &#x27;shown&#x27;. The guru does not manufacture the truth; like one who points out the rope mistaken for a snake, he simply shows what was always there. Tat-padam, &#x27;that state&#x27;, is the goal — the condition of seeing the undivided whole.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>पहिला श्लोक गुरु कोण आहे हे जाहीर करतो, तर दुसरा गुरु काय करतो हे सांगतो: प्रकट करतो. अखण्डमण्डलाकारम् — &#x27;ज्याचे स्वरूप अखंड मंडळ आहे&#x27; — वास्तवाचे चित्रण एका अखंड गोलाप्रमाणे करते, ज्याला भेगा नाहीत, आत-बाहेर नाही. चर आणि अचर (चराचरम्) जग आधीच त्याने व्यापलेले (व्याप्तम्) आहे; काहीही नव्याने जोडण्याची गरज नाही.</p><p>जे उणे आहे ते फक्त दृष्टी — आणि तेच गुरु देतो: दर्शितम्, &#x27;दाखवले&#x27;. गुरु सत्य निर्माण करत नाही; दोरीला साप समजणाऱ्याला दोरी दाखवणाऱ्यासारखा, तो फक्त जे नेहमीच होते तेच दाखवतो. तत्पदम्, &#x27;ते पद&#x27;, हेच ध्येय — अखंड संपूर्ण पाहण्याची अवस्था.</p></div>
+
+<h2><span class="bl-en lang-en">Commentaries</span><span class="bl-mr lang-mr">टीका</span></h2>
+<div class="commentary"><div class="src">On akhaṇḍa — the undivided</div><div class="lang-en"><p>Khaṇḍa means a fragment, a piece broken off; a-khaṇḍa is the un-fragmented. The maṇḍala, the orb or circle, is the tradition&#x27;s favourite image of completeness — like the full moon, it has no beginning or end. The commentarial point: division is in the seeing, not in the seen. The world looks broken into a thousand selves and things only to the fragmented mind; the guru&#x27;s teaching restores the vision of the whole.</p></div></div><div class="commentary"><div class="src">On darśitam — &#x27;shown&#x27;, not made</div><div class="lang-en"><p>The verb is carefully chosen. The guru &#x27;shows&#x27; (darśayati) the state; he does not create it, earn it for you, or transmit it like an object. Classical commentators stress this because it protects two truths at once: grace is real — without the showing, we do not see — and the truth is already ours — there is nothing new to acquire. The guru is the finger pointing at the moon.</p></div></div><div class="commentary"><div class="src"><span class="bl-en lang-en">Yogic reading</span><span class="bl-mr lang-mr">योगपर वाचन</span></div><div class="lang-en"><p>Some yogic commentators read carācara inwardly: cara, &#x27;the moving&#x27;, is the restless mind with its ceaseless vṛttis; acara, &#x27;the unmoving&#x27;, is the inertia of the body and the dull states of consciousness. Both are pervaded by the one awareness, and the guru is the one who shows the student that the witness of both was never either.</p></div></div>
+
+<div class="pagenav"><a href="#verse-guru-stotram-1"><div class="lbl"><span class="bl-en lang-en">← Previous</span><span class="bl-mr lang-mr">← मागील</span></div><div><span class="bl-en lang-en">Verse 1</span><span class="bl-mr lang-mr">श्लोक 1</span></div></a><a class="next" href="#verse-guru-stotram-3"><div class="lbl"><span class="bl-en lang-en">Next →</span><span class="bl-mr lang-mr">पुढील →</span></div><div><span class="bl-en lang-en">Verse 3</span><span class="bl-mr lang-mr">श्लोक 3</span></div></a></div>
+</section>
+<section class="view" id="verse-guru-stotram-3" data-title="Verse 3 — Guru Stotram">
+<div class="topbar">
+  <a class="crumb" href="../index.html"><span class="bl-en lang-en">Library</span><span class="bl-mr lang-mr">ग्रंथालय</span></a><span>&rsaquo;</span>
+  <a class="crumb" href="#stotra-guru-stotram"><span class="bl-en lang-en">Guru Stotram</span><span class="bl-mr lang-mr">गुरुस्तोत्रम्</span></a><span>&rsaquo;</span>
+  <span class="here"><span class="bl-en lang-en">Verse 3</span><span class="bl-mr lang-mr">श्लोक 3</span></span>
+</div>
+<h1><span class="bl-en lang-en">Verse 3</span><span class="bl-mr lang-mr">श्लोक 3</span> <span class="meta">of 4</span></h1>
+<div class="verse-block">
+  <div class="deva verse-deva">अज्ञानतिमिरान्धस्य ज्ञानाञ्जनशलाकया ।<br>चक्षुरुन्मीलितं येन तस्मै श्रीगुरवे नमः ॥</div>
+  <div class="verse-iast">ajñāna-timirāndhasya jñānāñjana-śalākayā /<br>cakṣur unmīlitaṃ yena tasmai śrī-gurave namaḥ //</div>
+  <div class="verse-vigraha"><div class="lbl"><span class="bl-en lang-en">सन्धिविग्रह · sandhi-vigraha (word by word)</span><span class="bl-mr lang-mr">सन्धिविग्रह · संधी सोडवून शब्दशः</span></div><div class="deva">अज्ञान-तिमिर-अन्धस्य ज्ञान-अञ्जन-शलाकया ।<br>चक्षुः उन्मीलितम् येन तस्मै श्रीगुरवे नमः ॥</div><div class="vig-iast">ajñāna-timira-andhasya jñāna-añjana-śalākayā /<br>cakṣuḥ unmīlitaṃ yena tasmai śrīgurave namaḥ //</div></div>
+  <div class="verse-vigraha"><div class="lbl"><span class="bl-en lang-en">अन्वय · anvaya (prose order)</span><span class="bl-mr lang-mr">अन्वय · गद्य क्रम</span></div><div class="deva">अज्ञान-तिमिर-अन्धस्य ज्ञान-अञ्जन-शलाकया चक्षुः उन्मीलितम् येन । तस्मै श्रीगुरवे नमः ।</div><div class="vig-iast">ajñāna-timira-andhasya jñāna-añjana-śalākayā cakṣuḥ unmīlitam yena । tasmai śrīgurave namaḥ ।</div></div>
+  <div class="verse-trans"><div class="lang-en"><div class="trans-label">English</div><p>Of one blinded by the darkness of ignorance, the eye was opened by the collyrium-stick of knowledge, by whom — to that revered Guru, salutations.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>अज्ञानाच्या अंधाराने अंध झालेल्याचा डोळा ज्याने ज्ञानरूपी अंजनाच्या शलाकेने उघडला — त्या पूज्य गुरूंना नमस्कार.</p></div></div>
+</div>
+
+<h2><span class="bl-en lang-en">Word by word</span><span class="bl-mr lang-mr">शब्दार्थ</span></h2>
+
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">अज्ञानतिमिरान्धस्य</span>
+    <span class="word-iast">ajñāna-timirāndhasya</span>
+  </div>
+  <div><span class="word-grammar">adjective · masculine · genitive singular; compound of अज्ञान (&#x27;ignorance&#x27;) + तिमिर (&#x27;darkness, cataract&#x27;) + अन्ध (&#x27;blind&#x27;)</span></div>
+  
+  <p class="word-meaning lang-en">of one blinded by the darkness of ignorance</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>अज्ञानाच्या अंधाराने अंध झालेल्याचा</p>
+  <div class="word-usage">
+    <div class="deva">अज्ञानं तिमिरम् इव नेत्रं रुणद्धि।</div>
+    <div class="usage-iast">ajñānaṃ timiram iva netraṃ ruṇaddhi.</div>
+    <div class="usage-meaning lang-en">Ignorance, like darkness, blocks the eye.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>अज्ञान हे अंधारासारखे डोळ्याला अडथळा आणते.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">ज्ञानाञ्जनशलाकया</span>
+    <span class="word-iast">jñānāñjana-śalākayā</span>
+  </div>
+  <div><span class="word-grammar">noun · feminine · instrumental singular; compound of ज्ञान (&#x27;knowledge&#x27;) + अञ्जन (&#x27;collyrium, eye-salve&#x27;) + शलाका (&#x27;stick, probe&#x27;)</span></div>
+  
+  <p class="word-meaning lang-en">by/with the collyrium-stick of knowledge — the instrument that applies healing salve to the eyes</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>ज्ञानरूपी अंजनाच्या शलाकेने — डोळ्यांना आरोग्यदायी अंजन लावणारे साधन</p>
+  <div class="word-usage">
+    <div class="deva">अञ्जनं नेत्रयोः हितकरम्।</div>
+    <div class="usage-iast">añjanaṃ netrayoḥ hitakaram.</div>
+    <div class="usage-meaning lang-en">Collyrium is beneficial for the eyes.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>अंजन डोळ्यांसाठी हितकर आहे.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">चक्षुः</span>
+    <span class="word-iast">cakṣuḥ</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">noun · neuter · nominative singular</span><span class="bl-mr lang-mr">नाम · नपुंसकलिंगी · प्रथमा एकवचन</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: चक्षुर् in चक्षुरुन्मीलितम्</span><span class="bl-mr lang-mr">या श्लोकात: चक्षुर् in चक्षुरुन्मीलितम्</span></div>
+  <p class="word-meaning lang-en">eye; the faculty of sight (here, the inner eye of discernment)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>डोळा; दृष्टीची शक्ती (येथे विवेकाची अंतर्दृष्टी)</p>
+  <div class="word-usage">
+    <div class="deva">चक्षुषा जगत् पश्यामि।</div>
+    <div class="usage-iast">cakṣuṣā jagat paśyāmi.</div>
+    <div class="usage-meaning lang-en">I see the world with the eye.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>मी डोळ्याने जग पाहतो.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">उन्मीलितम्</span>
+    <span class="word-iast">unmīlitam</span>
+  </div>
+  <div><span class="word-grammar">past passive participle · neuter · nominative singular, from उत् + √मील् (&#x27;to open, bloom&#x27;)</span></div>
+  
+  <p class="word-meaning lang-en">opened, caused to bloom open</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>उघडलेले, फुलवलेले</p>
+  <div class="word-usage">
+    <div class="deva">प्रातः पुष्पाणि उन्मीलितानि भवन्ति।</div>
+    <div class="usage-iast">prātaḥ puṣpāṇi unmīlitāni bhavanti.</div>
+    <div class="usage-meaning lang-en">In the morning the flowers stand opened.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>सकाळी फुले उमललेली असतात.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">येन</span>
+    <span class="word-iast">yena</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">pronoun · masculine/neuter · instrumental singular of यत् (&#x27;which&#x27;)</span><span class="bl-mr lang-mr">यत् (जो) चे सर्वनाम · पुल्लिंगी/नपुंसकलिंगी · तृतीया एकवचन रूप</span></span></div>
+  
+  <p class="word-meaning lang-en">by whom, by which, through whom</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>ज्याने, ज्याच्याद्वारे</p>
+  <div class="word-usage">
+    <div class="deva">येन मार्गेण गच्छसि तेन आगच्छ।</div>
+    <div class="usage-iast">yena mārgeṇa gacchasi tena āgaccha.</div>
+    <div class="usage-meaning lang-en">Come back by the same road you go by.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>ज्या रस्त्याने जातोस त्याच रस्त्याने परत ये.</div>
+  </div>
+  <div class="word-xref"><span class="bl-en lang-en">Also appears in</span><span class="bl-mr lang-mr">येथेही आढळतो</span> <a href="#verse-guru-stotram-2"><span class="bl-en lang-en">Verse 2</span><span class="bl-mr lang-mr">श्लोक 2</span></a>; first explained there.</div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">तस्मै</span>
+    <span class="word-iast">tasmai</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">pronoun · masculine/neuter · dative singular of तत् (&#x27;that&#x27;)</span><span class="bl-mr lang-mr">तत् (ते) चे सर्वनाम · पुल्लिंगी/नपुंसकलिंगी · चतुर्थी एकवचन रूप</span></span></div>
+  
+  <p class="word-meaning lang-en">to him, to that (one)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>त्याला, त्याकरिता</p>
+  <div class="word-usage">
+    <div class="deva">तस्मै फलं देहि।</div>
+    <div class="usage-iast">tasmai phalaṃ dehi.</div>
+    <div class="usage-meaning lang-en">Give the fruit to him.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>त्याला फळ दे.</div>
+  </div>
+  <div class="word-xref"><span class="bl-en lang-en">Also appears in</span><span class="bl-mr lang-mr">येथेही आढळतो</span> <a href="#verse-guru-stotram-1"><span class="bl-en lang-en">Verse 1</span><span class="bl-mr lang-mr">श्लोक 1</span></a>; first explained there.</div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">नमः</span>
+    <span class="word-iast">namaḥ</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">indeclinable (avyaya); governs the dative case</span><span class="bl-mr lang-mr">अव्यय (avyaya); नियंत्रित करते चतुर्थी विभक्ती</span></span></div>
+  
+  <p class="word-meaning lang-en">salutation, homage, reverent bowing; the act of surrender</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>नमस्कार, आदरपूर्वक नमन; समर्पणाची क्रिया</p>
+  <div class="word-usage">
+    <div class="deva">ॐ नमः शिवाय इति पञ्चाक्षरमन्त्रः।</div>
+    <div class="usage-iast">oṃ namaḥ śivāya iti pañcākṣaramantraḥ.</div>
+    <div class="usage-meaning lang-en">&#x27;Om namaḥ Śivāya&#x27; is the five-syllabled mantra.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>&#x27;ॐ नमः शिवाय&#x27; हा पञ्चाक्षर मंत्र आहे.</div>
+  </div>
+  <div class="word-xref"><span class="bl-en lang-en">Also appears in</span><span class="bl-mr lang-mr">येथेही आढळतो</span> <a href="#verse-guru-stotram-1"><span class="bl-en lang-en">Verse 1</span><span class="bl-mr lang-mr">श्लोक 1</span></a>; first explained there.</div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">अज्ञान</span>
+    <span class="word-iast">ajñāna</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">noun, neuter; अ (not) + ज्ञान (knowledge)</span><span class="bl-mr lang-mr">नाम, नपुंसकलिंगी; अ (नाही) + ज्ञान</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: अज्ञान</span><span class="bl-mr lang-mr">या श्लोकात: अज्ञान</span></div>
+  <p class="word-meaning lang-en">ignorance, lack of knowledge — especially of one&#x27;s true nature</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>अज्ञान; विशेषतः स्वतःच्या खऱ्या स्वरूपाबद्दलचे अज्ञान</p>
+  <div class="word-usage">
+    <div class="deva">अज्ञानेन हेतुना मनुष्यः दुःखम् आप्नोति।</div>
+    <div class="usage-iast">ajñānena hetunā manuṣyaḥ duḥkham āpnoti.</div>
+    <div class="usage-meaning lang-en">Through ignorance man comes to suffering.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>अज्ञानामुळे माणूस दुःख पावतो.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">तिमिर</span>
+    <span class="word-iast">timira</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">noun, neuter</span><span class="bl-mr lang-mr">नाम, नपुंसकलिंगी</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: तिमिर</span><span class="bl-mr lang-mr">या श्लोकात: तिमिर</span></div>
+  <p class="word-meaning lang-en">darkness, obscurity; figuratively the darkness of ignorance</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>अंधार, अंधकार; रूपकात्मक अर्थाने अज्ञानाचा अंधार</p>
+  <div class="word-usage">
+    <div class="deva">दीपः तिमिरं नाशयति।</div>
+    <div class="usage-iast">dīpaḥ timiraṃ nāśayati.</div>
+    <div class="usage-meaning lang-en">The lamp destroys darkness.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>दिवा अंधाराचा नाश करतो.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">अन्धस्य</span>
+    <span class="word-iast">andhasya</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">adjective, genitive singular (masculine/neuter) of अन्ध</span><span class="bl-mr lang-mr">अन्ध चे विशेषण, षष्ठी एकवचन (पुल्लिंगी/नपुंसकलिंगी) रूप</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: अन्धस्य</span><span class="bl-mr lang-mr">या श्लोकात: अन्धस्य</span></div>
+  <p class="word-meaning lang-en">of the blind one; of him who is blind with the darkness of ignorance</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>अंधाच्याचे; अज्ञानाच्या अंधाराने अंध झालेल्याचे</p>
+  <div class="word-usage">
+    <div class="deva">अन्धस्य हस्तं गृहीत्वा सः मार्गं दर्शयति।</div>
+    <div class="usage-iast">andhasya hastaṃ gṛhītvā saḥ mārgaṃ darśayati.</div>
+    <div class="usage-meaning lang-en">Taking the blind man&#x27;s hand, he shows the way.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>अंधाच्या हात धरून तो त्याला मार्ग दाखवतो.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">अञ्जन</span>
+    <span class="word-iast">añjana</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">noun, neuter</span><span class="bl-mr lang-mr">नाम, नपुंसकलिंगी</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: अञ्जन</span><span class="bl-mr lang-mr">या श्लोकात: अञ्जन</span></div>
+  <p class="word-meaning lang-en">collyrium, eye-salve; here the salve of knowledge applied to the eyes</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>काजळ, अंजन; येथे डोळ्यांना लावलेले ज्ञानाचे अंजन</p>
+  <div class="word-usage">
+    <div class="deva">वैद्यः नेत्रयोः अञ्जनं धत्ते।</div>
+    <div class="usage-iast">vaidyaḥ netrayoḥ añjanaṃ dhatte.</div>
+    <div class="usage-meaning lang-en">The physician applies collyrium to the eyes.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>वैद्य डोळ्यांत अंजन लावतो.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">शलाकया</span>
+    <span class="word-iast">śalākāyā</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">noun, feminine, instrumental singular of शलाका</span><span class="bl-mr lang-mr">शलाका या शब्दाचे स्त्रीलिंगी तृतीया एकवचन रूप (नाम)</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: शलाकया</span><span class="bl-mr lang-mr">या श्लोकात: शलाकया</span></div>
+  <p class="word-meaning lang-en">with the probe, the thin stick or rod used for applying collyrium to the eyes</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>शलाकेने; डोळ्यांत अंजन लावण्यासाठी वापरल्या जाणाऱ्या सळईने/काडीने</p>
+  <div class="word-usage">
+    <div class="deva">शलाकया अञ्जनं नेत्रे ददाति।</div>
+    <div class="usage-iast">śalākāyā añjanaṃ netre dadāti.</div>
+    <div class="usage-meaning lang-en">With the probe she puts collyrium into the eyes.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>शलाकेने ती डोळ्यांत अंजन घालते.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">श्रीगुरवे</span>
+    <span class="word-iast">śrīgurave</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">masculine noun, dative singular</span><span class="bl-mr lang-mr">पुल्लिंगी नाम, चतुर्थी एकवचन</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: श्रीगुरवे</span><span class="bl-mr lang-mr">या श्लोकात: श्रीगुरवे</span></div>
+  <p class="word-meaning lang-en">to the revered Guru</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>श्रीगुरूंना</p>
+  <div class="word-usage">
+    <div class="deva">श्रीगुरवे नमः।</div>
+    <div class="usage-iast">śrīgurave namaḥ.</div>
+    <div class="usage-meaning lang-en">Salutation to the revered Guru!</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>श्रीगुरूंना नमस्कार!</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">ज्ञान</span>
+    <span class="word-iast">jñāna</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">neuter noun</span><span class="bl-mr lang-mr">नपुंसकलिंगी नाम</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: ज्ञान</span><span class="bl-mr lang-mr">या श्लोकात: ज्ञान</span></div>
+  <p class="word-meaning lang-en">knowledge, wisdom</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>ज्ञान</p>
+  <div class="word-usage">
+    <div class="deva">ज्ञानं परमं पवित्रम्।</div>
+    <div class="usage-iast">jñānaṃ paramaṃ pavitram.</div>
+    <div class="usage-meaning lang-en">Knowledge is supremely pure.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>ज्ञान हे परम पवित्र आहे.</div>
+  </div>
+  <div class="word-xref"><span class="bl-en lang-en">Common word · same meaning in every verse.</span><span class="bl-mr lang-mr">सामान्य शब्द · अर्थ प्रत्येक श्लोकात तोच.</span></div>
+</article>
+
+<h2><span class="bl-en lang-en">Spiritual meaning</span><span class="bl-mr lang-mr">आध्यात्मिक अर्थ</span></h2>
+<div class="lang-en"><div class="trans-label">English</div><p>This is the most psychologically penetrating verse of the four. Ajñāna, ignorance, is not described as mere absence of information but as timira — a darkness, even a cataract, a disease of the eye. And the sufferer is andha, truly unable to see. Against this, jñāna is not a floodlight but añjana — medicinal collyrium, a healing salve — applied with a śalākā, the slender probe the physician uses.</p><p>The metaphor insists on three things: ignorance is curable (a disease, not a damnation); knowledge must be applied, not merely heard (the salve must touch the eye); and the guru is the physician who applies it. And note unmīlitam — &#x27;opened&#x27;. The eye was always there beneath the disease. Nothing is created; sight is restored.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>चारपैकी हा श्लोक मानसशास्त्रीयदृष्ट्या सर्वांत भेदक आहे. अज्ञान हे केवळ माहितीचा अभाव म्हणून वर्णन केलेले नाही, तर तिमिर म्हणून — अंधार, किंबहुना मोतीबिंदू, डोळ्याचा रोग. आणि पीडित अंध आहे, खरोखरच पाहू न शकणारा. याविरुद्ध ज्ञान हे प्रखर दिवा नाही, तर अञ्जन आहे — औषधी काजळ, बरे करणारे अंजन — शलाकेने, त्या बारीक सळीने लावलेले, जी वैद्य वापरतो.</p><p>हे रूपक तीन गोष्टींवर भर देते: अज्ञान बरे होऊ शकते (तो रोग आहे, शाप नाही); ज्ञान लावले पाहिजे, केवळ ऐकले नाही (अंजन डोळ्याला स्पर्शले पाहिजे); आणि गुरु हा ते लावणारा वैद्य आहे. आणि उन्मीलितम् लक्षात घ्या — &#x27;उघडले&#x27;. रोगाखाली डोळा नेहमीच होता. काहीही निर्माण केले जात नाही; दृष्टी पूर्ववत होते.</p></div>
+
+<h2><span class="bl-en lang-en">Commentaries</span><span class="bl-mr lang-mr">टीका</span></h2>
+<div class="commentary"><div class="src">On timira — ignorance as disease</div><div class="lang-en"><p>In Āyurveda, timira is a real eye-disorder causing dimness and blindness — and it is treatable. The choice of metaphor is the tradition&#x27;s optimism in miniature: bondage is not our nature but our ailment. Śaṅkara&#x27;s commentarial lineage returns to this again and again — avidyā is beginningless (anādi) yet destroyed by knowledge. The verse promises a cure, not a condemnation.</p></div></div><div class="commentary"><div class="src">On the śalākā — applied knowledge</div><div class="lang-en"><p>A śalākā is the probe with which the physician applies collyrium — knowledge here is not a theory but a treatment. Traditional teachers draw the practical moral: śravaṇa (hearing the teaching) is not enough; the teaching must be applied to the eye again and again through manana (reflection) and nididhyāsana (meditation) until sight clears. The guru&#x27;s role is precisely this repeated, patient application.</p></div></div><div class="commentary"><div class="src">Bhakti reading — grace</div><div class="lang-en"><p>The devotional commentators linger on yena — &#x27;by whom&#x27;. The eye does not open itself; the salve does not apply itself. The opening is received. This is the paradox the verse holds gently: the student must come as a patient — willing, trusting, present — and the healing itself arrives as the guru&#x27;s grace (prasāda). Effort brings you to the physician; grace opens the eye.</p></div></div>
+
+<div class="pagenav"><a href="#verse-guru-stotram-2"><div class="lbl"><span class="bl-en lang-en">← Previous</span><span class="bl-mr lang-mr">← मागील</span></div><div><span class="bl-en lang-en">Verse 2</span><span class="bl-mr lang-mr">श्लोक 2</span></div></a><a class="next" href="#verse-guru-stotram-4"><div class="lbl"><span class="bl-en lang-en">Next →</span><span class="bl-mr lang-mr">पुढील →</span></div><div><span class="bl-en lang-en">Verse 4</span><span class="bl-mr lang-mr">श्लोक 4</span></div></a></div>
+</section>
+<section class="view" id="verse-guru-stotram-4" data-title="Verse 4 — Guru Stotram">
+<div class="topbar">
+  <a class="crumb" href="../index.html"><span class="bl-en lang-en">Library</span><span class="bl-mr lang-mr">ग्रंथालय</span></a><span>&rsaquo;</span>
+  <a class="crumb" href="#stotra-guru-stotram"><span class="bl-en lang-en">Guru Stotram</span><span class="bl-mr lang-mr">गुरुस्तोत्रम्</span></a><span>&rsaquo;</span>
+  <span class="here"><span class="bl-en lang-en">Verse 4</span><span class="bl-mr lang-mr">श्लोक 4</span></span>
+</div>
+<h1><span class="bl-en lang-en">Verse 4</span><span class="bl-mr lang-mr">श्लोक 4</span> <span class="meta">of 4</span></h1>
+<div class="verse-block">
+  <div class="deva verse-deva">स्थावरं जङ्गमं व्याप्तं यत्किञ्चित्सचराचरम् ।<br>तत्पदं दर्शितं येन तस्मै श्रीगुरवे नमः ॥</div>
+  <div class="verse-iast">sthāvaraṃ jaṅgamaṃ vyāptaṃ yat-kiñcit sacarācaram /<br>tat-padaṃ darśitaṃ yena tasmai śrī-gurave namaḥ //</div>
+  <div class="verse-vigraha"><div class="lbl"><span class="bl-en lang-en">सन्धिविग्रह · sandhi-vigraha (word by word)</span><span class="bl-mr lang-mr">सन्धिविग्रह · संधी सोडवून शब्दशः</span></div><div class="deva">स्थावरम् जङ्गमम् व्याप्तम् यत्-किञ्चित् स-चराचरम् ।<br>तत्-पदम् दर्शितम् येन तस्मै श्रीगुरवे नमः ॥</div><div class="vig-iast">sthāvaram jaṅgamam vyāptam yat-kiñcit sa-carācaram /<br>tat-padaṃ darśitaṃ yena tasmai śrīgurave namaḥ //</div></div>
+  <div class="verse-vigraha"><div class="lbl"><span class="bl-en lang-en">अन्वय · anvaya (prose order)</span><span class="bl-mr lang-mr">अन्वय · गद्य क्रम</span></div><div class="deva">स्थावरम् जङ्गमम् व्याप्तम् यत्-किञ्चित् स-चराचरम् तत्-पदम् दर्शितम् येन । तस्मै श्रीगुरवे नमः ।</div><div class="vig-iast">sthāvaram jaṅgamam vyāptam yat-kiñcit sa-carācaram tat-padam darśitam yena । tasmai śrīgurave namaḥ ।</div></div>
+  <div class="verse-trans"><div class="lang-en"><div class="trans-label">English</div><p>That which pervades the stationary and the moving — whatever at all exists, with all its moving and unmoving beings — that state shown by whom: to that revered Guru, salutations.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>स्थावर आणि जंगम यांना व्यापून असलेले — जे काही अस्तित्वात आहे, चर-अचरांसहित सर्व — ते पद ज्याने दाखवले: त्या पूज्य गुरूंना नमस्कार.</p></div></div>
+</div>
+
+<h2><span class="bl-en lang-en">Word by word</span><span class="bl-mr lang-mr">शब्दार्थ</span></h2>
+
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">स्थावरम्</span>
+    <span class="word-iast">sthāvaram</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">adjective/noun · neuter · accusative singular, from √स्था (&#x27;to stand&#x27;)</span><span class="bl-mr lang-mr">विशेषण/नाम · नपुंसकलिंगी · द्वितीया एकवचन, √स्था पासून ('उभे राहणे')</span></span></div>
+  
+  <p class="word-meaning lang-en">the stationary, immovable — trees, mountains, all that stands fixed</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>स्थिर, न हालणारे — झाडे, पर्वत, स्थिर उभे असलेले सर्व</p>
+  <div class="word-usage">
+    <div class="deva">वृक्षाः पर्वताश्च स्थावराः सन्ति।</div>
+    <div class="usage-iast">vṛkṣāḥ parvatāśca sthāvarāḥ santi.</div>
+    <div class="usage-meaning lang-en">Trees and mountains are stationary beings.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>झाडे आणि पर्वत हे स्थावर जीव आहेत.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">जङ्गमम्</span>
+    <span class="word-iast">jaṅgamam</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">adjective/noun · neuter · accusative singular (intensive of √गम्, &#x27;to go&#x27;)</span><span class="bl-mr lang-mr">विशेषण/नाम · नपुंसकलिंगी · द्वितीया एकवचन (तीव्रतादर्शक √गम् चे, 'जाणे')</span></span></div>
+  
+  <p class="word-meaning lang-en">the moving — animals, humans, all that moves</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>हालचाल करणारे — प्राणी, मानव, हालणारे सर्व</p>
+  <div class="word-usage">
+    <div class="deva">पशवः पक्षिणश्च जङ्गमाः सन्ति।</div>
+    <div class="usage-iast">paśavaḥ pakṣiṇaśca jaṅgamāḥ santi.</div>
+    <div class="usage-meaning lang-en">Beasts and birds are moving beings.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>पशू आणि पक्षी हे जंगम जीव आहेत.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">यत्किञ्चित्</span>
+    <span class="word-iast">yat-kiñcit</span>
+  </div>
+  <div><span class="word-grammar">indeclinable; यत् (&#x27;whatever&#x27;) + किञ्चित् (&#x27;something, anything&#x27;)</span></div>
+  
+  <p class="word-meaning lang-en">whatever at all, whatsoever exists</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>जे काहीही, अस्तित्वात असलेले सर्व काही</p>
+  <div class="word-usage">
+    <div class="deva">यत्किञ्चित् अस्ति तत् सर्वं ब्रह्मणः।</div>
+    <div class="usage-iast">yat-kiñcit asti tat sarvaṃ brahmaṇaḥ.</div>
+    <div class="usage-meaning lang-en">Whatever exists, all of it belongs to Brahman.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>जे काही अस्तित्वात आहे ते सर्व ब्रह्माचेच आहे.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">सचराचरम्</span>
+    <span class="word-iast">sacarācaram</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">adjective · neuter · accusative singular; स (&#x27;with&#x27;) + चराचर</span><span class="bl-mr lang-mr">विशेषण · नपुंसकलिंगी · द्वितीया एकवचन; स ('सह') + चराचर</span></span></div>
+  
+  <p class="word-meaning lang-en">together with all moving and unmoving beings; the whole animate and inanimate world</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>चर आणि अचरांसहित; संपूर्ण सजीव-निर्जीव जग</p>
+  <div class="word-usage">
+    <div class="deva">सचराचरं विश्वं प्रणमामि।</div>
+    <div class="usage-iast">sacarācaraṃ viśvaṃ praṇamāmi.</div>
+    <div class="usage-meaning lang-en">I bow to the universe with all its moving and unmoving beings.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>चर-अचरांसहित विश्वाला मी नमस्कार करतो.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">तत्पदम्</span>
+    <span class="word-iast">tat-padam</span>
+  </div>
+  <div><span class="word-grammar">noun · neuter · accusative singular; compound of तत् (&#x27;that&#x27;) + पद (&#x27;state, station, abode&#x27;)</span></div>
+  
+  <p class="word-meaning lang-en">that state — the supreme state of Brahman, the goal</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>ते पद — ब्रह्माचे परम पद, ध्येय</p>
+  <div class="word-usage">
+    <div class="deva">तत्पदं प्राप्तुं योगी तपः तपति।</div>
+    <div class="usage-iast">tat-padaṃ prāptuṃ yogī tapaḥ tapati.</div>
+    <div class="usage-meaning lang-en">The yogi practices austerity to attain that supreme state.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>ते परम पद प्राप्त करण्यासाठी योगी तप करतो.</div>
+  </div>
+  <div class="word-xref"><span class="bl-en lang-en">Also appears in</span><span class="bl-mr lang-mr">येथेही आढळतो</span> <a href="#verse-guru-stotram-2"><span class="bl-en lang-en">Verse 2</span><span class="bl-mr lang-mr">श्लोक 2</span></a>; first explained there.</div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">येन</span>
+    <span class="word-iast">yena</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">pronoun · masculine/neuter · instrumental singular of यत् (&#x27;which&#x27;)</span><span class="bl-mr lang-mr">यत् (जो) चे सर्वनाम · पुल्लिंगी/नपुंसकलिंगी · तृतीया एकवचन रूप</span></span></div>
+  
+  <p class="word-meaning lang-en">by whom, by which, through whom</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>ज्याने, ज्याच्याद्वारे</p>
+  <div class="word-usage">
+    <div class="deva">येन मार्गेण गच्छसि तेन आगच्छ।</div>
+    <div class="usage-iast">yena mārgeṇa gacchasi tena āgaccha.</div>
+    <div class="usage-meaning lang-en">Come back by the same road you go by.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>ज्या रस्त्याने जातोस त्याच रस्त्याने परत ये.</div>
+  </div>
+  <div class="word-xref"><span class="bl-en lang-en">Also appears in</span><span class="bl-mr lang-mr">येथेही आढळतो</span> <a href="#verse-guru-stotram-2"><span class="bl-en lang-en">Verse 2</span><span class="bl-mr lang-mr">श्लोक 2</span></a>; first explained there.</div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">तस्मै</span>
+    <span class="word-iast">tasmai</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">pronoun · masculine/neuter · dative singular of तत् (&#x27;that&#x27;)</span><span class="bl-mr lang-mr">तत् (ते) चे सर्वनाम · पुल्लिंगी/नपुंसकलिंगी · चतुर्थी एकवचन रूप</span></span></div>
+  
+  <p class="word-meaning lang-en">to him, to that (one)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>त्याला, त्याकरिता</p>
+  <div class="word-usage">
+    <div class="deva">तस्मै फलं देहि।</div>
+    <div class="usage-iast">tasmai phalaṃ dehi.</div>
+    <div class="usage-meaning lang-en">Give the fruit to him.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>त्याला फळ दे.</div>
+  </div>
+  <div class="word-xref"><span class="bl-en lang-en">Also appears in</span><span class="bl-mr lang-mr">येथेही आढळतो</span> <a href="#verse-guru-stotram-1"><span class="bl-en lang-en">Verse 1</span><span class="bl-mr lang-mr">श्लोक 1</span></a>; first explained there.</div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">नमः</span>
+    <span class="word-iast">namaḥ</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">indeclinable (avyaya); governs the dative case</span><span class="bl-mr lang-mr">अव्यय (avyaya); नियंत्रित करते चतुर्थी विभक्ती</span></span></div>
+  
+  <p class="word-meaning lang-en">salutation, homage, reverent bowing; the act of surrender</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>नमस्कार, आदरपूर्वक नमन; समर्पणाची क्रिया</p>
+  <div class="word-usage">
+    <div class="deva">ॐ नमः शिवाय इति पञ्चाक्षरमन्त्रः।</div>
+    <div class="usage-iast">oṃ namaḥ śivāya iti pañcākṣaramantraḥ.</div>
+    <div class="usage-meaning lang-en">&#x27;Om namaḥ Śivāya&#x27; is the five-syllabled mantra.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>&#x27;ॐ नमः शिवाय&#x27; हा पञ्चाक्षर मंत्र आहे.</div>
+  </div>
+  <div class="word-xref"><span class="bl-en lang-en">Also appears in</span><span class="bl-mr lang-mr">येथेही आढळतो</span> <a href="#verse-guru-stotram-1"><span class="bl-en lang-en">Verse 1</span><span class="bl-mr lang-mr">श्लोक 1</span></a>; first explained there.</div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">चराचरम्</span>
+    <span class="word-iast">carācaram</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">compound adjective, accusative singular neuter of चराचर (चर + अचर)</span><span class="bl-mr lang-mr">चराचर या शब्दाचे समास विशेषण द्वितीया एकवचन नपुंसकलिंगी रूप (चर + अचर)</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: चराचरम्</span><span class="bl-mr lang-mr">या श्लोकात: चराचरम्</span></div>
+  <p class="word-meaning lang-en">all that moves and does not move — the whole animate and inanimate world</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>चर आणि अचर सर्व; जंगम आणि स्थावर अशा संपूर्ण जगाचा समूह</p>
+  <div class="word-usage">
+    <div class="deva">ईश्वरः चराचरं सर्वं व्याप्नोति।</div>
+    <div class="usage-iast">īśvaraḥ carācaraṃ sarvaṃ vyāpnoti.</div>
+    <div class="usage-meaning lang-en">The Lord pervades all that moves and all that does not move.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>ईश्वर चर आणि अचर अशा सर्वांत व्यापलेला आहे.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">पदम्</span>
+    <span class="word-iast">padam</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">noun, neuter, accusative singular of पद</span><span class="bl-mr lang-mr">पद या शब्दाचे नपुंसकलिंगी द्वितीया एकवचन रूप (नाम)</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: पदम्</span><span class="bl-mr lang-mr">या श्लोकात: पदम्</span></div>
+  <p class="word-meaning lang-en">state, station, place; in तत्पदम्, That supreme state — the Absolute</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>अवस्था, स्थान, पद; तत्पदम् या शब्दात ते परमपद — परब्रह्माची अवस्था</p>
+  <div class="word-usage">
+    <div class="deva">योगी तत् पदम् आप्नोति।</div>
+    <div class="usage-iast">yogī tat padam āpnoti.</div>
+    <div class="usage-meaning lang-en">The yogi attains That state.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>योगी त्या अवस्थेला पोहोचतो.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">श्रीगुरवे</span>
+    <span class="word-iast">śrīgurave</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">masculine noun, dative singular</span><span class="bl-mr lang-mr">पुल्लिंगी नाम, चतुर्थी एकवचन</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: श्रीगुरवे</span><span class="bl-mr lang-mr">या श्लोकात: श्रीगुरवे</span></div>
+  <p class="word-meaning lang-en">to the revered Guru</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>श्रीगुरूंना</p>
+  <div class="word-usage">
+    <div class="deva">श्रीगुरवे नमः।</div>
+    <div class="usage-iast">śrīgurave namaḥ.</div>
+    <div class="usage-meaning lang-en">Salutation to the revered Guru!</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>श्रीगुरूंना नमस्कार!</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">दर्शितम्</span>
+    <span class="word-iast">darśitam</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">past passive participle (causative) of √दृश्, nominative/accusative singular neuter</span><span class="bl-mr lang-mr">भूतकालवाचक कर्मणि कृदंत (प्रयोजक) √दृश् चे, प्रथमा/द्वितीया एकवचन नपुंसकलिंगी</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: दर्शितम्</span><span class="bl-mr lang-mr">या श्लोकात: दर्शितम्</span></div>
+  <p class="word-meaning lang-en">shown, revealed, pointed out</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>दाखवलेले</p>
+  <div class="word-usage">
+    <div class="deva">गुरुणा पदं दर्शितम्।</div>
+    <div class="usage-iast">guruṇā padaṁ darśitam.</div>
+    <div class="usage-meaning lang-en">The state was shown by the guru.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>गुरूंनी ते पद दाखवले.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">व्याप्तम्</span>
+    <span class="word-iast">vyāptam</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">past passive participle of वि + √आप्, nominative/accusative singular neuter</span><span class="bl-mr lang-mr">भूतकालवाचक कर्मणि कृदंत वि चे + √आप्, प्रथमा/द्वितीया एकवचन नपुंसकलिंगी</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: व्याप्तम्</span><span class="bl-mr lang-mr">या श्लोकात: व्याप्तम्</span></div>
+  <p class="word-meaning lang-en">pervaded, permeated, filled</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>व्यापलेले</p>
+  <div class="word-usage">
+    <div class="deva">आकाशं वायुना व्याप्तम्।</div>
+    <div class="usage-iast">ākāśaṁ vāyunā vyāptam.</div>
+    <div class="usage-meaning lang-en">The sky is pervaded by wind.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>आकाश वाऱ्याने व्यापले आहे.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">यद्</span>
+    <span class="word-iast">yad</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">relative pronoun यद्: यः (nom. masc. sg.), यत् (nom./acc. neut. sg.), ये (nom. masc. pl.), या (nom. fem. sg./pl.)</span><span class="bl-mr lang-mr">संबंधी सर्वनाम यद्: यः (प्रथमा पुल्लिंगी एकवचन), यत् (प्रथमा/द्वितीया नपुंसकलिंगी एकवचन), ये (प्रथमा पुल्लिंगी अनेकवचन), या (प्रथमा स्त्रीलिंगी एकवचन/अनेकवचन)</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: यत्</span><span class="bl-mr lang-mr">या श्लोकात: यत्</span></div>
+  <p class="word-meaning lang-en">who, which, what (relative pronoun)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>जो, जी, जे (संबंधी सर्वनाम)</p>
+  <div class="word-usage">
+    <div class="deva">यः धर्मं जानाति सः सुखी।</div>
+    <div class="usage-iast">yaḥ dharmaṃ jānāti saḥ sukhī.</div>
+    <div class="usage-meaning lang-en">Whoever knows dharma is happy.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>जो धर्म जाणतो तो सुखी असतो.</div>
+  </div>
+  <div class="word-xref"><span class="bl-en lang-en">Common word · same meaning in every verse.</span><span class="bl-mr lang-mr">सामान्य शब्द · अर्थ प्रत्येक श्लोकात तोच.</span></div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">किञ्चित्</span>
+    <span class="word-iast">kiñcit</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">indefinite pronoun/adverb</span><span class="bl-mr lang-mr">अनिश्चित सर्वनाम/क्रियाविशेषण</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: किञ्चित्</span><span class="bl-mr lang-mr">या श्लोकात: किञ्चित्</span></div>
+  <p class="word-meaning lang-en">something, a little</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>काहीतरी, थोडे</p>
+  <div class="word-usage">
+    <div class="deva">किञ्चित् जलं पिब।</div>
+    <div class="usage-iast">kiñcit jalaṃ piba.</div>
+    <div class="usage-meaning lang-en">Drink a little water.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>थोडे पाणी पी.</div>
+  </div>
+  <div class="word-xref"><span class="bl-en lang-en">Common word · same meaning in every verse.</span><span class="bl-mr lang-mr">सामान्य शब्द · अर्थ प्रत्येक श्लोकात तोच.</span></div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">तत्</span>
+    <span class="word-iast">tat</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">demonstrative pronoun तद्: तत् (nom./acc. neut. sg.), तम् (acc. masc. sg.), ताम् (acc. fem. sg.), सः/सा/स (nom. masc./fem.), तस्मै (dat. sg.), तस्य (gen. sg.), तेन (instr. sg.)</span><span class="bl-mr lang-mr">दर्शक सर्वनाम तद्: तत् (प्रथमा/द्वितीया नपुंसकलिंगी एकवचन), तम् (द्वितीया पुल्लिंगी एकवचन), ताम् (द्वितीया स्त्रीलिंगी एकवचन), सः/सा/स (प्रथमा पुल्लिंगी/स्त्रीलिंगी), तस्मै (चतुर्थी एकवचन), तस्य (षष्ठी एकवचन), तेन (तृतीया एकवचन)</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: स</span><span class="bl-mr lang-mr">या श्लोकात: स</span></div>
+  <p class="word-meaning lang-en">that; he, she, it</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>ते; तो, ती, ते</p>
+  <div class="word-usage">
+    <div class="deva">तत् सत्यम् अस्ति।</div>
+    <div class="usage-iast">tat satyam asti.</div>
+    <div class="usage-meaning lang-en">That is true.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>ते सत्य आहे.</div>
+  </div>
+  <div class="word-xref"><span class="bl-en lang-en">Common word · same meaning in every verse.</span><span class="bl-mr lang-mr">सामान्य शब्द · अर्थ प्रत्येक श्लोकात तोच.</span></div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">तत्</span>
+    <span class="word-iast">tat</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">demonstrative pronoun तद्: तत् (nom./acc. neut. sg.), तम् (acc. masc. sg.), ताम् (acc. fem. sg.), सः/सा/स (nom. masc./fem.), तस्मै (dat. sg.), तस्य (gen. sg.), तेन (instr. sg.)</span><span class="bl-mr lang-mr">दर्शक सर्वनाम तद्: तत् (प्रथमा/द्वितीया नपुंसकलिंगी एकवचन), तम् (द्वितीया पुल्लिंगी एकवचन), ताम् (द्वितीया स्त्रीलिंगी एकवचन), सः/सा/स (प्रथमा पुल्लिंगी/स्त्रीलिंगी), तस्मै (चतुर्थी एकवचन), तस्य (षष्ठी एकवचन), तेन (तृतीया एकवचन)</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: तत्</span><span class="bl-mr lang-mr">या श्लोकात: तत्</span></div>
+  <p class="word-meaning lang-en">that; he, she, it</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>ते; तो, ती, ते</p>
+  <div class="word-usage">
+    <div class="deva">तत् सत्यम् अस्ति।</div>
+    <div class="usage-iast">tat satyam asti.</div>
+    <div class="usage-meaning lang-en">That is true.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>ते सत्य आहे.</div>
+  </div>
+  <div class="word-xref"><span class="bl-en lang-en">Common word · same meaning in every verse.</span><span class="bl-mr lang-mr">सामान्य शब्द · अर्थ प्रत्येक श्लोकात तोच.</span></div>
+</article>
+
+<h2><span class="bl-en lang-en">Spiritual meaning</span><span class="bl-mr lang-mr">आध्यात्मिक अर्थ</span></h2>
+<div class="lang-en"><div class="trans-label">English</div><p>The final verse universalizes everything before it. Sthāvara and jaṅgama — the standing and the moving, trees and tigers, mountains and men — is the tradition&#x27;s standard merism, a pair that means &#x27;absolutely everything&#x27;, like &#x27;heaven and earth&#x27;. Yat-kiñcit, &#x27;whatever at all&#x27;, closes every loophole; sacarācaram gathers it all in one embrace.</p><p>The claim: there is no corner of existence — no stone, no stranger, no moment — outside the guru&#x27;s pervasion. And therefore no being outside the reach of grace. The hymn that began by enthroning the guru as the Absolute ends by finding that Absolute everywhere.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>शेवटचा श्लोक आधीच्या सर्व गोष्टींना वैश्विक बनवतो. स्थावर आणि जङ्गम — उभे असलेले आणि हालणारे, झाडे आणि वाघ, पर्वत आणि मानव — हे परंपरेचे प्रमाणित &#x27;मेरिस्म&#x27; आहे, &#x27;पूर्णपणे सर्व काही&#x27; म्हणणारी जोडी, जसे &#x27;स्वर्ग आणि पृथ्वी&#x27;. यत्किञ्चित्, &#x27;जे काहीही&#x27;, प्रत्येक पळवाट बंद करते; सचराचरम् सर्वांना एका आलिंगनात गोळा करते.</p><p>दावा असा: अस्तित्वाचा कोणताही कोपरा — कोणताही दगड, कोणताही अपरिचित, कोणताही क्षण — गुरूच्या व्यापनाबाहेर नाही. आणि म्हणून कृपेच्या आवाक्याबाहेर कोणताही जीव नाही. गुरूंना परमतत्त्व म्हणून आरूढ करून सुरू झालेला स्तोत्र त्या परमतत्त्वाला सर्वत्र शोधून संपतो.</p></div>
+
+<h2><span class="bl-en lang-en">Commentaries</span><span class="bl-mr lang-mr">टीका</span></h2>
+<div class="commentary"><div class="src">On sthāvara-jaṅgama — the merism</div><div class="lang-en"><p>Sanskrit loves to express totality through opposites: sthāvara-jaṅgama (the still and the moving), carācara (the moving and the unmoving), dyāvā-pṛthivī (heaven and earth). The commentators note that the verse uses two such pairs in a single line — it is deliberately leaving nothing out. The practice that follows: train the eye to see the one guru-tattva equally in the stone and the saint.</p></div></div><div class="commentary"><div class="src">Echo of the Upanishads</div><div class="lang-en"><p>Readers of the Īśa Upanishad will hear its opening — īśāvāsyam idaṃ sarvaṃ, &#x27;all this is pervaded by the Lord&#x27; — resonating in vyāptaṃ… sacarācaram. The stotra tradition and the Upanishadic tradition are saying one thing: pervasion is already the fact; recognition is the task. The guru is simply the one in whose presence recognition happens.</p></div></div><div class="commentary"><div class="src">The arc of the four verses</div><div class="lang-en"><p>Taken together, the four verses trace a complete sādhanā: (1) know whom you approach — the guru as the Absolute; (2) know what is to be seen — the undivided whole; (3) know the method — the applied collyrium of knowledge; (4) know the result — the vision of that pervasion everywhere. The hymn is not four praises but one path.</p></div></div>
+
+<div class="pagenav"><a href="#verse-guru-stotram-3"><div class="lbl"><span class="bl-en lang-en">← Previous</span><span class="bl-mr lang-mr">← मागील</span></div><div><span class="bl-en lang-en">Verse 3</span><span class="bl-mr lang-mr">श्लोक 3</span></div></a><a class="next" href="#stotra-guru-stotram"><div class="lbl"><span class="bl-en lang-en">Next →</span><span class="bl-mr lang-mr">पुढील →</span></div><div><span class="bl-en lang-en">Index</span><span class="bl-mr lang-mr">सूची</span></div></a></div>
+</section>
+<div class="jayjay end deva">॥ श्रीगुरुभ्यो नमः ॥</div>
+<div class="footer"><span class="bl-en lang-en">Sanskrit Stotras · a local library — works offline, no internet needed.</span><span class="bl-mr lang-mr">संस्कृत स्तोत्रे · स्थानिक ग्रंथालय — ऑफलाइन चालते, इंटरनेट लागत नाही.</span></div>
+</div>
+
+<script>
+(function(){
+  var LANG_KEY = 'stotra-lang';
+  function applyLang(l){
+    document.body.setAttribute('data-lang', l);
+    var btns = document.querySelectorAll('[data-setlang]');
+    for(var i = 0; i < btns.length; i++)
+      btns[i].classList.toggle('on', btns[i].getAttribute('data-setlang') === l);
+    try { localStorage.setItem(LANG_KEY, l); } catch(e) {}
+  }
+  var initLang = 'both';
+  try { initLang = localStorage.getItem(LANG_KEY) || 'both'; } catch(e) {}
+  applyLang(initLang);
+  document.addEventListener('click', function(e){
+    var b = e.target.closest ? e.target.closest('[data-setlang]') : null;
+    if(b) applyLang(b.getAttribute('data-setlang'));
+  });
+  function route(){
+    var h = location.hash || '';
+    var m, el = null;
+    if((m = h.match(/^#verse-([A-Za-z0-9-]+)-([0-9]+)$/))){
+      el = document.getElementById('verse-' + m[1] + '-' + m[2]);
+    } else if((m = h.match(/^#stotra-([A-Za-z0-9-]+)$/))){
+      el = document.getElementById('stotra-' + m[1]);
+    }
+    if(!el) el = document.querySelector('.view.active') || document.querySelector('.view');
+    var views = document.querySelectorAll('.view');
+    for(var i = 0; i < views.length; i++) views[i].classList.remove('active');
+    if(el){
+      el.classList.add('active');
+      document.title = el.getAttribute('data-title') || 'Sanskrit Stotras';
+    }
+    window.scrollTo(0, 0);
+  }
+  window.addEventListener('hashchange', route);
+  route();
+  var notes = document.querySelectorAll('textarea[data-notes]');
+  for(var i = 0; i < notes.length; i++)(function(ta){
+    var key = 'stotra-notes|' + ta.getAttribute('data-notes');
+    try { ta.value = localStorage.getItem(key) || ''; } catch(e) {}
+    var saved = ta.parentElement.querySelector('.notes-saved');
+    ta.addEventListener('input', function(){
+      try { localStorage.setItem(key, ta.value); } catch(e) {}
+      if(saved){ saved.textContent = 'Saved \u2713';
+        clearTimeout(ta._t); ta._t = setTimeout(function(){ saved.textContent=''; }, 1500); }
+    });
+  })(notes[i]);
+})();
+</script>
+
+</body>
+</html>

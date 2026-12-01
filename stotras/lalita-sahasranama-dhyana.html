@@ -1,0 +1,2523 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Dhyāna — Lalita Sahasranama: “सिन्दूरारुणविग्रहां त्रिनयनां माणिक्यमौलिस्फुरत्तारानायकशेखरां स्मितमुखीमापीनवक्षोरुहाम् ।” — English and Marathi translation, word-by-word analysis and commentary. Sanskrit Stotras Study.">
+<title>Dhyāna — Lalita Sahasranama</title>
+<style>:root{
+  --paper:#faf6ee; --ink:#2b241c; --muted:#6f6355;
+  --accent:#9a3b1e; --accent-soft:#f5e7d2; --card:#fffdf8;
+  --border:#e5d9c3; --gold:#a8791f;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);
+  font-family:Georgia,'Times New Roman','Noto Serif Devanagari','Tiro Devanagari Sanskrit',serif;
+  line-height:1.7;font-size:17px}
+.deva{font-family:'Tiro Devanagari Sanskrit','Noto Sans Devanagari','Noto Serif Devanagari','Kokila','Mangal',serif}
+.wrap{max-width:780px;margin:0 auto;padding:1.25rem 1.25rem 4rem}
+a{color:var(--accent)}
+.view{display:none}
+.view.active{display:block}
+.view:target{display:block}
+.apphead{display:flex;align-items:center;justify-content:space-between;gap:.6rem;
+  padding:.9rem 0;border-bottom:1px solid var(--border);margin-bottom:1.2rem}
+.apphead a.brand{text-decoration:none;color:var(--ink);font-weight:bold;font-size:1.1rem}
+.apphead a.brand span{color:var(--accent)}
+.topbar{display:flex;align-items:center;gap:.6rem;flex-wrap:wrap;
+  font-size:.95rem;margin-bottom:.6rem}
+.topbar .crumb{color:var(--muted);text-decoration:none}
+.topbar .crumb:hover{color:var(--accent)}
+.topbar .here{font-weight:bold}
+.verse-block{background:var(--card);border:1px solid var(--border);border-radius:12px;
+  padding:1.75rem 1.5rem;text-align:center;margin:1.5rem 0;box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.verse-deva{font-size:1.65rem;line-height:2.1;color:var(--ink)}
+.verse-iast{font-style:italic;color:var(--muted);margin-top:.9rem;line-height:1.9}
+.verse-trans{margin-top:1rem;padding-top:1rem;border-top:1px dashed var(--border);
+  font-size:1.05rem;text-align:left}
+.verse-vigraha{margin-top:.9rem;padding:.8rem 1rem;background:#f7f1e3;border-radius:8px;text-align:left}
+.verse-vigraha .lbl{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.3rem}
+.verse-vigraha .deva{font-size:1.15rem;line-height:2}
+.vig-iast{font-style:italic;color:var(--muted);font-size:.9rem;margin-top:.3rem}
+.trans-label{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.2rem}
+.lang-mr{margin-top:.7rem}
+body[data-lang="en"] .lang-mr{display:none}
+body[data-lang="mr"] .lang-en{display:none}
+.langset{display:flex;gap:.25rem;background:var(--accent-soft);border-radius:20px;padding:.2rem}
+.langset button{border:0;background:transparent;border-radius:14px;padding:.25rem .7rem;
+  font-size:.8rem;cursor:pointer;color:var(--muted);font-family:inherit}
+.langset button.on{background:var(--card);color:var(--accent);font-weight:bold;
+  box-shadow:0 1px 3px rgba(0,0,0,.12)}
+h1{font-size:1.9rem;margin:.4rem 0 .2rem}
+h2{font-size:1.3rem;color:var(--accent);margin:2.2rem 0 .8rem;
+  padding-bottom:.3rem;border-bottom:2px solid var(--accent-soft)}
+.meta{color:var(--muted);font-size:.95rem}
+.word{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.1rem;margin:0 0 .9rem}
+.word-head{display:flex;align-items:baseline;gap:.8rem;flex-wrap:wrap}
+.word-deva{font-size:1.35rem;font-weight:bold;color:var(--accent)}
+.word-iast{font-style:italic;color:var(--muted)}
+.word-grammar{display:inline-block;font-size:.8rem;background:var(--accent-soft);
+  color:#7a4a12;border-radius:20px;padding:.1rem .7rem;margin:.5rem 0}
+.word-meaning{margin:.4rem 0}
+.word-form{font-size:.85rem;color:var(--muted);font-style:italic}
+.word-usage{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin-top:.7rem}
+.word-usage .deva{font-size:1.1rem}
+.usage-iast{font-style:italic;color:var(--muted);font-size:.92rem}
+.usage-meaning{font-size:.95rem}
+.word-xref{font-size:.85rem;color:var(--muted);margin-top:.5rem}
+.commentary{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.2rem;margin:0 0 .9rem}
+.commentary .src{font-weight:bold;color:var(--accent);font-size:.95rem;
+  text-transform:uppercase;letter-spacing:.04em}
+.stotra-card{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:12px;padding:1.4rem;margin:0 0 1rem;text-decoration:none;color:var(--ink);
+  box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.stotra-card:hover{border-color:var(--accent)}
+.stotra-card h3{margin:0 0 .2rem;font-size:1.4rem;color:var(--accent)}
+.stotra-card .deva{font-size:1.2rem;color:var(--muted)}
+.verse-link{display:flex;gap:1rem;align-items:baseline;background:var(--card);
+  border:1px solid var(--border);border-radius:10px;padding:.9rem 1.1rem;
+  margin:0 0 .7rem;text-decoration:none;color:var(--ink)}
+.verse-link:hover{border-color:var(--accent)}
+.verse-num{font-weight:bold;color:var(--accent);min-width:4.5rem;flex-shrink:0}
+.verse-first{font-size:1.05rem}
+.pagenav{display:grid;grid-template-columns:1fr 1fr;gap:.8rem;margin-top:2.5rem}
+.pagenav a{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:10px;padding:.8rem 1rem;text-decoration:none;color:var(--ink)}
+.pagenav a:hover{border-color:var(--accent)}
+.pagenav .lbl{font-size:.8rem;color:var(--muted);text-transform:uppercase;letter-spacing:.05em}
+.pagenav .next{text-align:right}
+.footer{margin-top:3rem;padding-top:1rem;border-top:1px solid var(--border);
+  color:var(--muted);font-size:.85rem;text-align:center}
+.catch{font-size:1.25rem;color:var(--accent);margin:2.2rem 0 .7rem;
+  padding-bottom:.25rem;border-bottom:2px solid var(--accent-soft)}
+.libsearch{position:sticky;top:0;background:var(--paper);padding:.7rem 0 .4rem;z-index:5}
+.libsearch input{width:100%;font-family:inherit;font-size:1.05rem;padding:.7rem 1rem;
+  border:1px solid var(--border);border-radius:24px;background:var(--card);color:var(--ink)}
+.libsearch input:focus{outline:none;border-color:var(--accent)}
+.librow{display:flex;align-items:center;gap:.6rem;margin-top:.5rem;flex-wrap:wrap}
+.libfilters{display:flex;gap:.5rem;flex-wrap:wrap;margin-top:.5rem}
+.libfilters select{font-family:inherit;font-size:.9rem;padding:.4rem .6rem;
+  border:1px solid var(--border);border-radius:16px;background:var(--card);color:var(--ink)}
+.libfilters select:focus{outline:none;border-color:var(--accent)}
+.libcount{font-size:.85rem;color:var(--muted)}
+.libclear{border:1px solid var(--border);background:var(--card);border-radius:16px;
+  padding:.25rem .8rem;font-size:.85rem;cursor:pointer;color:var(--muted);font-family:inherit}
+.libclear:hover{color:var(--accent);border-color:var(--accent)}
+.catchips{display:flex;flex-wrap:wrap;gap:.45rem;margin:.9rem 0 .4rem}
+.catchips a{font-size:.85rem;text-decoration:none;color:var(--ink);background:var(--card);
+  border:1px solid var(--border);border-radius:18px;padding:.28rem .8rem}
+.catchips a:hover{border-color:var(--accent);color:var(--accent)}
+.catchips a .n{color:var(--muted);font-size:.78rem}
+.catdesc{font-size:.92rem;color:var(--muted);margin:-.4rem 0 .8rem}
+.libnoresults{display:none;background:var(--card);border:1px solid var(--border);
+  border-radius:12px;padding:1.5rem;text-align:center;color:var(--muted);margin-top:1rem}
+.hide{display:none!important}
+@media (max-width:600px){ .verse-deva{font-size:1.35rem} h1{font-size:1.5rem} }
+@media print{ .apphead,.pagenav{display:none} }
+.jayjay{text-align:center;color:var(--accent);font-size:1.2rem;letter-spacing:.02em;margin:.2rem 0 1.1rem}
+.jayjay.end{margin:2rem 0 1rem}
+.goto{display:flex;gap:.5rem;align-items:center;flex-wrap:wrap;margin:.9rem 0 .4rem;font-size:.92rem;color:var(--muted)}
+.goto select,.goto input{font:inherit;font-size:.92rem;padding:.2rem .5rem;border:1px solid var(--border);border-radius:8px;background:var(--card);color:var(--ink)}
+.goto input{width:4.5rem}.goto button{font:inherit;font-size:.88rem;border:0;border-radius:14px;padding:.25rem .9rem;background:var(--accent);color:#fff;cursor:pointer}
+body[data-lang="both"] .goto .bl-mr{display:inline;margin:0}body[data-lang="both"] .goto .bl-mr::before{content:" / ";opacity:.6}
+body[data-lang="both"] .verse-num .bl-mr,body[data-lang="both"] .meta .bl-mr{display:inline;margin-top:0}
+body[data-lang="both"] .verse-num .bl-mr::before,body[data-lang="both"] .meta .bl-mr::before{content:" / ";font-weight:normal;opacity:.6}
+body[data-lang="both"] .tag .bl-mr,body[data-lang="both"] .toc a .bl-mr{display:inline;margin:0}
+body[data-lang="both"] .tag .bl-mr::before,body[data-lang="both"] .toc a .bl-mr::before{content:" / ";opacity:.6}
+body[data-lang="both"] .verse-link{flex-wrap:wrap;row-gap:.3rem}body[data-lang="both"] .verse-link .verse-num{min-width:0}
+body[data-lang="both"] .verse-link>span:last-child{flex:1 1 16rem}
+/*CSS-POLISH-2*/body[data-lang="both"] .bl-mr{display:block;margin-top:.12em}/*CSS-BLOCK*/</style>
+</head>
+<body data-lang="both">
+<div class="wrap">
+<div class="apphead">
+  <a class="brand" href="../index.html"><span>&#x1FA94;</span> <span class="bl-en lang-en">Sanskrit Stotras</span><span class="bl-mr lang-mr">संस्कृत स्तोत्रे</span></a>
+  <div class="langset" role="group" aria-label="Language">
+    <button type="button" data-setlang="en">EN</button><button type="button" data-setlang="both" class="on">EN + मराठी</button><button type="button" data-setlang="mr">मराठी</button>
+  </div>
+</div>
+<div class="jayjay deva">॥ श्रीगुरुभ्यो नमः ॥</div>
+
+<section class="view active" id="stotra-lalita-sahasranama-dhyana" data-title="Dhyāna — Lalita Sahasranama">
+<div class="topbar">
+  <a class="crumb" href="../index.html"><span class="bl-en lang-en">Library</span><span class="bl-mr lang-mr">ग्रंथालय</span></a><span>&rsaquo;</span>
+  <!-- NOTE: part pages live in stotras/, so this is a bare filename, not stotra_file(). -->
+  <a class="crumb" href="lalita-sahasranama.html"><span class="bl-en lang-en">Lalita Sahasranama</span><span class="bl-mr lang-mr">ललित सहस्रनम</span></a><span>&rsaquo;</span>
+  <span class="here">Dhyāna</span>
+</div>
+<h1>Dhyāna</h1>
+<p class="meta"><span class="bl-en lang-en">Lalita Sahasranama · 4 verses</span><span class="bl-mr lang-mr">ललितासहस्रनामस्तोत्रम् · 4 श्लोक</span></p>
+<p>Meditation verses on Lalita&#x27;s form.</p>
+<h2 ><span class="lang-en">Verses</span><span class="lang-mr"><br>श्लोक</span></h2>
+
+<a class="verse-link" href="#verse-lalita-sahasranama-1">
+  <span class="verse-num"><span class="bl-en lang-en">Verse 1</span><span class="bl-mr lang-mr">श्लोक 1</span></span>
+  <span class="deva verse-first">सिन्दूरारुणविग्रहां त्रिनयनां माणिक्यमौलिस्फुरत्तारानायकशेखरां स्मितमुखीमापीनवक्षोरुहाम् ।</span>
+</a>
+<a class="verse-link" href="#verse-lalita-sahasranama-2">
+  <span class="verse-num"><span class="bl-en lang-en">Verse 2</span><span class="bl-mr lang-mr">श्लोक 2</span></span>
+  <span class="deva verse-first">अरुणां करुणातरङ्गिताक्षीं धृतपाशाङ्कुशपुष्पबाणचापाम् ।</span>
+</a>
+<a class="verse-link" href="#verse-lalita-sahasranama-3">
+  <span class="verse-num"><span class="bl-en lang-en">Verse 3</span><span class="bl-mr lang-mr">श्लोक 3</span></span>
+  <span class="deva verse-first">ध्यायेत्पद्मासनस्थां विकसितवदनां पद्मपत्रायताक्षीं हेमाभां पीतवस्त्रां करकलितलसद्धेमपद्मां वराङ्गीम् ।</span>
+</a>
+<a class="verse-link" href="#verse-lalita-sahasranama-4">
+  <span class="verse-num"><span class="bl-en lang-en">Verse 4</span><span class="bl-mr lang-mr">श्लोक 4</span></span>
+  <span class="deva verse-first">सकुङ्कुमविलेपनामलिकचुम्बिकस्तूरिकां समन्दहसितेक्षणां सशरचापपाशाङ्कुशाम् ।</span>
+</a>
+</section>
+
+<section class="view" id="verse-lalita-sahasranama-1" data-title="Verse 1 — Lalita Sahasranama">
+<div class="topbar">
+  <a class="crumb" href="../index.html"><span class="bl-en lang-en">Library</span><span class="bl-mr lang-mr">ग्रंथालय</span></a><span>&rsaquo;</span>
+  <a class="crumb" href="#stotra-lalita-sahasranama-dhyana"><span class="bl-en lang-en">Lalita Sahasranama</span><span class="bl-mr lang-mr">ललित सहस्रनम</span></a><span>&rsaquo;</span>
+  <span class="here"><span class="bl-en lang-en">Verse 1</span><span class="bl-mr lang-mr">श्लोक 1</span></span>
+</div>
+<h1><span class="bl-en lang-en">Verse 1</span><span class="bl-mr lang-mr">श्लोक 1</span> <span class="meta">of 4</span></h1>
+<div class="verse-block">
+  <div class="deva verse-deva">सिन्दूरारुणविग्रहां त्रिनयनां माणिक्यमौलिस्फुरत्तारानायकशेखरां स्मितमुखीमापीनवक्षोरुहाम् ।<br>पाणिभ्यामलिपूर्णरत्नचषकं रक्तोत्पलं विभ्रतीं सौम्यां रत्नघटस्थरक्तचरणां ध्यायेत्परामम्बिकाम् ॥</div>
+  <div class="verse-iast">sindūrāruṇavigrahāṁ trinayanāṁ māṇikyamaulisphurattārānāyakaśekharāṁ smitamukhīmāpīnavakṣoruhām |<br>pāṇibhyāmalipūrṇaratnacaṣakaṁ raktotpalaṁ vibhratīṁ saumyāṁ ratnaghaṭastharaktacaraṇāṁ dhyāyetparāmambikām ||</div>
+  <div class="verse-vigraha"><div class="lbl"><span class="bl-en lang-en">सन्धिविग्रह · sandhi-vigraha (word by word)</span><span class="bl-mr lang-mr">सन्धिविग्रह · संधी सोडवून शब्दशः</span></div><div class="deva">सिन्दूर-अरुण-विग्रहां त्रिनयनां माणिक्य-मौलि-स्फुरत्-तारा-नायक-शेखरां स्मित-मुखीं आपीन-वक्षोरुहाम् ।<br>पाणिभ्यां अलि-पूर्ण-रत्न-चषकं रक्त-उत्पलं विभ्रतीं सौम्यां रत्न-घट-स्थ-रक्त-चरणां ध्यायेत् परां अम्बिकाम् ॥</div><div class="vig-iast">sindūra-aruṇa-vigrahāṁ trinayanāṁ māṇikya-mauli-sphurat-tārā-nāyaka-śekharāṁ smita-mukhīm āpīna-vakṣoruhām |<br>pāṇibhyām ali-pūrṇa-ratna-caṣakaṁ rakta-utpalaṁ vibhratīṁ saumyāṁ ratna-ghaṭa-stha-rakta-caraṇāṁ dhyāyet parām ambikām ||</div></div>
+  <div class="verse-vigraha"><div class="lbl"><span class="bl-en lang-en">अन्वय · anvaya (prose order)</span><span class="bl-mr lang-mr">अन्वय · गद्य क्रम</span></div><div class="deva">सिन्दूर-अरुण-विग्रहां त्रिनयनां माणिक्य-मौलि-स्फुरत्-तारा-नायक-शेखरां स्मित-मुखीं आपीन-वक्षोरुहाम् पाणिभ्यां अलि-पूर्ण-रत्न-चषकं रक्त-उत्पलं विभ्रतीं सौम्यां रत्न-घट-स्थ-रक्त-चरणां परां अम्बिकाम् ध्यायेत् ।</div><div class="vig-iast">sindūra-aruṇa-vigrahāṃ trinayanāṃ māṇikya-mauli-sphurat-tārā-nāyaka-śekharāṃ smita-mukhīṃ āpīna-vakṣoruhām pāṇibhyāṃ ali-pūrṇa-ratna-caṣakaṃ rakta-utpalaṃ vibhratīṃ saumyāṃ ratna-ghaṭa-stha-rakta-caraṇāṃ parāṃ ambikām dhyāyet ।</div></div>
+  <div class="verse-trans"><div class="lang-en"><div class="trans-label">English</div><p>One should meditate upon the Supreme Mother Ambika — her form crimson like vermilion; three-eyed; wearing as her crest the moon, lord of the stars, gleaming upon her ruby diadem; smiling-faced; full-breasted; holding in her two hands a jewelled cup teeming with bees and a red lotus; gentle; her red feet resting upon a jewel-pot.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>शेंदरासारखी लाल कांती असणारी, तीन डोळ्यांची, माणिकमुकुटावर चमकणारा चंद्र — तारांचा नायक — शिरोभूषण म्हणून धारण करणारी, स्मितमुखी, पूर्णवक्ष असणारी, दोन्ही हातांत मधमाश्यांनी गजबजलेला रत्नप्याला आणि लाल कमळ धारण करणारी, सौम्य, रत्नघटावर लाल चरण ठेवणारी पराम्बिका — तिचे ध्यान करावे.</p></div></div>
+</div>
+
+<h2><span class="bl-en lang-en">Word by word</span><span class="bl-mr lang-mr">शब्दार्थ</span></h2>
+
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">सिन्दूरारुणविग्रहा</span>
+    <span class="word-iast">sindūrāruṇavigrahā</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">bahuvrīhi compound, feminine, accusative singular (agreeing with ambikām)</span><span class="bl-mr lang-mr">बहुव्रीही समास, स्त्रीलिंगी, द्वितीया एकवचन (जुळणारा ambikām सह)</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: सिन्दूरारुणविग्रहां</span><span class="bl-mr lang-mr">या श्लोकात: सिन्दूरारुणविग्रहां</span></div>
+  <p class="word-meaning lang-en">whose form (vigraha) is red (aruṇa) like vermilion (sindūra)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>शेंदरासारखी लाल कांती असणारी</p>
+  <div class="word-usage">
+    <div class="deva">देव्याः सिन्दूरारुणविग्रहा सौम्या चास्ति।</div>
+    <div class="usage-iast">devyāḥ sindūrāruṇavigrahā saumyā cāsti।</div>
+    <div class="usage-meaning lang-en">The Goddess&#x27;s vermilion-red form is also gentle.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>देवीचे शेंदरासारखे लाल रूप सौम्यही आहे।</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">त्रिनयना</span>
+    <span class="word-iast">trinayanā</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">bahuvrīhi compound (tri + nayana), feminine, accusative singular</span><span class="bl-mr lang-mr">बहुव्रीही समास (tri + nayana), स्त्रीलिंगी, द्वितीया एकवचन</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: त्रिनयनां</span><span class="bl-mr lang-mr">या श्लोकात: त्रिनयनां</span></div>
+  <p class="word-meaning lang-en">three-eyed (eyes: sun, moon, fire)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>तीन डोळे असणारी</p>
+  <div class="word-usage">
+    <div class="deva">त्रिनयना देवी त्रिकालं पश्यति।</div>
+    <div class="usage-iast">trinayanā devī trikālaṁ paśyati।</div>
+    <div class="usage-meaning lang-en">The three-eyed Goddess sees the three times.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>तीन डोळ्यांची देवी तिन्ही काळ पाहते।</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">माणिक्यमौलिस्फुरत्तारानायकशेखरा</span>
+    <span class="word-iast">māṇikyamaulisphurattārānāyakaśekharā</span>
+  </div>
+  <div><span class="word-grammar">bahuvrīhi compound, feminine, accusative singular (māṇikya ruby + mauli diadem + sphurat gleaming + tārānāyaka lord of stars, the moon + śekharā crest)</span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: माणिक्यमौलिस्फुरत्तारानायकशेखरां</span><span class="bl-mr lang-mr">या श्लोकात: माणिक्यमौलिस्फुरत्तारानायकशेखरां</span></div>
+  <p class="word-meaning lang-en">who wears the moon — gleaming upon her ruby diadem — as her crest</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>माणिकमुकुटावर चमकणारा चंद्र शिरोभूषण म्हणून धारण करणारी</p>
+  <div class="word-usage">
+    <div class="deva">माणिक्यमौलौ तारानायकः स्फुरति।</div>
+    <div class="usage-iast">māṇikyamaulau tārānāyakaḥ sphurati।</div>
+    <div class="usage-meaning lang-en">The lord of stars gleams upon the ruby diadem.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>माणिकमुकुटावर तारांचा नायक चमकतो।</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">स्मितमुखी</span>
+    <span class="word-iast">smitamukhī</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">bahuvrīhi compound (smita + mukha), feminine, accusative singular</span><span class="bl-mr lang-mr">बहुव्रीही समास (smita + mukha), स्त्रीलिंगी, द्वितीया एकवचन</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: स्मितमुखीं</span><span class="bl-mr lang-mr">या श्लोकात: स्मितमुखीं</span></div>
+  <p class="word-meaning lang-en">smiling-faced</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>स्मितमुख असणारी</p>
+  <div class="word-usage">
+    <div class="deva">स्मितमुखीं देवीं प्रणमामि।</div>
+    <div class="usage-iast">smitamukhīṁ devīṁ praṇamāmi।</div>
+    <div class="usage-meaning lang-en">I bow to the smiling-faced Goddess.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>स्मितमुखी देवीला मी नमस्कार करतो।</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">आपीनवक्षोरुहा</span>
+    <span class="word-iast">āpīnavakṣoruhā</span>
+  </div>
+  <div><span class="word-grammar">bahuvrīhi compound (āpīna full + vakṣoruh breast), feminine, accusative singular</span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: आपीनवक्षोरुहां</span><span class="bl-mr lang-mr">या श्लोकात: आपीनवक्षोरुहां</span></div>
+  <p class="word-meaning lang-en">full-breasted — the nourisher of the world</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>पूर्णवक्ष असणारी — जगाचे पोषण करणारी</p>
+  <div class="word-usage">
+    <div class="deva">आपीनवक्षोरुहा अम्बिका जगत् पुष्णाति।</div>
+    <div class="usage-iast">āpīnavakṣoruhā ambikā jagat puṣṇāti।</div>
+    <div class="usage-meaning lang-en">The full-breasted Mother nourishes the world.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>पूर्णवक्ष असणारी अम्बिका जगाचे पोषण करते।</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">पाणि</span>
+    <span class="word-iast">pāṇi</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">masculine noun, instrumental dual</span><span class="bl-mr lang-mr">पुल्लिंगी नाम, तृतीया द्विवचन</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: पाणिभ्यां</span><span class="bl-mr lang-mr">या श्लोकात: पाणिभ्यां</span></div>
+  <p class="word-meaning lang-en">with/by the two hands</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>दोन्ही हातांनी</p>
+  <div class="word-usage">
+    <div class="deva">भक्तः पाणिभ्यां पुष्पाणि समर्पयति।</div>
+    <div class="usage-iast">bhaktaḥ pāṇibhyāṁ puṣpāṇi samarpayati।</div>
+    <div class="usage-meaning lang-en">The devotee offers flowers with both hands.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>भक्त दोन्ही हातांनी फुले अर्पण करतो।</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">अलिपूर्णरत्नचषक</span>
+    <span class="word-iast">alipūrṇaratnacaṣaka</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">tatpuruṣa compound, neuter, accusative singular</span><span class="bl-mr lang-mr">तत्पुरुष समास, नपुंसकलिंगी, द्वितीया एकवचन</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: अलिपूर्णरत्नचषकं</span><span class="bl-mr lang-mr">या श्लोकात: अलिपूर्णरत्नचषकं</span></div>
+  <p class="word-meaning lang-en">a jewelled cup filled with (hovering) bees</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>मधमाश्यांनी गजबजलेला रत्नांचा प्याला</p>
+  <div class="word-usage">
+    <div class="deva">अलिपूर्णरत्नचषकं देवी हस्ते बिभर्ति।</div>
+    <div class="usage-iast">alipūrṇaratnacaṣakaṁ devī haste bibharti।</div>
+    <div class="usage-meaning lang-en">The Goddess holds the bee-filled jewelled cup in her hand.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>देवी हातात मधमाश्यांनी भरलेला रत्नप्याला धारण करते।</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">रक्तोत्पल</span>
+    <span class="word-iast">raktotpala</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">karmadhāraya compound (rakta + utpala), neuter, accusative singular</span><span class="bl-mr lang-mr">कर्मधारय समास (rakta + utpala), नपुंसकलिंगी, द्वितीया एकवचन</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: रक्तोत्पलं</span><span class="bl-mr lang-mr">या श्लोकात: रक्तोत्पलं</span></div>
+  <p class="word-meaning lang-en">red lotus</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>लाल कमळ</p>
+  <div class="word-usage">
+    <div class="deva">रक्तोत्पलं देव्यै रोचते।</div>
+    <div class="usage-iast">raktotpalaṁ devyai rocate।</div>
+    <div class="usage-meaning lang-en">The red lotus pleases the Goddess.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>लाल कमळ देवीला प्रिय आहे।</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">विभ्रत्</span>
+    <span class="word-iast">vibhrat</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">present participle of vi-√bhṛ, feminine, accusative singular</span><span class="bl-mr lang-mr">वर्तमानकालवाचक कृदंत vi-√bhṛ चे, स्त्रीलिंगी, द्वितीया एकवचन</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: विभ्रतीं</span><span class="bl-mr lang-mr">या श्लोकात: विभ्रतीं</span></div>
+  <p class="word-meaning lang-en">holding, bearing, wearing</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>धारण करणारी</p>
+  <div class="word-usage">
+    <div class="deva">सा विभ्रती पद्मं शोभते।</div>
+    <div class="usage-iast">sā vibhratī padmaṁ śobhate।</div>
+    <div class="usage-meaning lang-en">She, holding the lotus, shines.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>कमळ धारण करणारी ती शोभते।</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">सौम्या</span>
+    <span class="word-iast">saumyā</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">adjective, feminine, accusative singular</span><span class="bl-mr lang-mr">विशेषण, स्त्रीलिंगी, द्वितीया एकवचन</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: सौम्यां</span><span class="bl-mr lang-mr">या श्लोकात: सौम्यां</span></div>
+  <p class="word-meaning lang-en">gentle, benign, gracious</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>सौम्य, शांत, कृपाळू</p>
+  <div class="word-usage">
+    <div class="deva">सौम्यां देवीं ध्यायामि।</div>
+    <div class="usage-iast">saumyāṁ devīṁ dhyāyāmi।</div>
+    <div class="usage-meaning lang-en">I meditate on the gentle Goddess.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>सौम्य देवीचे मी ध्यान करतो।</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">रत्नघटस्थरक्तचरणा</span>
+    <span class="word-iast">ratnaghaṭastharaktacaraṇā</span>
+  </div>
+  <div><span class="word-grammar">bahuvrīhi compound, feminine, accusative singular (ratna jewel + ghaṭa pot + stha standing on + rakta red + caraṇa feet)</span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: रत्नघटस्थरक्तचरणां</span><span class="bl-mr lang-mr">या श्लोकात: रत्नघटस्थरक्तचरणां</span></div>
+  <p class="word-meaning lang-en">whose red feet rest upon a jewel-pot (pūrṇakumbha)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>रत्नघटावर लाल चरण ठेवणारी</p>
+  <div class="word-usage">
+    <div class="deva">रत्नघटस्थरक्तचरणा देवी प्रसन्ना भवति।</div>
+    <div class="usage-iast">ratnaghaṭastharaktacaraṇā devī prasannā bhavati।</div>
+    <div class="usage-meaning lang-en">The Goddess, whose red feet rest on the jewel-pot, becomes gracious.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>रत्नघटावर लाल चरण असणारी देवी प्रसन्न होते।</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">ध्यै</span>
+    <span class="word-iast">dhyai</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">verb √dhyai (1st class), optative, 3rd person singular</span><span class="bl-mr lang-mr">क्रियापद √dhyai (पहिला गण), विध्यर्थ, तृतीय पुरुष एकवचन</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: ध्यायेत्</span><span class="bl-mr lang-mr">या श्लोकात: ध्यायेत्</span></div>
+  <p class="word-meaning lang-en">one should meditate (upon)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>ध्यान करावे</p>
+  <div class="word-usage">
+    <div class="deva">साधकः परां देवीं ध्यायेत्।</div>
+    <div class="usage-iast">sādhakaḥ parāṁ devīṁ dhyāyet।</div>
+    <div class="usage-meaning lang-en">The aspirant should meditate on the Supreme Goddess.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>साधकाने परा देवीचे ध्यान करावे।</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">परा</span>
+    <span class="word-iast">parā</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">adjective, feminine, accusative singular</span><span class="bl-mr lang-mr">विशेषण, स्त्रीलिंगी, द्वितीया एकवचन</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: परां</span><span class="bl-mr lang-mr">या श्लोकात: परां</span></div>
+  <p class="word-meaning lang-en">supreme, highest</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>परम, सर्वोच्च</p>
+  <div class="word-usage">
+    <div class="deva">परा शक्तिः सर्वत्र व्याप्नोति।</div>
+    <div class="usage-iast">parā śaktiḥ sarvatra vyāpnoti।</div>
+    <div class="usage-meaning lang-en">The Supreme Power pervades everywhere.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>परा शक्ती सर्वत्र व्यापते।</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">अम्बिका</span>
+    <span class="word-iast">ambikā</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">feminine noun, accusative singular</span><span class="bl-mr lang-mr">स्त्रीलिंगी नाम, द्वितीया एकवचन</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: अम्बिकां</span><span class="bl-mr lang-mr">या श्लोकात: अम्बिकां</span></div>
+  <p class="word-meaning lang-en">Ambika, the Mother (a name of Pārvatī)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>अम्बिका — जगन्माता</p>
+  <div class="word-usage">
+    <div class="deva">अम्बिकां शरणं गच्छामि।</div>
+    <div class="usage-iast">ambikāṁ śaraṇaṁ gacchāmi।</div>
+    <div class="usage-meaning lang-en">I take refuge in Ambika.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>मी अम्बिकेला शरण जातो।</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">सिन्दूर</span>
+    <span class="word-iast">sindūra</span>
+  </div>
+  <div><span class="word-grammar">neuter noun sindūra (&#x27;vermilion, red lead&#x27;)</span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: सिन्दूर</span><span class="bl-mr lang-mr">या श्लोकात: सिन्दूर</span></div>
+  <p class="word-meaning lang-en">vermilion</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>शेंदूर</p>
+  <div class="word-usage">
+    <div class="deva">‘सिन्दूर’ इति शब्दः बहुषु ग्रन्थेषु दृश्यते।</div>
+    <div class="usage-iast">‘sindūra’ iti śabdaḥ bahuṣu grantheṣu dṛśyate।</div>
+    <div class="usage-meaning lang-en">The word ‘sindūra’ is found in many texts.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>‘सिन्दूर’ हा शब्द अनेक ग्रंथांत आढळतो।</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">विग्रह</span>
+    <span class="word-iast">vigraha</span>
+  </div>
+  <div><span class="word-grammar">masculine noun vigraha (&#x27;form&#x27;); accusative singular feminine agreement</span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: विग्रहां</span><span class="bl-mr lang-mr">या श्लोकात: विग्रहां</span></div>
+  <p class="word-meaning lang-en">form</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>विग्रह</p>
+  <div class="word-usage">
+    <div class="deva">‘विग्रह’ इति शब्दः बहुषु ग्रन्थेषु दृश्यते।</div>
+    <div class="usage-iast">‘vigraha’ iti śabdaḥ bahuṣu grantheṣu dṛśyate।</div>
+    <div class="usage-meaning lang-en">The word ‘vigraha’ is found in many texts.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>‘विग्रह’ हा शब्द अनेक ग्रंथांत आढळतो।</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">तारा</span>
+    <span class="word-iast">tārā</span>
+  </div>
+  <div><span class="word-grammar">feminine noun tārā (&#x27;star&#x27;)</span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: तारा</span><span class="bl-mr lang-mr">या श्लोकात: तारा</span></div>
+  <p class="word-meaning lang-en">star</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>तारा</p>
+  <div class="word-usage">
+    <div class="deva">‘तारा’ इति शब्दः बहुषु ग्रन्थेषु दृश्यते।</div>
+    <div class="usage-iast">‘tārā’ iti śabdaḥ bahuṣu grantheṣu dṛśyate।</div>
+    <div class="usage-meaning lang-en">The word ‘tārā’ is found in many texts.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>‘तारा’ हा शब्द अनेक ग्रंथांत आढळतो।</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">नायक</span>
+    <span class="word-iast">nāyaka</span>
+  </div>
+  <div><span class="word-grammar">masculine noun nāyaka (&#x27;leader, lord, chief&#x27;); √nī + ṇvul</span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: नायक</span><span class="bl-mr lang-mr">या श्लोकात: नायक</span></div>
+  <p class="word-meaning lang-en">lord, leader (of the stars, the moon)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>नायक (तारांचा, चंद्र)</p>
+  <div class="word-usage">
+    <div class="deva">‘नायक’ इति शब्दः बहुषु ग्रन्थेषु दृश्यते।</div>
+    <div class="usage-iast">‘nāyaka’ iti śabdaḥ bahuṣu grantheṣu dṛśyate।</div>
+    <div class="usage-meaning lang-en">The word ‘nāyaka’ is found in many texts.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>‘नायक’ हा शब्द अनेक ग्रंथांत आढळतो।</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">शेखरा</span>
+    <span class="word-iast">śekharā</span>
+  </div>
+  <div><span class="word-grammar">feminine noun śekharā (&#x27;crest, topknot, diadem&#x27;); accusative singular</span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: शेखरां</span><span class="bl-mr lang-mr">या श्लोकात: शेखरां</span></div>
+  <p class="word-meaning lang-en">crest</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>शिरोभूषण</p>
+  <div class="word-usage">
+    <div class="deva">‘शेखरा’ इति शब्दः बहुषु ग्रन्थेषु दृश्यते।</div>
+    <div class="usage-iast">‘śekharā’ iti śabdaḥ bahuṣu grantheṣu dṛśyate।</div>
+    <div class="usage-meaning lang-en">The word ‘śekharā’ is found in many texts.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>‘शेखरा’ हा शब्द अनेक ग्रंथांत आढळतो।</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">मुख</span>
+    <span class="word-iast">mukha</span>
+  </div>
+  <div><span class="word-grammar">neuter noun mukha (&#x27;face&#x27;); compound-final feminine accusative, &#x27;faced&#x27;</span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: मुखीं</span><span class="bl-mr lang-mr">या श्लोकात: मुखीं</span></div>
+  <p class="word-meaning lang-en">face; (as compound-final) -faced</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>मुख; (समासान्ती) मुख असणारी</p>
+  <div class="word-usage">
+    <div class="deva">‘मुख’ इति शब्दः बहुषु ग्रन्थेषु दृश्यते।</div>
+    <div class="usage-iast">‘mukha’ iti śabdaḥ bahuṣu grantheṣu dṛśyate।</div>
+    <div class="usage-meaning lang-en">The word ‘mukha’ is found in many texts.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>‘मुख’ हा शब्द अनेक ग्रंथांत आढळतो।</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">आपीन</span>
+    <span class="word-iast">āpīna</span>
+  </div>
+  <div><span class="word-grammar">adjective āpīna (&#x27;full, swollen, plump&#x27;); ā-√pyā + kta</span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: आपीन</span><span class="bl-mr lang-mr">या श्लोकात: आपीन</span></div>
+  <p class="word-meaning lang-en">full, plump (breasted)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>पूर्ण, भरदार (वक्ष असणारी)</p>
+  <div class="word-usage">
+    <div class="deva">सा देवी आपीन इति विशेषणेन स्तूयते।</div>
+    <div class="usage-iast">sā devī āpīna iti viśeṣaṇena stūyate।</div>
+    <div class="usage-meaning lang-en">The Goddess is praised with the epithet ‘āpīna’.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>देवीला ‘आपीन’ या विशेषणाने स्तविले जाते।</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">वक्षोरुह</span>
+    <span class="word-iast">vakṣoruha</span>
+  </div>
+  <div><span class="word-grammar">neuter noun vakṣoruh (&#x27;breast&#x27;, lit. &#x27;chest-grown&#x27;); accusative plural</span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: वक्षोरुहाम्</span><span class="bl-mr lang-mr">या श्लोकात: वक्षोरुहाम्</span></div>
+  <p class="word-meaning lang-en">breasts</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>वक्ष, स्तन</p>
+  <div class="word-usage">
+    <div class="deva">‘वक्षोरुह’ इति शब्दः बहुषु ग्रन्थेषु दृश्यते।</div>
+    <div class="usage-iast">‘vakṣoruha’ iti śabdaḥ bahuṣu grantheṣu dṛśyate।</div>
+    <div class="usage-meaning lang-en">The word ‘vakṣoruha’ is found in many texts.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>‘वक्षोरुह’ हा शब्द अनेक ग्रंथांत आढळतो।</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">अलि</span>
+    <span class="word-iast">ali</span>
+  </div>
+  <div><span class="word-grammar">masculine noun ali (&#x27;bee&#x27;)</span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: अलि</span><span class="bl-mr lang-mr">या श्लोकात: अलि</span></div>
+  <p class="word-meaning lang-en">bee</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>मधमाशी, भ्रमर</p>
+  <div class="word-usage">
+    <div class="deva">‘अलि’ इति शब्दः बहुषु ग्रन्थेषु दृश्यते।</div>
+    <div class="usage-iast">‘ali’ iti śabdaḥ bahuṣu grantheṣu dṛśyate।</div>
+    <div class="usage-meaning lang-en">The word ‘ali’ is found in many texts.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>‘अलि’ हा शब्द अनेक ग्रंथांत आढळतो।</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">चषक</span>
+    <span class="word-iast">caṣaka</span>
+  </div>
+  <div><span class="word-grammar">masculine noun caṣaka (&#x27;cup, goblet&#x27;); accusative singular</span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: चषकं</span><span class="bl-mr lang-mr">या श्लोकात: चषकं</span></div>
+  <p class="word-meaning lang-en">cup, goblet</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>प्याला</p>
+  <div class="word-usage">
+    <div class="deva">‘चषक’ इति शब्दः बहुषु ग्रन्थेषु दृश्यते।</div>
+    <div class="usage-iast">‘caṣaka’ iti śabdaḥ bahuṣu grantheṣu dṛśyate।</div>
+    <div class="usage-meaning lang-en">The word ‘caṣaka’ is found in many texts.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>‘चषक’ हा शब्द अनेक ग्रंथांत आढळतो।</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">उत्पल</span>
+    <span class="word-iast">utpala</span>
+  </div>
+  <div><span class="word-grammar">neuter noun utpala (&#x27;lotus, water-lily&#x27;); accusative singular</span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: उत्पलं</span><span class="bl-mr lang-mr">या श्लोकात: उत्पलं</span></div>
+  <p class="word-meaning lang-en">lotus, water-lily</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>कमळ</p>
+  <div class="word-usage">
+    <div class="deva">‘उत्पल’ इति शब्दः बहुषु ग्रन्थेषु दृश्यते।</div>
+    <div class="usage-iast">‘utpala’ iti śabdaḥ bahuṣu grantheṣu dṛśyate।</div>
+    <div class="usage-meaning lang-en">The word ‘utpala’ is found in many texts.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>‘उत्पल’ हा शब्द अनेक ग्रंथांत आढळतो।</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">घट</span>
+    <span class="word-iast">ghaṭa</span>
+  </div>
+  <div><span class="word-grammar">masculine noun ghaṭa (&#x27;pot, jar&#x27;)</span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: घट</span><span class="bl-mr lang-mr">या श्लोकात: घट</span></div>
+  <p class="word-meaning lang-en">pot, jar</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>घडा</p>
+  <div class="word-usage">
+    <div class="deva">‘घट’ इति शब्दः बहुषु ग्रन्थेषु दृश्यते।</div>
+    <div class="usage-iast">‘ghaṭa’ iti śabdaḥ bahuṣu grantheṣu dṛśyate।</div>
+    <div class="usage-meaning lang-en">The word ‘ghaṭa’ is found in many texts.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>‘घट’ हा शब्द अनेक ग्रंथांत आढळतो।</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">स्थ</span>
+    <span class="word-iast">stha</span>
+  </div>
+  <div><span class="word-grammar">adjectival suffix -stha (&#x27;standing, situated in, abiding&#x27;), from √sthā; masculine -stha, feminine -sthā</span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: स्थ</span><span class="bl-mr lang-mr">या श्लोकात: स्थ</span></div>
+  <p class="word-meaning lang-en">standing in, situated in, abiding</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>स्थ, वास करणारी</p>
+  <div class="word-usage">
+    <div class="deva">पर्वतस्थं मन्दिरं सुन्दरम् अस्ति।</div>
+    <div class="usage-iast">parvatasthaṁ mandiraṁ sundaram asti।</div>
+    <div class="usage-meaning lang-en">The temple situated on the mountain is beautiful.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>पर्वतावरील मंदिर सुंदर आहे।</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">चरण</span>
+    <span class="word-iast">caraṇa</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">masculine/neuter noun caraṇa (&#x27;foot&#x27;); accusative plural</span><span class="bl-mr lang-mr">पुल्लिंगी/नपुंसकलिंगी नाम caraṇa ('पाय'); द्वितीया अनेकवचन</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: चरणां</span><span class="bl-mr lang-mr">या श्लोकात: चरणां</span></div>
+  <p class="word-meaning lang-en">feet</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>चरण, पाय</p>
+  <div class="word-usage">
+    <div class="deva">‘चरण’ इति शब्दः बहुषु ग्रन्थेषु दृश्यते।</div>
+    <div class="usage-iast">‘caraṇa’ iti śabdaḥ bahuṣu grantheṣu dṛśyate।</div>
+    <div class="usage-meaning lang-en">The word ‘caraṇa’ is found in many texts.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>‘चरण’ हा शब्द अनेक ग्रंथांत आढळतो।</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">अम्बिका</span>
+    <span class="word-iast">ambikā</span>
+  </div>
+  <div><span class="word-grammar">feminine noun ambikā (&#x27;little mother&#x27;, the Mother); accusative singular</span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: अम्बिकाम्</span><span class="bl-mr lang-mr">या श्लोकात: अम्बिकाम्</span></div>
+  <p class="word-meaning lang-en">the Mother Ambikā</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>माता अंबिका</p>
+  <div class="word-usage">
+    <div class="deva">भक्ताः अम्बिका इति देवीं स्तुवन्ति।</div>
+    <div class="usage-iast">bhaktāḥ ambikā iti devīṁ stuvanti।</div>
+    <div class="usage-meaning lang-en">Devotees praise the Goddess as ambikā.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>भक्त अम्बिका म्हणून देवीची स्तुती करतात।</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">अरुण</span>
+    <span class="word-iast">aruṇa</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">adjective / masculine noun</span><span class="bl-mr lang-mr">विशेषण / पुल्लिंगी नाम</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: अरुण</span><span class="bl-mr lang-mr">या श्लोकात: अरुण</span></div>
+  <p class="word-meaning lang-en">reddish, rosy, dawn-red; the dawn</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>तांबूस, अरुण</p>
+  <div class="word-usage">
+    <div class="deva">अरुणं गगनं प्रभाते शोभते</div>
+    <div class="usage-iast">aruṇaṁ gaganaṁ prabhāte śobhate</div>
+    <div class="usage-meaning lang-en">The reddish sky shines beautifully at dawn.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>पहाटे तांबूस आकाश शोभते.</div>
+  </div>
+  <div class="word-xref"><span class="bl-en lang-en">Common word · same meaning in every verse.</span><span class="bl-mr lang-mr">सामान्य शब्द · अर्थ प्रत्येक श्लोकात तोच.</span></div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">माणिक्य</span>
+    <span class="word-iast">māṇikya</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">neuter noun</span><span class="bl-mr lang-mr">नपुंसकलिंगी नाम</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: माणिक्य</span><span class="bl-mr lang-mr">या श्लोकात: माणिक्य</span></div>
+  <p class="word-meaning lang-en">ruby</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>माणिक (रत्न)</p>
+  <div class="word-usage">
+    <div class="deva">माणिक्यं रक्तवर्णं भवति।</div>
+    <div class="usage-iast">māṇikyaṃ raktavarṇaṃ bhavati.</div>
+    <div class="usage-meaning lang-en">A ruby is red in colour.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>माणिक लाल रंगाचे असते।</div>
+  </div>
+  <div class="word-xref"><span class="bl-en lang-en">Common word · same meaning in every verse.</span><span class="bl-mr lang-mr">सामान्य शब्द · अर्थ प्रत्येक श्लोकात तोच.</span></div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">मौलि</span>
+    <span class="word-iast">mauli</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">masculine noun</span><span class="bl-mr lang-mr">पुल्लिंगी नाम</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: मौलि</span><span class="bl-mr lang-mr">या श्लोकात: मौलि</span></div>
+  <p class="word-meaning lang-en">crest, topknot, crown</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>मुकुट, जटा</p>
+  <div class="word-usage">
+    <div class="deva">शिवस्य मौलौ चन्द्रः।</div>
+    <div class="usage-iast">śivasya maulau candraḥ.</div>
+    <div class="usage-meaning lang-en">The moon rests on Shiva&#x27;s crest.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>शिवाच्या जटेत चंद्र आहे।</div>
+  </div>
+  <div class="word-xref"><span class="bl-en lang-en">Common word · same meaning in every verse.</span><span class="bl-mr lang-mr">सामान्य शब्द · अर्थ प्रत्येक श्लोकात तोच.</span></div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">स्फुर्</span>
+    <span class="word-iast">sphur</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">verb √स्फुर् &#x27;to throb, flash&#x27;; स्फुरत् = present participle</span><span class="bl-mr lang-mr">क्रियापद √स्फुर् (&#x27;स्पंदन पावणे, चमकणे&#x27;); स्फुरत् = वर्तमानकालवाचक कृदंत</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: स्फुरत्</span><span class="bl-mr lang-mr">या श्लोकात: स्फुरत्</span></div>
+  <p class="word-meaning lang-en">throbbing, quivering; flashing, shining</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>स्फुरण पावणारा; चमकणारा</p>
+  <div class="word-usage">
+    <div class="deva">स्फुरत् तेजः अन्धकारं नाशयति।</div>
+    <div class="usage-iast">sphurat tejaḥ andhakāraṁ nāśayati.</div>
+    <div class="usage-meaning lang-en">The flashing radiance dispels the darkness.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>चमकणारे तेज अंधार दूर करते.</div>
+  </div>
+  <div class="word-xref"><span class="bl-en lang-en">Common word · same meaning in every verse.</span><span class="bl-mr lang-mr">सामान्य शब्द · अर्थ प्रत्येक श्लोकात तोच.</span></div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">स्मित</span>
+    <span class="word-iast">smita</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">neuter noun</span><span class="bl-mr lang-mr">नपुंसकलिंगी नाम</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: स्मित</span><span class="bl-mr lang-mr">या श्लोकात: स्मित</span></div>
+  <p class="word-meaning lang-en">smile</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>स्मितहास्य</p>
+  <div class="word-usage">
+    <div class="deva">तस्य स्मितं मधुरम्।</div>
+    <div class="usage-iast">tasya smitaṃ madhuram.</div>
+    <div class="usage-meaning lang-en">His smile is sweet.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>त्याचे हास्य गोड आहे।</div>
+  </div>
+  <div class="word-xref"><span class="bl-en lang-en">Common word · same meaning in every verse.</span><span class="bl-mr lang-mr">सामान्य शब्द · अर्थ प्रत्येक श्लोकात तोच.</span></div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">पूर्ण</span>
+    <span class="word-iast">pūrṇa</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">adjective (past participle of पूर्)</span><span class="bl-mr lang-mr">विशेषण (भूतकाळ कृदंत पूर् चे)</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: पूर्ण</span><span class="bl-mr lang-mr">या श्लोकात: पूर्ण</span></div>
+  <p class="word-meaning lang-en">full, complete, perfect</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>पूर्ण</p>
+  <div class="word-usage">
+    <div class="deva">पूर्णात् पूर्णम् उदच्यते।</div>
+    <div class="usage-iast">pūrṇāt pūrṇam udacyate.</div>
+    <div class="usage-meaning lang-en">From fullness, fullness arises.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>पूर्णातून पूर्ण उत्पन्न होते.</div>
+  </div>
+  <div class="word-xref"><span class="bl-en lang-en">Common word · same meaning in every verse.</span><span class="bl-mr lang-mr">सामान्य शब्द · अर्थ प्रत्येक श्लोकात तोच.</span></div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">रत्न</span>
+    <span class="word-iast">ratna</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">neuter noun</span><span class="bl-mr lang-mr">नपुंसकलिंगी नाम</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: रत्न</span><span class="bl-mr lang-mr">या श्लोकात: रत्न</span></div>
+  <p class="word-meaning lang-en">jewel, gem</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>रत्न</p>
+  <div class="word-usage">
+    <div class="deva">रत्नं समुद्रात् लभ्यते।</div>
+    <div class="usage-iast">ratnaṃ samudrāt labhyate.</div>
+    <div class="usage-meaning lang-en">A jewel is obtained from the ocean.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>समुद्रातून रत्न मिळते.</div>
+  </div>
+  <div class="word-xref"><span class="bl-en lang-en">Common word · same meaning in every verse.</span><span class="bl-mr lang-mr">सामान्य शब्द · अर्थ प्रत्येक श्लोकात तोच.</span></div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">रक्त</span>
+    <span class="word-iast">rakta</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">adjective (past participle of √रञ्ज्); as a noun, neuter &#x27;blood&#x27;</span><span class="bl-mr lang-mr">विशेषण (√रञ्ज् चे भूतकालवाचक कृदंत); नाम म्हणून नपुंसकलिंगी &#x27;रक्त&#x27;</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: रक्त</span><span class="bl-mr lang-mr">या श्लोकात: रक्त</span></div>
+  <p class="word-meaning lang-en">red; (noun) blood</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>लाल; रक्त</p>
+  <div class="word-usage">
+    <div class="deva">सन्ध्याकाले आकाशं रक्तं भवति।</div>
+    <div class="usage-iast">sandhyākāle ākāśaṁ raktaṁ bhavati.</div>
+    <div class="usage-meaning lang-en">At dusk the sky becomes red.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>संध्याकाळी आकाश लाल होते.</div>
+  </div>
+  <div class="word-xref"><span class="bl-en lang-en">Common word · same meaning in every verse.</span><span class="bl-mr lang-mr">सामान्य शब्द · अर्थ प्रत्येक श्लोकात तोच.</span></div>
+</article>
+
+<h2><span class="bl-en lang-en">Spiritual meaning</span><span class="bl-mr lang-mr">आध्यात्मिक अर्थ</span></h2>
+<div class="lang-en"><div class="trans-label">English</div><p>Before the thousand names are chanted, the mind is fixed on a living form, and every attribute is a teaching. The vermilion-red body is the all-pervading creative śakti; the three eyes are sun, moon and fire — seer of past, present and future; the cool moon on her blazing crown is compassion tempering power; her smile is the assurance of grace; the full breasts are the spiritual nourishment she pours on the world; the cup swarming with bees is the heart drunk on the wine of divine bliss, the senses hovering around it; the red lotus is the blossomed heart; and her feet resting on the jewel-pot (pūrṇakumbha) declare her the Fullness that lacks nothing.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>सहस्रनामांचा जप सुरू करण्यापूर्वी मन एका सजीव रूपावर स्थिर केले जाते, आणि प्रत्येक गुण एक शिकवण आहे. शेंदरासारखे लाल शरीर म्हणजे सर्वव्यापी सृजनशील शक्ती; तीन डोळे म्हणजे सूर्य, चंद्र आणि अग्नी — भूत, वर्तमान, भविष्य पाहणारी; जळत्या मुकुटावरचा शीतल चंद्र म्हणजे सामर्थ्याला शांत करणारी करुणा; तिचे हास्य म्हणजे कृपेचे आश्वासन; पूर्ण वक्ष म्हणजे जगावर ती वर्षाव करणारे आध्यात्मिक पोषण; मधमाश्यांनी गजबजलेला प्याला म्हणजे ब्रह्मानंदाच्या मद्याने धुंद झालेले हृदय; लाल कमळ म्हणजे फुललेले हृदय; आणि रत्नघटावरील तिचे चरण म्हणजे कशाचीही उणीव नसलेली पूर्णता.</p></div>
+
+<h2><span class="bl-en lang-en">Commentaries</span><span class="bl-mr lang-mr">टीका</span></h2>
+<div class="commentary"><div class="src">Traditional reading (Bhāskararāya, Saubhāgya-bhāskara)</div><div class="lang-en"><p>Bhāskararāya treats this as the classical Śrīvidyā dhyāna. Sindūra-red is the colour of rajas and of śakti in her creative aspect; the moon (tārānāyaka) on the ruby crest shows that at the very summit of power she remains cool with compassion. The bee-filled jewelled cup is the heart intoxicated with brahmānanda, and her red feet on the jewel-pot mark her as pūrṇā — the complete, lacking nothing.</p></div></div><div class="commentary"><div class="src"><span class="bl-en lang-en">Contemplative reading</span><span class="bl-mr lang-mr">चिंतनात्मक वाचन</span></div><div class="lang-en"><p>Notice how the verse moves the meditator&#x27;s gaze: from her colour, to her eyes, to her crown, her face, her hands, and finally to her feet — a complete descent of attention. Dhyāna here is not decoration; each image steadies one faculty of the mind, until the scattered attention rests whole at her feet.</p></div></div>
+
+<div class="pagenav"><a href="#stotra-lalita-sahasranama-dhyana"><div class="lbl"><span class="bl-en lang-en">← Back</span><span class="bl-mr lang-mr">← मागे</span></div><div><span class="bl-en lang-en">Index</span><span class="bl-mr lang-mr">सूची</span></div></a><a class="next" href="#verse-lalita-sahasranama-2"><div class="lbl"><span class="bl-en lang-en">Next →</span><span class="bl-mr lang-mr">पुढील →</span></div><div><span class="bl-en lang-en">Verse 2</span><span class="bl-mr lang-mr">श्लोक 2</span></div></a></div>
+</section>
+<section class="view" id="verse-lalita-sahasranama-2" data-title="Verse 2 — Lalita Sahasranama">
+<div class="topbar">
+  <a class="crumb" href="../index.html"><span class="bl-en lang-en">Library</span><span class="bl-mr lang-mr">ग्रंथालय</span></a><span>&rsaquo;</span>
+  <a class="crumb" href="#stotra-lalita-sahasranama-dhyana"><span class="bl-en lang-en">Lalita Sahasranama</span><span class="bl-mr lang-mr">ललित सहस्रनम</span></a><span>&rsaquo;</span>
+  <span class="here"><span class="bl-en lang-en">Verse 2</span><span class="bl-mr lang-mr">श्लोक 2</span></span>
+</div>
+<h1><span class="bl-en lang-en">Verse 2</span><span class="bl-mr lang-mr">श्लोक 2</span> <span class="meta">of 4</span></h1>
+<div class="verse-block">
+  <div class="deva verse-deva">अरुणां करुणातरङ्गिताक्षीं धृतपाशाङ्कुशपुष्पबाणचापाम् ।<br>अणिमादिभिरावृतां मयूखैः अहमित्येव विभावये भवानीम् ॥</div>
+  <div class="verse-iast">aruṇāṁ karuṇātaraṅgitākṣīṁ dhṛtapāśāṅkuśapuṣpabāṇacāpām |<br>aṇimādibhirāvṛtāṁ mayūkhaiḥ ahamityeva vibhāvaye bhavānīm ||</div>
+  <div class="verse-vigraha"><div class="lbl"><span class="bl-en lang-en">सन्धिविग्रह · sandhi-vigraha (word by word)</span><span class="bl-mr lang-mr">सन्धिविग्रह · संधी सोडवून शब्दशः</span></div><div class="deva">अरुणां करुणा-तरङ्गित-अक्षीं धृत-पाश-अङ्कुश-पुष्प-बाण-चापाम् ।<br>अणिमा-आदिभिः आवृतां मयूखैः अहं इति एव विभावये भवानीम् ॥</div><div class="vig-iast">aruṇāṁ karuṇā-taraṅgita-akṣīṁ dhṛta-pāśa-aṅkuśa-puṣpa-bāṇa-cāpām |<br>aṇimā-ādibhiḥ āvṛtāṁ mayūkhaiḥ ahaṁ iti eva vibhāvaye bhavānīm ||</div></div>
+  <div class="verse-vigraha"><div class="lbl"><span class="bl-en lang-en">अन्वय · anvaya (prose order)</span><span class="bl-mr lang-mr">अन्वय · गद्य क्रम</span></div><div class="deva">अरुणां करुणा-तरङ्गित-अक्षीं धृत-पाश-अङ्कुश-पुष्प-बाण-चापाम् अणिमा-आदिभिः आवृतां मयूखैः अहं इति एव विभावये भवानीम् ।</div><div class="vig-iast">aruṇāṃ karuṇā-taraṅgita-akṣīṃ dhṛta-pāśa-aṅkuśa-puṣpa-bāṇa-cāpām aṇimā-ādibhiḥ āvṛtāṃ mayūkhaiḥ ahaṃ iti eva vibhāvaye bhavānīm ।</div></div>
+  <div class="verse-trans"><div class="lang-en"><div class="trans-label">English</div><p>I meditate upon Bhavani — red-hued; her eyes rippling with compassion; holding the noose, goad, flower-arrows and bow; encircled by the radiant animā and the other siddhis — as indeed my very Self.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>लालवर्णी, करुणेने तरंगणाऱ्या डोळ्यांची, पाश-अंकुश-पुष्पबाण-धनुष्य धारण करणारी, अणिमादि सिद्धींच्या तेजोमय परिचारिकांनी वेढलेली भवानी — ती मी स्वतःच आहे अशा भावनेने तिचे मी ध्यान करतो.</p></div></div>
+</div>
+
+<h2><span class="bl-en lang-en">Word by word</span><span class="bl-mr lang-mr">शब्दार्थ</span></h2>
+
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">अरुणा</span>
+    <span class="word-iast">aruṇā</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">adjective, feminine, accusative singular</span><span class="bl-mr lang-mr">विशेषण, स्त्रीलिंगी, द्वितीया एकवचन</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: अरुणां</span><span class="bl-mr lang-mr">या श्लोकात: अरुणां</span></div>
+  <p class="word-meaning lang-en">red, radiant, dawn-hued</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>लाल, तेजस्वी</p>
+  <div class="word-usage">
+    <div class="deva">अरुणां प्रभातवेलां नमामि।</div>
+    <div class="usage-iast">aruṇāṁ prabhātavelāṁ namāmi।</div>
+    <div class="usage-meaning lang-en">I salute the radiant dawn.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>तेजस्वी प्रभाताला मी नमस्कार करतो।</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">करुणातरङ्गिताक्षी</span>
+    <span class="word-iast">karuṇātaraṅgitākṣī</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">bahuvrīhi compound (karuṇā + taraṅgita + akṣī), feminine, accusative singular</span><span class="bl-mr lang-mr">बहुव्रीही समास (karuṇā + taraṅgita + akṣī), स्त्रीलिंगी, द्वितीया एकवचन</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: करुणातरङ्गिताक्षीं</span><span class="bl-mr lang-mr">या श्लोकात: करुणातरङ्गिताक्षीं</span></div>
+  <p class="word-meaning lang-en">whose eyes ripple/well with compassion</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>करुणेने तरंगणारे डोळे असणारी</p>
+  <div class="word-usage">
+    <div class="deva">करुणातरङ्गिताक्षीं देवीं स्मरामि।</div>
+    <div class="usage-iast">karuṇātaraṅgitākṣīṁ devīṁ smarāmi।</div>
+    <div class="usage-meaning lang-en">I remember the Goddess whose eyes ripple with compassion.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>करुणेने तरंगणाऱ्या डोळ्यांच्या देवीचे मी स्मरण करतो।</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">धृत</span>
+    <span class="word-iast">dhṛta</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">past passive participle of √dhṛ (to hold)</span><span class="bl-mr lang-mr">भूतकालवाचक कर्मणि कृदंत √dhṛ चे (धरणे)</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: धृत (in धृतपाशाङ्कुशपुष्पबाणचापाम्)</span><span class="bl-mr lang-mr">या श्लोकात: धृत (in धृतपाशाङ्कुशपुष्पबाणचापाम्)</span></div>
+  <p class="word-meaning lang-en">held, borne</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>धारण केलेले</p>
+  <div class="word-usage">
+    <div class="deva">धृतपाशा देवी भक्तं रक्षति।</div>
+    <div class="usage-iast">dhṛtapāśā devī bhaktaṁ rakṣati।</div>
+    <div class="usage-meaning lang-en">The Goddess holding the noose protects the devotee.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>पाश धारण केलेली देवी भक्ताचे रक्षण करते।</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">पाशाङ्कुशपुष्पबाणचाप</span>
+    <span class="word-iast">pāśāṅkuśapuṣpabāṇacāpa</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">dvandva compound (pāśa + aṅkuśa + puṣpabāṇa + cāpa), masculine, accusative singular</span><span class="bl-mr lang-mr">द्वंद्व समास (pāśa + aṅkuśa + puṣpabāṇa + cāpa), पुल्लिंगी, द्वितीया एकवचन</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: पाशाङ्कुशपुष्पबाणचापां</span><span class="bl-mr lang-mr">या श्लोकात: पाशाङ्कुशपुष्पबाणचापां</span></div>
+  <p class="word-meaning lang-en">the noose, goad, flower-arrows and bow — the Goddess&#x27;s four implements</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>पाश, अंकुश, पुष्पबाण आणि धनुष्य — देवीची चार आयुधे</p>
+  <div class="word-usage">
+    <div class="deva">पाशाङ्कुशपुष्पबाणचापाः देव्याः आयुधानि सन्ति।</div>
+    <div class="usage-iast">pāśāṅkuśapuṣpabāṇacāpāḥ devyāḥ āyudhāni santi।</div>
+    <div class="usage-meaning lang-en">The noose, goad, flower-arrows and bow are the Goddess&#x27;s weapons.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>पाश-अंकुश-पुष्पबाण-धनुष्य ही देवीची आयुधे आहेत।</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">अणिमादि</span>
+    <span class="word-iast">aṇimādi</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">noun (aṇimā + ādi), masculine, instrumental plural</span><span class="bl-mr lang-mr">नाम (aṇimā + ādi), पुल्लिंगी, तृतीया अनेकवचन</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: अणिमादिभिः</span><span class="bl-mr lang-mr">या श्लोकात: अणिमादिभिः</span></div>
+  <p class="word-meaning lang-en">animā (the power of minuteness) and the other siddhis — her radiant attendants</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>अणिमा आदि सिद्धी — तिच्या तेजोमय परिचारिका</p>
+  <div class="word-usage">
+    <div class="deva">अणिमादयः अष्टौ सिद्धयः सन्ति।</div>
+    <div class="usage-iast">aṇimādayaḥ aṣṭau siddhayaḥ santi।</div>
+    <div class="usage-meaning lang-en">Animā and the rest are the eight siddhis.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>अणिमा आदि आठ सिद्धी आहेत।</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">आवृत</span>
+    <span class="word-iast">āvṛta</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">past passive participle of ā-√vṛ, feminine, accusative singular</span><span class="bl-mr lang-mr">भूतकालवाचक कर्मणि कृदंत ā-√vṛ चे, स्त्रीलिंगी, द्वितीया एकवचन</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: आवृतां</span><span class="bl-mr lang-mr">या श्लोकात: आवृतां</span></div>
+  <p class="word-meaning lang-en">surrounded, encircled</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>वेढलेली</p>
+  <div class="word-usage">
+    <div class="deva">भक्तैः आवृता देवी शोभते।</div>
+    <div class="usage-iast">bhaktaiḥ āvṛtā devī śobhate।</div>
+    <div class="usage-meaning lang-en">The Goddess, surrounded by devotees, shines.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>भक्तांनी वेढलेली देवी शोभते।</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">मयूख</span>
+    <span class="word-iast">mayūkha</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">masculine noun, instrumental plural</span><span class="bl-mr lang-mr">पुल्लिंगी नाम, तृतीया अनेकवचन</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: मयूखैः</span><span class="bl-mr lang-mr">या श्लोकात: मयूखैः</span></div>
+  <p class="word-meaning lang-en">by rays (of light) — the shining attendants</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>किरणांनी — तेजोमय परिचारिकांकडून</p>
+  <div class="word-usage">
+    <div class="deva">सूर्यस्य मयूखैः जगत् प्रकाशते।</div>
+    <div class="usage-iast">sūryasya mayūkhaiḥ jagat prakāśate।</div>
+    <div class="usage-meaning lang-en">The world is illumined by the sun&#x27;s rays.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>सूर्याच्या किरणांनी जग प्रकाशते।</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">अहम्</span>
+    <span class="word-iast">aham</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">pronoun, 1st person, nominative singular</span><span class="bl-mr lang-mr">सर्वनाम, प्रथम पुरुष, प्रथमा एकवचन</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: अहं</span><span class="bl-mr lang-mr">या श्लोकात: अहं</span></div>
+  <p class="word-meaning lang-en">I</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>मी</p>
+  <div class="word-usage">
+    <div class="deva">अहं देवीं भजामि।</div>
+    <div class="usage-iast">ahaṁ devīṁ bhajāmi।</div>
+    <div class="usage-meaning lang-en">I worship the Goddess.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>मी देवीची भक्ती करतो।</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">विभावय</span>
+    <span class="word-iast">vibhāvaya</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">verb vi-√bhū (causative), present, 1st person singular</span><span class="bl-mr lang-mr">क्रियापद vi-√bhū (प्रयोजक), वर्तमानकाळ, प्रथम पुरुष एकवचन</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: विभावये</span><span class="bl-mr lang-mr">या श्लोकात: विभावये</span></div>
+  <p class="word-meaning lang-en">I visualize, I meditate upon, I contemplate</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>मी ध्यान करतो, भावना करतो</p>
+  <div class="word-usage">
+    <div class="deva">साधकः हृदये देवीं विभावयेत्।</div>
+    <div class="usage-iast">sādhakaḥ hṛdaye devīṁ vibhāvayet।</div>
+    <div class="usage-meaning lang-en">The aspirant should visualize the Goddess in the heart.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>साधकाने हृदयात देवीची भावना करावी।</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">भवानी</span>
+    <span class="word-iast">bhavānī</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">feminine noun (wife of Bhava, Śiva), accusative singular</span><span class="bl-mr lang-mr">स्त्रीलिंगी नाम (पत्नी Bhava चे, Śiva), द्वितीया एकवचन</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: भवानीं</span><span class="bl-mr lang-mr">या श्लोकात: भवानीं</span></div>
+  <p class="word-meaning lang-en">Bhavani</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>भवानी</p>
+  <div class="word-usage">
+    <div class="deva">भवानीं नमस्करोमि।</div>
+    <div class="usage-iast">bhavānīṁ namaskaromi।</div>
+    <div class="usage-meaning lang-en">I salute Bhavani.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>मी भवानीला नमस्कार करतो।</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">तरङ्गित</span>
+    <span class="word-iast">taraṅgita</span>
+  </div>
+  <div><span class="word-grammar">past passive participle taraṅgita (&#x27;wavy, tremulous&#x27;); denominative from taraṅga</span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: तरङ्गित</span><span class="bl-mr lang-mr">या श्लोकात: तरङ्गित</span></div>
+  <p class="word-meaning lang-en">wavy, tremulous</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>तरंगणारी, थरथरणारी</p>
+  <div class="word-usage">
+    <div class="deva">सा देवी तरङ्गित इति विशेषणेन स्तूयते।</div>
+    <div class="usage-iast">sā devī taraṅgita iti viśeṣaṇena stūyate।</div>
+    <div class="usage-meaning lang-en">The Goddess is praised with the epithet ‘taraṅgita’.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>देवीला ‘तरङ्गित’ या विशेषणाने स्तविले जाते।</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">अक्षि</span>
+    <span class="word-iast">akṣi</span>
+  </div>
+  <div><span class="word-grammar">neuter noun akṣi (&#x27;eye&#x27;); accusative dual sense in bahuvrīhi, &#x27;eyed&#x27;</span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: अक्षीं</span><span class="bl-mr lang-mr">या श्लोकात: अक्षीं</span></div>
+  <p class="word-meaning lang-en">(tremulous) eyes; -eyed</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>(थरथरणारे) डोळे; डोळे असणारी</p>
+  <div class="word-usage">
+    <div class="deva">‘अक्षि’ इति शब्दः बहुषु ग्रन्थेषु दृश्यते।</div>
+    <div class="usage-iast">‘akṣi’ iti śabdaḥ bahuṣu grantheṣu dṛśyate।</div>
+    <div class="usage-meaning lang-en">The word ‘akṣi’ is found in many texts.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>‘अक्षि’ हा शब्द अनेक ग्रंथांत आढळतो।</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">बाण</span>
+    <span class="word-iast">bāṇa</span>
+  </div>
+  <div><span class="word-grammar">masculine noun bāṇa (&#x27;arrow&#x27;)</span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: बाण</span><span class="bl-mr lang-mr">या श्लोकात: बाण</span></div>
+  <p class="word-meaning lang-en">arrow (of flowers)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>बाण (फुलांचा)</p>
+  <div class="word-usage">
+    <div class="deva">‘बाण’ इति शब्दः बहुषु ग्रन्थेषु दृश्यते।</div>
+    <div class="usage-iast">‘bāṇa’ iti śabdaḥ bahuṣu grantheṣu dṛśyate।</div>
+    <div class="usage-meaning lang-en">The word ‘bāṇa’ is found in many texts.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>‘बाण’ हा शब्द अनेक ग्रंथांत आढळतो।</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">चाप</span>
+    <span class="word-iast">cāpa</span>
+  </div>
+  <div><span class="word-grammar">masculine noun cāpa (&#x27;bow&#x27;); accusative singular (feminine agreement)</span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: चापाम्</span><span class="bl-mr lang-mr">या श्लोकात: चापाम्</span></div>
+  <p class="word-meaning lang-en">bow</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>धनुष्य</p>
+  <div class="word-usage">
+    <div class="deva">‘चाप’ इति शब्दः बहुषु ग्रन्थेषु दृश्यते।</div>
+    <div class="usage-iast">‘cāpa’ iti śabdaḥ bahuṣu grantheṣu dṛśyate।</div>
+    <div class="usage-meaning lang-en">The word ‘cāpa’ is found in many texts.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>‘चाप’ हा शब्द अनेक ग्रंथांत आढळतो।</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">अणिमन्</span>
+    <span class="word-iast">aṇiman</span>
+  </div>
+  <div><span class="word-grammar">masculine noun aṇiman (&#x27;minuteness&#x27;); nominative singular; the siddhi of becoming infinitesimal</span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: अणिमा</span><span class="bl-mr lang-mr">या श्लोकात: अणिमा</span></div>
+  <p class="word-meaning lang-en">minuteness (the siddhi of becoming minute)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>अणिमा सिद्धी (अत्यंत सूक्ष्म होणे)</p>
+  <div class="word-usage">
+    <div class="deva">‘अणिमन्’ इति शब्दः बहुषु ग्रन्थेषु दृश्यते।</div>
+    <div class="usage-iast">‘aṇiman’ iti śabdaḥ bahuṣu grantheṣu dṛśyate।</div>
+    <div class="usage-meaning lang-en">The word ‘aṇiman’ is found in many texts.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>‘अणिमन्’ हा शब्द अनेक ग्रंथांत आढळतो।</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">आदि</span>
+    <span class="word-iast">ādi</span>
+  </div>
+  <div><span class="word-grammar">masculine noun ādi (&#x27;beginning&#x27;); instrumental plural, &#x27;with ... and others&#x27;</span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: आदिभिः</span><span class="bl-mr lang-mr">या श्लोकात: आदिभिः</span></div>
+  <p class="word-meaning lang-en">with (aṇimā) and the others</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>(अणिमा) आदिकांसह</p>
+  <div class="word-usage">
+    <div class="deva">रामादिभिः सह सीता वनं गता।</div>
+    <div class="usage-iast">rāmādibhiḥ saha sītā vanaṁ gatā।</div>
+    <div class="usage-meaning lang-en">Sītā went to the forest with Rāma and others.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>राम व इतरांसह सीता वनात गेली।</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">भवानी</span>
+    <span class="word-iast">bhavānī</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">feminine noun bhavānī (&#x27;Bhavānī, Pārvatī&#x27;); accusative singular</span><span class="bl-mr lang-mr">स्त्रीलिंगी नाम bhavānī ('Bhavānī, Pārvatī'); द्वितीया एकवचन</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: भवानीम्</span><span class="bl-mr lang-mr">या श्लोकात: भवानीम्</span></div>
+  <p class="word-meaning lang-en">Bhavānī</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>भवानी</p>
+  <div class="word-usage">
+    <div class="deva">भक्ताः भवानी इति देवीं स्तुवन्ति।</div>
+    <div class="usage-iast">bhaktāḥ bhavānī iti devīṁ stuvanti।</div>
+    <div class="usage-meaning lang-en">Devotees praise the Goddess as bhavānī.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>भक्त भवानी म्हणून देवीची स्तुती करतात।</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">करुणा</span>
+    <span class="word-iast">karuṇā</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">feminine noun/adjective; करुणा = nominative sg., करुणे = vocative sg. (&#x27;O merciful one&#x27;)</span><span class="bl-mr lang-mr">स्त्रीलिंगी नाम/विशेषण; करुणा = प्रथमा एकवचन, करुणे = संबोधन एकवचन (&#x27;हे करुणामयी&#x27;)</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: करुणा</span><span class="bl-mr lang-mr">या श्लोकात: करुणा</span></div>
+  <p class="word-meaning lang-en">compassion, mercy</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>करुणा, दया</p>
+  <div class="word-usage">
+    <div class="deva">हे करुणे देवि, भक्तेषु कृपां कुरु।</div>
+    <div class="usage-iast">he karuṇe devi, bhakteṣu kṛpāṁ kuru.</div>
+    <div class="usage-meaning lang-en">O merciful Goddess, show grace to the devotees.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>हे करुणामयी देवी, भक्तांवर कृपा कर.</div>
+  </div>
+  <div class="word-xref"><span class="bl-en lang-en">Common word · same meaning in every verse.</span><span class="bl-mr lang-mr">सामान्य शब्द · अर्थ प्रत्येक श्लोकात तोच.</span></div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">पाश</span>
+    <span class="word-iast">pāśa</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">masculine noun; nom. sg.</span><span class="bl-mr lang-mr">पुल्लिंगी नाम; प्रथमा एकवचन</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: पाश</span><span class="bl-mr lang-mr">या श्लोकात: पाश</span></div>
+  <p class="word-meaning lang-en">noose, bond, snare</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>पाश, बंधन</p>
+  <div class="word-usage">
+    <div class="deva">वरुणः पाशं धारयति।</div>
+    <div class="usage-iast">varuṇaḥ pāśaṃ dhārayati.</div>
+    <div class="usage-meaning lang-en">Varuna bears the noose.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>वरुण पाश धारण करतो.</div>
+  </div>
+  <div class="word-xref"><span class="bl-en lang-en">Common word · same meaning in every verse.</span><span class="bl-mr lang-mr">सामान्य शब्द · अर्थ प्रत्येक श्लोकात तोच.</span></div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">अङ्कुश</span>
+    <span class="word-iast">aṅkuśa</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">masculine noun</span><span class="bl-mr lang-mr">पुल्लिंगी नाम</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: अङ्कुश</span><span class="bl-mr lang-mr">या श्लोकात: अङ्कुश</span></div>
+  <p class="word-meaning lang-en">a goad, hook (for driving elephants)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>अंकुश</p>
+  <div class="word-usage">
+    <div class="deva">हस्ती अङ्कुशेन नीयते</div>
+    <div class="usage-iast">hastī aṅkuśena nīyate</div>
+    <div class="usage-meaning lang-en">The elephant is led with the goad.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>हत्ती अंकुशाने नेला जातो.</div>
+  </div>
+  <div class="word-xref"><span class="bl-en lang-en">Common word · same meaning in every verse.</span><span class="bl-mr lang-mr">सामान्य शब्द · अर्थ प्रत्येक श्लोकात तोच.</span></div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">पुष्प</span>
+    <span class="word-iast">puṣpa</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">neuter noun; nom./acc. sg.</span><span class="bl-mr lang-mr">नपुंसकलिंगी नाम; प्रथमा/द्वितीया एकवचन</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: पुष्प</span><span class="bl-mr lang-mr">या श्लोकात: पुष्प</span></div>
+  <p class="word-meaning lang-en">flower</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>फूल</p>
+  <div class="word-usage">
+    <div class="deva">पुष्पेण देवं पूजयेत्।</div>
+    <div class="usage-iast">puṣpeṇa devaṃ pūjayet.</div>
+    <div class="usage-meaning lang-en">One should worship God with a flower.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>फुलाने देवाची पूजा करावी.</div>
+  </div>
+  <div class="word-xref"><span class="bl-en lang-en">Common word · same meaning in every verse.</span><span class="bl-mr lang-mr">सामान्य शब्द · अर्थ प्रत्येक श्लोकात तोच.</span></div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">इति</span>
+    <span class="word-iast">iti</span>
+  </div>
+  <div><span class="word-grammar">indeclinable particle (marks quotation, thought, or conclusion)</span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: इति</span><span class="bl-mr lang-mr">या श्लोकात: इति</span></div>
+  <p class="word-meaning lang-en">thus; (marks quoted speech or &#x27;so it is&#x27;)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>असे; (अवतरण किंवा निष्कर्ष दर्शवते)</p>
+  <div class="word-usage">
+    <div class="deva">सः गतः इति वदति।</div>
+    <div class="usage-iast">saḥ gataḥ iti vadati.</div>
+    <div class="usage-meaning lang-en">He says, &#x27;he has gone.&#x27;</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>तो म्हणतो, &#x27;तो गेला.&#x27;</div>
+  </div>
+  <div class="word-xref"><span class="bl-en lang-en">Common word · same meaning in every verse.</span><span class="bl-mr lang-mr">सामान्य शब्द · अर्थ प्रत्येक श्लोकात तोच.</span></div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">एव</span>
+    <span class="word-iast">eva</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">indeclinable emphatic particle</span><span class="bl-mr lang-mr">अव्यय भारवाचक निपात</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: एव</span><span class="bl-mr lang-mr">या श्लोकात: एव</span></div>
+  <p class="word-meaning lang-en">only, just; indeed</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>केवळ, च; खरोखर</p>
+  <div class="word-usage">
+    <div class="deva">सत्यम् एव जयते।</div>
+    <div class="usage-iast">satyam eva jayate.</div>
+    <div class="usage-meaning lang-en">Truth alone triumphs.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>सत्याचाच जय होतो.</div>
+  </div>
+  <div class="word-xref"><span class="bl-en lang-en">Common word · same meaning in every verse.</span><span class="bl-mr lang-mr">सामान्य शब्द · अर्थ प्रत्येक श्लोकात तोच.</span></div>
+</article>
+
+<h2><span class="bl-en lang-en">Spiritual meaning</span><span class="bl-mr lang-mr">आध्यात्मिक अर्थ</span></h2>
+<div class="lang-en"><div class="trans-label">English</div><p>This dhyāna carries the whole Vedanta in one line: &#x27;aham ity eva&#x27; — I meditate on Bhavani as my own Self. The four implements map the inner life: the noose (pāśa) draws the straying mind back, the goad (aṅkuśa) prods it forward, the sugarcane bow and flower-arrows (of Kāma) are desire itself turned into devotion. The eight siddhis beginning with animā — here her shining attendants — show that occult powers only circle the Goddess; they are never the goal. And the eyes rippling with compassion remind us that this supreme Self is not cold awareness but love.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>या ध्यानात एका ओळीत संपूर्ण वेदान्त आहे — &#x27;अहं इति एव&#x27; — भवानी ही माझेच आत्मस्वरूप आहे अशा भावनेने मी तिचे ध्यान करतो. चार आयुधे अंतर्जीवनाचे नकाशा आहेत: पाश भटकणाऱ्या मनाला परत खेचतो, अंकुश त्याला पुढे ढकलतो, उसाचे धनुष्य आणि पुष्पबाण म्हणजे भक्तीत रूपांतरित झालेली कामनाच. अणिमादि आठ सिद्धी — येथे तिच्या तेजोमय परिचारिका — दाखवतात की सिद्धी फक्त देवीभोवती फिरतात; त्या कधीच ध्येय नसतात. आणि करुणेने तरंगणारे डोळे आठवण करून देतात की हे परम आत्मस्वरूप थंड जाणीव नसून प्रेम आहे.</p></div>
+
+<h2><span class="bl-en lang-en">Commentaries</span><span class="bl-mr lang-mr">टीका</span></h2>
+<div class="commentary"><div class="src"><span class="bl-en lang-en">Traditional reading</span><span class="bl-mr lang-mr">पारंपरिक अर्थ</span></div><div class="lang-en"><p>The sampradāya reads &#x27;aṇimādibhir mayūkhaiḥ&#x27; as the eight siddhis personified, standing as Devī&#x27;s radiant retinue (parivāra-devatās) — a standard feature of Śrīcakra worship. &#x27;Aham ity eva vibhāvaye&#x27; is the non-dual core of the dhyāna: the upāsaka does not meditate on a distant deity but recognizes Bhavānī as one&#x27;s own self. The verse&#x27;s second line is thus both invocation and mahāvākya.</p></div></div><div class="commentary"><div class="src"><span class="bl-en lang-en">Contemplative reading</span><span class="bl-mr lang-mr">चिंतनात्मक वाचन</span></div><div class="lang-en"><p>Notice the emotional pivot: she holds weapons of restraint and urge (noose, goad) — yet her eyes ripple with compassion. Power without love is tyranny; love without power is sentiment. The dhyāna asks the meditator to hold both at once, and then dissolves the distance entirely: the one meditated upon is the meditator.</p></div></div>
+
+<div class="pagenav"><a href="#verse-lalita-sahasranama-1"><div class="lbl"><span class="bl-en lang-en">← Previous</span><span class="bl-mr lang-mr">← मागील</span></div><div><span class="bl-en lang-en">Verse 1</span><span class="bl-mr lang-mr">श्लोक 1</span></div></a><a class="next" href="#verse-lalita-sahasranama-3"><div class="lbl"><span class="bl-en lang-en">Next →</span><span class="bl-mr lang-mr">पुढील →</span></div><div><span class="bl-en lang-en">Verse 3</span><span class="bl-mr lang-mr">श्लोक 3</span></div></a></div>
+</section>
+<section class="view" id="verse-lalita-sahasranama-3" data-title="Verse 3 — Lalita Sahasranama">
+<div class="topbar">
+  <a class="crumb" href="../index.html"><span class="bl-en lang-en">Library</span><span class="bl-mr lang-mr">ग्रंथालय</span></a><span>&rsaquo;</span>
+  <a class="crumb" href="#stotra-lalita-sahasranama-dhyana"><span class="bl-en lang-en">Lalita Sahasranama</span><span class="bl-mr lang-mr">ललित सहस्रनम</span></a><span>&rsaquo;</span>
+  <span class="here"><span class="bl-en lang-en">Verse 3</span><span class="bl-mr lang-mr">श्लोक 3</span></span>
+</div>
+<h1><span class="bl-en lang-en">Verse 3</span><span class="bl-mr lang-mr">श्लोक 3</span> <span class="meta">of 4</span></h1>
+<div class="verse-block">
+  <div class="deva verse-deva">ध्यायेत्पद्मासनस्थां विकसितवदनां पद्मपत्रायताक्षीं हेमाभां पीतवस्त्रां करकलितलसद्धेमपद्मां वराङ्गीम् ।<br>सर्वालङ्कारयुक्तां सततमभयदां भक्तनम्रां भवानीं श्रीविद्यां शान्तमूर्तिं सकलसुरनुतां सर्वसम्पत्प्रदात्रीम् ॥</div>
+  <div class="verse-iast">dhyāyetpadmāsanasthāṁ vikasitavadanāṁ padmapatrāyatākṣīṁ hemābhāṁ pītavastrāṁ karakalitalasaddhemapadmāṁ varāṅgīm |<br>sarvālaṅkārayuktāṁ satatamabhayadāṁ bhaktanamrāṁ bhavānīṁ śrīvidyāṁ śāntamūrtiṁ sakalasuranutāṁ sarvasampatpradātrīm ||</div>
+  <div class="verse-vigraha"><div class="lbl"><span class="bl-en lang-en">सन्धिविग्रह · sandhi-vigraha (word by word)</span><span class="bl-mr lang-mr">सन्धिविग्रह · संधी सोडवून शब्दशः</span></div><div class="deva">ध्यायेत् पद्म-आसन-स्थां विकसित-वदनां पद्म-पत्र-आयत-अक्षीं हेम-आभां पीत-वस्त्रां कर-कलित-लसत्-हेम-पद्मां वर-अङ्गीम् ।<br>सर्व-अलङ्कार-युक्तां सततं अभय-दां भक्त-नम्रां भवानीं श्री-विद्यां शान्त-मूर्तिं सकल-सुर-नुतां सर्व-सम्पत्-प्रदात्रीम् ॥</div><div class="vig-iast">dhyāyet padma-āsana-sthāṁ vikasita-vadanāṁ padma-patra-āyata-akṣīṁ hema-ābhāṁ pīta-vastrāṁ kara-kalita-lasat-hema-padmāṁ vara-aṅgīm |<br>sarva-alaṅkāra-yuktāṁ satatam abhaya-dāṁ bhakta-namrāṁ bhavānīṁ śrī-vidyāṁ śānta-mūrtiṁ sakala-sura-nutāṁ sarva-sampat-pradātrīm ||</div></div>
+  <div class="verse-vigraha"><div class="lbl"><span class="bl-en lang-en">अन्वय · anvaya (prose order)</span><span class="bl-mr lang-mr">अन्वय · गद्य क्रम</span></div><div class="deva">ध्यायेत् पद्म-आसन-स्थां विकसित-वदनां पद्म-पत्र-आयत-अक्षीं हेम-आभां पीत-वस्त्रां कर-कलित-लसत्-हेम-पद्मां वर-अङ्गीम् सर्व-अलङ्कार-युक्तां सततं अभय-दां भक्त-नम्रां भवानीं श्री-विद्यां शान्त-मूर्तिं सकल-सुर-नुतां सर्व-सम्पत्-प्रदात्रीम् ।</div><div class="vig-iast">dhyāyet padma-āsana-sthāṃ vikasita-vadanāṃ padma-patra-āyata-akṣīṃ hema-ābhāṃ pīta-vastrāṃ kara-kalita-lasat-hema-padmāṃ vara-aṅgīm sarva-alaṅkāra-yuktāṃ satataṃ abhaya-dāṃ bhakta-namrāṃ bhavānīṃ śrī-vidyāṃ śānta-mūrtiṃ sakala-sura-nutāṃ sarva-sampat-pradātrīm ।</div></div>
+  <div class="verse-trans"><div class="lang-en"><div class="trans-label">English</div><p>One should meditate on Bhavani — seated on a lotus; blossom-faced; her eyes long like lotus petals; golden-hued; clad in yellow; holding a shining golden lotus in her hand; beautiful-limbed; adorned with every ornament; ever granting fearlessness; gracious to the devoted — Shrividya herself; peaceful-formed; praised by all the gods; bestower of every prosperity.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>कमलासनावर बसलेली, विकसित मुखाची, कमलदलासारखे लांब डोळे असणारी, सुवर्णकांतीची, पिवळे वस्त्र नेसलेली, हातात चमकणारे सुवर्णकमळ धारण करणारी, सुंदर अंगांची, सर्व अलंकारांनी युक्त, सतत अभय देणारी, भक्तांवर कृपाळू भवानी — तीच श्रीविद्या, शांतमूर्ती, सर्व देवांकडून स्तुती झालेली, सर्व संपत्ती देणारी — तिचे ध्यान करावे.</p></div></div>
+</div>
+
+<h2><span class="bl-en lang-en">Word by word</span><span class="bl-mr lang-mr">शब्दार्थ</span></h2>
+
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">पद्मासनस्था</span>
+    <span class="word-iast">padmāsanasthā</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">tatpuruṣa compound (padma + āsana + sthā), feminine, accusative singular</span><span class="bl-mr lang-mr">तत्पुरुष समास (padma + āsana + sthā), स्त्रीलिंगी, द्वितीया एकवचन</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: पद्मासनस्थां</span><span class="bl-mr lang-mr">या श्लोकात: पद्मासनस्थां</span></div>
+  <p class="word-meaning lang-en">seated on a lotus</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>कमलासनावर बसलेली</p>
+  <div class="word-usage">
+    <div class="deva">पद्मासनस्था देवी शान्ता वर्तते।</div>
+    <div class="usage-iast">padmāsanasthā devī śāntā vartate।</div>
+    <div class="usage-meaning lang-en">The lotus-seated Goddess abides in peace.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>कमलासनावर बसलेली देवी शांत आहे।</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">विकसितवदना</span>
+    <span class="word-iast">vikasitavadanā</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">bahuvrīhi compound (vikasita + vadana), feminine, accusative singular</span><span class="bl-mr lang-mr">बहुव्रीही समास (vikasita + vadana), स्त्रीलिंगी, द्वितीया एकवचन</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: विकसितवदनां</span><span class="bl-mr lang-mr">या श्लोकात: विकसितवदनां</span></div>
+  <p class="word-meaning lang-en">blossom-faced, with an open radiant face</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>विकसित मुख असणारी</p>
+  <div class="word-usage">
+    <div class="deva">विकसितवदनां देवीं पश्यामि।</div>
+    <div class="usage-iast">vikasitavadanāṁ devīṁ paśyāmi।</div>
+    <div class="usage-meaning lang-en">I behold the blossom-faced Goddess.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>विकसित मुखाच्या देवीला मी पाहतो।</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">पद्मपत्रायताक्षी</span>
+    <span class="word-iast">padmapatrāyatākṣī</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">bahuvrīhi compound (padma + patra + āyata + akṣī), feminine, accusative singular</span><span class="bl-mr lang-mr">बहुव्रीही समास (padma + patra + āyata + akṣī), स्त्रीलिंगी, द्वितीया एकवचन</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: पद्मपत्रायताक्षीं</span><span class="bl-mr lang-mr">या श्लोकात: पद्मपत्रायताक्षीं</span></div>
+  <p class="word-meaning lang-en">whose eyes are long like lotus petals</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>कमलदलासारखे लांब डोळे असणारी</p>
+  <div class="word-usage">
+    <div class="deva">पद्मपत्रायताक्षीं देवीं ध्यायामि।</div>
+    <div class="usage-iast">padmapatrāyatākṣīṁ devīṁ dhyāyāmi।</div>
+    <div class="usage-meaning lang-en">I meditate on the Goddess whose eyes are long like lotus petals.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>कमलदलासारखे लांब डोळे असणाऱ्या देवीचे मी ध्यान करतो।</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">हेमाभा</span>
+    <span class="word-iast">hemābhā</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">bahuvrīhi compound (hema + ābhā), feminine, accusative singular</span><span class="bl-mr lang-mr">बहुव्रीही समास (hema + ābhā), स्त्रीलिंगी, द्वितीया एकवचन</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: हेमाभां</span><span class="bl-mr lang-mr">या श्लोकात: हेमाभां</span></div>
+  <p class="word-meaning lang-en">golden-hued</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>सुवर्णकांतीची</p>
+  <div class="word-usage">
+    <div class="deva">हेमाभा देवी दीप्यते।</div>
+    <div class="usage-iast">hemābhā devī dīpyate।</div>
+    <div class="usage-meaning lang-en">The golden-hued Goddess shines.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>सुवर्णकांतीची देवी तेजाने चमकते।</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">पीतवस्त्रा</span>
+    <span class="word-iast">pītavastrā</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">bahuvrīhi compound (pīta + vastra), feminine, accusative singular</span><span class="bl-mr lang-mr">बहुव्रीही समास (pīta + vastra), स्त्रीलिंगी, द्वितीया एकवचन</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: पीतवस्त्रां</span><span class="bl-mr lang-mr">या श्लोकात: पीतवस्त्रां</span></div>
+  <p class="word-meaning lang-en">clad in yellow</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>पिवळे वस्त्र नेसलेली</p>
+  <div class="word-usage">
+    <div class="deva">पीतवस्त्रां देवीं वन्दे।</div>
+    <div class="usage-iast">pītavastrāṁ devīṁ vande।</div>
+    <div class="usage-meaning lang-en">I praise the yellow-clad Goddess.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>पिवळे वस्त्र नेसलेल्या देवीला मी वंदन करतो।</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">करकलितलसद्धेमपद्मा</span>
+    <span class="word-iast">karakalitalasaddhemapadmā</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">bahuvrīhi compound (kara + kalita + lasat + hema + padmā), feminine, accusative singular</span><span class="bl-mr lang-mr">बहुव्रीही समास (kara + kalita + lasat + hema + padmā), स्त्रीलिंगी, द्वितीया एकवचन</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: करकलितलसद्धेमपद्मां</span><span class="bl-mr lang-mr">या श्लोकात: करकलितलसद्धेमपद्मां</span></div>
+  <p class="word-meaning lang-en">holding in her hand a shining golden lotus</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>हातात चमकणारे सुवर्णकमळ धारण करणारी</p>
+  <div class="word-usage">
+    <div class="deva">करकलितलसद्धेमपद्मा देवी वरं ददाति।</div>
+    <div class="usage-iast">karakalitalasaddhemapadmā devī varaṁ dadāti।</div>
+    <div class="usage-meaning lang-en">The Goddess holding a shining golden lotus grants boons.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>हातात चमकणारे सुवर्णकमळ धारण करणारी देवी वर देते।</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">वराङ्गी</span>
+    <span class="word-iast">varāṅgī</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">bahuvrīhi compound (vara + aṅga), feminine, accusative singular</span><span class="bl-mr lang-mr">बहुव्रीही समास (vara + aṅga), स्त्रीलिंगी, द्वितीया एकवचन</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: वराङ्गीं</span><span class="bl-mr lang-mr">या श्लोकात: वराङ्गीं</span></div>
+  <p class="word-meaning lang-en">beautiful-limbed</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>सुंदर अंगांची</p>
+  <div class="word-usage">
+    <div class="deva">वराङ्गीं देवीं नमामि।</div>
+    <div class="usage-iast">varāṅgīṁ devīṁ namāmi।</div>
+    <div class="usage-meaning lang-en">I bow to the beautiful-limbed Goddess.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>सुंदर अंगांच्या देवीला मी नमस्कार करतो।</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">सर्वालङ्कारयुक्त</span>
+    <span class="word-iast">sarvālaṅkārayukta</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">tatpuruṣa compound, feminine, accusative singular</span><span class="bl-mr lang-mr">तत्पुरुष समास, स्त्रीलिंगी, द्वितीया एकवचन</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: सर्वालङ्कारयुक्तां</span><span class="bl-mr lang-mr">या श्लोकात: सर्वालङ्कारयुक्तां</span></div>
+  <p class="word-meaning lang-en">adorned with all ornaments</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>सर्व अलंकारांनी युक्त</p>
+  <div class="word-usage">
+    <div class="deva">सर्वालङ्कारयुक्ता देवी राजते।</div>
+    <div class="usage-iast">sarvālaṅkārayuktā devī rājate।</div>
+    <div class="usage-meaning lang-en">The Goddess adorned with all ornaments shines forth.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>सर्व अलंकारांनी युक्त देवी शोभते।</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">सतत</span>
+    <span class="word-iast">satata</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">indeclinable adverb</span><span class="bl-mr lang-mr">अव्यय क्रियाविशेषण</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: सततं</span><span class="bl-mr lang-mr">या श्लोकात: सततं</span></div>
+  <p class="word-meaning lang-en">always, constantly</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>सतत, नेहमी</p>
+  <div class="word-usage">
+    <div class="deva">सततं देवीं स्मरामि।</div>
+    <div class="usage-iast">satataṁ devīṁ smarāmi।</div>
+    <div class="usage-meaning lang-en">I remember the Goddess always.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>मी देवीचे सतत स्मरण करतो।</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">अभयद</span>
+    <span class="word-iast">abhayada</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">tatpuruṣa compound (abhaya + da), feminine, accusative singular</span><span class="bl-mr lang-mr">तत्पुरुष समास (abhaya + da), स्त्रीलिंगी, द्वितीया एकवचन</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: अभयदां</span><span class="bl-mr lang-mr">या श्लोकात: अभयदां</span></div>
+  <p class="word-meaning lang-en">giver of fearlessness</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>अभय देणारी</p>
+  <div class="word-usage">
+    <div class="deva">अभयदां देवीं शरणं यामि।</div>
+    <div class="usage-iast">abhayadāṁ devīṁ śaraṇaṁ yāmi।</div>
+    <div class="usage-meaning lang-en">I take refuge in the fearlessness-giving Goddess.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>अभय देणाऱ्या देवीला मी शरण जातो।</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">भक्तनम्रा</span>
+    <span class="word-iast">bhaktanamrā</span>
+  </div>
+  <div><span class="word-grammar">tatpuruṣa compound (bhakta + namrā), feminine, accusative singular</span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: भक्तनम्रां</span><span class="bl-mr lang-mr">या श्लोकात: भक्तनम्रां</span></div>
+  <p class="word-meaning lang-en">bent toward, gracious to, the devoted</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>भक्तांवर कृपाळू</p>
+  <div class="word-usage">
+    <div class="deva">भक्तनम्रा देवी दयां करोति।</div>
+    <div class="usage-iast">bhaktanamrā devī dayāṁ karoti।</div>
+    <div class="usage-meaning lang-en">The devotee-gracious Goddess shows mercy.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>भक्तांवर कृपाळू देवी दया करते।</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">भवानी</span>
+    <span class="word-iast">bhavānī</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">feminine noun, accusative singular</span><span class="bl-mr lang-mr">स्त्रीलिंगी नाम, द्वितीया एकवचन</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: भवानीं</span><span class="bl-mr lang-mr">या श्लोकात: भवानीं</span></div>
+  <p class="word-meaning lang-en">Bhavani (consort of Bhava, Śiva)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>भवानी</p>
+  <div class="word-usage">
+    <div class="deva">भवानीं हृदये धारयामि।</div>
+    <div class="usage-iast">bhavānīṁ hṛdaye dhārayāmi।</div>
+    <div class="usage-meaning lang-en">I hold Bhavani in my heart.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>मी भवानीला हृदयात धारण करतो।</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">श्रीविद्या</span>
+    <span class="word-iast">śrīvidyā</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">feminine noun, accusative singular</span><span class="bl-mr lang-mr">स्त्रीलिंगी नाम, द्वितीया एकवचन</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: श्रीविद्यां</span><span class="bl-mr lang-mr">या श्लोकात: श्रीविद्यां</span></div>
+  <p class="word-meaning lang-en">Shrividya — the Goddess as supreme mantra-wisdom</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>श्रीविद्या — परम मंत्रज्ञानरूप देवी</p>
+  <div class="word-usage">
+    <div class="deva">श्रीविद्यां उपासते साधकाः।</div>
+    <div class="usage-iast">śrīvidyāṁ upāsate sādhakāḥ।</div>
+    <div class="usage-meaning lang-en">Aspirants worship Shrividya.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>साधक श्रीविद्येची उपासना करतात।</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">शान्तमूर्ति</span>
+    <span class="word-iast">śāntamūrti</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">bahuvrīhi compound (śānta + mūrti), feminine, accusative singular</span><span class="bl-mr lang-mr">बहुव्रीही समास (śānta + mūrti), स्त्रीलिंगी, द्वितीया एकवचन</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: शान्तमूर्तिं</span><span class="bl-mr lang-mr">या श्लोकात: शान्तमूर्तिं</span></div>
+  <p class="word-meaning lang-en">peaceful-formed</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>शांतमूर्ती</p>
+  <div class="word-usage">
+    <div class="deva">शान्तमूर्तिं देवं ध्यायामि।</div>
+    <div class="usage-iast">śāntamūrtiṁ devaṁ dhyāyāmi।</div>
+    <div class="usage-meaning lang-en">I meditate on the peaceful-formed Lord.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>शांतमूर्ती देवाचे मी ध्यान करतो।</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">सकलसुरनुत</span>
+    <span class="word-iast">sakalasuranuta</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">tatpuruṣa compound (sakala + sura + nuta), feminine, accusative singular</span><span class="bl-mr lang-mr">तत्पुरुष समास (sakala + sura + nuta), स्त्रीलिंगी, द्वितीया एकवचन</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: सकलसुरनुतां</span><span class="bl-mr lang-mr">या श्लोकात: सकलसुरनुतां</span></div>
+  <p class="word-meaning lang-en">praised by all the gods</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>सर्व देवांकडून स्तुती झालेली</p>
+  <div class="word-usage">
+    <div class="deva">सकलसुरनुतां देवीं स्तौमि।</div>
+    <div class="usage-iast">sakalasuranutāṁ devīṁ staumi।</div>
+    <div class="usage-meaning lang-en">I praise the Goddess lauded by all gods.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>सर्व देवांकडून स्तुती झालेल्या देवीची मी स्तुती करतो।</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">सर्वसम्पत्प्रदात्री</span>
+    <span class="word-iast">sarvasampatpradātrī</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">tatpuruṣa compound, feminine agent noun, accusative singular</span><span class="bl-mr lang-mr">तत्पुरुष समास, स्त्रीलिंगी कर्तृवाचक नाम, द्वितीया एकवचन</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: सर्वसम्पत्प्रदात्रीं</span><span class="bl-mr lang-mr">या श्लोकात: सर्वसम्पत्प्रदात्रीं</span></div>
+  <p class="word-meaning lang-en">bestower of every prosperity (outer and inner)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>सर्व संपत्ती देणारी</p>
+  <div class="word-usage">
+    <div class="deva">सर्वसम्पत्प्रदात्रीं देवीं याचे।</div>
+    <div class="usage-iast">sarvasampatpradātrīṁ devīṁ yāce।</div>
+    <div class="usage-meaning lang-en">I pray to the Goddess who bestows all prosperity.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>सर्व संपत्ती देणाऱ्या देवीकडे मी प्रार्थना करतो।</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">स्थ</span>
+    <span class="word-iast">stha</span>
+  </div>
+  <div><span class="word-grammar">adjectival suffix -stha (&#x27;standing in&#x27;), feminine accusative -sthām</span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: स्थां</span><span class="bl-mr lang-mr">या श्लोकात: स्थां</span></div>
+  <p class="word-meaning lang-en">seated, situated</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>बसलेली, स्थित</p>
+  <div class="word-usage">
+    <div class="deva">सा देवी स्थ इति विशेषणेन स्तूयते।</div>
+    <div class="usage-iast">sā devī stha iti viśeṣaṇena stūyate।</div>
+    <div class="usage-meaning lang-en">The Goddess is praised with the epithet ‘stha’.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>देवीला ‘स्थ’ या विशेषणाने स्तविले जाते।</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">विकसित</span>
+    <span class="word-iast">vikasita</span>
+  </div>
+  <div><span class="word-grammar">past passive participle vikasita (&#x27;blossomed, bright, beaming&#x27;); vi-√kas + kta</span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: विकसित</span><span class="bl-mr lang-mr">या श्लोकात: विकसित</span></div>
+  <p class="word-meaning lang-en">blossomed, beaming</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>विकसित, प्रसन्न</p>
+  <div class="word-usage">
+    <div class="deva">सा देवी विकसित इति विशेषणेन स्तूयते।</div>
+    <div class="usage-iast">sā devī vikasita iti viśeṣaṇena stūyate।</div>
+    <div class="usage-meaning lang-en">The Goddess is praised with the epithet ‘vikasita’.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>देवीला ‘विकसित’ या विशेषणाने स्तविले जाते।</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">वदन</span>
+    <span class="word-iast">vadana</span>
+  </div>
+  <div><span class="word-grammar">neuter noun vadana (&#x27;face, mouth&#x27;); √vad + ana; feminine accusative singular</span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: वदनां</span><span class="bl-mr lang-mr">या श्लोकात: वदनां</span></div>
+  <p class="word-meaning lang-en">face</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>वदन, मुख</p>
+  <div class="word-usage">
+    <div class="deva">‘वदन’ इति शब्दः बहुषु ग्रन्थेषु दृश्यते।</div>
+    <div class="usage-iast">‘vadana’ iti śabdaḥ bahuṣu grantheṣu dṛśyate।</div>
+    <div class="usage-meaning lang-en">The word ‘vadana’ is found in many texts.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>‘वदन’ हा शब्द अनेक ग्रंथांत आढळतो।</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">पत्र</span>
+    <span class="word-iast">patra</span>
+  </div>
+  <div><span class="word-grammar">neuter noun patra (&#x27;leaf, petal; letter&#x27;)</span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: पत्र</span><span class="bl-mr lang-mr">या श्लोकात: पत्र</span></div>
+  <p class="word-meaning lang-en">petal, leaf</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>पाकळी, पान</p>
+  <div class="word-usage">
+    <div class="deva">‘पत्र’ इति शब्दः बहुषु ग्रन्थेषु दृश्यते।</div>
+    <div class="usage-iast">‘patra’ iti śabdaḥ bahuṣu grantheṣu dṛśyate।</div>
+    <div class="usage-meaning lang-en">The word ‘patra’ is found in many texts.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>‘पत्र’ हा शब्द अनेक ग्रंथांत आढळतो।</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">आयत</span>
+    <span class="word-iast">āyata</span>
+  </div>
+  <div><span class="word-grammar">adjective āyata (&#x27;long, extended&#x27;); ā-√yam + kta</span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: आयत</span><span class="bl-mr lang-mr">या श्लोकात: आयत</span></div>
+  <p class="word-meaning lang-en">long, elongated (eyed)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>लांबट (डोळ्यांची)</p>
+  <div class="word-usage">
+    <div class="deva">सा देवी आयत इति विशेषणेन स्तूयते।</div>
+    <div class="usage-iast">sā devī āyata iti viśeṣaṇena stūyate।</div>
+    <div class="usage-meaning lang-en">The Goddess is praised with the epithet ‘āyata’.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>देवीला ‘आयत’ या विशेषणाने स्तविले जाते।</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">अक्षि</span>
+    <span class="word-iast">akṣi</span>
+  </div>
+  <div><span class="word-grammar">neuter noun akṣi (&#x27;eye&#x27;); accusative dual sense in bahuvrīhi, &#x27;eyed&#x27;</span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: अक्षीं</span><span class="bl-mr lang-mr">या श्लोकात: अक्षीं</span></div>
+  <p class="word-meaning lang-en">(tremulous) eyes; -eyed</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>(थरथरणारे) डोळे; डोळे असणारी</p>
+  <div class="word-usage">
+    <div class="deva">‘अक्षि’ इति शब्दः बहुषु ग्रन्थेषु दृश्यते।</div>
+    <div class="usage-iast">‘akṣi’ iti śabdaḥ bahuṣu grantheṣu dṛśyate।</div>
+    <div class="usage-meaning lang-en">The word ‘akṣi’ is found in many texts.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>‘अक्षि’ हा शब्द अनेक ग्रंथांत आढळतो।</div>
+  </div>
+  <div class="word-xref"><span class="bl-en lang-en">Also appears in</span><span class="bl-mr lang-mr">येथेही आढळतो</span> <a href="#verse-lalita-sahasranama-2"><span class="bl-en lang-en">Verse 2</span><span class="bl-mr lang-mr">श्लोक 2</span></a>; first explained there.</div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">आभा</span>
+    <span class="word-iast">ābhā</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">feminine noun ābhā (&#x27;lustre&#x27;); accusative singular</span><span class="bl-mr lang-mr">स्त्रीलिंगी नाम ābhā ('lustre'); द्वितीया एकवचन</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: आभां</span><span class="bl-mr lang-mr">या श्लोकात: आभां</span></div>
+  <p class="word-meaning lang-en">lustre, radiance</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>कांती, तेज</p>
+  <div class="word-usage">
+    <div class="deva">‘आभा’ इति शब्दः बहुषु ग्रन्थेषु दृश्यते।</div>
+    <div class="usage-iast">‘ābhā’ iti śabdaḥ bahuṣu grantheṣu dṛśyate।</div>
+    <div class="usage-meaning lang-en">The word ‘ābhā’ is found in many texts.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>‘आभा’ हा शब्द अनेक ग्रंथांत आढळतो।</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">पीत</span>
+    <span class="word-iast">pīta</span>
+  </div>
+  <div><span class="word-grammar">adjective pīta (&#x27;yellow; drunk&#x27;); √pā + kta</span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: पीत</span><span class="bl-mr lang-mr">या श्लोकात: पीत</span></div>
+  <p class="word-meaning lang-en">yellow</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>पिवळे</p>
+  <div class="word-usage">
+    <div class="deva">सा देवी पीत इति विशेषणेन स्तूयते।</div>
+    <div class="usage-iast">sā devī pīta iti viśeṣaṇena stūyate।</div>
+    <div class="usage-meaning lang-en">The Goddess is praised with the epithet ‘pīta’.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>देवीला ‘पीत’ या विशेषणाने स्तविले जाते।</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">वस्त्र</span>
+    <span class="word-iast">vastra</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">neuter noun vastra (&#x27;garment&#x27;); accusative singular</span><span class="bl-mr lang-mr">नपुंसकलिंगी नाम vastra ('वस्त्र'); द्वितीया एकवचन</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: वस्त्रां</span><span class="bl-mr lang-mr">या श्लोकात: वस्त्रां</span></div>
+  <p class="word-meaning lang-en">garment</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>वस्त्र</p>
+  <div class="word-usage">
+    <div class="deva">‘वस्त्र’ इति शब्दः बहुषु ग्रन्थेषु दृश्यते।</div>
+    <div class="usage-iast">‘vastra’ iti śabdaḥ bahuṣu grantheṣu dṛśyate।</div>
+    <div class="usage-meaning lang-en">The word ‘vastra’ is found in many texts.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>‘वस्त्र’ हा शब्द अनेक ग्रंथांत आढळतो।</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">कर</span>
+    <span class="word-iast">kara</span>
+  </div>
+  <div><span class="word-grammar">masculine noun kara (&#x27;hand; ray; tax&#x27;)</span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: कर</span><span class="bl-mr lang-mr">या श्लोकात: कर</span></div>
+  <p class="word-meaning lang-en">hand</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>हात</p>
+  <div class="word-usage">
+    <div class="deva">‘कर’ इति शब्दः बहुषु ग्रन्थेषु दृश्यते।</div>
+    <div class="usage-iast">‘kara’ iti śabdaḥ bahuṣu grantheṣu dṛśyate।</div>
+    <div class="usage-meaning lang-en">The word ‘kara’ is found in many texts.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>‘कर’ हा शब्द अनेक ग्रंथांत आढळतो।</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">कलित</span>
+    <span class="word-iast">kalita</span>
+  </div>
+  <div><span class="word-grammar">past passive participle kalita (&#x27;held, taken, worn&#x27;); √kal + kta</span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: कलित</span><span class="bl-mr lang-mr">या श्लोकात: कलित</span></div>
+  <p class="word-meaning lang-en">held, worn (in the hand)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>(हातात) धारण केलेली</p>
+  <div class="word-usage">
+    <div class="deva">सा देवी कलित इति विशेषणेन स्तूयते।</div>
+    <div class="usage-iast">sā devī kalita iti viśeṣaṇena stūyate।</div>
+    <div class="usage-meaning lang-en">The Goddess is praised with the epithet ‘kalita’.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>देवीला ‘कलित’ या विशेषणाने स्तविले जाते।</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">पद्म</span>
+    <span class="word-iast">padma</span>
+  </div>
+  <div><span class="word-grammar">neuter noun padma (&#x27;lotus&#x27;); feminine accusative singular</span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: पद्मां</span><span class="bl-mr lang-mr">या श्लोकात: पद्मां</span></div>
+  <p class="word-meaning lang-en">lotus</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>कमळ</p>
+  <div class="word-usage">
+    <div class="deva">‘पद्म’ इति शब्दः बहुषु ग्रन्थेषु दृश्यते।</div>
+    <div class="usage-iast">‘padma’ iti śabdaḥ bahuṣu grantheṣu dṛśyate।</div>
+    <div class="usage-meaning lang-en">The word ‘padma’ is found in many texts.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>‘पद्म’ हा शब्द अनेक ग्रंथांत आढळतो।</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">वर</span>
+    <span class="word-iast">vara</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">adjective vara (&#x27;excellent, best, choicest&#x27;); √vṛ + apa</span><span class="bl-mr lang-mr">विशेषण vara ('उत्कृष्ट, श्रेष्ठ, choicest'); √vṛ + apa</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: वर</span><span class="bl-mr lang-mr">या श्लोकात: वर</span></div>
+  <p class="word-meaning lang-en">excellent, best</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>श्रेष्ठ, वर</p>
+  <div class="word-usage">
+    <div class="deva">सा देवी वर इति विशेषणेन स्तूयते।</div>
+    <div class="usage-iast">sā devī vara iti viśeṣaṇena stūyate।</div>
+    <div class="usage-meaning lang-en">The Goddess is praised with the epithet ‘vara’.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>देवीला ‘वर’ या विशेषणाने स्तविले जाते।</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">अङ्ग</span>
+    <span class="word-iast">aṅga</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">neuter noun aṅga (&#x27;limb&#x27;); compound-final feminine accusative, &#x27;-limbed&#x27;</span><span class="bl-mr lang-mr">नपुंसकलिंगी नाम aṅga ('अवयव'); compound-final स्त्रीलिंगी द्वितीया, '-limbed'</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: अङ्गीम्</span><span class="bl-mr lang-mr">या श्लोकात: अङ्गीम्</span></div>
+  <p class="word-meaning lang-en">limb; (as compound-final) -limbed</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>अवयव; (समासान्ती) अवयव असणारी</p>
+  <div class="word-usage">
+    <div class="deva">‘अङ्ग’ इति शब्दः बहुषु ग्रन्थेषु दृश्यते।</div>
+    <div class="usage-iast">‘aṅga’ iti śabdaḥ bahuṣu grantheṣu dṛśyate।</div>
+    <div class="usage-meaning lang-en">The word ‘aṅga’ is found in many texts.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>‘अङ्ग’ हा शब्द अनेक ग्रंथांत आढळतो।</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">अलङ्कार</span>
+    <span class="word-iast">alaṅkāra</span>
+  </div>
+  <div><span class="word-grammar">masculine noun alaṅkāra (&#x27;ornament, decoration&#x27;); alaṁ-√kṛ + ghañ</span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: अलङ्कार</span><span class="bl-mr lang-mr">या श्लोकात: अलङ्कार</span></div>
+  <p class="word-meaning lang-en">ornament, adornment</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>अलंकार, दागिना</p>
+  <div class="word-usage">
+    <div class="deva">‘अलङ्कार’ इति शब्दः बहुषु ग्रन्थेषु दृश्यते।</div>
+    <div class="usage-iast">‘alaṅkāra’ iti śabdaḥ bahuṣu grantheṣu dṛśyate।</div>
+    <div class="usage-meaning lang-en">The word ‘alaṅkāra’ is found in many texts.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>‘अलङ्कार’ हा शब्द अनेक ग्रंथांत आढळतो।</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">युक्त</span>
+    <span class="word-iast">yukta</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">past passive participle yukta (&#x27;endowed with&#x27;); feminine accusative singular</span><span class="bl-mr lang-mr">भूतकालवाचक कर्मणि कृदंत yukta ('संपन्न सह'); स्त्रीलिंगी द्वितीया एकवचन</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: युक्तां</span><span class="bl-mr lang-mr">या श्लोकात: युक्तां</span></div>
+  <p class="word-meaning lang-en">endowed with</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>युक्त</p>
+  <div class="word-usage">
+    <div class="deva">सा देवी युक्त इति विशेषणेन स्तूयते।</div>
+    <div class="usage-iast">sā devī yukta iti viśeṣaṇena stūyate।</div>
+    <div class="usage-meaning lang-en">The Goddess is praised with the epithet ‘yukta’.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>देवीला ‘युक्त’ या विशेषणाने स्तविले जाते।</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">द</span>
+    <span class="word-iast">da</span>
+  </div>
+  <div><span class="word-grammar">agent suffix -da (&#x27;giver&#x27;), from √dā; feminine accusative -dām</span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: दां</span><span class="bl-mr lang-mr">या श्लोकात: दां</span></div>
+  <p class="word-meaning lang-en">giver, bestower (of fearlessness)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>देणारी (अभय)</p>
+  <div class="word-usage">
+    <div class="deva">भक्ताः द इति देवीं स्तुवन्ति।</div>
+    <div class="usage-iast">bhaktāḥ da iti devīṁ stuvanti।</div>
+    <div class="usage-meaning lang-en">Devotees praise the Goddess as da.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>भक्त द म्हणून देवीची स्तुती करतात।</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">नम्र</span>
+    <span class="word-iast">namra</span>
+  </div>
+  <div><span class="word-grammar">adjective namra (&#x27;bowed, humble, bent&#x27;); √nam + ra; feminine accusative</span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: नम्रां</span><span class="bl-mr lang-mr">या श्लोकात: नम्रां</span></div>
+  <p class="word-meaning lang-en">bowed to (by devotees), humble</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>(भक्तांनी) नमन केलेली</p>
+  <div class="word-usage">
+    <div class="deva">सा देवी नम्र इति विशेषणेन स्तूयते।</div>
+    <div class="usage-iast">sā devī namra iti viśeṣaṇena stūyate।</div>
+    <div class="usage-meaning lang-en">The Goddess is praised with the epithet ‘namra’.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>देवीला ‘नम्र’ या विशेषणाने स्तविले जाते।</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">विद्या</span>
+    <span class="word-iast">vidyā</span>
+  </div>
+  <div><span class="word-grammar">noun, fem. acc. sg. of vidyā (&#x27;sacred lore, knowledge&#x27;)</span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: विद्यां</span><span class="bl-mr lang-mr">या श्लोकात: विद्यां</span></div>
+  <p class="word-meaning lang-en">sacred knowledge; (here) the fifteen-syllabled mantra</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>पवित्र विद्या; (येथे) पंधरा अक्षरांचा मंत्र</p>
+  <div class="word-usage">
+    <div class="deva">‘विद्या’ इति शब्दः बहुषु ग्रन्थेषु दृश्यते।</div>
+    <div class="usage-iast">‘vidyā’ iti śabdaḥ bahuṣu grantheṣu dṛśyate।</div>
+    <div class="usage-meaning lang-en">The word ‘vidyā’ is found in many texts.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>‘विद्या’ हा शब्द अनेक ग्रंथांत आढळतो।</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">शान्त</span>
+    <span class="word-iast">śānta</span>
+  </div>
+  <div><span class="word-grammar">past passive participle śānta (&#x27;peaceful, calm&#x27;); √śam + kta</span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: शान्त</span><span class="bl-mr lang-mr">या श्लोकात: शान्त</span></div>
+  <p class="word-meaning lang-en">peaceful, calm</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>शांत</p>
+  <div class="word-usage">
+    <div class="deva">सा देवी शान्त इति विशेषणेन स्तूयते।</div>
+    <div class="usage-iast">sā devī śānta iti viśeṣaṇena stūyate।</div>
+    <div class="usage-meaning lang-en">The Goddess is praised with the epithet ‘śānta’.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>देवीला ‘शान्त’ या विशेषणाने स्तविले जाते।</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">मूर्ति</span>
+    <span class="word-iast">mūrti</span>
+  </div>
+  <div><span class="word-grammar">feminine noun mūrti (&#x27;form, embodiment, image&#x27;); accusative singular</span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: मूर्तिं</span><span class="bl-mr lang-mr">या श्लोकात: मूर्तिं</span></div>
+  <p class="word-meaning lang-en">form, embodiment</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>मूर्ती, रूप</p>
+  <div class="word-usage">
+    <div class="deva">‘मूर्ति’ इति शब्दः बहुषु ग्रन्थेषु दृश्यते।</div>
+    <div class="usage-iast">‘mūrti’ iti śabdaḥ bahuṣu grantheṣu dṛśyate।</div>
+    <div class="usage-meaning lang-en">The word ‘mūrti’ is found in many texts.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>‘मूर्ति’ हा शब्द अनेक ग्रंथांत आढळतो।</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">नुत</span>
+    <span class="word-iast">nuta</span>
+  </div>
+  <div><span class="word-grammar">past passive participle nuta (&#x27;praised&#x27;); √nu + kta; feminine accusative</span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: नुतां</span><span class="bl-mr lang-mr">या श्लोकात: नुतां</span></div>
+  <p class="word-meaning lang-en">praised (by all gods)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>(सर्व देवांनी) स्तविलेली</p>
+  <div class="word-usage">
+    <div class="deva">सा देवी नुत इति विशेषणेन स्तूयते।</div>
+    <div class="usage-iast">sā devī nuta iti viśeṣaṇena stūyate।</div>
+    <div class="usage-meaning lang-en">The Goddess is praised with the epithet ‘nuta’.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>देवीला ‘नुत’ या विशेषणाने स्तविले जाते।</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">प्रदातृ</span>
+    <span class="word-iast">pradātṛ</span>
+  </div>
+  <div><span class="word-grammar">agent noun pradātṛ (&#x27;bestower, giver&#x27;), from pra-√dā + tṛc; feminine accusative</span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: प्रदात्रीम्</span><span class="bl-mr lang-mr">या श्लोकात: प्रदात्रीम्</span></div>
+  <p class="word-meaning lang-en">bestower (of all riches)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>देणारी (सर्व संपत्ती)</p>
+  <div class="word-usage">
+    <div class="deva">भक्ताः प्रदातृ इति देवीं स्तुवन्ति।</div>
+    <div class="usage-iast">bhaktāḥ pradātṛ iti devīṁ stuvanti।</div>
+    <div class="usage-meaning lang-en">Devotees praise the Goddess as pradātṛ.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>भक्त प्रदातृ म्हणून देवीची स्तुती करतात।</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">ध्यै</span>
+    <span class="word-iast">dhyai</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">verb √dhyai (1st class), optative, 3rd person singular</span><span class="bl-mr lang-mr">क्रियापद √dhyai (पहिला गण), विध्यर्थ, तृतीय पुरुष एकवचन</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: ध्यायेत्</span><span class="bl-mr lang-mr">या श्लोकात: ध्यायेत्</span></div>
+  <p class="word-meaning lang-en">may meditate, should contemplate</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>ध्यान करावे</p>
+  <div class="word-usage">
+    <div class="deva">साधकः देवीं ध्यायेत्।</div>
+    <div class="usage-iast">sādhakaḥ devīṃ dhyāyet.</div>
+    <div class="usage-meaning lang-en">The aspirant should meditate on the Goddess.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>साधकाने देवीचे ध्यान करावे.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">आसन</span>
+    <span class="word-iast">āsana</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">neuter noun; nom./acc. sg.</span><span class="bl-mr lang-mr">नपुंसकलिंगी नाम; प्रथमा/द्वितीया एकवचन</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: आसन</span><span class="bl-mr lang-mr">या श्लोकात: आसन</span></div>
+  <p class="word-meaning lang-en">seat, sitting posture</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>आसन</p>
+  <div class="word-usage">
+    <div class="deva">योगी स्थिरे आसने उपविशति।</div>
+    <div class="usage-iast">yogī sthire āsane upaviśati.</div>
+    <div class="usage-meaning lang-en">The yogi sits in a steady posture.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>योगी स्थिर आसनात बसतो.</div>
+  </div>
+  <div class="word-xref"><span class="bl-en lang-en">Common word · same meaning in every verse.</span><span class="bl-mr lang-mr">सामान्य शब्द · अर्थ प्रत्येक श्लोकात तोच.</span></div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">हेमन्</span>
+    <span class="word-iast">heman</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">neuter noun</span><span class="bl-mr lang-mr">नपुंसकलिंगी नाम</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: हेम</span><span class="bl-mr lang-mr">या श्लोकात: हेम</span></div>
+  <p class="word-meaning lang-en">gold</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>सोने</p>
+  <div class="word-usage">
+    <div class="deva">हेमस्य कान्तिः सर्वान् मोहयति</div>
+    <div class="usage-iast">hemasya kāntiḥ sarvān mohayati</div>
+    <div class="usage-meaning lang-en">The luster of gold deludes everyone.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>सोन्याची कांती सर्वांना मोहित करते.</div>
+  </div>
+  <div class="word-xref"><span class="bl-en lang-en">Common word · same meaning in every verse.</span><span class="bl-mr lang-mr">सामान्य शब्द · अर्थ प्रत्येक श्लोकात तोच.</span></div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">लस्</span>
+    <span class="word-iast">las</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">present active participle (śatṛ) of √las (class 1)</span><span class="bl-mr lang-mr">√las (पहिला गण) चे वर्तमानकालवाचक कर्तरि कृदंत (śatṛ)</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: लसत्</span><span class="bl-mr lang-mr">या श्लोकात: लसत्</span></div>
+  <p class="word-meaning lang-en">shining, gleaming, playing</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>चमकणारा, शोभणारा</p>
+  <div class="word-usage">
+    <div class="deva">लसत् रत्नं कण्ठे शोभते।</div>
+    <div class="usage-iast">lasat ratnaṃ kaṇṭhe śobhate.</div>
+    <div class="usage-meaning lang-en">The gleaming jewel adorns the neck.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>चमकणारे रत्न गळ्यात शोभते.</div>
+  </div>
+  <div class="word-xref"><span class="bl-en lang-en">Common word · same meaning in every verse.</span><span class="bl-mr lang-mr">सामान्य शब्द · अर्थ प्रत्येक श्लोकात तोच.</span></div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">सर्व</span>
+    <span class="word-iast">sarva</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">pronominal adjective</span><span class="bl-mr lang-mr">सर्वनामात्मक विशेषण</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: सर्व</span><span class="bl-mr lang-mr">या श्लोकात: सर्व</span></div>
+  <p class="word-meaning lang-en">all, every; whole</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>सर्व, सगळे; संपूर्ण</p>
+  <div class="word-usage">
+    <div class="deva">सर्वे जनाः सुखिनः भवन्तु।</div>
+    <div class="usage-iast">sarve janāḥ sukhinaḥ bhavantu.</div>
+    <div class="usage-meaning lang-en">May all people be happy.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>सर्व लोक सुखी होवोत.</div>
+  </div>
+  <div class="word-xref"><span class="bl-en lang-en">Common word · same meaning in every verse.</span><span class="bl-mr lang-mr">सामान्य शब्द · अर्थ प्रत्येक श्लोकात तोच.</span></div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">अभय</span>
+    <span class="word-iast">abhaya</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">neuter noun (a-bhaya, &#x27;fear-lessness&#x27;)</span><span class="bl-mr lang-mr">नपुंसकलिंगी नाम (a-bhaya, 'fear-lessness')</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: अभय</span><span class="bl-mr lang-mr">या श्लोकात: अभय</span></div>
+  <p class="word-meaning lang-en">fearlessness, safety</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>अभय</p>
+  <div class="word-usage">
+    <div class="deva">देवो भक्तेभ्योऽभयं ददाति</div>
+    <div class="usage-iast">devo bhaktebhyo&#x27;bhayaṁ dadāti</div>
+    <div class="usage-meaning lang-en">God grants fearlessness to the devotees.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>देव भक्तांना अभय देतो.</div>
+  </div>
+  <div class="word-xref"><span class="bl-en lang-en">Common word · same meaning in every verse.</span><span class="bl-mr lang-mr">सामान्य शब्द · अर्थ प्रत्येक श्लोकात तोच.</span></div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">भक्त</span>
+    <span class="word-iast">bhakta</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">masculine noun (past participle of भज् used as noun)</span><span class="bl-mr lang-mr">पुल्लिंगी नाम (भूतकाळ कृदंत भज् चे वापरलेले म्हणून नाम)</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: भक्त</span><span class="bl-mr lang-mr">या श्लोकात: भक्त</span></div>
+  <p class="word-meaning lang-en">devotee, worshipper</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>भक्त</p>
+  <div class="word-usage">
+    <div class="deva">भक्तः हरिं भजते।</div>
+    <div class="usage-iast">bhaktaḥ hariṃ bhajate.</div>
+    <div class="usage-meaning lang-en">The devotee worships Hari.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>भक्त हरीचे भजन करतो.</div>
+  </div>
+  <div class="word-xref"><span class="bl-en lang-en">Common word · same meaning in every verse.</span><span class="bl-mr lang-mr">सामान्य शब्द · अर्थ प्रत्येक श्लोकात तोच.</span></div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">श्री</span>
+    <span class="word-iast">śrī</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">feminine noun used as honorific prefix</span><span class="bl-mr lang-mr">स्त्रीलिंगी नाम वापरलेले म्हणून आदरार्थी उपसर्ग</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: श्री</span><span class="bl-mr lang-mr">या श्लोकात: श्री</span></div>
+  <p class="word-meaning lang-en">holy, revered, glorious (honorific &#x27;Sri&#x27;)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>पवित्र, पूज्य (मानार्थी &#x27;श्री&#x27;)</p>
+  <div class="word-usage">
+    <div class="deva">श्रीगणेशाय नमः।</div>
+    <div class="usage-iast">śrīgaṇeśāya namaḥ.</div>
+    <div class="usage-meaning lang-en">Salutation to holy Ganesha.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>पवित्र गणेशाला नमस्कार.</div>
+  </div>
+  <div class="word-xref"><span class="bl-en lang-en">Common word · same meaning in every verse.</span><span class="bl-mr lang-mr">सामान्य शब्द · अर्थ प्रत्येक श्लोकात तोच.</span></div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">सकल</span>
+    <span class="word-iast">sakala</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">adjective</span><span class="bl-mr lang-mr">विशेषण</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: सकल</span><span class="bl-mr lang-mr">या श्लोकात: सकल</span></div>
+  <p class="word-meaning lang-en">all, entire, whole</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>सर्व, संपूर्ण</p>
+  <div class="word-usage">
+    <div class="deva">सकलं जगत् ईश्वरमयम्।</div>
+    <div class="usage-iast">sakalaṃ jagat īśvaramayam.</div>
+    <div class="usage-meaning lang-en">The entire world is full of God.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>संपूर्ण जग ईश्वरमय आहे.</div>
+  </div>
+  <div class="word-xref"><span class="bl-en lang-en">Common word · same meaning in every verse.</span><span class="bl-mr lang-mr">सामान्य शब्द · अर्थ प्रत्येक श्लोकात तोच.</span></div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">सुर</span>
+    <span class="word-iast">sura</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">masculine noun</span><span class="bl-mr lang-mr">पुल्लिंगी नाम</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: सुर</span><span class="bl-mr lang-mr">या श्लोकात: सुर</span></div>
+  <p class="word-meaning lang-en">god, deity</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>देव</p>
+  <div class="word-usage">
+    <div class="deva">सुराः अमृतं पिबन्ति।</div>
+    <div class="usage-iast">surāḥ amṛtaṃ pibanti.</div>
+    <div class="usage-meaning lang-en">The gods drink nectar.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>देव अमृत पितात.</div>
+  </div>
+  <div class="word-xref"><span class="bl-en lang-en">Common word · same meaning in every verse.</span><span class="bl-mr lang-mr">सामान्य शब्द · अर्थ प्रत्येक श्लोकात तोच.</span></div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">सम्पद्</span>
+    <span class="word-iast">sampad</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">feminine noun; the form is nominative singular</span><span class="bl-mr lang-mr">स्त्रीलिंगी नाम; रूप आहे प्रथमा एकवचन</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: सम्पत्</span><span class="bl-mr lang-mr">या श्लोकात: सम्पत्</span></div>
+  <p class="word-meaning lang-en">prosperity, success</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>संपत्ती, समृद्धी</p>
+  <div class="word-usage">
+    <div class="deva">सम्पत् धर्मेण वर्धते।</div>
+    <div class="usage-iast">sampad dharmeṇa vardhate.</div>
+    <div class="usage-meaning lang-en">Prosperity grows through righteousness.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>धर्माने संपत्ती वाढते।</div>
+  </div>
+  <div class="word-xref"><span class="bl-en lang-en">Common word · same meaning in every verse.</span><span class="bl-mr lang-mr">सामान्य शब्द · अर्थ प्रत्येक श्लोकात तोच.</span></div>
+</article>
+
+<h2><span class="bl-en lang-en">Spiritual meaning</span><span class="bl-mr lang-mr">आध्यात्मिक अर्थ</span></h2>
+<div class="lang-en"><div class="trans-label">English</div><p>Where the first dhyāna blazed red, this one glows gold — the sattvic, Lakshmi-like face of the same Mother. The meditator is shown that the fierce and the gentle are one: she who slays demons also grants abhaya (fearlessness) constantly. &#x27;Śrīvidyāṁ&#x27; names her directly as the supreme mantra-wisdom; &#x27;sarvasampatpradātrīm&#x27; reminds us that sampat (prosperity) here means every wealth — outer and inner, culminating in liberation. The golden lotus in her hand is the heart made pure enough to hold her.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>पहिले ध्यान लाल रंगात जळत होते, तर हे सुवर्णासारखे चमकते — त्याच मातेचे सात्त्विक, लक्ष्मीसारखे रूप. साधकाला दाखवले जाते की उग्र आणि सौम्य एकच आहेत: जी राक्षसांचा वध करते तीच सतत अभय देते. &#x27;श्रीविद्यां&#x27; म्हणून तिला थेट परम मंत्रज्ञान म्हटले आहे; &#x27;सर्वसम्पत्प्रदात्रीं&#x27; आठवण करून देते की संपत्ती म्हणजे प्रत्येक ऐश्वर्य — बाह्य आणि आंतरिक, मोक्षात परिणत होणारे. तिच्या हातातील सुवर्णकमळ म्हणजे तिला धारण करण्याइतके शुद्ध झालेले हृदय.</p></div>
+
+<h2><span class="bl-en lang-en">Commentaries</span><span class="bl-mr lang-mr">टीका</span></h2>
+<div class="commentary"><div class="src"><span class="bl-en lang-en">Traditional reading</span><span class="bl-mr lang-mr">पारंपरिक अर्थ</span></div><div class="lang-en"><p>This dhyāna is prescribed for the saumya (gentle) upāsanā of Lalitā, often used when the stotra is chanted for śānti and aiśvarya. &#x27;Bhaktanamrām&#x27; — bent toward the bowed devotee — is the key word: unlike the awe-inspiring red form, here she leans down to meet the worshipper. The epithet &#x27;śrīvidyā&#x27; identifies Lalitā with the pañcadaśī mantra itself.</p></div></div><div class="commentary"><div class="src"><span class="bl-en lang-en">Contemplative reading</span><span class="bl-mr lang-mr">चिंतनात्मक वाचन</span></div><div class="lang-en"><p>The verse is a catalogue of completeness — lotus seat, lotus face, lotus eyes, lotus in hand — the meditator&#x27;s world becomes all-lotus, all-purity. When every attribute you contemplate is the same flower, the mind stops wandering between objects and rests in one fragrance. That is the psychology of dhyāna: unity of object producing unity of mind.</p></div></div>
+
+<div class="pagenav"><a href="#verse-lalita-sahasranama-2"><div class="lbl"><span class="bl-en lang-en">← Previous</span><span class="bl-mr lang-mr">← मागील</span></div><div><span class="bl-en lang-en">Verse 2</span><span class="bl-mr lang-mr">श्लोक 2</span></div></a><a class="next" href="#verse-lalita-sahasranama-4"><div class="lbl"><span class="bl-en lang-en">Next →</span><span class="bl-mr lang-mr">पुढील →</span></div><div><span class="bl-en lang-en">Verse 4</span><span class="bl-mr lang-mr">श्लोक 4</span></div></a></div>
+</section>
+<section class="view" id="verse-lalita-sahasranama-4" data-title="Verse 4 — Lalita Sahasranama">
+<div class="topbar">
+  <a class="crumb" href="../index.html"><span class="bl-en lang-en">Library</span><span class="bl-mr lang-mr">ग्रंथालय</span></a><span>&rsaquo;</span>
+  <a class="crumb" href="#stotra-lalita-sahasranama-dhyana"><span class="bl-en lang-en">Lalita Sahasranama</span><span class="bl-mr lang-mr">ललित सहस्रनम</span></a><span>&rsaquo;</span>
+  <span class="here"><span class="bl-en lang-en">Verse 4</span><span class="bl-mr lang-mr">श्लोक 4</span></span>
+</div>
+<h1><span class="bl-en lang-en">Verse 4</span><span class="bl-mr lang-mr">श्लोक 4</span> <span class="meta">of 4</span></h1>
+<div class="verse-block">
+  <div class="deva verse-deva">सकुङ्कुमविलेपनामलिकचुम्बिकस्तूरिकां समन्दहसितेक्षणां सशरचापपाशाङ्कुशाम् ।<br>अशेषजनमोहिनीमरुणमाल्यभूषाम्बरां जपाकुसुमभासुरां जपविधौ स्मरेदम्बिकाम् ॥</div>
+  <div class="verse-iast">sakuṅkumavilepanāmalikacumbikastūrikāṁ samandahasitekṣaṇāṁ saśaracāpapāśāṅkuśām |<br>aśeṣajanamohinīmaruṇamālyabhūṣāmbarāṁ japākusumabhāsurāṁ japavidhau smaredambikām ||</div>
+  <div class="verse-vigraha"><div class="lbl"><span class="bl-en lang-en">सन्धिविग्रह · sandhi-vigraha (word by word)</span><span class="bl-mr lang-mr">सन्धिविग्रह · संधी सोडवून शब्दशः</span></div><div class="deva">स-कुङ्कुम-विलेपनां अलिक-चुम्बि-कस्तूरिकां स-मन्द-हसित-ईक्षणां स-शर-चाप-पाश-अङ्कुशाम् ।<br>अशेष-जन-मोहिनीं अरुण-माल्य-भूषा-अम्बरां जपा-कुसुम-भासुरां जप-विधौ स्मरेत् अम्बिकाम् ॥</div><div class="vig-iast">sa-kuṅkuma-vilepanām alika-cumbi-kastūrikāṁ sa-manda-hasita-īkṣaṇāṁ sa-śara-cāpa-pāśa-aṅkuśām |<br>aśeṣa-jana-mohinīm aruṇa-mālya-bhūṣā-ambarāṁ japā-kusuma-bhāsurāṁ japa-vidhau smaret ambikām ||</div></div>
+  <div class="verse-vigraha"><div class="lbl"><span class="bl-en lang-en">अन्वय · anvaya (prose order)</span><span class="bl-mr lang-mr">अन्वय · गद्य क्रम</span></div><div class="deva">स-कुङ्कुम-विलेपनां अलिक-चुम्बि-कस्तूरिकां स-मन्द-हसित-ईक्षणां स-शर-चाप-पाश-अङ्कुशाम् अशेष-जन-मोहिनीं अरुण-माल्य-भूषा-अम्बरां जपा-कुसुम-भासुरां जप-विधौ स्मरेत् अम्बिकाम् ।</div><div class="vig-iast">sa-kuṅkuma-vilepanāṃ alika-cumbi-kastūrikāṃ sa-manda-hasita-īkṣaṇāṃ sa-śara-cāpa-pāśa-aṅkuśām aśeṣa-jana-mohinīṃ aruṇa-mālya-bhūṣā-ambarāṃ japā-kusuma-bhāsurāṃ japa-vidhau smaret ambikām ।</div></div>
+  <div class="verse-trans"><div class="lang-en"><div class="trans-label">English</div><p>During the rite of japa one should remember Ambika — anointed with saffron paste; her forehead kissed with musk; her glances carrying a gentle smile; bearing arrows, bow, noose and goad; the enchantress of all beings; wearing red garlands, ornaments and garments; radiant as the hibiscus flower.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>कुंकुमाचा लेप लावलेली, कपाळावर कस्तुरीचा टिळा असणारी, मंद हास्यासह पाहणारी, बाण-धनुष्य-पाश-अंकुश धारण करणारी, सर्व लोकांना मोहित करणारी, लाल माळा-अलंकार-वस्त्रे धारण केलेली, जास्वंदीच्या फुलासारखी तेजस्वी अम्बिका — जपाच्या वेळी तिचे स्मरण करावे.</p></div></div>
+</div>
+
+<h2><span class="bl-en lang-en">Word by word</span><span class="bl-mr lang-mr">शब्दार्थ</span></h2>
+
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">सकुङ्कुमविलेपना</span>
+    <span class="word-iast">sakuṅkumavilepanā</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">bahuvrīhi compound (sa + kuṅkuma + vilepanā), feminine, accusative singular</span><span class="bl-mr lang-mr">बहुव्रीही समास (sa + kuṅkuma + vilepanā), स्त्रीलिंगी, द्वितीया एकवचन</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: सकुङ्कुमविलेपनां</span><span class="bl-mr lang-mr">या श्लोकात: सकुङ्कुमविलेपनां</span></div>
+  <p class="word-meaning lang-en">anointed with saffron (kuṅkuma) paste</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>कुंकुमाचा लेप लावलेली</p>
+  <div class="word-usage">
+    <div class="deva">सकुङ्कुमविलेपना देवी सुगन्धिता वर्तते।</div>
+    <div class="usage-iast">sakuṅkumavilepanā devī sugandhitā vartate।</div>
+    <div class="usage-meaning lang-en">The saffron-anointed Goddess is fragrant.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>कुंकुमाचा लेप लावलेली देवी सुगंधित आहे।</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">अलिकचुम्बिकस्तूरिका</span>
+    <span class="word-iast">alikacumbikastūrikā</span>
+  </div>
+  <div><span class="word-grammar">bahuvrīhi compound (alika forehead + cumbita kissed + kastūrikā musk), feminine, accusative singular</span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: अलिकचुम्बिकस्तूरिकां</span><span class="bl-mr lang-mr">या श्लोकात: अलिकचुम्बिकस्तूरिकां</span></div>
+  <p class="word-meaning lang-en">with musk kissing (adorning) her forehead</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>कपाळावर कस्तुरीचा टिळा असणारी</p>
+  <div class="word-usage">
+    <div class="deva">अलिकचुम्बिकस्तूरिकां देवीं वन्दे।</div>
+    <div class="usage-iast">alikacumbikastūrikāṁ devīṁ vande।</div>
+    <div class="usage-meaning lang-en">I salute the Goddess whose forehead bears musk.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>कपाळावर कस्तुरी असणाऱ्या देवीला मी वंदन करतो।</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">समन्दहसितेक्षणा</span>
+    <span class="word-iast">samandahasitekṣaṇā</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">bahuvrīhi compound (sa + manda + hasita + īkṣaṇa), feminine, accusative singular</span><span class="bl-mr lang-mr">बहुव्रीही समास (sa + manda + hasita + īkṣaṇa), स्त्रीलिंगी, द्वितीया एकवचन</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: समन्दहसितेक्षणां</span><span class="bl-mr lang-mr">या श्लोकात: समन्दहसितेक्षणां</span></div>
+  <p class="word-meaning lang-en">whose glances carry a gentle smile</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>मंद हास्यासह पाहणारी</p>
+  <div class="word-usage">
+    <div class="deva">समन्दहसितेक्षणां देवीं पश्यामि।</div>
+    <div class="usage-iast">samandahasitekṣaṇāṁ devīṁ paśyāmi।</div>
+    <div class="usage-meaning lang-en">I behold the Goddess whose glances smile gently.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>मंद हास्यासह पाहणाऱ्या देवीला मी पाहतो।</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">सशरचापपाशाङ्कुशा</span>
+    <span class="word-iast">saśaracāpapāśāṅkuśā</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">bahuvrīhi compound (sa + śara + cāpa + pāśa + aṅkuśa), feminine, accusative singular</span><span class="bl-mr lang-mr">बहुव्रीही समास (sa + śara + cāpa + pāśa + aṅkuśa), स्त्रीलिंगी, द्वितीया एकवचन</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: सशरचापपाशाङ्कुशां</span><span class="bl-mr lang-mr">या श्लोकात: सशरचापपाशाङ्कुशां</span></div>
+  <p class="word-meaning lang-en">bearing arrows, bow, noose and goad</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>बाण-धनुष्य-पाश-अंकुश धारण करणारी</p>
+  <div class="word-usage">
+    <div class="deva">सशरचापपाशाङ्कुशा देवी दुष्टान् निगृह्णाति।</div>
+    <div class="usage-iast">saśaracāpapāśāṅkuśā devī duṣṭān nigṛhṇāti।</div>
+    <div class="usage-meaning lang-en">The Goddess with arrows, bow, noose and goad restrains the wicked.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>बाण-धनुष्य-पाश-अंकुश धारण करणारी देवी दुष्टांना आवरते।</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">अशेषजनमोहिनी</span>
+    <span class="word-iast">aśeṣajanamohinī</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">tatpuruṣa compound, feminine agent noun, accusative singular</span><span class="bl-mr lang-mr">तत्पुरुष समास, स्त्रीलिंगी कर्तृवाचक नाम, द्वितीया एकवचन</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: अशेषजनमोहिनीं</span><span class="bl-mr lang-mr">या श्लोकात: अशेषजनमोहिनीं</span></div>
+  <p class="word-meaning lang-en">enchantress of all beings</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>सर्व लोकांना मोहित करणारी</p>
+  <div class="word-usage">
+    <div class="deva">अशेषजनमोहिनीं देवीं भजामि।</div>
+    <div class="usage-iast">aśeṣajanamohinīṁ devīṁ bhajāmi।</div>
+    <div class="usage-meaning lang-en">I worship the Goddess who enchants all beings.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>सर्व लोकांना मोहित करणाऱ्या देवीची मी भक्ती करतो।</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">अरुणमाल्यभूषाम्बरा</span>
+    <span class="word-iast">aruṇamālyabhūṣāmbarā</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">bahuvrīhi compound (aruṇa + mālya + bhūṣā + ambara), feminine, accusative singular</span><span class="bl-mr lang-mr">बहुव्रीही समास (aruṇa + mālya + bhūṣā + ambara), स्त्रीलिंगी, द्वितीया एकवचन</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: अरुणमाल्यभूषाम्बरां</span><span class="bl-mr lang-mr">या श्लोकात: अरुणमाल्यभूषाम्बरां</span></div>
+  <p class="word-meaning lang-en">wearing red garlands, ornaments and garments</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>लाल माळा, अलंकार आणि वस्त्रे धारण करणारी</p>
+  <div class="word-usage">
+    <div class="deva">अरुणमाल्यभूषाम्बरां देवीं ध्यायामि।</div>
+    <div class="usage-iast">aruṇamālyabhūṣāmbarāṁ devīṁ dhyāyāmi।</div>
+    <div class="usage-meaning lang-en">I meditate on the Goddess in red garlands, ornaments and garments.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>लाल माळा-अलंकार-वस्त्रे धारण केलेल्या देवीचे मी ध्यान करतो।</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">जपाकुसुमभासुरा</span>
+    <span class="word-iast">japākusumabhāsurā</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">bahuvrīhi compound (japā + kusuma + bhāsurā), feminine, accusative singular</span><span class="bl-mr lang-mr">बहुव्रीही समास (japā + kusuma + bhāsurā), स्त्रीलिंगी, द्वितीया एकवचन</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: जपाकुसुमभासुरां</span><span class="bl-mr lang-mr">या श्लोकात: जपाकुसुमभासुरां</span></div>
+  <p class="word-meaning lang-en">radiant like the hibiscus (japā) flower</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>जास्वंदीच्या फुलासारखी तेजस्वी</p>
+  <div class="word-usage">
+    <div class="deva">जपाकुसुमभासुरा देवी अरुणा वर्तते।</div>
+    <div class="usage-iast">japākusumabhāsurā devī aruṇā vartate।</div>
+    <div class="usage-meaning lang-en">The hibiscus-radiant Goddess glows red.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>जास्वंदीच्या फुलासारखी तेजस्वी देवी लाल दिसते।</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">जपविधि</span>
+    <span class="word-iast">japavidhi</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">masculine noun, locative singular</span><span class="bl-mr lang-mr">पुल्लिंगी नाम, सप्तमी एकवचन</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: जपविधौ</span><span class="bl-mr lang-mr">या श्लोकात: जपविधौ</span></div>
+  <p class="word-meaning lang-en">in the rite/practice of japa</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>जपाच्या विधीत</p>
+  <div class="word-usage">
+    <div class="deva">जपविधौ मनः एकाग्रं भवति।</div>
+    <div class="usage-iast">japavidhau manaḥ ekāgraṁ bhavati।</div>
+    <div class="usage-meaning lang-en">In the practice of japa the mind becomes one-pointed.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>जपाच्या विधीत मन एकाग्र होते।</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">स्मृ</span>
+    <span class="word-iast">smṛ</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">verb √smṛ (1st class), optative, 3rd person singular</span><span class="bl-mr lang-mr">क्रियापद √smṛ (पहिला गण), विध्यर्थ, तृतीय पुरुष एकवचन</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: स्मरेत्</span><span class="bl-mr lang-mr">या श्लोकात: स्मरेत्</span></div>
+  <p class="word-meaning lang-en">one should remember, meditate upon</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>स्मरण करावे</p>
+  <div class="word-usage">
+    <div class="deva">भक्तः हृदये देवीं स्मरेत्।</div>
+    <div class="usage-iast">bhaktaḥ hṛdaye devīṁ smaret।</div>
+    <div class="usage-meaning lang-en">The devotee should remember the Goddess in the heart.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>भक्ताने हृदयात देवीचे स्मरण करावे।</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">अम्बिका</span>
+    <span class="word-iast">ambikā</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">feminine noun, accusative singular</span><span class="bl-mr lang-mr">स्त्रीलिंगी नाम, द्वितीया एकवचन</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: अम्बिकां</span><span class="bl-mr lang-mr">या श्लोकात: अम्बिकां</span></div>
+  <p class="word-meaning lang-en">Ambika, the Mother</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>अम्बिका — जगन्माता</p>
+  <div class="word-usage">
+    <div class="deva">जपविधौ अम्बिकां स्मरेदिति शास्त्रम्।</div>
+    <div class="usage-iast">japavidhau ambikāṁ smared iti śāstram।</div>
+    <div class="usage-meaning lang-en">&#x27;One should remember Ambika in japa&#x27; — so teaches the tradition.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>जपात अम्बिकेचे स्मरण करावे असे शास्त्र सांगते।</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">कुङ्कुम</span>
+    <span class="word-iast">kuṅkuma</span>
+  </div>
+  <div><span class="word-grammar">neuter noun kuṅkuma (&#x27;saffron, kumkum powder&#x27;)</span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: कुङ्कुम</span><span class="bl-mr lang-mr">या श्लोकात: कुङ्कुम</span></div>
+  <p class="word-meaning lang-en">saffron, kumkum</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>कुंकू, केशर</p>
+  <div class="word-usage">
+    <div class="deva">‘कुङ्कुम’ इति शब्दः बहुषु ग्रन्थेषु दृश्यते।</div>
+    <div class="usage-iast">‘kuṅkuma’ iti śabdaḥ bahuṣu grantheṣu dṛśyate।</div>
+    <div class="usage-meaning lang-en">The word ‘kuṅkuma’ is found in many texts.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>‘कुङ्कुम’ हा शब्द अनेक ग्रंथांत आढळतो।</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">विलेपन</span>
+    <span class="word-iast">vilepana</span>
+  </div>
+  <div><span class="word-grammar">neuter noun vilepana (&#x27;unguent, anointing&#x27;); vi-√lip + ana; accusative singular</span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: विलेपनां</span><span class="bl-mr lang-mr">या श्लोकात: विलेपनां</span></div>
+  <p class="word-meaning lang-en">anointment</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>लेप</p>
+  <div class="word-usage">
+    <div class="deva">‘विलेपन’ इति शब्दः बहुषु ग्रन्थेषु दृश्यते।</div>
+    <div class="usage-iast">‘vilepana’ iti śabdaḥ bahuṣu grantheṣu dṛśyate।</div>
+    <div class="usage-meaning lang-en">The word ‘vilepana’ is found in many texts.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>‘विलेपन’ हा शब्द अनेक ग्रंथांत आढळतो।</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">अलिक</span>
+    <span class="word-iast">alika</span>
+  </div>
+  <div><span class="word-grammar">neuter noun alika (&#x27;forehead&#x27;)</span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: अलिक</span><span class="bl-mr lang-mr">या श्लोकात: अलिक</span></div>
+  <p class="word-meaning lang-en">forehead</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>कपाळ</p>
+  <div class="word-usage">
+    <div class="deva">‘अलिक’ इति शब्दः बहुषु ग्रन्थेषु दृश्यते।</div>
+    <div class="usage-iast">‘alika’ iti śabdaḥ bahuṣu grantheṣu dṛśyate।</div>
+    <div class="usage-meaning lang-en">The word ‘alika’ is found in many texts.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>‘अलिक’ हा शब्द अनेक ग्रंथांत आढळतो।</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">चुम्बिन्</span>
+    <span class="word-iast">cumbin</span>
+  </div>
+  <div><span class="word-grammar">adjective cumbin (&#x27;kissing, touching&#x27;); √cumb + ṇini</span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: चुम्बि</span><span class="bl-mr lang-mr">या श्लोकात: चुम्बि</span></div>
+  <p class="word-meaning lang-en">kissing, touching (the forehead)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>(कपाळाचे) चुंबन घेणारी</p>
+  <div class="word-usage">
+    <div class="deva">सा देवी चुम्बिन् इति विशेषणेन स्तूयते।</div>
+    <div class="usage-iast">sā devī cumbin iti viśeṣaṇena stūyate।</div>
+    <div class="usage-meaning lang-en">The Goddess is praised with the epithet ‘cumbin’.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>देवीला ‘चुम्बिन्’ या विशेषणाने स्तविले जाते।</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">कस्तूरिका</span>
+    <span class="word-iast">kastūrikā</span>
+  </div>
+  <div><span class="word-grammar">feminine noun kastūrikā (&#x27;musk&#x27;); accusative singular</span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: कस्तूरिकां</span><span class="bl-mr lang-mr">या श्लोकात: कस्तूरिकां</span></div>
+  <p class="word-meaning lang-en">musk</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>कस्तुरी</p>
+  <div class="word-usage">
+    <div class="deva">‘कस्तूरिका’ इति शब्दः बहुषु ग्रन्थेषु दृश्यते।</div>
+    <div class="usage-iast">‘kastūrikā’ iti śabdaḥ bahuṣu grantheṣu dṛśyate।</div>
+    <div class="usage-meaning lang-en">The word ‘kastūrikā’ is found in many texts.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>‘कस्तूरिका’ हा शब्द अनेक ग्रंथांत आढळतो।</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">हसित</span>
+    <span class="word-iast">hasita</span>
+  </div>
+  <div><span class="word-grammar">neuter noun hasita (&#x27;smile, laughter&#x27;); √has + kta</span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: हसित</span><span class="bl-mr lang-mr">या श्लोकात: हसित</span></div>
+  <p class="word-meaning lang-en">smile</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>हास्य</p>
+  <div class="word-usage">
+    <div class="deva">‘हसित’ इति शब्दः बहुषु ग्रन्थेषु दृश्यते।</div>
+    <div class="usage-iast">‘hasita’ iti śabdaḥ bahuṣu grantheṣu dṛśyate।</div>
+    <div class="usage-meaning lang-en">The word ‘hasita’ is found in many texts.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>‘हसित’ हा शब्द अनेक ग्रंथांत आढळतो।</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">ईक्षण</span>
+    <span class="word-iast">īkṣaṇa</span>
+  </div>
+  <div><span class="word-grammar">neuter noun īkṣaṇa (&#x27;eye, glance, seeing&#x27;); √īkṣ + ana; accusative plural</span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: ईक्षणां</span><span class="bl-mr lang-mr">या श्लोकात: ईक्षणां</span></div>
+  <p class="word-meaning lang-en">eyes, glances</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>डोळे, दृष्टी</p>
+  <div class="word-usage">
+    <div class="deva">‘ईक्षण’ इति शब्दः बहुषु ग्रन्थेषु दृश्यते।</div>
+    <div class="usage-iast">‘īkṣaṇa’ iti śabdaḥ bahuṣu grantheṣu dṛśyate।</div>
+    <div class="usage-meaning lang-en">The word ‘īkṣaṇa’ is found in many texts.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>‘ईक्षण’ हा शब्द अनेक ग्रंथांत आढळतो।</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">चाप</span>
+    <span class="word-iast">cāpa</span>
+  </div>
+  <div><span class="word-grammar">masculine/neuter noun cāpa (&#x27;bow&#x27;)</span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: चाप</span><span class="bl-mr lang-mr">या श्लोकात: चाप</span></div>
+  <p class="word-meaning lang-en">bow</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>धनुष्य</p>
+  <div class="word-usage">
+    <div class="deva">‘चाप’ इति शब्दः बहुषु ग्रन्थेषु दृश्यते।</div>
+    <div class="usage-iast">‘cāpa’ iti śabdaḥ bahuṣu grantheṣu dṛśyate।</div>
+    <div class="usage-meaning lang-en">The word ‘cāpa’ is found in many texts.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>‘चाप’ हा शब्द अनेक ग्रंथांत आढळतो।</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">अङ्कुश</span>
+    <span class="word-iast">aṅkuśa</span>
+  </div>
+  <div><span class="word-grammar">masculine noun aṅkuśa (&#x27;goad, elephant-hook&#x27;); accusative singular feminine agreement (one of Her four emblems)</span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: अङ्कुशाम्</span><span class="bl-mr lang-mr">या श्लोकात: अङ्कुशाम्</span></div>
+  <p class="word-meaning lang-en">goad, elephant-hook</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>अंकुश</p>
+  <div class="word-usage">
+    <div class="deva">‘अङ्कुश’ इति शब्दः बहुषु ग्रन्थेषु दृश्यते।</div>
+    <div class="usage-iast">‘aṅkuśa’ iti śabdaḥ bahuṣu grantheṣu dṛśyate।</div>
+    <div class="usage-meaning lang-en">The word ‘aṅkuśa’ is found in many texts.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>‘अङ्कुश’ हा शब्द अनेक ग्रंथांत आढळतो।</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">मोहिनी</span>
+    <span class="word-iast">mohinī</span>
+  </div>
+  <div><span class="word-grammar">feminine noun mohinī (&#x27;enchantress&#x27;); √muh (caus.) + ini; accusative singular</span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: मोहिनीं</span><span class="bl-mr lang-mr">या श्लोकात: मोहिनीं</span></div>
+  <p class="word-meaning lang-en">enchantress (of all people)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>मोहिनी (सर्व जनांची)</p>
+  <div class="word-usage">
+    <div class="deva">भक्ताः मोहिनी इति देवीं स्तुवन्ति।</div>
+    <div class="usage-iast">bhaktāḥ mohinī iti devīṁ stuvanti।</div>
+    <div class="usage-meaning lang-en">Devotees praise the Goddess as mohinī.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>भक्त मोहिनी म्हणून देवीची स्तुती करतात।</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">माल्य</span>
+    <span class="word-iast">mālya</span>
+  </div>
+  <div><span class="word-grammar">neuter noun mālya (&#x27;garland, wreath&#x27;)</span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: माल्य</span><span class="bl-mr lang-mr">या श्लोकात: माल्य</span></div>
+  <p class="word-meaning lang-en">garland</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>माळ, हार</p>
+  <div class="word-usage">
+    <div class="deva">‘माल्य’ इति शब्दः बहुषु ग्रन्थेषु दृश्यते।</div>
+    <div class="usage-iast">‘mālya’ iti śabdaḥ bahuṣu grantheṣu dṛśyate।</div>
+    <div class="usage-meaning lang-en">The word ‘mālya’ is found in many texts.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>‘माल्य’ हा शब्द अनेक ग्रंथांत आढळतो।</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">अम्बर</span>
+    <span class="word-iast">ambara</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">neuter noun ambara (&#x27;garment; sky&#x27;); accusative singular</span><span class="bl-mr lang-mr">नपुंसकलिंगी नाम ambara ('वस्त्र; आकाश'); द्वितीया एकवचन</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: अम्बरां</span><span class="bl-mr lang-mr">या श्लोकात: अम्बरां</span></div>
+  <p class="word-meaning lang-en">garment, raiment</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>वस्त्र</p>
+  <div class="word-usage">
+    <div class="deva">‘अम्बर’ इति शब्दः बहुषु ग्रन्थेषु दृश्यते।</div>
+    <div class="usage-iast">‘ambara’ iti śabdaḥ bahuṣu grantheṣu dṛśyate।</div>
+    <div class="usage-meaning lang-en">The word ‘ambara’ is found in many texts.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>‘अम्बर’ हा शब्द अनेक ग्रंथांत आढळतो।</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">जपा</span>
+    <span class="word-iast">japā</span>
+  </div>
+  <div><span class="word-grammar">feminine noun japā (&#x27;china-rose, hibiscus&#x27;)</span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: जपा</span><span class="bl-mr lang-mr">या श्लोकात: जपा</span></div>
+  <p class="word-meaning lang-en">china-rose flower</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>जास्वंदीचे फूल</p>
+  <div class="word-usage">
+    <div class="deva">‘जपा’ इति शब्दः बहुषु ग्रन्थेषु दृश्यते।</div>
+    <div class="usage-iast">‘japā’ iti śabdaḥ bahuṣu grantheṣu dṛśyate।</div>
+    <div class="usage-meaning lang-en">The word ‘japā’ is found in many texts.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>‘जपा’ हा शब्द अनेक ग्रंथांत आढळतो।</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">भासुर</span>
+    <span class="word-iast">bhāsura</span>
+  </div>
+  <div><span class="word-grammar">adjective bhāsura (&#x27;radiant&#x27;); feminine accusative singular</span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: भासुरां</span><span class="bl-mr lang-mr">या श्लोकात: भासुरां</span></div>
+  <p class="word-meaning lang-en">radiant</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>तेजस्वी</p>
+  <div class="word-usage">
+    <div class="deva">सा देवी भासुर इति विशेषणेन स्तूयते।</div>
+    <div class="usage-iast">sā devī bhāsura iti viśeṣaṇena stūyate।</div>
+    <div class="usage-meaning lang-en">The Goddess is praised with the epithet ‘bhāsura’.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>देवीला ‘भासुर’ या विशेषणाने स्तविले जाते।</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">जप</span>
+    <span class="word-iast">japa</span>
+  </div>
+  <div><span class="word-grammar">masculine noun japa (&#x27;muttered prayer, japa&#x27;); √jap + ghañ</span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: जप</span><span class="bl-mr lang-mr">या श्लोकात: जप</span></div>
+  <p class="word-meaning lang-en">muttered prayer, japa</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>जप</p>
+  <div class="word-usage">
+    <div class="deva">‘जप’ इति शब्दः बहुषु ग्रन्थेषु दृश्यते।</div>
+    <div class="usage-iast">‘japa’ iti śabdaḥ bahuṣu grantheṣu dṛśyate।</div>
+    <div class="usage-meaning lang-en">The word ‘japa’ is found in many texts.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>‘जप’ हा शब्द अनेक ग्रंथांत आढळतो।</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">विधि</span>
+    <span class="word-iast">vidhi</span>
+  </div>
+  <div><span class="word-grammar">masculine noun vidhi (&#x27;rite, rule, ordinance&#x27;); locative singular</span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: विधौ</span><span class="bl-mr lang-mr">या श्लोकात: विधौ</span></div>
+  <p class="word-meaning lang-en">in the rite</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>विधीत</p>
+  <div class="word-usage">
+    <div class="deva">‘विधि’ इति शब्दः बहुषु ग्रन्थेषु दृश्यते।</div>
+    <div class="usage-iast">‘vidhi’ iti śabdaḥ bahuṣu grantheṣu dṛśyate।</div>
+    <div class="usage-meaning lang-en">The word ‘vidhi’ is found in many texts.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>‘विधि’ हा शब्द अनेक ग्रंथांत आढळतो।</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">अम्बिका</span>
+    <span class="word-iast">ambikā</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">proper noun (divine name), feminine, accusative singular</span><span class="bl-mr lang-mr">विशेषनाम (दिव्य नाव), स्त्रीलिंगी, द्वितीया एकवचन</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: अम्बिकाम्</span><span class="bl-mr lang-mr">या श्लोकात: अम्बिकाम्</span></div>
+  <p class="word-meaning lang-en">Ambikā, the Divine Mother (object of meditation)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>अंबिकेला (ध्यानाचा विषय)</p>
+  <div class="word-usage">
+    <div class="deva">अहं अम्बिकां नमामि।</div>
+    <div class="usage-iast">ahaṃ ambikāṃ namāmi.</div>
+    <div class="usage-meaning lang-en">I bow to Ambikā.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>मी अंबिकेला नमन करतो.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">तत्</span>
+    <span class="word-iast">tat</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">demonstrative pronoun तद्: तत् (nom./acc. neut. sg.), तम् (acc. masc. sg.), ताम् (acc. fem. sg.), सः/सा/स (nom. masc./fem.), तस्मै (dat. sg.), तस्य (gen. sg.), तेन (instr. sg.)</span><span class="bl-mr lang-mr">दर्शक सर्वनाम तद्: तत् (प्रथमा/द्वितीया नपुंसकलिंगी एकवचन), तम् (द्वितीया पुल्लिंगी एकवचन), ताम् (द्वितीया स्त्रीलिंगी एकवचन), सः/सा/स (प्रथमा पुल्लिंगी/स्त्रीलिंगी), तस्मै (चतुर्थी एकवचन), तस्य (षष्ठी एकवचन), तेन (तृतीया एकवचन)</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: स</span><span class="bl-mr lang-mr">या श्लोकात: स</span></div>
+  <p class="word-meaning lang-en">that; he, she, it</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>ते; तो, ती, ते</p>
+  <div class="word-usage">
+    <div class="deva">तत् सत्यम् अस्ति।</div>
+    <div class="usage-iast">tat satyam asti.</div>
+    <div class="usage-meaning lang-en">That is true.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>ते सत्य आहे.</div>
+  </div>
+  <div class="word-xref"><span class="bl-en lang-en">Common word · same meaning in every verse.</span><span class="bl-mr lang-mr">सामान्य शब्द · अर्थ प्रत्येक श्लोकात तोच.</span></div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">मन्द</span>
+    <span class="word-iast">manda</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">Adjective</span><span class="bl-mr lang-mr">विशेषण</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: मन्द</span><span class="bl-mr lang-mr">या श्लोकात: मन्द</span></div>
+  <p class="word-meaning lang-en">slow, gentle; dull</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>मंद, हळू; मंदबुद्धी</p>
+  <div class="word-usage">
+    <div class="deva">मन्दं मन्दं वाति वायुः।</div>
+    <div class="usage-iast">mandaṃ mandaṃ vāti vāyuḥ.</div>
+    <div class="usage-meaning lang-en">The wind blows gently.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>वारा हळूहळू वाहतो.</div>
+  </div>
+  <div class="word-xref"><span class="bl-en lang-en">Common word · same meaning in every verse.</span><span class="bl-mr lang-mr">सामान्य शब्द · अर्थ प्रत्येक श्लोकात तोच.</span></div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">शर</span>
+    <span class="word-iast">śara</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">Masculine noun</span><span class="bl-mr lang-mr">पुल्लिंगी नाम</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: शर</span><span class="bl-mr lang-mr">या श्लोकात: शर</span></div>
+  <p class="word-meaning lang-en">arrow</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>बाण</p>
+  <div class="word-usage">
+    <div class="deva">धनुर्धरः शरं मुञ्चति।</div>
+    <div class="usage-iast">dhanurdharaḥ śaraṃ muñcati.</div>
+    <div class="usage-meaning lang-en">The archer releases the arrow.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>धनुर्धारी बाण सोडतो.</div>
+  </div>
+  <div class="word-xref"><span class="bl-en lang-en">Common word · same meaning in every verse.</span><span class="bl-mr lang-mr">सामान्य शब्द · अर्थ प्रत्येक श्लोकात तोच.</span></div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">पाश</span>
+    <span class="word-iast">pāśa</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">masculine noun; nom. sg.</span><span class="bl-mr lang-mr">पुल्लिंगी नाम; प्रथमा एकवचन</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: पाश</span><span class="bl-mr lang-mr">या श्लोकात: पाश</span></div>
+  <p class="word-meaning lang-en">noose, bond, snare</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>पाश, बंधन</p>
+  <div class="word-usage">
+    <div class="deva">वरुणः पाशं धारयति।</div>
+    <div class="usage-iast">varuṇaḥ pāśaṃ dhārayati.</div>
+    <div class="usage-meaning lang-en">Varuna bears the noose.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>वरुण पाश धारण करतो.</div>
+  </div>
+  <div class="word-xref"><span class="bl-en lang-en">Common word · same meaning in every verse.</span><span class="bl-mr lang-mr">सामान्य शब्द · अर्थ प्रत्येक श्लोकात तोच.</span></div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">अशेष</span>
+    <span class="word-iast">aśeṣa</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">adjective (न + शेष)</span><span class="bl-mr lang-mr">विशेषण (न + शेष)</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: अशेष</span><span class="bl-mr lang-mr">या श्लोकात: अशेष</span></div>
+  <p class="word-meaning lang-en">entire, whole, complete; without remainder</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>संपूर्ण, अशेष</p>
+  <div class="word-usage">
+    <div class="deva">अशेषं जगत् ईश्वरस्य विभूतिः।</div>
+    <div class="usage-iast">aśeṣaṁ jagat īśvarasya vibhūtiḥ.</div>
+    <div class="usage-meaning lang-en">The entire world is the glory of God.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>संपूर्ण जग हे ईश्वराचे वैभव आहे.</div>
+  </div>
+  <div class="word-xref"><span class="bl-en lang-en">Common word · same meaning in every verse.</span><span class="bl-mr lang-mr">सामान्य शब्द · अर्थ प्रत्येक श्लोकात तोच.</span></div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">जन</span>
+    <span class="word-iast">jana</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">masculine noun (√जन्)</span><span class="bl-mr lang-mr">पुल्लिंगी नाम (√जन्)</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: जन</span><span class="bl-mr lang-mr">या श्लोकात: जन</span></div>
+  <p class="word-meaning lang-en">person, man; people</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>माणूस; लोक</p>
+  <div class="word-usage">
+    <div class="deva">सज्जनः सर्वेषां हितं चिन्तयति।</div>
+    <div class="usage-iast">sajjanaḥ sarveṣāṁ hitaṁ cintayati.</div>
+    <div class="usage-meaning lang-en">A good person thinks of everyone&#x27;s welfare.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>सज्जन सर्वांच्या हिताचा विचार करतो.</div>
+  </div>
+  <div class="word-xref"><span class="bl-en lang-en">Common word · same meaning in every verse.</span><span class="bl-mr lang-mr">सामान्य शब्द · अर्थ प्रत्येक श्लोकात तोच.</span></div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">अरुण</span>
+    <span class="word-iast">aruṇa</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">adjective / masculine noun</span><span class="bl-mr lang-mr">विशेषण / पुल्लिंगी नाम</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: अरुण</span><span class="bl-mr lang-mr">या श्लोकात: अरुण</span></div>
+  <p class="word-meaning lang-en">reddish, rosy, dawn-red; the dawn</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>तांबूस, अरुण</p>
+  <div class="word-usage">
+    <div class="deva">अरुणं गगनं प्रभाते शोभते</div>
+    <div class="usage-iast">aruṇaṁ gaganaṁ prabhāte śobhate</div>
+    <div class="usage-meaning lang-en">The reddish sky shines beautifully at dawn.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>पहाटे तांबूस आकाश शोभते.</div>
+  </div>
+  <div class="word-xref"><span class="bl-en lang-en">Common word · same meaning in every verse.</span><span class="bl-mr lang-mr">सामान्य शब्द · अर्थ प्रत्येक श्लोकात तोच.</span></div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">भूषा</span>
+    <span class="word-iast">bhūṣā</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">feminine noun</span><span class="bl-mr lang-mr">स्त्रीलिंगी नाम</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: भूषा</span><span class="bl-mr lang-mr">या श्लोकात: भूषा</span></div>
+  <p class="word-meaning lang-en">ornament, adornment</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>दागिना, अलंकार</p>
+  <div class="word-usage">
+    <div class="deva">भूषा शरीरं शोभयति।</div>
+    <div class="usage-iast">bhūṣā śarīraṃ śobhayati.</div>
+    <div class="usage-meaning lang-en">An ornament beautifies the body.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>दागिना शरीराला शोभवतो।</div>
+  </div>
+  <div class="word-xref"><span class="bl-en lang-en">Common word · same meaning in every verse.</span><span class="bl-mr lang-mr">सामान्य शब्द · अर्थ प्रत्येक श्लोकात तोच.</span></div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">कुसुम</span>
+    <span class="word-iast">kusuma</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">neuter noun</span><span class="bl-mr lang-mr">नपुंसकलिंगी नाम</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: कुसुम</span><span class="bl-mr lang-mr">या श्लोकात: कुसुम</span></div>
+  <p class="word-meaning lang-en">flower</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>फूल</p>
+  <div class="word-usage">
+    <div class="deva">कुसुमं देवाय अर्पय।</div>
+    <div class="usage-iast">kusumaṃ devāyārpaya.</div>
+    <div class="usage-meaning lang-en">Offer a flower to the god.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>देवाला फूल अर्पण कर।</div>
+  </div>
+  <div class="word-xref"><span class="bl-en lang-en">Common word · same meaning in every verse.</span><span class="bl-mr lang-mr">सामान्य शब्द · अर्थ प्रत्येक श्लोकात तोच.</span></div>
+</article>
+
+<h2><span class="bl-en lang-en">Spiritual meaning</span><span class="bl-mr lang-mr">आध्यात्मिक अर्थ</span></h2>
+<div class="lang-en"><div class="trans-label">English</div><p>This fourth dhyāna is explicitly tied to practice: &#x27;japavidhau smaret&#x27; — remember her while doing japa. The meditator is given the most intimate, sensory image of all: saffron on her skin, musk on her brow, a half-smile in her glance, red everywhere like the hibiscus. The teaching is practical: japa is not mechanical repetition; each round of the mālā should be accompanied by this living picture, so that mantra and form fuse and the mind has nowhere else to go.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>हे चौथे ध्यान थेट साधनेशी जोडलेले आहे — &#x27;जपविधौ स्मरेत्&#x27; — जप करताना तिचे स्मरण करावे. साधकाला सर्वांत जवळचे, इंद्रियगोचर चित्र दिले आहे: त्वचेवर कुंकुम, कपाळावर कस्तुरी, दृष्टीत मंद हास्य, जास्वंदीसारखा सर्वत्र लाल रंग. शिकवण व्यावहारिक आहे: जप म्हणजे यांत्रिक पुनरावृत्ती नव्हे; माळेच्या प्रत्येक फेरीबरोबर हे सजीव चित्र असावे, जेणेकरून मंत्र आणि रूप एकरूप होतील आणि मनाला दुसरीकडे जायला जागाच उरणार नाही.</p></div>
+
+<h2><span class="bl-en lang-en">Commentaries</span><span class="bl-mr lang-mr">टीका</span></h2>
+<div class="commentary"><div class="src"><span class="bl-en lang-en">Traditional reading</span><span class="bl-mr lang-mr">पारंपरिक अर्थ</span></div><div class="lang-en"><p>The ācāryas prescribe this dhyāna specifically for japa-kāla: the upāsaka visualizes Ambikā in these exact colours and ornaments while turning the beads. &#x27;Japākusumabhāsurām&#x27; — radiant as the hibiscus — is the signature image; the deep red flower is offered to Devī precisely because it mirrors her own radiance. The musk (kastūrikā) on the brow marks the ājñā region, seat of concentration.</p></div></div><div class="commentary"><div class="src"><span class="bl-en lang-en">Contemplative reading</span><span class="bl-mr lang-mr">चिंतनात्मक वाचन</span></div><div class="lang-en"><p>Note the deliberate sensuality — scent, colour, the half-smile. The tradition refuses to let meditation become abstract; it anchors the formless in the senses so the mind, which lives through the senses, has something true to hold. When the eyes close for japa, the inner eye is given red, fragrance and a smile — and abstraction takes care of itself.</p></div></div>
+
+<div class="pagenav"><a href="#verse-lalita-sahasranama-3"><div class="lbl"><span class="bl-en lang-en">← Previous</span><span class="bl-mr lang-mr">← मागील</span></div><div><span class="bl-en lang-en">Verse 3</span><span class="bl-mr lang-mr">श्लोक 3</span></div></a><a class="next" href="#stotra-lalita-sahasranama-dhyana"><div class="lbl"><span class="bl-en lang-en">Next →</span><span class="bl-mr lang-mr">पुढील →</span></div><div><span class="bl-en lang-en">Index</span><span class="bl-mr lang-mr">सूची</span></div></a></div>
+</section>
+<div class="jayjay end deva">॥ श्रीगुरुभ्यो नमः ॥</div>
+<div class="footer"><span class="bl-en lang-en">Sanskrit Stotras · a local library — works offline, no internet needed.</span><span class="bl-mr lang-mr">संस्कृत स्तोत्रे · स्थानिक ग्रंथालय — ऑफलाइन चालते, इंटरनेट लागत नाही.</span></div>
+</div>
+
+<script>
+(function(){
+  var LANG_KEY = 'stotra-lang';
+  function applyLang(l){
+    document.body.setAttribute('data-lang', l);
+    var btns = document.querySelectorAll('[data-setlang]');
+    for(var i = 0; i < btns.length; i++)
+      btns[i].classList.toggle('on', btns[i].getAttribute('data-setlang') === l);
+    try { localStorage.setItem(LANG_KEY, l); } catch(e) {}
+  }
+  var initLang = 'both';
+  try { initLang = localStorage.getItem(LANG_KEY) || 'both'; } catch(e) {}
+  applyLang(initLang);
+  document.addEventListener('click', function(e){
+    var b = e.target.closest ? e.target.closest('[data-setlang]') : null;
+    if(b) applyLang(b.getAttribute('data-setlang'));
+  });
+  function route(){
+    var h = location.hash || '';
+    var m, el = null;
+    if((m = h.match(/^#verse-([A-Za-z0-9-]+)-([0-9]+)$/))){
+      el = document.getElementById('verse-' + m[1] + '-' + m[2]);
+    } else if((m = h.match(/^#stotra-([A-Za-z0-9-]+)$/))){
+      el = document.getElementById('stotra-' + m[1]);
+    }
+    if(!el) el = document.querySelector('.view.active') || document.querySelector('.view');
+    var views = document.querySelectorAll('.view');
+    for(var i = 0; i < views.length; i++) views[i].classList.remove('active');
+    if(el){
+      el.classList.add('active');
+      document.title = el.getAttribute('data-title') || 'Sanskrit Stotras';
+    }
+    window.scrollTo(0, 0);
+  }
+  window.addEventListener('hashchange', route);
+  route();
+  var notes = document.querySelectorAll('textarea[data-notes]');
+  for(var i = 0; i < notes.length; i++)(function(ta){
+    var key = 'stotra-notes|' + ta.getAttribute('data-notes');
+    try { ta.value = localStorage.getItem(key) || ''; } catch(e) {}
+    var saved = ta.parentElement.querySelector('.notes-saved');
+    ta.addEventListener('input', function(){
+      try { localStorage.setItem(key, ta.value); } catch(e) {}
+      if(saved){ saved.textContent = 'Saved \u2713';
+        clearTimeout(ta._t); ta._t = setTimeout(function(){ saved.textContent=''; }, 1500); }
+    });
+  })(notes[i]);
+})();
+</script>
+
+</body>
+</html>

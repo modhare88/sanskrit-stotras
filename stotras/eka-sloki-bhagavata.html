@@ -1,0 +1,752 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Eka Sloki Bhagavata — Sanskrit Stotras: “आदौ देवकिदेविगर्भजननं गोपीगृहे वर्धनं मायापूतनजीवितापहरणं गोवर्धनोद्धारणम् ।” — English and Marathi translation, word-by-word analysis and commentary. Sanskrit Stotras Study.">
+<title>Eka Sloki Bhagavata — Sanskrit Stotras</title>
+<style>:root{
+  --paper:#faf6ee; --ink:#2b241c; --muted:#6f6355;
+  --accent:#9a3b1e; --accent-soft:#f5e7d2; --card:#fffdf8;
+  --border:#e5d9c3; --gold:#a8791f;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);
+  font-family:Georgia,'Times New Roman','Noto Serif Devanagari','Tiro Devanagari Sanskrit',serif;
+  line-height:1.7;font-size:17px}
+.deva{font-family:'Tiro Devanagari Sanskrit','Noto Sans Devanagari','Noto Serif Devanagari','Kokila','Mangal',serif}
+.wrap{max-width:780px;margin:0 auto;padding:1.25rem 1.25rem 4rem}
+a{color:var(--accent)}
+.view{display:none}
+.view.active{display:block}
+.view:target{display:block}
+.apphead{display:flex;align-items:center;justify-content:space-between;gap:.6rem;
+  padding:.9rem 0;border-bottom:1px solid var(--border);margin-bottom:1.2rem}
+.apphead a.brand{text-decoration:none;color:var(--ink);font-weight:bold;font-size:1.1rem}
+.apphead a.brand span{color:var(--accent)}
+.topbar{display:flex;align-items:center;gap:.6rem;flex-wrap:wrap;
+  font-size:.95rem;margin-bottom:.6rem}
+.topbar .crumb{color:var(--muted);text-decoration:none}
+.topbar .crumb:hover{color:var(--accent)}
+.topbar .here{font-weight:bold}
+.verse-block{background:var(--card);border:1px solid var(--border);border-radius:12px;
+  padding:1.75rem 1.5rem;text-align:center;margin:1.5rem 0;box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.verse-deva{font-size:1.65rem;line-height:2.1;color:var(--ink)}
+.verse-iast{font-style:italic;color:var(--muted);margin-top:.9rem;line-height:1.9}
+.verse-trans{margin-top:1rem;padding-top:1rem;border-top:1px dashed var(--border);
+  font-size:1.05rem;text-align:left}
+.verse-vigraha{margin-top:.9rem;padding:.8rem 1rem;background:#f7f1e3;border-radius:8px;text-align:left}
+.verse-vigraha .lbl{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.3rem}
+.verse-vigraha .deva{font-size:1.15rem;line-height:2}
+.vig-iast{font-style:italic;color:var(--muted);font-size:.9rem;margin-top:.3rem}
+.trans-label{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.2rem}
+.lang-mr{margin-top:.7rem}
+body[data-lang="en"] .lang-mr{display:none}
+body[data-lang="mr"] .lang-en{display:none}
+.langset{display:flex;gap:.25rem;background:var(--accent-soft);border-radius:20px;padding:.2rem}
+.langset button{border:0;background:transparent;border-radius:14px;padding:.25rem .7rem;
+  font-size:.8rem;cursor:pointer;color:var(--muted);font-family:inherit}
+.langset button.on{background:var(--card);color:var(--accent);font-weight:bold;
+  box-shadow:0 1px 3px rgba(0,0,0,.12)}
+h1{font-size:1.9rem;margin:.4rem 0 .2rem}
+h2{font-size:1.3rem;color:var(--accent);margin:2.2rem 0 .8rem;
+  padding-bottom:.3rem;border-bottom:2px solid var(--accent-soft)}
+.meta{color:var(--muted);font-size:.95rem}
+.word{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.1rem;margin:0 0 .9rem}
+.word-head{display:flex;align-items:baseline;gap:.8rem;flex-wrap:wrap}
+.word-deva{font-size:1.35rem;font-weight:bold;color:var(--accent)}
+.word-iast{font-style:italic;color:var(--muted)}
+.word-grammar{display:inline-block;font-size:.8rem;background:var(--accent-soft);
+  color:#7a4a12;border-radius:20px;padding:.1rem .7rem;margin:.5rem 0}
+.word-meaning{margin:.4rem 0}
+.word-form{font-size:.85rem;color:var(--muted);font-style:italic}
+.word-usage{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin-top:.7rem}
+.word-usage .deva{font-size:1.1rem}
+.usage-iast{font-style:italic;color:var(--muted);font-size:.92rem}
+.usage-meaning{font-size:.95rem}
+.word-xref{font-size:.85rem;color:var(--muted);margin-top:.5rem}
+.commentary{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.2rem;margin:0 0 .9rem}
+.commentary .src{font-weight:bold;color:var(--accent);font-size:.95rem;
+  text-transform:uppercase;letter-spacing:.04em}
+.stotra-card{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:12px;padding:1.4rem;margin:0 0 1rem;text-decoration:none;color:var(--ink);
+  box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.stotra-card:hover{border-color:var(--accent)}
+.stotra-card h3{margin:0 0 .2rem;font-size:1.4rem;color:var(--accent)}
+.stotra-card .deva{font-size:1.2rem;color:var(--muted)}
+.verse-link{display:flex;gap:1rem;align-items:baseline;background:var(--card);
+  border:1px solid var(--border);border-radius:10px;padding:.9rem 1.1rem;
+  margin:0 0 .7rem;text-decoration:none;color:var(--ink)}
+.verse-link:hover{border-color:var(--accent)}
+.verse-num{font-weight:bold;color:var(--accent);min-width:4.5rem;flex-shrink:0}
+.verse-first{font-size:1.05rem}
+.pagenav{display:grid;grid-template-columns:1fr 1fr;gap:.8rem;margin-top:2.5rem}
+.pagenav a{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:10px;padding:.8rem 1rem;text-decoration:none;color:var(--ink)}
+.pagenav a:hover{border-color:var(--accent)}
+.pagenav .lbl{font-size:.8rem;color:var(--muted);text-transform:uppercase;letter-spacing:.05em}
+.pagenav .next{text-align:right}
+.footer{margin-top:3rem;padding-top:1rem;border-top:1px solid var(--border);
+  color:var(--muted);font-size:.85rem;text-align:center}
+.catch{font-size:1.25rem;color:var(--accent);margin:2.2rem 0 .7rem;
+  padding-bottom:.25rem;border-bottom:2px solid var(--accent-soft)}
+.libsearch{position:sticky;top:0;background:var(--paper);padding:.7rem 0 .4rem;z-index:5}
+.libsearch input{width:100%;font-family:inherit;font-size:1.05rem;padding:.7rem 1rem;
+  border:1px solid var(--border);border-radius:24px;background:var(--card);color:var(--ink)}
+.libsearch input:focus{outline:none;border-color:var(--accent)}
+.librow{display:flex;align-items:center;gap:.6rem;margin-top:.5rem;flex-wrap:wrap}
+.libfilters{display:flex;gap:.5rem;flex-wrap:wrap;margin-top:.5rem}
+.libfilters select{font-family:inherit;font-size:.9rem;padding:.4rem .6rem;
+  border:1px solid var(--border);border-radius:16px;background:var(--card);color:var(--ink)}
+.libfilters select:focus{outline:none;border-color:var(--accent)}
+.libcount{font-size:.85rem;color:var(--muted)}
+.libclear{border:1px solid var(--border);background:var(--card);border-radius:16px;
+  padding:.25rem .8rem;font-size:.85rem;cursor:pointer;color:var(--muted);font-family:inherit}
+.libclear:hover{color:var(--accent);border-color:var(--accent)}
+.catchips{display:flex;flex-wrap:wrap;gap:.45rem;margin:.9rem 0 .4rem}
+.catchips a{font-size:.85rem;text-decoration:none;color:var(--ink);background:var(--card);
+  border:1px solid var(--border);border-radius:18px;padding:.28rem .8rem}
+.catchips a:hover{border-color:var(--accent);color:var(--accent)}
+.catchips a .n{color:var(--muted);font-size:.78rem}
+.catdesc{font-size:.92rem;color:var(--muted);margin:-.4rem 0 .8rem}
+.libnoresults{display:none;background:var(--card);border:1px solid var(--border);
+  border-radius:12px;padding:1.5rem;text-align:center;color:var(--muted);margin-top:1rem}
+.hide{display:none!important}
+@media (max-width:600px){ .verse-deva{font-size:1.35rem} h1{font-size:1.5rem} }
+@media print{ .apphead,.pagenav{display:none} }
+.jayjay{text-align:center;color:var(--accent);font-size:1.2rem;letter-spacing:.02em;margin:.2rem 0 1.1rem}
+.jayjay.end{margin:2rem 0 1rem}
+.goto{display:flex;gap:.5rem;align-items:center;flex-wrap:wrap;margin:.9rem 0 .4rem;font-size:.92rem;color:var(--muted)}
+.goto select,.goto input{font:inherit;font-size:.92rem;padding:.2rem .5rem;border:1px solid var(--border);border-radius:8px;background:var(--card);color:var(--ink)}
+.goto input{width:4.5rem}.goto button{font:inherit;font-size:.88rem;border:0;border-radius:14px;padding:.25rem .9rem;background:var(--accent);color:#fff;cursor:pointer}
+body[data-lang="both"] .goto .bl-mr{display:inline;margin:0}body[data-lang="both"] .goto .bl-mr::before{content:" / ";opacity:.6}
+body[data-lang="both"] .verse-num .bl-mr,body[data-lang="both"] .meta .bl-mr{display:inline;margin-top:0}
+body[data-lang="both"] .verse-num .bl-mr::before,body[data-lang="both"] .meta .bl-mr::before{content:" / ";font-weight:normal;opacity:.6}
+body[data-lang="both"] .tag .bl-mr,body[data-lang="both"] .toc a .bl-mr{display:inline;margin:0}
+body[data-lang="both"] .tag .bl-mr::before,body[data-lang="both"] .toc a .bl-mr::before{content:" / ";opacity:.6}
+body[data-lang="both"] .verse-link{flex-wrap:wrap;row-gap:.3rem}body[data-lang="both"] .verse-link .verse-num{min-width:0}
+body[data-lang="both"] .verse-link>span:last-child{flex:1 1 16rem}
+/*CSS-POLISH-2*/body[data-lang="both"] .bl-mr{display:block;margin-top:.12em}/*CSS-BLOCK*/</style>
+</head>
+<body data-lang="both">
+<div class="wrap">
+<div class="apphead">
+  <a class="brand" href="../index.html"><span>&#x1FA94;</span> <span class="bl-en lang-en">Sanskrit Stotras</span><span class="bl-mr lang-mr">संस्कृत स्तोत्रे</span></a>
+  <div class="langset" role="group" aria-label="Language">
+    <button type="button" data-setlang="en">EN</button><button type="button" data-setlang="both" class="on">EN + मराठी</button><button type="button" data-setlang="mr">मराठी</button>
+  </div>
+</div>
+<div class="jayjay deva">॥ श्रीगुरुभ्यो नमः ॥</div>
+
+<section class="view active" id="stotra-eka-sloki-bhagavata" data-title="Eka Sloki Bhagavata — Sanskrit Stotras">
+<div class="topbar">
+  <a class="crumb" href="../index.html"><span class="bl-en lang-en">Library</span><span class="bl-mr lang-mr">ग्रंथालय</span></a><span>&rsaquo;</span>
+  <span class="here"><span class="bl-en lang-en">Eka Sloki Bhagavata</span><span class="bl-mr lang-mr">एकश्लोकीभागवतम्</span></span>
+</div>
+<h1><span class="bl-en lang-en">Eka Sloki Bhagavata</span><span class="bl-mr lang-mr">एकश्लोकीभागवतम्</span></h1>
+<div class="deva" style="font-size:1.4rem;color:var(--muted)">एकश्लोकीभागवतम्</div>
+<p class="meta"><span class="bl-en lang-en">Shiva Stotras · Source: Traditional (sanskritdocuments.org ekashlokibhaagavata.itx) · 1 verses</span><span class="bl-mr lang-mr">शिव स्तोत्रे · स्रोत: Traditional (sanskritdocuments.org ekashlokibhaagavata.itx) · 1 श्लोक</span></p>
+<p>The Ekaślokī Bhāgavatam is the Bhāgavata Purāṇa compressed into a single anuṣṭubh śloka (sanskritdocuments.org ekashlokibhaagavata.itx, colophon &#x27;iti śrībhāgavatasūtram&#x27; — &#x27;thus the Bhāgavata-sūtra&#x27;): Kṛṣṇa&#x27;s birth to Devakī, his upbringing among the cowherds, the slaying of Pūtanā, the lifting of Govardhana, the felling of Kaṃsa, the slaying of the Kauravas and others, and the protection of Kuntī&#x27;s sons — &#x27;this is the Bhāgavata, told in the Purāṇa, the nectar of Śrī Kṛṣṇa&#x27;s play.&#x27; Tradition recites it at the opening and closing of Bhāgavata saptāhas, as the whole twelve skandhas invoked in one breath.</p>
+<h2 ><span class="lang-en">Verses</span><span class="lang-mr"><br>श्लोक</span></h2>
+
+<a class="verse-link" href="#verse-eka-sloki-bhagavata-1">
+  <span class="verse-num"><span class="bl-en lang-en">Verse 1</span><span class="bl-mr lang-mr">श्लोक 1</span></span>
+  <span class="deva verse-first">आदौ देवकिदेविगर्भजननं गोपीगृहे वर्धनं मायापूतनजीवितापहरणं गोवर्धनोद्धारणम् ।</span>
+</a>
+</section>
+
+<section class="view" id="verse-eka-sloki-bhagavata-1" data-title="Verse 1 — Eka Sloki Bhagavata">
+<div class="topbar">
+  <a class="crumb" href="../index.html"><span class="bl-en lang-en">Library</span><span class="bl-mr lang-mr">ग्रंथालय</span></a><span>&rsaquo;</span>
+  <a class="crumb" href="#stotra-eka-sloki-bhagavata"><span class="bl-en lang-en">Eka Sloki Bhagavata</span><span class="bl-mr lang-mr">एकश्लोकीभागवतम्</span></a><span>&rsaquo;</span>
+  <span class="here"><span class="bl-en lang-en">Verse 1</span><span class="bl-mr lang-mr">श्लोक 1</span></span>
+</div>
+<h1><span class="bl-en lang-en">Verse 1</span><span class="bl-mr lang-mr">श्लोक 1</span> <span class="meta">of 1</span></h1>
+<div class="verse-block">
+  <div class="deva verse-deva">आदौ देवकिदेविगर्भजननं गोपीगृहे वर्धनं मायापूतनजीवितापहरणं गोवर्धनोद्धारणम् ।<br>कंसच्छेदनकौरवादिहननं कुंतीसुतां पालनं एतद्भागवतं पुराणकथितं श्रीकृष्णलीलामृतम् ॥</div>
+  <div class="verse-iast">ādau devakidevigarbhajananaṃ gopīgṛhe vardhanaṃ māyāpūtanajīvitāpaharaṇaṃ govardhanoddhāraṇam |<br>kaṃsacchedanakauravādihananaṃ kuṃtīsutāṃ pālanaṃ etad bhāgavataṃ purāṇakathitaṃ śrīkṛṣṇalīlāmṛtam ||</div>
+  <div class="verse-vigraha"><div class="lbl"><span class="bl-en lang-en">सन्धिविग्रह · sandhi-vigraha (word by word)</span><span class="bl-mr lang-mr">सन्धिविग्रह · संधी सोडवून शब्दशः</span></div><div class="deva">आदौ । देवकी । जननम् । गोपी । वर्धनम् । पूतना । अपहरणम् । गोवर्धन । उद्धारणम् ।<br>कंस । कौरव । हननम् । कुन्ती । सुत । पालनम् । एतत् । भागवत । कृष्ण । लीला । अमृतम् ॥</div><div class="vig-iast">ādau | devakī | jananam | gopī | vardhanam | pūtanā | apaharaṇam | govardhana | uddhāraṇam |<br>kaṁsa | kaurava | hananam | kuntī | suta | pālanam | etat | bhāgavata | kṛṣṇa | līlā | amṛtam ||</div></div>
+  <div class="verse-vigraha"><div class="lbl"><span class="bl-en lang-en">अन्वय · anvaya (prose order)</span><span class="bl-mr lang-mr">अन्वय · गद्य क्रम</span></div><div class="deva">आदौ देवकी जननम् गोपी वर्धनम् पूतना अपहरणम् गोवर्धन उद्धारणम् कंस कौरव हननम् कुन्ती सुत पालनम् एतत् भागवत कृष्ण लीला अमृतम् (अस्ति) ।</div><div class="vig-iast">ādau devakī jananam gopī vardhanam pūtanā apaharaṇam govardhana uddhāraṇam kaṃsa kaurava hananam kuntī suta pālanam etat bhāgavata kṛṣṇa līlā amṛtam (asti) ।</div></div>
+  <div class="verse-trans"><div class="lang-en"><div class="trans-label">English</div><p>First, the birth from the womb of the goddess Devakī, the growing up in the cowherds&#x27; home; the taking of the life of the illusory Pūtanā, the lifting of Govardhana; the cutting down of Kaṃsa, the slaying of the Kauravas and others, the protection of Kuntī&#x27;s sons — this is the Bhāgavata, told in the Purāṇa, the nectar of Śrī Kṛṣṇa&#x27;s play.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>प्रथम, देवी देवकीच्या गर्भातून जन्म, गोपींच्या घरी वर्धन; मायावी पूतनेच्या जीवाचे हरण, गोवर्धनोद्धारण; कंसच्छेदन, कौरवादींचा वध, कुंतीपुत्रांचे पालन — हाच भागवत, पुराणात कथिलेला, श्रीकृष्णलीलेचा अमृत.</p></div></div>
+</div>
+
+<h2><span class="bl-en lang-en">Word by word</span><span class="bl-mr lang-mr">शब्दार्थ</span></h2>
+
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">आदौ</span>
+    <span class="word-iast">ādau</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">indeclinable</span><span class="bl-mr lang-mr">अव्यय</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: आदौ</span><span class="bl-mr lang-mr">या श्लोकात: आदौ</span></div>
+  <p class="word-meaning lang-en">at first</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>प्रथम</p>
+  <div class="word-usage">
+    <div class="deva">आदौ स्मरामि कृष्णम्।</div>
+    <div class="usage-iast">ādau smarāmi kṛṣṇam।</div>
+    <div class="usage-meaning lang-en">First I remember Kṛṣṇa.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>प्रथम मी कृष्णाचे स्मरण करतो.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">देवकी</span>
+    <span class="word-iast">devakī</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">f. proper noun</span><span class="bl-mr lang-mr">स्त्रीलिंगी विशेषनाम</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: देवकिदेविगर्भजननं (devaki + devi + garbha + jananam)</span><span class="bl-mr lang-mr">या श्लोकात: देवकिदेविगर्भजननं (devaki + devi + garbha + jananam)</span></div>
+  <p class="word-meaning lang-en">Devakī (Kṛṣṇa&#x27;s mother)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>देवकी</p>
+  <div class="word-usage">
+    <div class="deva">देवकी कृष्णमाता।</div>
+    <div class="usage-iast">devakī kṛṣṇamātā।</div>
+    <div class="usage-meaning lang-en">Devakī is Kṛṣṇa&#x27;s mother.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>देवकी कृष्णाची माता आहे.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">जनन</span>
+    <span class="word-iast">janana</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">n. noun, acc. sg.</span><span class="bl-mr lang-mr">नपुंसकलिंगी नाम, द्वितीया एकवचन</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: जननं</span><span class="bl-mr lang-mr">या श्लोकात: जननं</span></div>
+  <p class="word-meaning lang-en">birth</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>जन्म</p>
+  <div class="word-usage">
+    <div class="deva">जननं शुभम्।</div>
+    <div class="usage-iast">jananaṁ śubham।</div>
+    <div class="usage-meaning lang-en">The birth is auspicious.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>जन्म शुभ आहे.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">गोपी</span>
+    <span class="word-iast">gopī</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">f. noun</span><span class="bl-mr lang-mr">स्त्रीलिंगी नाम</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: गोपीगृहे (gopī + gṛhe)</span><span class="bl-mr lang-mr">या श्लोकात: गोपीगृहे (gopī + gṛhe)</span></div>
+  <p class="word-meaning lang-en">cowherdess</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>गोपी</p>
+  <div class="word-usage">
+    <div class="deva">गोप्यः कृष्णं भजन्ति।</div>
+    <div class="usage-iast">gopyaḥ kṛṣṇaṁ bhajanti।</div>
+    <div class="usage-meaning lang-en">The gopīs worship Kṛṣṇa.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>गोपी कृष्णाची भक्ती करतात.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">वर्धन</span>
+    <span class="word-iast">vardhana</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">n. noun, acc. sg.</span><span class="bl-mr lang-mr">नपुंसकलिंगी नाम, द्वितीया एकवचन</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: वर्धनं</span><span class="bl-mr lang-mr">या श्लोकात: वर्धनं</span></div>
+  <p class="word-meaning lang-en">growing up, nourishing</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>वर्धन</p>
+  <div class="word-usage">
+    <div class="deva">वर्धनं बालस्य।</div>
+    <div class="usage-iast">vardhanaṁ bālasya।</div>
+    <div class="usage-meaning lang-en">The growing of the child.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>बाळाचे वर्धन.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">पूतना</span>
+    <span class="word-iast">pūtanā</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">f. proper noun</span><span class="bl-mr lang-mr">स्त्रीलिंगी विशेषनाम</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: मायापूतनजीवितापहरणं (māyā + pūtana + jīvita + apaharaṇam)</span><span class="bl-mr lang-mr">या श्लोकात: मायापूतनजीवितापहरणं (māyā + pūtana + jīvita + apaharaṇam)</span></div>
+  <p class="word-meaning lang-en">Pūtanā (the demoness)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>पूतना</p>
+  <div class="word-usage">
+    <div class="deva">पूतना राक्षसी।</div>
+    <div class="usage-iast">pūtanā rākṣasī।</div>
+    <div class="usage-meaning lang-en">Pūtanā is a demoness.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>पूतना राक्षसी आहे.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">अपहरण</span>
+    <span class="word-iast">apaharaṇa</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">n. noun, acc. sg.</span><span class="bl-mr lang-mr">नपुंसकलिंगी नाम, द्वितीया एकवचन</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: अपहरणं</span><span class="bl-mr lang-mr">या श्लोकात: अपहरणं</span></div>
+  <p class="word-meaning lang-en">taking away</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>हरण</p>
+  <div class="word-usage">
+    <div class="deva">अपहरणं पापम्।</div>
+    <div class="usage-iast">apaharaṇaṁ pāpam।</div>
+    <div class="usage-meaning lang-en">Stealing is sin.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>हरण पाप आहे.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">गोवर्धन</span>
+    <span class="word-iast">govardhana</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">m. proper noun</span><span class="bl-mr lang-mr">पुल्लिंगी विशेषनाम</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: गोवर्धनोद्धारणम् (govardhana + uddhāraṇam)</span><span class="bl-mr lang-mr">या श्लोकात: गोवर्धनोद्धारणम् (govardhana + uddhāraṇam)</span></div>
+  <p class="word-meaning lang-en">Govardhana (the hill)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>गोवर्धन</p>
+  <div class="word-usage">
+    <div class="deva">गोवर्धनः गिरिः।</div>
+    <div class="usage-iast">govardhanaḥ giriḥ।</div>
+    <div class="usage-meaning lang-en">Govardhana is a hill.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>गोवर्धन पर्वत आहे.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">उद्धारण</span>
+    <span class="word-iast">uddhāraṇa</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">n. noun, acc. sg.</span><span class="bl-mr lang-mr">नपुंसकलिंगी नाम, द्वितीया एकवचन</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: उद्धारणम्</span><span class="bl-mr lang-mr">या श्लोकात: उद्धारणम्</span></div>
+  <p class="word-meaning lang-en">lifting up</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>उचलणे</p>
+  <div class="word-usage">
+    <div class="deva">गिरेरुद्धारणं कृतम्।</div>
+    <div class="usage-iast">gireruddhāraṇaṁ kṛtam।</div>
+    <div class="usage-meaning lang-en">The lifting of the hill was done.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>पर्वताचे उचलणे केले.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">कंस</span>
+    <span class="word-iast">kaṁsa</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">m. proper noun</span><span class="bl-mr lang-mr">पुल्लिंगी विशेषनाम</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: कंसच्छेदन (kaṁsa + chedana)</span><span class="bl-mr lang-mr">या श्लोकात: कंसच्छेदन (kaṁsa + chedana)</span></div>
+  <p class="word-meaning lang-en">Kaṃsa</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>कंस</p>
+  <div class="word-usage">
+    <div class="deva">कंसः दुष्टः।</div>
+    <div class="usage-iast">kaṁsaḥ duṣṭaḥ।</div>
+    <div class="usage-meaning lang-en">Kaṃsa is wicked.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>कंस दुष्ट आहे.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">कौरव</span>
+    <span class="word-iast">kaurava</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">m. noun</span><span class="bl-mr lang-mr">पुल्लिंगी नाम</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: कौरवादिहननं (kaurava + ādi + hananam)</span><span class="bl-mr lang-mr">या श्लोकात: कौरवादिहननं (kaurava + ādi + hananam)</span></div>
+  <p class="word-meaning lang-en">Kaurava</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>कौरव</p>
+  <div class="word-usage">
+    <div class="deva">कौरवाः पाण्डवैः युयुधुः।</div>
+    <div class="usage-iast">kauravāḥ pāṇḍavaiḥ yuyudhuḥ।</div>
+    <div class="usage-meaning lang-en">The Kauravas fought the Pāṇḍavas.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>कौरव पांडवांशी लढले.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">हनन</span>
+    <span class="word-iast">hanana</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">n. noun, acc. sg.</span><span class="bl-mr lang-mr">नपुंसकलिंगी नाम, द्वितीया एकवचन</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: हननं</span><span class="bl-mr lang-mr">या श्लोकात: हननं</span></div>
+  <p class="word-meaning lang-en">slaying</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>वध</p>
+  <div class="word-usage">
+    <div class="deva">हननं युद्धे।</div>
+    <div class="usage-iast">hananaṁ yuddhe।</div>
+    <div class="usage-meaning lang-en">Slaying in battle.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>युद्धात वध.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">कुन्ती</span>
+    <span class="word-iast">kuntī</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">f. proper noun</span><span class="bl-mr lang-mr">स्त्रीलिंगी विशेषनाम</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: कुंतीसुतां (kuntī + sutām)</span><span class="bl-mr lang-mr">या श्लोकात: कुंतीसुतां (kuntī + sutām)</span></div>
+  <p class="word-meaning lang-en">Kuntī</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>कुंती</p>
+  <div class="word-usage">
+    <div class="deva">कुन्ती पाण्डवानां माता।</div>
+    <div class="usage-iast">kuntī pāṇḍavānāṁ mātā।</div>
+    <div class="usage-meaning lang-en">Kuntī is the mother of the Pāṇḍavas.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>कुंती पांडवांची माता आहे.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">सुत</span>
+    <span class="word-iast">suta</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">m. noun, acc. sg.</span><span class="bl-mr lang-mr">पुल्लिंगी नाम, द्वितीया एकवचन</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: सुतां</span><span class="bl-mr lang-mr">या श्लोकात: सुतां</span></div>
+  <p class="word-meaning lang-en">son</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>पुत्र</p>
+  <div class="word-usage">
+    <div class="deva">सुतं रक्ष।</div>
+    <div class="usage-iast">sutaṁ rakṣa।</div>
+    <div class="usage-meaning lang-en">Protect the son.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>पुत्राचे रक्षण कर.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">पालन</span>
+    <span class="word-iast">pālana</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">n. noun, acc. sg.</span><span class="bl-mr lang-mr">नपुंसकलिंगी नाम, द्वितीया एकवचन</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: पालनं</span><span class="bl-mr lang-mr">या श्लोकात: पालनं</span></div>
+  <p class="word-meaning lang-en">protection</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>पालन</p>
+  <div class="word-usage">
+    <div class="deva">पालनं धर्मः।</div>
+    <div class="usage-iast">pālanaṁ dharmaḥ।</div>
+    <div class="usage-meaning lang-en">Protection is dharma.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>पालन धर्म आहे.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">एतत्</span>
+    <span class="word-iast">etat</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">demonstrative pronoun, nom. n. sg.</span><span class="bl-mr lang-mr">दर्शक सर्वनाम, प्रथमा नपुंसकलिंगी एकवचन</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: एतद्भागवतं (etat + bhāgavatam)</span><span class="bl-mr lang-mr">या श्लोकात: एतद्भागवतं (etat + bhāgavatam)</span></div>
+  <p class="word-meaning lang-en">this</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>हे</p>
+  <div class="word-usage">
+    <div class="deva">एतत् सत्यम्।</div>
+    <div class="usage-iast">etat satyam।</div>
+    <div class="usage-meaning lang-en">This is true.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>हे सत्य आहे.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">भागवत</span>
+    <span class="word-iast">bhāgavata</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">n. proper noun, nom. sg.</span><span class="bl-mr lang-mr">नपुंसकलिंगी विशेषनाम, प्रथमा एकवचन</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: भागवतं</span><span class="bl-mr lang-mr">या श्लोकात: भागवतं</span></div>
+  <p class="word-meaning lang-en">the Bhāgavata</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>भागवत</p>
+  <div class="word-usage">
+    <div class="deva">भागवतं पठ।</div>
+    <div class="usage-iast">bhāgavataṁ paṭha।</div>
+    <div class="usage-meaning lang-en">Read the Bhāgavata.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>भागवत वाच.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">कृष्ण</span>
+    <span class="word-iast">kṛṣṇa</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">m. proper noun</span><span class="bl-mr lang-mr">पुल्लिंगी विशेषनाम</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: श्रीकृष्णलीलामृतम् (śrī + kṛṣṇa + līlā + amṛtam)</span><span class="bl-mr lang-mr">या श्लोकात: श्रीकृष्णलीलामृतम् (śrī + kṛṣṇa + līlā + amṛtam)</span></div>
+  <p class="word-meaning lang-en">Kṛṣṇa</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>कृष्ण</p>
+  <div class="word-usage">
+    <div class="deva">कृष्णः जगद्गुरुः।</div>
+    <div class="usage-iast">kṛṣṇaḥ jagadguruḥ।</div>
+    <div class="usage-meaning lang-en">Kṛṣṇa is the world-teacher.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>कृष्ण जगद्गुरु आहे.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">लीला</span>
+    <span class="word-iast">līlā</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">f. noun</span><span class="bl-mr lang-mr">स्त्रीलिंगी नाम</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: लीला</span><span class="bl-mr lang-mr">या श्लोकात: लीला</span></div>
+  <p class="word-meaning lang-en">divine play</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>लीला</p>
+  <div class="word-usage">
+    <div class="deva">लीला मधुरा।</div>
+    <div class="usage-iast">līlā madhurā।</div>
+    <div class="usage-meaning lang-en">The play is sweet.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>लीला मधुर आहे.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">अमृत</span>
+    <span class="word-iast">amṛta</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">n. noun, acc. sg.</span><span class="bl-mr lang-mr">नपुंसकलिंगी नाम, द्वितीया एकवचन</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: अमृतम्</span><span class="bl-mr lang-mr">या श्लोकात: अमृतम्</span></div>
+  <p class="word-meaning lang-en">nectar</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>अमृत</p>
+  <div class="word-usage">
+    <div class="deva">अमृतं पिब।</div>
+    <div class="usage-iast">amṛtaṁ piba।</div>
+    <div class="usage-meaning lang-en">Drink the nectar.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>अमृत पी.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">जननम्</span>
+    <span class="word-iast">janana</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">n. noun, acc. sg.</span><span class="bl-mr lang-mr">नपुंसकलिंगी नाम, द्वितीया एकवचन</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: जननम्</span><span class="bl-mr lang-mr">या श्लोकात: जननम्</span></div>
+  <p class="word-meaning lang-en">birth</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>जन्म</p>
+  <div class="word-usage">
+    <div class="deva">जननं शुभम्।</div>
+    <div class="usage-iast">jananaṁ śubham।</div>
+    <div class="usage-meaning lang-en">The birth is auspicious.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>जन्म शुभ आहे.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">वर्धनम्</span>
+    <span class="word-iast">vardhana</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">n. noun, acc. sg.</span><span class="bl-mr lang-mr">नपुंसकलिंगी नाम, द्वितीया एकवचन</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: वर्धनम्</span><span class="bl-mr lang-mr">या श्लोकात: वर्धनम्</span></div>
+  <p class="word-meaning lang-en">growing up, nourishing</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>वर्धन</p>
+  <div class="word-usage">
+    <div class="deva">वर्धनं बालस्य।</div>
+    <div class="usage-iast">vardhanaṁ bālasya।</div>
+    <div class="usage-meaning lang-en">The growing of the child.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>बाळाचे वर्धन.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">अपहरणम्</span>
+    <span class="word-iast">apaharaṇa</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">n. noun, acc. sg.</span><span class="bl-mr lang-mr">नपुंसकलिंगी नाम, द्वितीया एकवचन</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: अपहरणम्</span><span class="bl-mr lang-mr">या श्लोकात: अपहरणम्</span></div>
+  <p class="word-meaning lang-en">taking away</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>हरण</p>
+  <div class="word-usage">
+    <div class="deva">अपहरणं पापम्।</div>
+    <div class="usage-iast">apaharaṇaṁ pāpam।</div>
+    <div class="usage-meaning lang-en">Stealing is sin.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>हरण पाप आहे.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">हननम्</span>
+    <span class="word-iast">hanana</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">n. noun, acc. sg.</span><span class="bl-mr lang-mr">नपुंसकलिंगी नाम, द्वितीया एकवचन</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: हननम्</span><span class="bl-mr lang-mr">या श्लोकात: हननम्</span></div>
+  <p class="word-meaning lang-en">slaying</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>वध</p>
+  <div class="word-usage">
+    <div class="deva">हननं युद्धे।</div>
+    <div class="usage-iast">hananaṁ yuddhe।</div>
+    <div class="usage-meaning lang-en">Slaying in battle.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>युद्धात वध.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">पालनम्</span>
+    <span class="word-iast">pālana</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">n. noun, acc. sg.</span><span class="bl-mr lang-mr">नपुंसकलिंगी नाम, द्वितीया एकवचन</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: पालनम्</span><span class="bl-mr lang-mr">या श्लोकात: पालनम्</span></div>
+  <p class="word-meaning lang-en">protection</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>पालन</p>
+  <div class="word-usage">
+    <div class="deva">पालनं धर्मः।</div>
+    <div class="usage-iast">pālanaṁ dharmaḥ।</div>
+    <div class="usage-meaning lang-en">Protection is dharma.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>पालन धर्म आहे.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">कंस</span>
+    <span class="word-iast">kaṁsa</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">proper noun (masculine)</span><span class="bl-mr lang-mr">विशेषनाम (पुल्लिंगी)</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: कंस</span><span class="bl-mr lang-mr">या श्लोकात: कंस</span></div>
+  <p class="word-meaning lang-en">Kaṁsa — tyrant king of Mathurā, slain by Kṛṣṇa</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>कंस — मथुरेचा जुलमी राजा</p>
+  <div class="word-usage">
+    <div class="deva">कंसः कृष्णेन हतः।</div>
+    <div class="usage-iast">kaṁsaḥ kṛṣṇena hataḥ.</div>
+    <div class="usage-meaning lang-en">Kamsa was slain by Krishna.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>कंस कृष्णाने मारला.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">कुन्ती</span>
+    <span class="word-iast">kuntī</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">proper noun (feminine)</span><span class="bl-mr lang-mr">विशेषनाम (स्त्रीलिंगी)</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: कुन्ती</span><span class="bl-mr lang-mr">या श्लोकात: कुन्ती</span></div>
+  <p class="word-meaning lang-en">Kuntī — mother of the Pāṇḍavas</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>कुंती — पांडवांची आई</p>
+  <div class="word-usage">
+    <div class="deva">कुन्ती पाण्डवानां माता।</div>
+    <div class="usage-iast">kuntī pāṇḍavānāṁ mātā.</div>
+    <div class="usage-meaning lang-en">Kunti is the mother of the Pandavas.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>कुंती पांडवांची आई आहे.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">कृष्ण</span>
+    <span class="word-iast">kṛṣṇa</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">proper noun (masculine)</span><span class="bl-mr lang-mr">विशेषनाम (पुल्लिंगी)</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: कृष्ण</span><span class="bl-mr lang-mr">या श्लोकात: कृष्ण</span></div>
+  <p class="word-meaning lang-en">Kṛṣṇa — the Lord, hero of the Bhāgavata</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>कृष्ण</p>
+  <div class="word-usage">
+    <div class="deva">कृष्णस्य लीला अमृता।</div>
+    <div class="usage-iast">kṛṣṇasya līlā amṛtā.</div>
+    <div class="usage-meaning lang-en">Krishna&#x27;s play is nectar.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>कृष्णाची लीला अमृत आहे.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">कौरव</span>
+    <span class="word-iast">kaurava</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">proper noun (masculine)</span><span class="bl-mr lang-mr">विशेषनाम (पुल्लिंगी)</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: कौरव</span><span class="bl-mr lang-mr">या श्लोकात: कौरव</span></div>
+  <p class="word-meaning lang-en">a Kaurava — descendant of Kuru</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>कौरव — कुरुवंशीय</p>
+  <div class="word-usage">
+    <div class="deva">कौरवः दुर्योधनः आसीत्।</div>
+    <div class="usage-iast">kauravaḥ duryodhanaḥ āsīt.</div>
+    <div class="usage-meaning lang-en">Duryodhana was a Kaurava.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>दुर्योधन कौरव होता.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">गोपी</span>
+    <span class="word-iast">gopī</span>
+  </div>
+  <div><span class="word-grammar">proper noun (feminine), prior member of गोपी-वर्धनम्</span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: गोपी</span><span class="bl-mr lang-mr">या श्लोकात: गोपी</span></div>
+  <p class="word-meaning lang-en">a gopī — cowherd woman of Vraja</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>गोपी</p>
+  <div class="word-usage">
+    <div class="deva">गोपी कृष्णं भजति।</div>
+    <div class="usage-iast">gopī kṛṣṇaṁ bhajati.</div>
+    <div class="usage-meaning lang-en">The gopi worships Krishna.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>गोपी कृष्णाची भक्ती करते.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">गोवर्धन</span>
+    <span class="word-iast">govardhana</span>
+  </div>
+  <div><span class="word-grammar">proper noun (masculine), prior member of गोवर्धन-उद्धारणम्</span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: गोवर्धन</span><span class="bl-mr lang-mr">या श्लोकात: गोवर्धन</span></div>
+  <p class="word-meaning lang-en">Govardhana — the hill lifted by Kṛṣṇa</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>गोवर्धन पर्वत</p>
+  <div class="word-usage">
+    <div class="deva">गोवर्धनः कृष्णेन धृतः।</div>
+    <div class="usage-iast">govardhanaḥ kṛṣṇena dhṛtaḥ.</div>
+    <div class="usage-meaning lang-en">Govardhana was lifted by Krishna.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>गोवर्धन कृष्णाने उचलला.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">देवकी</span>
+    <span class="word-iast">devakī</span>
+  </div>
+  <div><span class="word-grammar">proper noun (feminine), prior member of देवकी-जननम्</span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: देवकी</span><span class="bl-mr lang-mr">या श्लोकात: देवकी</span></div>
+  <p class="word-meaning lang-en">Devakī — mother of Kṛṣṇa</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>देवकी — कृष्णाची आई</p>
+  <div class="word-usage">
+    <div class="deva">देवकी कृष्णस्य माता।</div>
+    <div class="usage-iast">devakī kṛṣṇasya mātā.</div>
+    <div class="usage-meaning lang-en">Devaki is Krishna&#x27;s mother.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>देवकी कृष्णाची आई आहे.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">पूतना</span>
+    <span class="word-iast">pūtanā</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">proper noun (feminine)</span><span class="bl-mr lang-mr">विशेषनाम (स्त्रीलिंगी)</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: पूतना</span><span class="bl-mr lang-mr">या श्लोकात: पूतना</span></div>
+  <p class="word-meaning lang-en">Pūtanā — demoness slain by infant Kṛṣṇa</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>पूतना — राक्षसी</p>
+  <div class="word-usage">
+    <div class="deva">पूतना बालकृष्णेन हता।</div>
+    <div class="usage-iast">pūtanā bālakṛṣṇena hatā.</div>
+    <div class="usage-meaning lang-en">Putana was slain by baby Krishna.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>पूतना बाळकृष्णाने मारली.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">भागवत</span>
+    <span class="word-iast">bhāgavata</span>
+  </div>
+  <div><span class="word-grammar">neuter noun, prior member of भागवत-कृष्ण-लीला</span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: भागवत</span><span class="bl-mr lang-mr">या श्लोकात: भागवत</span></div>
+  <p class="word-meaning lang-en">the Bhāgavata (Purāṇa) — scripture of Kṛṣṇa&#x27;s glories</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>भागवत पुराण</p>
+  <div class="word-usage">
+    <div class="deva">भागवतं पठ नित्यम्।</div>
+    <div class="usage-iast">bhāgavataṁ paṭha nityam.</div>
+    <div class="usage-meaning lang-en">Read the Bhagavata daily.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>भागवत दररोज वाच.</div>
+  </div>
+  
+</article>
+
+<h2><span class="bl-en lang-en">Spiritual meaning</span><span class="bl-mr lang-mr">आध्यात्मिक अर्थ</span></h2>
+<div class="lang-en"><div class="trans-label">English</div><p>The verse walks Kṛṣṇa&#x27;s life in two lines: birth from Devakī&#x27;s womb, childhood in the cowherds&#x27; homes, the slaying of the demoness Pūtanā, the lifting of Govardhana; the cutting down of Kaṃsa, the slaying of the Kauravas and others, the protection of Kuntī&#x27;s sons — &#x27;this is the Bhāgavata, told in the Purāṇa, the nectar of Śrī Kṛṣṇa&#x27;s play.&#x27; The arc is deliberate: it begins with a birth in a prison and ends with the protection of a lineage — the whole Purāṇa&#x27;s promise that the divine enters history to preserve it.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>हा श्लोक दोन ओळींत कृष्णाचे चरित्र चालतो — देवकीच्या गर्भातून जन्म, गोपींच्या घरी वर्धन, मायावी पूतनेच्या जीवाचे हरण, गोवर्धनोद्धारण; कंसच्छेदन, कौरवादींचा वध, कुंतीपुत्रांचे पालन — &#x27;हाच भागवत, पुराणात कथिलेला, श्रीकृष्णलीलेचा अमृत.&#x27; प्रवास हेतुपुरस्सर आहे — तुरुंगातील जन्माने सुरू होऊन वंशाच्या रक्षणात संपतो — दैवी इतिहासात प्रवेश करून त्याचे रक्षण करते, हे संपूर्ण पुराणाचे वचन.</p></div>
+
+<h2><span class="bl-en lang-en">Commentaries</span><span class="bl-mr lang-mr">टीका</span></h2>
+<div class="commentary"><div class="src"><span class="bl-en lang-en">Devotional (bhakti) reading</span><span class="bl-mr lang-mr">भक्तिपर (भक्ती) वाचन</span></div><div class="lang-en"><p>The devotee hears the whole of Kṛṣṇa&#x27;s story — birth, childhood pranks turned miracles, the protection of the Pāṇḍavas&#x27; line — and understands that the Bhāgavata is not a history but a līlā, a play. To recite this śloka is to watch the entire play in one glance, the way one sees a whole garden from a single window.</p></div></div><div class="commentary"><div class="src"><span class="bl-en lang-en">Philosophical (vedānta) reading</span><span class="bl-mr lang-mr">तात्त्विक (वेदान्त) वाचन</span></div><div class="lang-en"><p>The verse&#x27;s final phrase — &#x27;etad bhāgavataṃ purāṇakathitaṃ śrīkṛṣṇalīlāmṛtam&#x27; — defines the text by three marks: its identity (this is the Bhāgavata), its authority (told in the Purāṇa), and its essence (the nectar of Kṛṣṇa&#x27;s play). Amṛta, nectar, is what does not die: the verse claims that Kṛṣṇa&#x27;s play, unlike mortal deeds, is undying — which is why it can be drunk forever.</p></div></div>
+
+<div class="pagenav"><a href="#stotra-eka-sloki-bhagavata"><div class="lbl"><span class="bl-en lang-en">← Back</span><span class="bl-mr lang-mr">← मागे</span></div><div><span class="bl-en lang-en">Index</span><span class="bl-mr lang-mr">सूची</span></div></a><a class="next" href="#stotra-eka-sloki-bhagavata"><div class="lbl"><span class="bl-en lang-en">Next →</span><span class="bl-mr lang-mr">पुढील →</span></div><div><span class="bl-en lang-en">Index</span><span class="bl-mr lang-mr">सूची</span></div></a></div>
+</section>
+<div class="jayjay end deva">॥ श्रीगुरुभ्यो नमः ॥</div>
+<div class="footer"><span class="bl-en lang-en">Sanskrit Stotras · a local library — works offline, no internet needed.</span><span class="bl-mr lang-mr">संस्कृत स्तोत्रे · स्थानिक ग्रंथालय — ऑफलाइन चालते, इंटरनेट लागत नाही.</span></div>
+</div>
+
+<script>
+(function(){
+  var LANG_KEY = 'stotra-lang';
+  function applyLang(l){
+    document.body.setAttribute('data-lang', l);
+    var btns = document.querySelectorAll('[data-setlang]');
+    for(var i = 0; i < btns.length; i++)
+      btns[i].classList.toggle('on', btns[i].getAttribute('data-setlang') === l);
+    try { localStorage.setItem(LANG_KEY, l); } catch(e) {}
+  }
+  var initLang = 'both';
+  try { initLang = localStorage.getItem(LANG_KEY) || 'both'; } catch(e) {}
+  applyLang(initLang);
+  document.addEventListener('click', function(e){
+    var b = e.target.closest ? e.target.closest('[data-setlang]') : null;
+    if(b) applyLang(b.getAttribute('data-setlang'));
+  });
+  function route(){
+    var h = location.hash || '';
+    var m, el = null;
+    if((m = h.match(/^#verse-([A-Za-z0-9-]+)-([0-9]+)$/))){
+      el = document.getElementById('verse-' + m[1] + '-' + m[2]);
+    } else if((m = h.match(/^#stotra-([A-Za-z0-9-]+)$/))){
+      el = document.getElementById('stotra-' + m[1]);
+    }
+    if(!el) el = document.querySelector('.view.active') || document.querySelector('.view');
+    var views = document.querySelectorAll('.view');
+    for(var i = 0; i < views.length; i++) views[i].classList.remove('active');
+    if(el){
+      el.classList.add('active');
+      document.title = el.getAttribute('data-title') || 'Sanskrit Stotras';
+    }
+    window.scrollTo(0, 0);
+  }
+  window.addEventListener('hashchange', route);
+  route();
+  var notes = document.querySelectorAll('textarea[data-notes]');
+  for(var i = 0; i < notes.length; i++)(function(ta){
+    var key = 'stotra-notes|' + ta.getAttribute('data-notes');
+    try { ta.value = localStorage.getItem(key) || ''; } catch(e) {}
+    var saved = ta.parentElement.querySelector('.notes-saved');
+    ta.addEventListener('input', function(){
+      try { localStorage.setItem(key, ta.value); } catch(e) {}
+      if(saved){ saved.textContent = 'Saved \u2713';
+        clearTimeout(ta._t); ta._t = setTimeout(function(){ saved.textContent=''; }, 1500); }
+    });
+  })(notes[i]);
+})();
+</script>
+
+</body>
+</html>

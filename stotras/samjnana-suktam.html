@@ -1,0 +1,1142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Samjnana Sukta — Sanskrit Stotras: “संससमिद्युसे वृषन्नग्ने विश्वान्यर्य आ ।” — English and Marathi translation, word-by-word analysis and commentary. Sanskrit Stotras Study.">
+<title>Samjnana Sukta — Sanskrit Stotras</title>
+<style>:root{
+  --paper:#faf6ee; --ink:#2b241c; --muted:#6f6355;
+  --accent:#9a3b1e; --accent-soft:#f5e7d2; --card:#fffdf8;
+  --border:#e5d9c3; --gold:#a8791f;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);
+  font-family:Georgia,'Times New Roman','Noto Serif Devanagari','Tiro Devanagari Sanskrit',serif;
+  line-height:1.7;font-size:17px}
+.deva{font-family:'Tiro Devanagari Sanskrit','Noto Sans Devanagari','Noto Serif Devanagari','Kokila','Mangal',serif}
+.wrap{max-width:780px;margin:0 auto;padding:1.25rem 1.25rem 4rem}
+a{color:var(--accent)}
+.view{display:none}
+.view.active{display:block}
+.view:target{display:block}
+.apphead{display:flex;align-items:center;justify-content:space-between;gap:.6rem;
+  padding:.9rem 0;border-bottom:1px solid var(--border);margin-bottom:1.2rem}
+.apphead a.brand{text-decoration:none;color:var(--ink);font-weight:bold;font-size:1.1rem}
+.apphead a.brand span{color:var(--accent)}
+.topbar{display:flex;align-items:center;gap:.6rem;flex-wrap:wrap;
+  font-size:.95rem;margin-bottom:.6rem}
+.topbar .crumb{color:var(--muted);text-decoration:none}
+.topbar .crumb:hover{color:var(--accent)}
+.topbar .here{font-weight:bold}
+.verse-block{background:var(--card);border:1px solid var(--border);border-radius:12px;
+  padding:1.75rem 1.5rem;text-align:center;margin:1.5rem 0;box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.verse-deva{font-size:1.65rem;line-height:2.1;color:var(--ink)}
+.verse-iast{font-style:italic;color:var(--muted);margin-top:.9rem;line-height:1.9}
+.verse-trans{margin-top:1rem;padding-top:1rem;border-top:1px dashed var(--border);
+  font-size:1.05rem;text-align:left}
+.verse-vigraha{margin-top:.9rem;padding:.8rem 1rem;background:#f7f1e3;border-radius:8px;text-align:left}
+.verse-vigraha .lbl{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.3rem}
+.verse-vigraha .deva{font-size:1.15rem;line-height:2}
+.vig-iast{font-style:italic;color:var(--muted);font-size:.9rem;margin-top:.3rem}
+.trans-label{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.2rem}
+.lang-mr{margin-top:.7rem}
+body[data-lang="en"] .lang-mr{display:none}
+body[data-lang="mr"] .lang-en{display:none}
+.langset{display:flex;gap:.25rem;background:var(--accent-soft);border-radius:20px;padding:.2rem}
+.langset button{border:0;background:transparent;border-radius:14px;padding:.25rem .7rem;
+  font-size:.8rem;cursor:pointer;color:var(--muted);font-family:inherit}
+.langset button.on{background:var(--card);color:var(--accent);font-weight:bold;
+  box-shadow:0 1px 3px rgba(0,0,0,.12)}
+h1{font-size:1.9rem;margin:.4rem 0 .2rem}
+h2{font-size:1.3rem;color:var(--accent);margin:2.2rem 0 .8rem;
+  padding-bottom:.3rem;border-bottom:2px solid var(--accent-soft)}
+.meta{color:var(--muted);font-size:.95rem}
+.word{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.1rem;margin:0 0 .9rem}
+.word-head{display:flex;align-items:baseline;gap:.8rem;flex-wrap:wrap}
+.word-deva{font-size:1.35rem;font-weight:bold;color:var(--accent)}
+.word-iast{font-style:italic;color:var(--muted)}
+.word-grammar{display:inline-block;font-size:.8rem;background:var(--accent-soft);
+  color:#7a4a12;border-radius:20px;padding:.1rem .7rem;margin:.5rem 0}
+.word-meaning{margin:.4rem 0}
+.word-form{font-size:.85rem;color:var(--muted);font-style:italic}
+.word-usage{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin-top:.7rem}
+.word-usage .deva{font-size:1.1rem}
+.usage-iast{font-style:italic;color:var(--muted);font-size:.92rem}
+.usage-meaning{font-size:.95rem}
+.word-xref{font-size:.85rem;color:var(--muted);margin-top:.5rem}
+.commentary{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.2rem;margin:0 0 .9rem}
+.commentary .src{font-weight:bold;color:var(--accent);font-size:.95rem;
+  text-transform:uppercase;letter-spacing:.04em}
+.stotra-card{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:12px;padding:1.4rem;margin:0 0 1rem;text-decoration:none;color:var(--ink);
+  box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.stotra-card:hover{border-color:var(--accent)}
+.stotra-card h3{margin:0 0 .2rem;font-size:1.4rem;color:var(--accent)}
+.stotra-card .deva{font-size:1.2rem;color:var(--muted)}
+.verse-link{display:flex;gap:1rem;align-items:baseline;background:var(--card);
+  border:1px solid var(--border);border-radius:10px;padding:.9rem 1.1rem;
+  margin:0 0 .7rem;text-decoration:none;color:var(--ink)}
+.verse-link:hover{border-color:var(--accent)}
+.verse-num{font-weight:bold;color:var(--accent);min-width:4.5rem;flex-shrink:0}
+.verse-first{font-size:1.05rem}
+.pagenav{display:grid;grid-template-columns:1fr 1fr;gap:.8rem;margin-top:2.5rem}
+.pagenav a{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:10px;padding:.8rem 1rem;text-decoration:none;color:var(--ink)}
+.pagenav a:hover{border-color:var(--accent)}
+.pagenav .lbl{font-size:.8rem;color:var(--muted);text-transform:uppercase;letter-spacing:.05em}
+.pagenav .next{text-align:right}
+.footer{margin-top:3rem;padding-top:1rem;border-top:1px solid var(--border);
+  color:var(--muted);font-size:.85rem;text-align:center}
+.catch{font-size:1.25rem;color:var(--accent);margin:2.2rem 0 .7rem;
+  padding-bottom:.25rem;border-bottom:2px solid var(--accent-soft)}
+.libsearch{position:sticky;top:0;background:var(--paper);padding:.7rem 0 .4rem;z-index:5}
+.libsearch input{width:100%;font-family:inherit;font-size:1.05rem;padding:.7rem 1rem;
+  border:1px solid var(--border);border-radius:24px;background:var(--card);color:var(--ink)}
+.libsearch input:focus{outline:none;border-color:var(--accent)}
+.librow{display:flex;align-items:center;gap:.6rem;margin-top:.5rem;flex-wrap:wrap}
+.libfilters{display:flex;gap:.5rem;flex-wrap:wrap;margin-top:.5rem}
+.libfilters select{font-family:inherit;font-size:.9rem;padding:.4rem .6rem;
+  border:1px solid var(--border);border-radius:16px;background:var(--card);color:var(--ink)}
+.libfilters select:focus{outline:none;border-color:var(--accent)}
+.libcount{font-size:.85rem;color:var(--muted)}
+.libclear{border:1px solid var(--border);background:var(--card);border-radius:16px;
+  padding:.25rem .8rem;font-size:.85rem;cursor:pointer;color:var(--muted);font-family:inherit}
+.libclear:hover{color:var(--accent);border-color:var(--accent)}
+.catchips{display:flex;flex-wrap:wrap;gap:.45rem;margin:.9rem 0 .4rem}
+.catchips a{font-size:.85rem;text-decoration:none;color:var(--ink);background:var(--card);
+  border:1px solid var(--border);border-radius:18px;padding:.28rem .8rem}
+.catchips a:hover{border-color:var(--accent);color:var(--accent)}
+.catchips a .n{color:var(--muted);font-size:.78rem}
+.catdesc{font-size:.92rem;color:var(--muted);margin:-.4rem 0 .8rem}
+.libnoresults{display:none;background:var(--card);border:1px solid var(--border);
+  border-radius:12px;padding:1.5rem;text-align:center;color:var(--muted);margin-top:1rem}
+.hide{display:none!important}
+@media (max-width:600px){ .verse-deva{font-size:1.35rem} h1{font-size:1.5rem} }
+@media print{ .apphead,.pagenav{display:none} }
+.jayjay{text-align:center;color:var(--accent);font-size:1.2rem;letter-spacing:.02em;margin:.2rem 0 1.1rem}
+.jayjay.end{margin:2rem 0 1rem}
+.goto{display:flex;gap:.5rem;align-items:center;flex-wrap:wrap;margin:.9rem 0 .4rem;font-size:.92rem;color:var(--muted)}
+.goto select,.goto input{font:inherit;font-size:.92rem;padding:.2rem .5rem;border:1px solid var(--border);border-radius:8px;background:var(--card);color:var(--ink)}
+.goto input{width:4.5rem}.goto button{font:inherit;font-size:.88rem;border:0;border-radius:14px;padding:.25rem .9rem;background:var(--accent);color:#fff;cursor:pointer}
+body[data-lang="both"] .goto .bl-mr{display:inline;margin:0}body[data-lang="both"] .goto .bl-mr::before{content:" / ";opacity:.6}
+body[data-lang="both"] .verse-num .bl-mr,body[data-lang="both"] .meta .bl-mr{display:inline;margin-top:0}
+body[data-lang="both"] .verse-num .bl-mr::before,body[data-lang="both"] .meta .bl-mr::before{content:" / ";font-weight:normal;opacity:.6}
+body[data-lang="both"] .tag .bl-mr,body[data-lang="both"] .toc a .bl-mr{display:inline;margin:0}
+body[data-lang="both"] .tag .bl-mr::before,body[data-lang="both"] .toc a .bl-mr::before{content:" / ";opacity:.6}
+body[data-lang="both"] .verse-link{flex-wrap:wrap;row-gap:.3rem}body[data-lang="both"] .verse-link .verse-num{min-width:0}
+body[data-lang="both"] .verse-link>span:last-child{flex:1 1 16rem}
+/*CSS-POLISH-2*/body[data-lang="both"] .bl-mr{display:block;margin-top:.12em}/*CSS-BLOCK*/</style>
+</head>
+<body data-lang="both">
+<div class="wrap">
+<div class="apphead">
+  <a class="brand" href="../index.html"><span>&#x1FA94;</span> <span class="bl-en lang-en">Sanskrit Stotras</span><span class="bl-mr lang-mr">संस्कृत स्तोत्रे</span></a>
+  <div class="langset" role="group" aria-label="Language">
+    <button type="button" data-setlang="en">EN</button><button type="button" data-setlang="both" class="on">EN + मराठी</button><button type="button" data-setlang="mr">मराठी</button>
+  </div>
+</div>
+<div class="jayjay deva">॥ श्रीगुरुभ्यो नमः ॥</div>
+
+<section class="view active" id="stotra-samjnana-suktam" data-title="Samjnana Sukta — Sanskrit Stotras">
+<div class="topbar">
+  <a class="crumb" href="../index.html"><span class="bl-en lang-en">Library</span><span class="bl-mr lang-mr">ग्रंथालय</span></a><span>&rsaquo;</span>
+  <span class="here"><span class="bl-en lang-en">Samjnana Sukta</span><span class="bl-mr lang-mr">संज्ञानसूक्तम्</span></span>
+</div>
+<h1><span class="bl-en lang-en">Samjnana Sukta</span><span class="bl-mr lang-mr">संज्ञानसूक्तम्</span></h1>
+<div class="deva" style="font-size:1.4rem;color:var(--muted)">संज्ञानसूक्तम्</div>
+<p class="meta"><span class="bl-en lang-en">Vedic Suktas &amp; Samhita Hymns · Source: Rigveda 10.191 (the closing hymn of the Rigveda); svara marks stripped per library convention · 4 verses</span><span class="bl-mr lang-mr">वैदिक सूक्ते आणि संहिता · स्रोत: Rigveda 10.191 (the closing hymn of the Rigveda); svara marks stripped per library convention · 4 श्लोक</span></p>
+<p>The Samjnana Sukta (RV 10.191) is the very last hymn of the Rigveda — the Saṃhitā&#x27;s closing statement. Attributed to the rishi Samvanana Angirasa, it is addressed first to Agni, the uniter, and then to the assembled community itself: &#x27;gather together, speak together, let your minds be of one accord.&#x27; Verse 4 is among the most quoted verses in the Veda — the Sanskrit original of the famous maxim on unity of resolve, heart, and mind. Traditionally recited at the close of Vedic study and at assemblies seeking concord.</p>
+<h2 ><span class="lang-en">Verses</span><span class="lang-mr"><br>श्लोक</span></h2>
+
+<a class="verse-link" href="#verse-samjnana-suktam-1">
+  <span class="verse-num"><span class="bl-en lang-en">Verse 1</span><span class="bl-mr lang-mr">श्लोक 1</span></span>
+  <span class="deva verse-first">संससमिद्युसे वृषन्नग्ने विश्वान्यर्य आ ।</span>
+</a>
+<a class="verse-link" href="#verse-samjnana-suktam-2">
+  <span class="verse-num"><span class="bl-en lang-en">Verse 2</span><span class="bl-mr lang-mr">श्लोक 2</span></span>
+  <span class="deva verse-first">सं गच्छध्वं सं वदध्वं सं वो मनांसि जानताम् ।</span>
+</a>
+<a class="verse-link" href="#verse-samjnana-suktam-3">
+  <span class="verse-num"><span class="bl-en lang-en">Verse 3</span><span class="bl-mr lang-mr">श्लोक 3</span></span>
+  <span class="deva verse-first">समानो मन्त्रः समितिः समानी समानं मनः सह चित्तमेषाम् ।</span>
+</a>
+<a class="verse-link" href="#verse-samjnana-suktam-4">
+  <span class="verse-num"><span class="bl-en lang-en">Verse 4</span><span class="bl-mr lang-mr">श्लोक 4</span></span>
+  <span class="deva verse-first">समानी व आकूतिः समाना हृदयानि वः ।</span>
+</a>
+</section>
+
+<section class="view" id="verse-samjnana-suktam-1" data-title="Verse 1 — Samjnana Sukta">
+<div class="topbar">
+  <a class="crumb" href="../index.html"><span class="bl-en lang-en">Library</span><span class="bl-mr lang-mr">ग्रंथालय</span></a><span>&rsaquo;</span>
+  <a class="crumb" href="#stotra-samjnana-suktam"><span class="bl-en lang-en">Samjnana Sukta</span><span class="bl-mr lang-mr">सम्ज्नन सुक्त</span></a><span>&rsaquo;</span>
+  <span class="here"><span class="bl-en lang-en">Verse 1</span><span class="bl-mr lang-mr">श्लोक 1</span></span>
+</div>
+<h1><span class="bl-en lang-en">Verse 1</span><span class="bl-mr lang-mr">श्लोक 1</span> <span class="meta">of 4</span></h1>
+<div class="verse-block">
+  <div class="deva verse-deva">संससमिद्युसे वृषन्नग्ने विश्वान्यर्य आ ।<br>इळस्पदे समिध्यसे स नो वसून्या भर ॥</div>
+  <div class="verse-iast">saṃsamid yuvase vṛṣann agne viśvāny arya ā /<br>iḷas pade sam idhyase sa no vasūny ā bhara //</div>
+  <div class="verse-vigraha"><div class="lbl"><span class="bl-en lang-en">सन्धिविग्रह · sandhi-vigraha (word by word)</span><span class="bl-mr lang-mr">सन्धिविग्रह · संधी सोडवून शब्दशः</span></div><div class="deva">सम् सम् इत् युवसे वृषन् अग्ने विश्वानि अर्य आ ।<br>इळः पदे सम् इध्यसे सः नः वसूनि आ भर ॥</div><div class="vig-iast">sam sam it yuvase vṛṣan agne viśvāni arya ā /<br>iḷaḥ pade sam idhyase saḥ naḥ vasūni ā bhara //</div></div>
+  <div class="verse-vigraha"><div class="lbl"><span class="bl-en lang-en">अन्वय · anvaya (prose order)</span><span class="bl-mr lang-mr">अन्वय · गद्य क्रम</span></div><div class="deva">सम् सम् इत् युवसे वृषन् अग्ने विश्वानि अर्य आ । इळः पदे सम् इध्यसे सः नः वसूनि आ भर ।</div><div class="vig-iast">sam sam it yuvase vṛṣan agne viśvāni arya ā । iळḥ pade sam idhyase saḥ naḥ vasūni ā bhara ।</div></div>
+  <div class="verse-trans"><div class="lang-en"><div class="trans-label">English</div><p>O Fire, O showerer of blessings, as the master you indeed join together all things; kindled on the seat of Ila, bring us the treasures.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>हे अग्ने, हे कल्याणवर्षका, स्वामी म्हणून तू खरोखरच सर्व गोष्टींना एकत्र जोडतोस; इळेच्या (यज्ञवेदीच्या) स्थानी प्रज्वलित झालेल्या तू आमच्यासाठी धनसंपत्ती आण.</p></div></div>
+</div>
+
+<h2><span class="bl-en lang-en">Word by word</span><span class="bl-mr lang-mr">शब्दार्थ</span></h2>
+
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">सम्</span>
+    <span class="word-iast">sam</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">indeclinable prefix (upasarga)</span><span class="bl-mr lang-mr">अव्यय उपसर्ग (upasarga)</span></span></div>
+  
+  <p class="word-meaning lang-en">together, with; thoroughly (doubled here for intensity)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>एकत्र, बरोबर; पूर्णपणे (येथे तीव्रतेसाठी दुप्पट)</p>
+  <div class="word-usage">
+    <div class="deva">सं गच्छध्वं सं वदध्वम् ।</div>
+    <div class="usage-iast">saṃ gacchadhvaṃ saṃ vadadhvam.</div>
+    <div class="usage-meaning lang-en">Go together, speak together.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>एकत्र जा, एकत्र बोला.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">इत्</span>
+    <span class="word-iast">it</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">indeclinable particle (emphatic)</span><span class="bl-mr lang-mr">अव्यय निपात (भारवाचक)</span></span></div>
+  
+  <p class="word-meaning lang-en">indeed, surely (emphatic particle strengthening the verb)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>खरोखरच, नक्कीच (क्रियेला बळ देणारा अव्यय)</p>
+  <div class="word-usage">
+    <div class="deva">स इद् वेद ।</div>
+    <div class="usage-iast">sa id veda.</div>
+    <div class="usage-meaning lang-en">He indeed knows.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>तो खरोखरच जाणतो.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">युवसे</span>
+    <span class="word-iast">yuvase</span>
+  </div>
+  <div><span class="word-grammar">verb · 2nd person singular present (ātmanepada) of √यु (&#x27;to join, yoke&#x27;)</span></div>
+  
+  <p class="word-meaning lang-en">you join together, you yoke (all things)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>तू जोडतोस, तू जुळवतोस (सर्व गोष्टी)</p>
+  <div class="word-usage">
+    <div class="deva">अग्निः सर्वाणि युवते ।</div>
+    <div class="usage-iast">agniḥ sarvāṇi yuvate.</div>
+    <div class="usage-meaning lang-en">Agni joins all things together.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>अग्नि सर्व गोष्टी एकत्र जोडतो.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">वृषन्</span>
+    <span class="word-iast">vṛṣan</span>
+  </div>
+  <div><span class="word-grammar">noun · masculine · vocative singular of वृषन् (&#x27;bull; showerer of blessings&#x27;)</span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: वृषन्</span><span class="bl-mr lang-mr">या श्लोकात: वृषन्</span></div>
+  <p class="word-meaning lang-en">O showerer (of blessings) — Agni as the bull who rains down gifts</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>हे (कल्याण)वर्षका — देणग्या वर्षावणारा वृषभ म्हणून अग्नि</p>
+  <div class="word-usage">
+    <div class="deva">हे वृषन्, नो धनं देहि ।</div>
+    <div class="usage-iast">he vṛṣan, no dhanaṃ dehi.</div>
+    <div class="usage-meaning lang-en">O showerer of blessings, give us wealth.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>हे वर्षका, आम्हाला धन दे.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">अग्निः</span>
+    <span class="word-iast">agniḥ</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">noun · masculine · vocative singular of अग्नि (&#x27;fire&#x27;)</span><span class="bl-mr lang-mr">अग्नि (अग्नी) चे नाम · पुल्लिंगी · संबोधन एकवचन रूप</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: अग्ने</span><span class="bl-mr lang-mr">या श्लोकात: अग्ने</span></div>
+  <p class="word-meaning lang-en">O Agni — the fire, divine will-force, messenger between gods and men</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>हे अग्ने — अग्नि, दिव्य संकल्पशक्ती, देव आणि मानवांमधील दूत</p>
+  <div class="word-usage">
+    <div class="deva">अग्ने, हविः स्वीकार करु ।</div>
+    <div class="usage-iast">agne, haviḥ svīkāra kuru.</div>
+    <div class="usage-meaning lang-en">O Agni, accept the oblation.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>हे अग्ने, हवी स्वीकार कर.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">विश्वानि</span>
+    <span class="word-iast">viśvāni</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">adjective · neuter · accusative plural of विश्व (&#x27;all&#x27;)</span><span class="bl-mr lang-mr">विश्व (सर्व) चे विशेषण · नपुंसकलिंगी · द्वितीया अनेकवचन रूप</span></span></div>
+  
+  <p class="word-meaning lang-en">all things, everything</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>सर्व गोष्टी, सर्व काही</p>
+  <div class="word-usage">
+    <div class="deva">विश्वानि भूतानि सुखिनः सन्तु ।</div>
+    <div class="usage-iast">viśvāni bhūtāni sukhinaḥ santu.</div>
+    <div class="usage-meaning lang-en">May all beings be happy.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>सर्व प्राणी सुखी होवोत.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">अर्य</span>
+    <span class="word-iast">arya</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">noun · masculine · vocative singular of अर्य (&#x27;master, lord&#x27;)</span><span class="bl-mr lang-mr">अर्य (स्वामी, स्वामी) चे नाम · पुल्लिंगी · संबोधन एकवचन रूप</span></span></div>
+  
+  <p class="word-meaning lang-en">O master, O lord</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>हे स्वामिन्, हे प्रभो</p>
+  <div class="word-usage">
+    <div class="deva">अर्य, अस्मान् रक्ष ।</div>
+    <div class="usage-iast">arya, asmān rakṣa.</div>
+    <div class="usage-meaning lang-en">O lord, protect us.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>हे स्वामिन्, आमचे रक्षण कर.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">आ</span>
+    <span class="word-iast">ā</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">indeclinable particle (preposition/prefix)</span><span class="bl-mr lang-mr">अव्यय निपात (उपसर्ग)</span></span></div>
+  
+  <p class="word-meaning lang-en">hither, toward (with verbs of bringing: &#x27;bring hither&#x27;)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>इकडे, कडे (आणण्याच्या क्रियांसोबत: &#x27;इकडे आण&#x27;)</p>
+  <div class="word-usage">
+    <div class="deva">धनानि आ भर ।</div>
+    <div class="usage-iast">dhanāni ā bhara.</div>
+    <div class="usage-meaning lang-en">Bring hither the riches.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>धनसंपत्ती इकडे आण.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">इळा</span>
+    <span class="word-iast">iḷā</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">noun · feminine · genitive singular of इळा (&#x27;earth; the sacrificial ground; speech&#x27;)</span><span class="bl-mr lang-mr">इळा (पृथ्वी; यज्ञीय भूमी; वाणी) चे नाम · स्त्रीलिंगी · षष्ठी एकवचन रूप</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: इळः</span><span class="bl-mr lang-mr">या श्लोकात: इळः</span></div>
+  <p class="word-meaning lang-en">of Ila — the earth, the place of sacrifice; also the goddess of sacred speech</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>इळेची — पृथ्वी, यज्ञभूमी; पवित्र वाणीची देवीसुद्धा</p>
+  <div class="word-usage">
+    <div class="deva">इळायाः पदे अग्निः इध्यते ।</div>
+    <div class="usage-iast">iḷāyāḥ pade agniḥ idhyate.</div>
+    <div class="usage-meaning lang-en">On the seat of Ila, Agni is kindled.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>इळेच्या स्थानी अग्नि प्रज्वलित होतो.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">पद</span>
+    <span class="word-iast">pada</span>
+  </div>
+  <div><span class="word-grammar">noun · neuter · locative singular of पद (&#x27;place, seat, step&#x27;)</span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: पदे</span><span class="bl-mr lang-mr">या श्लोकात: पदे</span></div>
+  <p class="word-meaning lang-en">on the seat, at the place</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>स्थानावर, पदावर</p>
+  <div class="word-usage">
+    <div class="deva">यज्ञस्य पदे तिष्ठति ।</div>
+    <div class="usage-iast">yajñasya pade tiṣṭhati.</div>
+    <div class="usage-meaning lang-en">He stands at the place of sacrifice.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>तो यज्ञस्थानी उभा आहे.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">इध्यसे</span>
+    <span class="word-iast">idhyase</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">verb · 2nd person singular present (ātmanepada, passive sense) of √इन्ध् (&#x27;to kindle&#x27;)</span><span class="bl-mr lang-mr">√इन्ध् (''प्रज्वलित करणे'') चे क्रियापद · द्वितीय पुरुष एकवचन वर्तमानकाळ (आत्मनेपद, कर्मणि अर्थ)</span></span></div>
+  
+  <p class="word-meaning lang-en">you are kindled, you blaze up</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>तू प्रज्वलित होतोस, तू पेटतोस</p>
+  <div class="word-usage">
+    <div class="deva">समिधा अग्निः इध्यते ।</div>
+    <div class="usage-iast">samidhā agniḥ idhyate.</div>
+    <div class="usage-meaning lang-en">Agni is kindled by the fuel-stick.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>समिधेने अग्नि प्रज्वलित होतो.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">सः</span>
+    <span class="word-iast">saḥ</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">pronoun · masculine · nominative singular of तद् (&#x27;that&#x27;)</span><span class="bl-mr lang-mr">तद् (ते) चे सर्वनाम · पुल्लिंगी · प्रथमा एकवचन रूप</span></span></div>
+  
+  <p class="word-meaning lang-en">he, that one (Agni)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>तो, तो एक (अग्नि)</p>
+  <div class="word-usage">
+    <div class="deva">सः गच्छति ।</div>
+    <div class="usage-iast">saḥ gacchati.</div>
+    <div class="usage-meaning lang-en">He goes.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>तो जातो.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">नः</span>
+    <span class="word-iast">naḥ</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">pronoun · 1st person plural enclitic (accusative/dative/genitive) of अस्मद्</span><span class="bl-mr lang-mr">अस्मद् चे सर्वनाम · प्रथम पुरुष अनेकवचन संलग्न (द्वितीया/चतुर्थी/षष्ठी) रूप</span></span></div>
+  
+  <p class="word-meaning lang-en">us, to us, our</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>आम्हाला, आमचे</p>
+  <div class="word-usage">
+    <div class="deva">स नः रक्षतु ।</div>
+    <div class="usage-iast">sa naḥ rakṣatu.</div>
+    <div class="usage-meaning lang-en">May he protect us.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>तो आमचे रक्षण करो.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">वसु</span>
+    <span class="word-iast">vasu</span>
+  </div>
+  <div><span class="word-grammar">noun · neuter · accusative plural of वसु (&#x27;treasure, wealth, good thing&#x27;)</span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: वसूनि</span><span class="bl-mr lang-mr">या श्लोकात: वसूनि</span></div>
+  <p class="word-meaning lang-en">treasures, riches, good things</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>धनसंपत्ती, खजिने, शुभ गोष्टी</p>
+  <div class="word-usage">
+    <div class="deva">वसूनि यजमानेभ्यः ददातु ।</div>
+    <div class="usage-iast">vasūni yajamānebhyaḥ dadātu.</div>
+    <div class="usage-meaning lang-en">May he give treasures to the sacrificers.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>तो यजमानांना धनसंपत्ती देवो.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">भर</span>
+    <span class="word-iast">bhara</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">verb · 2nd person singular imperative (parasmaipada) of √भृ (&#x27;to bear, bring&#x27;)</span><span class="bl-mr lang-mr">√भृ (''धारण करणे, आणणे'') चे क्रियापद · द्वितीय पुरुष एकवचन आज्ञार्थ (परस्मैपद)</span></span></div>
+  
+  <p class="word-meaning lang-en">bring! bear hither!</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>आण! इकडे घेऊन ये!</p>
+  <div class="word-usage">
+    <div class="deva">अन्नं भर ।</div>
+    <div class="usage-iast">annaṃ bhara.</div>
+    <div class="usage-meaning lang-en">Bring food!</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>अन्न आण!</div>
+  </div>
+  
+</article>
+
+<h2><span class="bl-en lang-en">Spiritual meaning</span><span class="bl-mr lang-mr">आध्यात्मिक अर्थ</span></h2>
+<div class="lang-en"><div class="trans-label">English</div><p>The hymn begins with Agni because fire is the Vedic image of the uniter: every offering placed in it becomes one flame. &#x27;You join all things&#x27; (viśvāny... yuvase) states the hymn&#x27;s thesis at once — unity is not made by us, it is drawn together by the divine fire. The kindling &#x27;on the seat of Ila&#x27; grounds it: unity happens at a shared altar, a common ground of sacrifice.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>स्तोत्राची सुरुवात अग्निपासून होते कारण अग्नि ही वैदिक परंपरेतील एकीकरणाची प्रतिमा आहे: त्यात टाकलेले प्रत्येक हवी एकाच ज्वालेत एकरूप होते. &#x27;तू सर्व गोष्टी जोडतोस&#x27; (विश्वान्यर्य युवसे) ही स्तोत्राची मुख्य भूमिका लगेचच मांडली जाते — एकता आम्ही निर्माण करत नाही, ती दिव्य अग्नीद्वारे एकत्र आणली जाते. &#x27;इळेच्या पदावर&#x27; प्रज्वलन हे तिला पायाभूत करते: एकता सामायिक वेदीवर, सामायिक यज्ञभूमीवर घडते.</p></div>
+
+<h2><span class="bl-en lang-en">Commentaries</span><span class="bl-mr lang-mr">टीका</span></h2>
+<div class="commentary"><div class="src"><span class="bl-en lang-en">Sayana (Vedic commentary tradition)</span><span class="bl-mr lang-mr">सायण (वैदिक टीकापरंपरा)</span></div><div class="lang-en"><p>Sayana reads &#x27;saṃ-sam id yuvase&#x27; as Agni thoroughly (the doubled prefix is intensive) joining the worshipper to all beings — &#x27;arya&#x27; being the master or lord addressed. Ila&#x27;s &#x27;seat&#x27; (pade) is the place of sacrifice where the fire is kindled; the &#x27;treasures&#x27; (vasūni) are both material prosperity and the spiritual wealth of the sacrifice.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>सायण &#x27;संससमिद्युसे&#x27; असे वाचतात — अग्नि उपासकाला सर्व प्राण्यांशी पूर्णपणे (दुप्पट उपसर्ग तीव्रता दर्शवतो) जोडतो; &#x27;अर्य&#x27; म्हणजे संबोधलेला स्वामी. इळेचे &#x27;पद&#x27; म्हणजे यज्ञस्थान जेथे अग्नि प्रज्वलित होतो; &#x27;वसूनि&#x27; (धनसंपत्ती) म्हणजे भौतिक समृद्धी आणि यज्ञाचे आध्यात्मिक धन दोन्ही.</p></div></div><div class="commentary"><div class="src"><span class="bl-en lang-en">Sri Aurobindo (Vedic reading)</span><span class="bl-mr lang-mr">श्रीअरविंद (वैदिक वाचन)</span></div><div class="lang-en"><p>For Aurobindo, Agni is the divine Will-force in us, and his &#x27;uniting of all things&#x27; is the gathering of the scattered powers of our being into one aspiration. Ila is the earth of revelation, the field where the divine word dawns. The treasures he brings are the riches of the inner life — luminous thought, pure delight, deathless force.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>श्रीअरविंदांसाठी अग्नि म्हणजे आपल्यातील दिव्य संकल्पशक्ती, आणि त्याचे &#x27;सर्व गोष्टींचे एकीकरण&#x27; म्हणजे आपल्या अस्तित्वातील विखुरलेल्या शक्तींना एका अभीप्सेत गोळा करणे. इळा म्हणजे प्रकटीकरणाची भूमी, जेथे दिव्य वाणी उदय पावते. तो आणत असलेली धनसंपत्ती म्हणजे आंतरिक जीवनाचे धन — तेजस्वी विचार, शुद्ध आनंद, अमर शक्ती.</p></div></div><div class="commentary"><div class="src"><span class="bl-en lang-en">Modern scholarly reading</span><span class="bl-mr lang-mr">आधुनिक विद्वत्तापूर्ण वाचन</span></div><div class="lang-en"><p>Scholars note this verse&#x27;s placement: the last hymn of the last mandala, following the creation hymn (10.129). After the cosmos&#x27;s origin comes the human task — concord. The verse&#x27;s grammar is a command wrapped in praise: Agni is described as already uniting, and on that basis asked to bring prosperity — unity first, then wealth.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>विद्वान या मंत्राच्या स्थानाकडे लक्ष वेधतात: शेवटच्या मंडलाचे शेवटचे स्तोत्र, सृष्टिस्तोत्रानंतर (10.129). विश्वाच्या उत्पत्तीनंतर येते मानवी कार्य — ऐक्य. मंत्राचे व्याकरण स्तुतीत गुंडाळलेली आज्ञा आहे: अग्नि आधीच एकीकरण करतो असे वर्णन केले जाते, आणि त्याच आधारावर समृद्धी मागितली जाते — आधी एकता, मग धन.</p></div></div>
+
+<div class="pagenav"><a href="#stotra-samjnana-suktam"><div class="lbl"><span class="bl-en lang-en">← Back</span><span class="bl-mr lang-mr">← मागे</span></div><div><span class="bl-en lang-en">Index</span><span class="bl-mr lang-mr">सूची</span></div></a><a class="next" href="#verse-samjnana-suktam-2"><div class="lbl"><span class="bl-en lang-en">Next →</span><span class="bl-mr lang-mr">पुढील →</span></div><div><span class="bl-en lang-en">Verse 2</span><span class="bl-mr lang-mr">श्लोक 2</span></div></a></div>
+</section>
+<section class="view" id="verse-samjnana-suktam-2" data-title="Verse 2 — Samjnana Sukta">
+<div class="topbar">
+  <a class="crumb" href="../index.html"><span class="bl-en lang-en">Library</span><span class="bl-mr lang-mr">ग्रंथालय</span></a><span>&rsaquo;</span>
+  <a class="crumb" href="#stotra-samjnana-suktam"><span class="bl-en lang-en">Samjnana Sukta</span><span class="bl-mr lang-mr">सम्ज्नन सुक्त</span></a><span>&rsaquo;</span>
+  <span class="here"><span class="bl-en lang-en">Verse 2</span><span class="bl-mr lang-mr">श्लोक 2</span></span>
+</div>
+<h1><span class="bl-en lang-en">Verse 2</span><span class="bl-mr lang-mr">श्लोक 2</span> <span class="meta">of 4</span></h1>
+<div class="verse-block">
+  <div class="deva verse-deva">सं गच्छध्वं सं वदध्वं सं वो मनांसि जानताम् ।<br>देवा भागं यथा पूर्वे संजानाना उपासते ॥</div>
+  <div class="verse-iast">saṃ gacchadhvaṃ saṃ vadadhvaṃ saṃ vo manāṃsi jānatām /<br>devā bhāgaṃ yathā pūrve saṃjānānā upāsate //</div>
+  <div class="verse-vigraha"><div class="lbl"><span class="bl-en lang-en">सन्धिविग्रह · sandhi-vigraha (word by word)</span><span class="bl-mr lang-mr">सन्धिविग्रह · संधी सोडवून शब्दशः</span></div><div class="deva">सम् गच्छध्वम् सम् वदध्वम् सम् वः मनांसि जानताम् ।<br>देवाः भागम् यथा पूर्वे संजानानाः उपासते ॥</div><div class="vig-iast">sam gacchadhvam sam vadadhvam sam vaḥ manāṃsi jānatām /<br>devāḥ bhāgam yathā pūrve saṃjānānāḥ upāsate //</div></div>
+  <div class="verse-vigraha"><div class="lbl"><span class="bl-en lang-en">अन्वय · anvaya (prose order)</span><span class="bl-mr lang-mr">अन्वय · गद्य क्रम</span></div><div class="deva">सम् गच्छध्वम् सम् वदध्वम् सम् वः मनांसि जानताम् । देवाः भागम् यथा पूर्वे संजानानाः उपासते ।</div><div class="vig-iast">sam gacchadhvam sam vadadhvam sam vaḥ manāṃsi jānatām । devāḥ bhāgam yathā pūrve sañjānānāḥ upāsate ।</div></div>
+  <div class="verse-trans"><div class="lang-en"><div class="trans-label">English</div><p>Gather together, speak together; let your minds be of one accord. As the gods of old, arriving at one knowledge, each took his portion.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>एकत्र जा, एकत्र बोला; तुमची मने एकमत होवोत. जसे पुरातन देव एकमत होऊन आपापला वाटा घेत असत.</p></div></div>
+</div>
+
+<h2><span class="bl-en lang-en">Word by word</span><span class="bl-mr lang-mr">शब्दार्थ</span></h2>
+
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">सम्</span>
+    <span class="word-iast">sam</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">indeclinable prefix (upasarga)</span><span class="bl-mr lang-mr">अव्यय उपसर्ग (upasarga)</span></span></div>
+  
+  <p class="word-meaning lang-en">together, with; thoroughly (doubled here for intensity)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>एकत्र, बरोबर; पूर्णपणे (येथे तीव्रतेसाठी दुप्पट)</p>
+  <div class="word-usage">
+    <div class="deva">सं गच्छध्वं सं वदध्वम् ।</div>
+    <div class="usage-iast">saṃ gacchadhvaṃ saṃ vadadhvam.</div>
+    <div class="usage-meaning lang-en">Go together, speak together.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>एकत्र जा, एकत्र बोला.</div>
+  </div>
+  <div class="word-xref"><span class="bl-en lang-en">Also appears in</span><span class="bl-mr lang-mr">येथेही आढळतो</span> <a href="#verse-samjnana-suktam-1"><span class="bl-en lang-en">Verse 1</span><span class="bl-mr lang-mr">श्लोक 1</span></a>; first explained there.</div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">गच्छध्वम्</span>
+    <span class="word-iast">gacchadhvam</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">verb · 2nd person plural imperative (ātmanepada) of √गम् (&#x27;to go&#x27;)</span><span class="bl-mr lang-mr">√गम् (''जाणे'') चे क्रियापद · द्वितीय पुरुष अनेकवचन आज्ञार्थ (आत्मनेपद)</span></span></div>
+  
+  <p class="word-meaning lang-en">go! come together!</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>जा! एकत्र ये!</p>
+  <div class="word-usage">
+    <div class="deva">सर्वे सभां गच्छध्वम् ।</div>
+    <div class="usage-iast">sarve sabhāṃ gacchadhvam.</div>
+    <div class="usage-meaning lang-en">All of you, come to the assembly!</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>तुम्ही सर्व सभेला या!</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">वदध्वम्</span>
+    <span class="word-iast">vadadhvam</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">verb · 2nd person plural imperative (ātmanepada) of √वद् (&#x27;to speak&#x27;)</span><span class="bl-mr lang-mr">√वद् (''बोलणे'') चे क्रियापद · द्वितीय पुरुष अनेकवचन आज्ञार्थ (आत्मनेपद)</span></span></div>
+  
+  <p class="word-meaning lang-en">speak! converse together!</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>बोला! एकत्र संवाद साधा!</p>
+  <div class="word-usage">
+    <div class="deva">सत्यं वदध्वम् ।</div>
+    <div class="usage-iast">satyaṃ vadadhvam.</div>
+    <div class="usage-meaning lang-en">Speak the truth together.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>एकत्र सत्य बोला.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">वः</span>
+    <span class="word-iast">vaḥ</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">pronoun · 2nd person plural enclitic (accusative/dative/genitive) of युष्मद्</span><span class="bl-mr lang-mr">युष्मद् चे सर्वनाम · द्वितीय पुरुष अनेकवचन संलग्न (द्वितीया/चतुर्थी/षष्ठी) रूप</span></span></div>
+  
+  <p class="word-meaning lang-en">your, to you, you (plural)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>तुमचे, तुम्हाला, तुम्ही (अनेकवचन)</p>
+  <div class="word-usage">
+    <div class="deva">वः मनांसि एकानि सन्तु ।</div>
+    <div class="usage-iast">vaḥ manāṃsi ekāni santu.</div>
+    <div class="usage-meaning lang-en">May your minds be one.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>तुमची मने एक होवोत.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">मनांसि</span>
+    <span class="word-iast">manāṃsi</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">noun · neuter · nominative/accusative plural of मनस् (&#x27;mind&#x27;)</span><span class="bl-mr lang-mr">मनस् (मन) चे नाम · नपुंसकलिंगी · प्रथमा/द्वितीया अनेकवचन रूप</span></span></div>
+  
+  <p class="word-meaning lang-en">minds</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>मने</p>
+  <div class="word-usage">
+    <div class="deva">मनांसि शान्तानि भवन्तु ।</div>
+    <div class="usage-iast">manāṃsi śāntāni bhavantu.</div>
+    <div class="usage-meaning lang-en">May minds be at peace.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>मने शांत होवोत.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">जानताम्</span>
+    <span class="word-iast">jānatām</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">verb · 3rd person plural imperative (parasmaipada) of √ज्ञा (&#x27;to know&#x27;)</span><span class="bl-mr lang-mr">√ज्ञा (''जाणणे'') चे क्रियापद · तृतीय पुरुष अनेकवचन आज्ञार्थ (परस्मैपद)</span></span></div>
+  
+  <p class="word-meaning lang-en">let them know together, let them be of one mind</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>ते एकत्र जाणोत, ते एकमत होवोत</p>
+  <div class="word-usage">
+    <div class="deva">ते सत्यं जानताम् ।</div>
+    <div class="usage-iast">te satyaṃ jānatām.</div>
+    <div class="usage-meaning lang-en">Let them know the truth together.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>ते एकत्र सत्य जाणोत.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">देवाः</span>
+    <span class="word-iast">devāḥ</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">noun · masculine · nominative plural of देव (&#x27;god, divine power&#x27;)</span><span class="bl-mr lang-mr">देव (देव, दिव्य शक्ती) चे नाम · पुल्लिंगी · प्रथमा अनेकवचन रूप</span></span></div>
+  
+  <p class="word-meaning lang-en">the gods, the divine powers</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>देव, दिव्य शक्ती</p>
+  <div class="word-usage">
+    <div class="deva">देवाः अस्मान् रक्षन्तु ।</div>
+    <div class="usage-iast">devāḥ asmān rakṣantu.</div>
+    <div class="usage-meaning lang-en">May the gods protect us.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>देव आमचे रक्षण करोत.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">भागम्</span>
+    <span class="word-iast">bhāgam</span>
+  </div>
+  <div><span class="word-grammar">noun · masculine · accusative singular of भाग (&#x27;portion, share&#x27;)</span></div>
+  
+  <p class="word-meaning lang-en">portion, share (of the sacrifice)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>वाटा, हिस्सा (यज्ञाचा)</p>
+  <div class="word-usage">
+    <div class="deva">प्रत्येकः स्वं भागं लभते ।</div>
+    <div class="usage-iast">pratyekaḥ svaṃ bhāgaṃ labhate.</div>
+    <div class="usage-meaning lang-en">Each one receives his own portion.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>प्रत्येकजण आपला वाटा मिळवतो.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">यथा</span>
+    <span class="word-iast">yathā</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">indeclinable (relative adverb)</span><span class="bl-mr lang-mr">अव्यय (संबंधी क्रियाविशेषण)</span></span></div>
+  
+  <p class="word-meaning lang-en">as, just as, in the manner that</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>जसे, ज्या प्रकारे</p>
+  <div class="word-usage">
+    <div class="deva">यथा राजा तथा प्रजाः ।</div>
+    <div class="usage-iast">yathā rājā tathā prajāḥ.</div>
+    <div class="usage-meaning lang-en">As the king, so the people.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>जसा राजा तशी प्रजा.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">पूर्वे</span>
+    <span class="word-iast">pūrve</span>
+  </div>
+  <div><span class="word-grammar">adjective · masculine · nominative plural of पूर्व (&#x27;former, ancient, of old&#x27;)</span></div>
+  
+  <p class="word-meaning lang-en">the former ones, the ancients, of old</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>पुरातन, पूर्वीचे</p>
+  <div class="word-usage">
+    <div class="deva">पूर्वे ऋषयः एवम् अवदन् ।</div>
+    <div class="usage-iast">pūrve ṛṣayaḥ evam avadan.</div>
+    <div class="usage-meaning lang-en">The ancient sages spoke thus.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>पुरातन ऋषी असे म्हणाले.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">संजानानाः</span>
+    <span class="word-iast">saṃjānānāḥ</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">present participle · masculine · nominative plural of सम् + √ज्ञा (&#x27;to know together&#x27;)</span><span class="bl-mr lang-mr">वर्तमानकालवाचक कृदंत · पुल्लिंगी · प्रथमा अनेकवचन सम् चे + √ज्ञा ('जाणणे एकत्र')</span></span></div>
+  
+  <p class="word-meaning lang-en">knowing together, arriving at one knowledge, in harmony</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>एकत्र जाणणारे, एका ज्ञानाला पोहोचणारे, सुसंवादी</p>
+  <div class="word-usage">
+    <div class="deva">संजानानाः देवाः यज्ञं कुर्वन्ति ।</div>
+    <div class="usage-iast">saṃjānānāḥ devāḥ yajñaṃ kurvanti.</div>
+    <div class="usage-meaning lang-en">The gods, in harmony, perform the sacrifice.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>सुसंवादी देव यज्ञ करतात.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">उपासते</span>
+    <span class="word-iast">upāsate</span>
+  </div>
+  <div><span class="word-grammar">verb · 3rd person plural present (ātmanepada) of उप + √आस् (&#x27;to sit near; to partake, worship&#x27;)</span></div>
+  
+  <p class="word-meaning lang-en">they partake of, they attend upon, they worship</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>ते सेवन करतात, ते उपासना करतात</p>
+  <div class="word-usage">
+    <div class="deva">ते देवम् उपासते ।</div>
+    <div class="usage-iast">te devam upāsate.</div>
+    <div class="usage-meaning lang-en">They worship the god.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>ते देवाची उपासना करतात.</div>
+  </div>
+  
+</article>
+
+<h2><span class="bl-en lang-en">Spiritual meaning</span><span class="bl-mr lang-mr">आध्यात्मिक अर्थ</span></h2>
+<div class="lang-en"><div class="trans-label">English</div><p>This is the verse the whole hymn is remembered by. The three commands — going, speaking, knowing — cover the whole of communal life: shared action, shared speech, shared mind. The precedent is divine: the &#x27;gods of old&#x27; did not merely agree, they saṃjānānāḥ, &#x27;knowing together,&#x27; each receiving his portion (bhāgam) — unity that honors difference instead of erasing it.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>हा तो मंत्र ज्यासाठी संपूर्ण स्तोत्र स्मरणात राहते. तीन आज्ञा — जाणे, बोलणे, जाणणे — सामुदायिक जीवनाचा संपूर्ण पट व्यापतात: सामायिक कृती, सामायिक वाणी, सामायिक मन. पूर्वदृष्टान्त दिव्य आहे: &#x27;पुरातन देव&#x27; केवळ सहमत झाले नाहीत, ते संजानानाः, &#x27;एकत्र जाणणारे&#x27; होते, प्रत्येकजण आपला वाटा (भागम्) घेत होता — भिन्नता पुसून टाकणारी नाही, तर तिचा सन्मान करणारी एकता.</p></div>
+
+<h2><span class="bl-en lang-en">Commentaries</span><span class="bl-mr lang-mr">टीका</span></h2>
+<div class="commentary"><div class="src"><span class="bl-en lang-en">Sayana (Vedic commentary tradition)</span><span class="bl-mr lang-mr">सायण (वैदिक टीकापरंपरा)</span></div><div class="lang-en"><p>Sayana addresses the verse to the assembled priests at the sacrifice: &#x27;gacchadhvam&#x27; — come together to the rite; &#x27;vadadhvam&#x27; — utter the mantras in concord. &#x27;Saṃ vo manāṃsi jānatām&#x27; is an optative wish: may your minds reach the same knowledge. The gods&#x27; example is the devas dividing the sacrificial portions in harmony at the first sacrifice.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>सायण हा मंत्र यज्ञासाठी जमलेल्या ऋत्विजांना उद्देशून आहे असे म्हणतात: &#x27;गच्छध्वम्&#x27; — यज्ञासाठी एकत्र या; &#x27;वदध्वम्&#x27; — मंत्र एकमताने म्हणा. &#x27;सं वो मनांसि जानताम्&#x27; ही आशीर्वादात्मक इच्छा आहे: तुमची मने एकाच ज्ञानाला पोहोचोत. देवांचे उदाहरण म्हणजे पहिल्या यज्ञात देवांनी यज्ञभाग सुसंवादाने वाटून घेतले.</p></div></div><div class="commentary"><div class="src"><span class="bl-en lang-en">Sri Aurobindo (Vedic reading)</span><span class="bl-mr lang-mr">श्रीअरविंद (वैदिक वाचन)</span></div><div class="lang-en"><p>Aurobindo hears the threefold call as the discipline of the inner community: the powers of our being must move together, speak one word, and arrive at one knowledge. The &#x27;ancient gods&#x27; are the divine powers within who already live in this unanimity — the goal of yoga is to join their assembly.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>श्रीअरविंद त्रिविध आवाहनाला आंतरिक समुदायाची साधना म्हणून ऐकतात: आपल्या अस्तित्वाच्या शक्तींनी एकत्र चालावे, एकच शब्द बोलावा आणि एकाच ज्ञानाला पोहोचावे. &#x27;पुरातन देव&#x27; म्हणजे आपल्यातील दिव्य शक्ती ज्या आधीच या एकमतात जगतात — योगाचे ध्येय म्हणजे त्यांच्या सभेत सामील होणे.</p></div></div><div class="commentary"><div class="src"><span class="bl-en lang-en">Devotional (bhakti) reading</span><span class="bl-mr lang-mr">भक्तिपर (भक्ती) वाचन</span></div><div class="lang-en"><p>Devotional readers take the verse as a charter for every spiritual community: before asking anything of God, set your own house in order. &#x27;Saṃ vadadhvam&#x27; — speak to each other, not about each other. The gods&#x27; &#x27;portions&#x27; remind us that unity never meant sameness: each took his own bhāga, and all were content.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>भक्तिमार्गी वाचक हा मंत्र प्रत्येक आध्यात्मिक समुदायाचा जाहीरनामा मानतात: देवाकडे काही मागण्याआधी, आपले घर आधी नीट करा. &#x27;सं वदध्वम्&#x27; — एकमेकांशी बोला, एकमेकांबद्दल नाही. देवांचे &#x27;वाटे&#x27; आठवण करून देतात की एकता म्हणजे एकसारखेपणा नव्हता: प्रत्येकाने आपला भाग घेतला, आणि सर्व संतुष्ट होते.</p></div></div>
+
+<div class="pagenav"><a href="#verse-samjnana-suktam-1"><div class="lbl"><span class="bl-en lang-en">← Previous</span><span class="bl-mr lang-mr">← मागील</span></div><div><span class="bl-en lang-en">Verse 1</span><span class="bl-mr lang-mr">श्लोक 1</span></div></a><a class="next" href="#verse-samjnana-suktam-3"><div class="lbl"><span class="bl-en lang-en">Next →</span><span class="bl-mr lang-mr">पुढील →</span></div><div><span class="bl-en lang-en">Verse 3</span><span class="bl-mr lang-mr">श्लोक 3</span></div></a></div>
+</section>
+<section class="view" id="verse-samjnana-suktam-3" data-title="Verse 3 — Samjnana Sukta">
+<div class="topbar">
+  <a class="crumb" href="../index.html"><span class="bl-en lang-en">Library</span><span class="bl-mr lang-mr">ग्रंथालय</span></a><span>&rsaquo;</span>
+  <a class="crumb" href="#stotra-samjnana-suktam"><span class="bl-en lang-en">Samjnana Sukta</span><span class="bl-mr lang-mr">सम्ज्नन सुक्त</span></a><span>&rsaquo;</span>
+  <span class="here"><span class="bl-en lang-en">Verse 3</span><span class="bl-mr lang-mr">श्लोक 3</span></span>
+</div>
+<h1><span class="bl-en lang-en">Verse 3</span><span class="bl-mr lang-mr">श्लोक 3</span> <span class="meta">of 4</span></h1>
+<div class="verse-block">
+  <div class="deva verse-deva">समानो मन्त्रः समितिः समानी समानं मनः सह चित्तमेषाम् ।<br>समानं मन्त्रमभि मन्त्रये वः समानेन वो हविषा जुहोमि ॥</div>
+  <div class="verse-iast">samāno mantraḥ samitiḥ samānī samānaṃ manaḥ saha cittaṃ eṣām /<br>samānaṃ mantraṃ abhi mantraye vaḥ samānena vo haviṣā juhomi //</div>
+  <div class="verse-vigraha"><div class="lbl"><span class="bl-en lang-en">सन्धिविग्रह · sandhi-vigraha (word by word)</span><span class="bl-mr lang-mr">सन्धिविग्रह · संधी सोडवून शब्दशः</span></div><div class="deva">समानः मन्त्रः समितिः समानी समानम् मनः सह चित्तम् एषाम् ।<br>समानम् मन्त्रम् अभि मन्त्रये वः समानेन वः हविषा जुहोमि ॥</div><div class="vig-iast">samānaḥ mantraḥ samitiḥ samānī samānam manaḥ saha cittam eṣām /<br>samānam mantram abhi mantraye vaḥ samānena vaḥ haviṣā juhomi //</div></div>
+  <div class="verse-vigraha"><div class="lbl"><span class="bl-en lang-en">अन्वय · anvaya (prose order)</span><span class="bl-mr lang-mr">अन्वय · गद्य क्रम</span></div><div class="deva">समानः मन्त्रः (अस्तु) । समितिः समानी (अस्तु) । समानम् मनः सह चित्तम् एषाम् (अस्तु) । समानम् मन्त्रम् अभि मन्त्रये वः समानेन वः हविषा जुहोमि ।</div><div class="vig-iast">samānaḥ mantraḥ (astu) । samitiḥ samānī (astu) । samānam manaḥ saha cittam eṣām (astu) । samānam mantram abhi mantraye vaḥ samānena vaḥ haviṣā juhomi ।</div></div>
+  <div class="verse-trans"><div class="lang-en"><div class="trans-label">English</div><p>Common be your counsel, common your assembly; common your mind, and your thoughts in accord. A common counsel I proclaim to you; with a common oblation I sacrifice for you.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>तुमचा मंत्र (विचार) समान असो, तुमची सभा समान असो; तुमचे मन समान असो आणि तुमची चित्ते एकमत असोत. मी तुम्हाला समान मंत्र सांगतो; समान हवीने मी तुमच्यासाठी यज्ञ करतो.</p></div></div>
+</div>
+
+<h2><span class="bl-en lang-en">Word by word</span><span class="bl-mr lang-mr">शब्दार्थ</span></h2>
+
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">समानः</span>
+    <span class="word-iast">samānaḥ</span>
+  </div>
+  <div><span class="word-grammar">adjective · masculine · nominative singular of समान (&#x27;common, same, equal&#x27;)</span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: समानो</span><span class="bl-mr lang-mr">या श्लोकात: समानो</span></div>
+  <p class="word-meaning lang-en">common, same, shared by all</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>समान, सामायिक, सर्वांचा एकच</p>
+  <div class="word-usage">
+    <div class="deva">समानः धर्मः सर्वेषाम् ।</div>
+    <div class="usage-iast">samānaḥ dharmaḥ sarveṣām.</div>
+    <div class="usage-meaning lang-en">The duty is common to all.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>धर्म सर्वांसाठी समान आहे.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">मन्त्रः</span>
+    <span class="word-iast">mantraḥ</span>
+  </div>
+  <div><span class="word-grammar">noun · masculine · nominative singular of मन्त्र (&#x27;counsel, thought, sacred utterance&#x27;)</span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: मन्त्रः</span><span class="bl-mr lang-mr">या श्लोकात: मन्त्रः</span></div>
+  <p class="word-meaning lang-en">counsel, resolve, sacred word</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>विचार, संकल्प, पवित्र शब्द</p>
+  <div class="word-usage">
+    <div class="deva">समानः मन्त्रः अस्माकम् अस्तु ।</div>
+    <div class="usage-iast">samānaḥ mantraḥ asmākam astu.</div>
+    <div class="usage-meaning lang-en">May our counsel be common.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>आमचा विचार समान असो.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">समितिः</span>
+    <span class="word-iast">samitiḥ</span>
+  </div>
+  <div><span class="word-grammar">noun · feminine · nominative singular of समिति (&#x27;assembly, gathering&#x27;)</span></div>
+  
+  <p class="word-meaning lang-en">assembly, congregation, coming together</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>सभा, संमेलन, एकत्र येणे</p>
+  <div class="word-usage">
+    <div class="deva">समितिः एकमतं करोति ।</div>
+    <div class="usage-iast">samitiḥ ekamataṃ karoti.</div>
+    <div class="usage-meaning lang-en">The assembly reaches one accord.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>सभा एकमत करते.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">समानी</span>
+    <span class="word-iast">samānī</span>
+  </div>
+  <div><span class="word-grammar">adjective · feminine · nominative singular of समान (&#x27;common&#x27;)</span></div>
+  
+  <p class="word-meaning lang-en">common, shared (feminine, agreeing with samitiḥ)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>समान, सामायिक (स्त्रीलिंगी, समितिःशी अन्वित)</p>
+  <div class="word-usage">
+    <div class="deva">समानी समितिः सुखदा ।</div>
+    <div class="usage-iast">samānī samitiḥ sukhadā.</div>
+    <div class="usage-meaning lang-en">A united assembly gives happiness.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>एकजूट सभा सुख देते.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">समानम्</span>
+    <span class="word-iast">samānam</span>
+  </div>
+  <div><span class="word-grammar">adjective · neuter · nominative/accusative singular of समान (&#x27;common&#x27;)</span></div>
+  
+  <p class="word-meaning lang-en">common, the same</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>समान, एकच</p>
+  <div class="word-usage">
+    <div class="deva">समानं मनः अस्माकम् ।</div>
+    <div class="usage-iast">samānaṃ manaḥ asmākam.</div>
+    <div class="usage-meaning lang-en">Our mind is one.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>आमचे मन एक आहे.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">मनः</span>
+    <span class="word-iast">manaḥ</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">noun · neuter · nominative/accusative singular of मनस् (&#x27;mind&#x27;)</span><span class="bl-mr lang-mr">मनस् (मन) चे नाम · नपुंसकलिंगी · प्रथमा/द्वितीया एकवचन रूप</span></span></div>
+  
+  <p class="word-meaning lang-en">mind</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>मन</p>
+  <div class="word-usage">
+    <div class="deva">मनः शान्तं भवतु ।</div>
+    <div class="usage-iast">manaḥ śāntaṃ bhavatu.</div>
+    <div class="usage-meaning lang-en">May the mind be at peace.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>मन शांत होवो.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">सह</span>
+    <span class="word-iast">saha</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">indeclinable (preposition/postposition)</span><span class="bl-mr lang-mr">अव्यय (उपसर्ग/शब्दयोगी अव्यय)</span></span></div>
+  
+  <p class="word-meaning lang-en">with, together with, along with</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>बरोबर, सहित</p>
+  <div class="word-usage">
+    <div class="deva">सह परिवारेण गच्छति ।</div>
+    <div class="usage-iast">saha parivāreṇa gacchati.</div>
+    <div class="usage-meaning lang-en">He goes with his family.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>तो कुटुंबासह जातो.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">चित्तम्</span>
+    <span class="word-iast">cittam</span>
+  </div>
+  <div><span class="word-grammar">noun · neuter · nominative/accusative singular of चित्त (&#x27;thought, consciousness, heart-mind&#x27;)</span></div>
+  
+  <p class="word-meaning lang-en">thought, mind, the thinking heart</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>चित्त, विचार, मन</p>
+  <div class="word-usage">
+    <div class="deva">चित्तं निर्मलं कुरु ।</div>
+    <div class="usage-iast">cittaṃ nirmalaṃ kuru.</div>
+    <div class="usage-meaning lang-en">Make the mind pure.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>चित्त निर्मळ कर.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">एषाम्</span>
+    <span class="word-iast">eṣām</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">pronoun · masculine/neuter · genitive plural of एतद् (&#x27;this&#x27;)</span><span class="bl-mr lang-mr">एतद् (हे) चे सर्वनाम · पुल्लिंगी/नपुंसकलिंगी · षष्ठी अनेकवचन रूप</span></span></div>
+  
+  <p class="word-meaning lang-en">of these, their</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>यांचे, त्यांचे</p>
+  <div class="word-usage">
+    <div class="deva">एषां मनांसि एकानि ।</div>
+    <div class="usage-iast">eṣāṃ manāṃsi ekāni.</div>
+    <div class="usage-meaning lang-en">The minds of these are one.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>यांची मने एक आहेत.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">अभि</span>
+    <span class="word-iast">abhi</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">indeclinable (prefix/preposition)</span><span class="bl-mr lang-mr">अव्यय (उपसर्ग)</span></span></div>
+  
+  <p class="word-meaning lang-en">toward, unto, over (with verbs of speaking: &#x27;proclaim unto&#x27;)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>कडे, वर (बोलण्याच्या क्रियांसोबत: &#x27;घोषित करणे&#x27;)</p>
+  <div class="word-usage">
+    <div class="deva">मन्त्रम् अभि वदति ।</div>
+    <div class="usage-iast">mantram abhi vadati.</div>
+    <div class="usage-meaning lang-en">He proclaims the mantra.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>तो मंत्र घोषित करतो.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">मन्त्रये</span>
+    <span class="word-iast">mantraye</span>
+  </div>
+  <div><span class="word-grammar">verb · 1st person singular present (ātmanepada) of the denominative मन्त्रय (&#x27;to counsel, proclaim&#x27;)</span></div>
+  
+  <p class="word-meaning lang-en">I counsel, I proclaim, I lay before you</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>मी सांगतो, मी घोषित करतो, मी तुमच्यासमोर मांडतो</p>
+  <div class="word-usage">
+    <div class="deva">अहं मन्त्रं मन्त्रये ।</div>
+    <div class="usage-iast">ahaṃ mantraṃ mantraye.</div>
+    <div class="usage-meaning lang-en">I proclaim the counsel.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>मी मंत्र सांगतो.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">समानेन</span>
+    <span class="word-iast">samānena</span>
+  </div>
+  <div><span class="word-grammar">adjective · masculine/neuter · instrumental singular of समान (&#x27;common&#x27;)</span></div>
+  
+  <p class="word-meaning lang-en">with a common (oblation), by what is shared</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>समान (हवी)ने, सामायिक गोष्टीने</p>
+  <div class="word-usage">
+    <div class="deva">समानेन हविषा यजति ।</div>
+    <div class="usage-iast">samānena haviṣā yajati.</div>
+    <div class="usage-meaning lang-en">He sacrifices with a common oblation.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>तो समान हवीने यज्ञ करतो.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">हविषा</span>
+    <span class="word-iast">haviṣā</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">noun · neuter · instrumental singular of हविस् (&#x27;oblation, offering&#x27;)</span><span class="bl-mr lang-mr">हविस् (आहुती, आहुती) चे नाम · नपुंसकलिंगी · तृतीया एकवचन रूप</span></span></div>
+  
+  <p class="word-meaning lang-en">with the oblation, with the offering</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>हवीने, अर्पणाने</p>
+  <div class="word-usage">
+    <div class="deva">हविषा अग्निं तर्पयति ।</div>
+    <div class="usage-iast">haviṣā agniṃ tarpayati.</div>
+    <div class="usage-meaning lang-en">He satisfies Agni with the oblation.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>तो हवीने अग्नीला तृप्त करतो.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">जुहोमि</span>
+    <span class="word-iast">juhomi</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">verb · 1st person singular present (parasmaipada) of √हु (&#x27;to offer into fire&#x27;)</span><span class="bl-mr lang-mr">√हु (अर्पण करणे मध्ये अग्नी) चे क्रियापद · प्रथम पुरुष एकवचन वर्तमानकाळ (परस्मैपद) रूप</span></span></div>
+  
+  <p class="word-meaning lang-en">I offer (into the fire), I sacrifice</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>मी अर्पण करतो (अग्नीत), मी यज्ञ करतो</p>
+  <div class="word-usage">
+    <div class="deva">अहं घृतं जुहोमि ।</div>
+    <div class="usage-iast">ahaṃ ghṛtaṃ juhomi.</div>
+    <div class="usage-meaning lang-en">I offer ghee.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>मी तूप अर्पण करतो.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">मन्त्र</span>
+    <span class="word-iast">mantra</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">masculine noun; the form is accusative singular</span><span class="bl-mr lang-mr">पुल्लिंगी नाम; रूप आहे द्वितीया एकवचन</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: मन्त्रम्</span><span class="bl-mr lang-mr">या श्लोकात: मन्त्रम्</span></div>
+  <p class="word-meaning lang-en">sacred formula, mantra</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>मंत्र</p>
+  <div class="word-usage">
+    <div class="deva">गुरुः मन्त्रं ददाति।</div>
+    <div class="usage-iast">guruḥ mantraṃ dadāti.</div>
+    <div class="usage-meaning lang-en">The guru gives the mantra.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>गुरू मंत्र देतात।</div>
+  </div>
+  <div class="word-xref"><span class="bl-en lang-en">Common word · same meaning in every verse.</span><span class="bl-mr lang-mr">सामान्य शब्द · अर्थ प्रत्येक श्लोकात तोच.</span></div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">युष्मद्</span>
+    <span class="word-iast">yuṣmad</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">2nd-person pronoun, enclitic; acc./dat./gen. pl.</span><span class="bl-mr lang-mr">द्वितीय पुरुषवाचक सर्वनाम, संलग्न; द्वितीया/चतुर्थी/षष्ठी अनेकवचन</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: वः</span><span class="bl-mr lang-mr">या श्लोकात: वः</span></div>
+  <p class="word-meaning lang-en">you (plural, unemphatic)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>तुम्हाला, तुमचे</p>
+  <div class="word-usage">
+    <div class="deva">देवः वः रक्षतु।</div>
+    <div class="usage-iast">devaḥ vaḥ rakṣatu.</div>
+    <div class="usage-meaning lang-en">May God protect you all.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>देव तुम्हा सर्वांचे रक्षण करो.</div>
+  </div>
+  <div class="word-xref"><span class="bl-en lang-en">Common word · same meaning in every verse.</span><span class="bl-mr lang-mr">सामान्य शब्द · अर्थ प्रत्येक श्लोकात तोच.</span></div>
+</article>
+
+<h2><span class="bl-en lang-en">Spiritual meaning</span><span class="bl-mr lang-mr">आध्यात्मिक अर्थ</span></h2>
+<div class="lang-en"><div class="trans-label">English</div><p>The verse moves from wish to deed: the speaker — the rishi, the priest — does not only pray for unity but enacts it, proclaiming one mantra and offering one oblation for all. &#x27;Mantra&#x27; here is counsel, shared thought; &#x27;samiti&#x27; is the assembly itself. Unity, the verse teaches, is a practice: one word spoken, one offering made, again and again.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>हा मंत्र इच्छेपासून कृतीकडे जातो: वक्ता — ऋषी, पुरोहित — केवळ एकतेची प्रार्थना करत नाही तर ती साकारतो, सर्वांसाठी एकच मंत्र घोषित करून आणि एकच हवी अर्पण करून. येथे &#x27;मंत्र&#x27; म्हणजे विचार, सामायिक चिंतन; &#x27;समिति&#x27; म्हणजे सभाच. हा मंत्र शिकवतो की एकता ही एक साधना आहे: एकच शब्द बोलणे, एकच अर्पण करणे, पुन्हा पुन्हा.</p></div>
+
+<h2><span class="bl-en lang-en">Commentaries</span><span class="bl-mr lang-mr">टीका</span></h2>
+<div class="commentary"><div class="src"><span class="bl-en lang-en">Sayana (Vedic commentary tradition)</span><span class="bl-mr lang-mr">सायण (वैदिक टीकापरंपरा)</span></div><div class="lang-en"><p>Sayana explains the speaker is the hotṛ priest addressing the sacrificers: &#x27;I proclaim to you (vaḥ) a common mantra&#x27; — the resolve to sacrifice together; &#x27;with a common oblation I offer for you&#x27; — a single havis offered on behalf of all. The first half is the wish, the second the priest&#x27;s own unifying act.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>सायण स्पष्ट करतात की वक्ता होता पुरोहित यजमानांना संबोधून म्हणतो: &#x27;मी तुम्हाला (वः) समान मंत्र सांगतो&#x27; — एकत्र यज्ञ करण्याचा संकल्प; &#x27;समान हवीने मी तुमच्यासाठी यज्ञ करतो&#x27; — सर्वांच्या वतीने एकच हवी अर्पण. पूर्वार्ध ही इच्छा आहे, उत्तरार्ध पुरोहिताची स्वतःची एकीकरण करणारी कृती आहे.</p></div></div><div class="commentary"><div class="src"><span class="bl-en lang-en">Sri Aurobindo (Vedic reading)</span><span class="bl-mr lang-mr">श्रीअरविंद (वैदिक वाचन)</span></div><div class="lang-en"><p>Aurobindo reads the &#x27;common mantra&#x27; as the single Word of truth heard in the heart, and the &#x27;common oblation&#x27; as the one offering of the self to the divine — made not by one soul alone but for all (vaḥ). The assembly of the inner powers becomes one sacrifice with one flame.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>श्रीअरविंद &#x27;समान मंत्र&#x27; म्हणजे हृदयात ऐकलेला सत्याचा एकच शब्द, आणि &#x27;समान हवी&#x27; म्हणजे स्वतःचे दिव्याला केलेले एकच अर्पण — जे एकट्या आत्म्याने नाही तर सर्वांसाठी (वः) केले जाते असे वाचतात. आंतरिक शक्तींची सभा एकाच ज्वालेचा एकच यज्ञ बनते.</p></div></div><div class="commentary"><div class="src"><span class="bl-en lang-en">Devotional (bhakti) reading</span><span class="bl-mr lang-mr">भक्तिपर (भक्ती) वाचन</span></div><div class="lang-en"><p>In devotional use this verse is the charter of kīrtana and congregational worship: one mantra chanted by all, one offering made for all. The priest&#x27;s &#x27;I&#x27; dissolves into service — juhomi is not &#x27;I sacrifice for myself&#x27; but for you (vaḥ). Leadership here means making the many into one body.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>भक्तिपरंपरेत हा मंत्र कीर्तन आणि सामूहिक उपासनेचा जाहीरनामा आहे: सर्वांनी एकच मंत्र जपणे, सर्वांसाठी एकच अर्पण. पुरोहिताचा &#x27;मी&#x27; सेवेत विरघळतो — जुहोमि म्हणजे &#x27;मी माझ्यासाठी यज्ञ करतो&#x27; नाही, तर तुमच्यासाठी (वः). येथे नेतृत्व म्हणजे अनेकांना एक शरीर बनवणे.</p></div></div>
+
+<div class="pagenav"><a href="#verse-samjnana-suktam-2"><div class="lbl"><span class="bl-en lang-en">← Previous</span><span class="bl-mr lang-mr">← मागील</span></div><div><span class="bl-en lang-en">Verse 2</span><span class="bl-mr lang-mr">श्लोक 2</span></div></a><a class="next" href="#verse-samjnana-suktam-4"><div class="lbl"><span class="bl-en lang-en">Next →</span><span class="bl-mr lang-mr">पुढील →</span></div><div><span class="bl-en lang-en">Verse 4</span><span class="bl-mr lang-mr">श्लोक 4</span></div></a></div>
+</section>
+<section class="view" id="verse-samjnana-suktam-4" data-title="Verse 4 — Samjnana Sukta">
+<div class="topbar">
+  <a class="crumb" href="../index.html"><span class="bl-en lang-en">Library</span><span class="bl-mr lang-mr">ग्रंथालय</span></a><span>&rsaquo;</span>
+  <a class="crumb" href="#stotra-samjnana-suktam"><span class="bl-en lang-en">Samjnana Sukta</span><span class="bl-mr lang-mr">सम्ज्नन सुक्त</span></a><span>&rsaquo;</span>
+  <span class="here"><span class="bl-en lang-en">Verse 4</span><span class="bl-mr lang-mr">श्लोक 4</span></span>
+</div>
+<h1><span class="bl-en lang-en">Verse 4</span><span class="bl-mr lang-mr">श्लोक 4</span> <span class="meta">of 4</span></h1>
+<div class="verse-block">
+  <div class="deva verse-deva">समानी व आकूतिः समाना हृदयानि वः ।<br>समानमस्तु वो मनो यथा वः सुसहासति ॥</div>
+  <div class="verse-iast">samānī va ākūtiḥ samānā hṛdayāni vaḥ /<br>samānam astu vo mano yathā vaḥ susahāsati //</div>
+  <div class="verse-vigraha"><div class="lbl"><span class="bl-en lang-en">सन्धिविग्रह · sandhi-vigraha (word by word)</span><span class="bl-mr lang-mr">सन्धिविग्रह · संधी सोडवून शब्दशः</span></div><div class="deva">समानी वः आकूतिः समाना हृदयानि वः ।<br>समानम् अस्तु वः मनः यथा वः सुसहा असति ॥</div><div class="vig-iast">samānī vaḥ ākūtiḥ samānā hṛdayāni vaḥ /<br>samānam astu vaḥ manaḥ yathā vaḥ susahā asati //</div></div>
+  <div class="verse-vigraha"><div class="lbl"><span class="bl-en lang-en">अन्वय · anvaya (prose order)</span><span class="bl-mr lang-mr">अन्वय · गद्य क्रम</span></div><div class="deva">समानी वः आकूतिः (अस्तु) । समाना हृदयानि वः (सन्तु) । समानम् अस्तु वः मनः यथा वः सुसहा असति ।</div><div class="vig-iast">samānī vaḥ ākūtiḥ (astu) । samānā hṛdayāni vaḥ (santu) । samānam astu vaḥ manaḥ yathā vaḥ susahā asati ।</div></div>
+  <div class="verse-trans"><div class="lang-en"><div class="trans-label">English</div><p>Common be your resolve, united your hearts; common be your mind, so that close companionship may be yours.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>तुमचा संकल्प समान असो, तुमची हृदये एकजूट असोत; तुमचे मन समान असो, जेणेकरून तुम्हाला घनिष्ठ सहवास लाभो.</p></div></div>
+</div>
+
+<h2><span class="bl-en lang-en">Word by word</span><span class="bl-mr lang-mr">शब्दार्थ</span></h2>
+
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">समानी</span>
+    <span class="word-iast">samānī</span>
+  </div>
+  <div><span class="word-grammar">adjective · feminine · nominative singular of समान (&#x27;common&#x27;)</span></div>
+  
+  <p class="word-meaning lang-en">common, shared (feminine, agreeing with samitiḥ)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>समान, सामायिक (स्त्रीलिंगी, समितिःशी अन्वित)</p>
+  <div class="word-usage">
+    <div class="deva">समानी समितिः सुखदा ।</div>
+    <div class="usage-iast">samānī samitiḥ sukhadā.</div>
+    <div class="usage-meaning lang-en">A united assembly gives happiness.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>एकजूट सभा सुख देते.</div>
+  </div>
+  <div class="word-xref"><span class="bl-en lang-en">Also appears in</span><span class="bl-mr lang-mr">येथेही आढळतो</span> <a href="#verse-samjnana-suktam-3"><span class="bl-en lang-en">Verse 3</span><span class="bl-mr lang-mr">श्लोक 3</span></a>; first explained there.</div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">वः</span>
+    <span class="word-iast">vaḥ</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">pronoun · 2nd person plural enclitic (accusative/dative/genitive) of युष्मद्</span><span class="bl-mr lang-mr">युष्मद् चे सर्वनाम · द्वितीय पुरुष अनेकवचन संलग्न (द्वितीया/चतुर्थी/षष्ठी) रूप</span></span></div>
+  
+  <p class="word-meaning lang-en">your, to you, you (plural)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>तुमचे, तुम्हाला, तुम्ही (अनेकवचन)</p>
+  <div class="word-usage">
+    <div class="deva">वः मनांसि एकानि सन्तु ।</div>
+    <div class="usage-iast">vaḥ manāṃsi ekāni santu.</div>
+    <div class="usage-meaning lang-en">May your minds be one.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>तुमची मने एक होवोत.</div>
+  </div>
+  <div class="word-xref"><span class="bl-en lang-en">Also appears in</span><span class="bl-mr lang-mr">येथेही आढळतो</span> <a href="#verse-samjnana-suktam-2"><span class="bl-en lang-en">Verse 2</span><span class="bl-mr lang-mr">श्लोक 2</span></a>; first explained there.</div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">आकूतिः</span>
+    <span class="word-iast">ākūtiḥ</span>
+  </div>
+  <div><span class="word-grammar">noun · feminine · nominative singular of आकूति (&#x27;resolve, intention, purpose&#x27;)</span></div>
+  
+  <p class="word-meaning lang-en">resolve, intention, common purpose</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>संकल्प, हेतू, सामायिक उद्देश</p>
+  <div class="word-usage">
+    <div class="deva">समानी आकूतिः अस्माकम् अस्तु ।</div>
+    <div class="usage-iast">samānī ākūtiḥ asmākam astu.</div>
+    <div class="usage-meaning lang-en">May our resolve be common.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>आमचा संकल्प समान असो.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">हृदयानि</span>
+    <span class="word-iast">hṛdayāni</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">noun · neuter · nominative/accusative plural of हृदय (&#x27;heart&#x27;)</span><span class="bl-mr lang-mr">हृदय (हृदय) चे नाम · नपुंसकलिंगी · प्रथमा/द्वितीया अनेकवचन रूप</span></span></div>
+  
+  <p class="word-meaning lang-en">hearts</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>हृदये</p>
+  <div class="word-usage">
+    <div class="deva">हृदयानि प्रेम्णा पूर्णानि ।</div>
+    <div class="usage-iast">hṛdayāni premṇā pūrṇāni.</div>
+    <div class="usage-meaning lang-en">Hearts are full of love.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>हृदये प्रेमाने भरलेली आहेत.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">अस्तु</span>
+    <span class="word-iast">astu</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">verb · 3rd person singular imperative (parasmaipada) of √अस् (&#x27;to be&#x27;)</span><span class="bl-mr lang-mr">√अस् (''असणे'') चे क्रियापद · तृतीय पुरुष एकवचन आज्ञार्थ (परस्मैपद)</span></span></div>
+  
+  <p class="word-meaning lang-en">let it be, may it be</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>असो, होवो</p>
+  <div class="word-usage">
+    <div class="deva">शान्तिः अस्तु ।</div>
+    <div class="usage-iast">śāntiḥ astu.</div>
+    <div class="usage-meaning lang-en">May there be peace.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>शांती असो.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">सुसहा</span>
+    <span class="word-iast">susahā</span>
+  </div>
+  <div><span class="word-grammar">adjective · feminine · nominative singular (su + saha, &#x27;easy to bear together&#x27;)</span></div>
+  
+  <p class="word-meaning lang-en">pleasant in company, easy to dwell with together</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>सहवासात सुखकर, एकत्र राहण्यास सोपे</p>
+  <div class="word-usage">
+    <div class="deva">सुसहा सा गृहिणी ।</div>
+    <div class="usage-iast">susahā sā gṛhiṇī.</div>
+    <div class="usage-meaning lang-en">She is a pleasant companion in the home.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>ती घरात सुखकर सहवासिणी आहे.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">असति</span>
+    <span class="word-iast">asati</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">verb · 3rd person singular optative (parasmaipada) of √अस् (&#x27;to be&#x27;)</span><span class="bl-mr lang-mr">√अस् (''असणे'') चे क्रियापद · तृतीय पुरुष एकवचन विध्यर्थ (परस्मैपद)</span></span></div>
+  
+  <p class="word-meaning lang-en">may it be, would that it be</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>होवो, असो</p>
+  <div class="word-usage">
+    <div class="deva">यथा वः सुसहा असति ।</div>
+    <div class="usage-iast">yathā vaḥ susahā asati.</div>
+    <div class="usage-meaning lang-en">So that your dwelling together may be pleasant.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>जेणेकरून तुमचे एकत्र राहणे सुखकर होवो.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">समानम्</span>
+    <span class="word-iast">samānam</span>
+  </div>
+  <div><span class="word-grammar">adjective · neuter · nominative/accusative singular of समान (&#x27;common&#x27;)</span></div>
+  
+  <p class="word-meaning lang-en">common, the same</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>समान, एकच</p>
+  <div class="word-usage">
+    <div class="deva">समानं मनः अस्माकम् ।</div>
+    <div class="usage-iast">samānaṃ manaḥ asmākam.</div>
+    <div class="usage-meaning lang-en">Our mind is one.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>आमचे मन एक आहे.</div>
+  </div>
+  <div class="word-xref"><span class="bl-en lang-en">Also appears in</span><span class="bl-mr lang-mr">येथेही आढळतो</span> <a href="#verse-samjnana-suktam-3"><span class="bl-en lang-en">Verse 3</span><span class="bl-mr lang-mr">श्लोक 3</span></a>; first explained there.</div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">मनः</span>
+    <span class="word-iast">manaḥ</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">noun · neuter · nominative/accusative singular of मनस् (&#x27;mind&#x27;)</span><span class="bl-mr lang-mr">मनस् (मन) चे नाम · नपुंसकलिंगी · प्रथमा/द्वितीया एकवचन रूप</span></span></div>
+  
+  <p class="word-meaning lang-en">mind</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>मन</p>
+  <div class="word-usage">
+    <div class="deva">मनः शान्तं भवतु ।</div>
+    <div class="usage-iast">manaḥ śāntaṃ bhavatu.</div>
+    <div class="usage-meaning lang-en">May the mind be at peace.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>मन शांत होवो.</div>
+  </div>
+  <div class="word-xref"><span class="bl-en lang-en">Also appears in</span><span class="bl-mr lang-mr">येथेही आढळतो</span> <a href="#verse-samjnana-suktam-3"><span class="bl-en lang-en">Verse 3</span><span class="bl-mr lang-mr">श्लोक 3</span></a>; first explained there.</div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">यथा</span>
+    <span class="word-iast">yathā</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">indeclinable (relative adverb)</span><span class="bl-mr lang-mr">अव्यय (संबंधी क्रियाविशेषण)</span></span></div>
+  
+  <p class="word-meaning lang-en">as, just as, in the manner that</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>जसे, ज्या प्रकारे</p>
+  <div class="word-usage">
+    <div class="deva">यथा राजा तथा प्रजाः ।</div>
+    <div class="usage-iast">yathā rājā tathā prajāḥ.</div>
+    <div class="usage-meaning lang-en">As the king, so the people.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>जसा राजा तशी प्रजा.</div>
+  </div>
+  <div class="word-xref"><span class="bl-en lang-en">Also appears in</span><span class="bl-mr lang-mr">येथेही आढळतो</span> <a href="#verse-samjnana-suktam-2"><span class="bl-en lang-en">Verse 2</span><span class="bl-mr lang-mr">श्लोक 2</span></a>; first explained there.</div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">समाना</span>
+    <span class="word-iast">samānā</span>
+  </div>
+  <div><span class="word-grammar">adjective · nominative plural of समान (&#x27;common&#x27;) — Vedic form agreeing with हृदयानि (&#x27;hearts&#x27;)</span></div>
+  
+  <p class="word-meaning lang-en">common, united (agreeing with &#x27;hearts&#x27;)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>समान, एकजूट (हृदयांशी अन्वित)</p>
+  <div class="word-usage">
+    <div class="deva">समाना हृदयानि वः ।</div>
+    <div class="usage-iast">samānā hṛdayāni vaḥ.</div>
+    <div class="usage-meaning lang-en">United be your hearts.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>तुमची हृदये एकजूट असोत.</div>
+  </div>
+  
+</article>
+
+<h2><span class="bl-en lang-en">Spiritual meaning</span><span class="bl-mr lang-mr">आध्यात्मिक अर्थ</span></h2>
+<div class="lang-en"><div class="trans-label">English</div><p>The last verse of the last hymn of the Veda is a wish, not a command: astu, &#x27;may it be.&#x27; After all the doing — gathering, speaking, proclaiming, offering — the hymn ends in a blessing for being: one resolve, one heart, one mind, &#x27;so that it may be well together for you&#x27; (susahā asati). The Rigveda&#x27;s final word is not a doctrine but a hope for human fellowship.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>वेदाच्या शेवटच्या स्तोत्राचा शेवटचा मंत्र इच्छा आहे, आज्ञा नाही: अस्तु, &#x27;असो.&#x27; सर्व कृतींनंतर — एकत्र येणे, बोलणे, घोषित करणे, अर्पण करणे — स्तोत्र अस्तित्वाच्या आशीर्वादात संपते: एक संकल्प, एक हृदय, एक मन, &#x27;जेणेकरून तुमचे एकत्र राहणे सुखकर होवो&#x27; (सुसहा असति). ऋग्वेदाचा शेवटचा शब्द कोणताही सिद्धान्त नाही तर मानवी बंधुभावाची आशा आहे.</p></div>
+
+<h2><span class="bl-en lang-en">Commentaries</span><span class="bl-mr lang-mr">टीका</span></h2>
+<div class="commentary"><div class="src"><span class="bl-en lang-en">Sayana (Vedic commentary tradition)</span><span class="bl-mr lang-mr">सायण (वैदिक टीकापरंपरा)</span></div><div class="lang-en"><p>Sayana glosses ākūtiḥ as the resolve or intention (saṅkalpa) with which the sacrifice is undertaken, and susahā asati as &#x27;may it be easy and pleasant together&#x27; — the final fruit of concord being not only success but sweetness of fellowship. The verse is recited, he notes, at the conclusion of the sacrifice.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>सायण आकूतिः म्हणजे यज्ञ ज्या संकल्पाने केला जातो तो संकल्प, आणि सुसहा असति म्हणजे &#x27;एकत्र राहणे सोपे आणि सुखकर होवो&#x27; असे स्पष्ट करतात — ऐक्याचे अंतिम फळ केवळ यश नाही तर सहवासाची मधुरता आहे. हा मंत्र, ते नमूद करतात, यज्ञाच्या समापनाला म्हटला जातो.</p></div></div><div class="commentary"><div class="src"><span class="bl-en lang-en">Sri Aurobindo (Vedic reading)</span><span class="bl-mr lang-mr">श्रीअरविंद (वैदिक वाचन)</span></div><div class="lang-en"><p>For Aurobindo this closing verse gathers the whole Vedic journey: from the divided mind to the &#x27;common mind&#x27; (samānaṃ manaḥ), the instrument of the supramental unanimity. &#x27;Susahā asati&#x27; — &#x27;may your dwelling together be good&#x27; — is the Veda&#x27;s vision of the divine life in community, not in solitude.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>श्रीअरविंदांसाठी हा समापन मंत्र संपूर्ण वैदिक प्रवास गोळा करतो: विभाजित मनापासून &#x27;सामान्य मना&#x27;पर्यंत (समानं मनः), अतिमानसिक एकमताचे साधन. &#x27;सुसहा असति&#x27; — &#x27;तुमचे एकत्र राहणे सुखकर होवो&#x27; — ही वेदांची समुदायातील दिव्य जीवनाची दृष्टी आहे, एकांतातील नाही.</p></div></div><div class="commentary"><div class="src"><span class="bl-en lang-en">Modern scholarly reading</span><span class="bl-mr lang-mr">आधुनिक विद्वत्तापूर्ण वाचन</span></div><div class="lang-en"><p>Scholars observe the deliberate descent: ākūtiḥ (resolve) → hṛdayāni (hearts) → manaḥ (mind) — from outer purpose to inner being. The hymn does not end with ritual instruction but with the optative asati, a wish — fitting for a text that closes the entire Rigvedic corpus on a note of human aspiration rather than divine command.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>विद्वान जाणीवपूर्वक अवरोहण पाहतात: आकूतिः (संकल्प) → हृदयानि (हृदये) → मनः (मन) — बाह्य उद्देशापासून आंतरिक अस्तित्वापर्यंत. स्तोत्र यज्ञविधीच्या सूचनेने संपत नाही तर असति या इच्छावाचकाने संपते — संपूर्ण ऋग्वैदिक संहितेचा शेवट दिव्य आज्ञेऐवजी मानवी अभीप्सेच्या सुरात करणे याला योग्य आहे.</p></div></div>
+
+<div class="pagenav"><a href="#verse-samjnana-suktam-3"><div class="lbl"><span class="bl-en lang-en">← Previous</span><span class="bl-mr lang-mr">← मागील</span></div><div><span class="bl-en lang-en">Verse 3</span><span class="bl-mr lang-mr">श्लोक 3</span></div></a><a class="next" href="#stotra-samjnana-suktam"><div class="lbl"><span class="bl-en lang-en">Next →</span><span class="bl-mr lang-mr">पुढील →</span></div><div><span class="bl-en lang-en">Index</span><span class="bl-mr lang-mr">सूची</span></div></a></div>
+</section>
+<div class="jayjay end deva">॥ श्रीगुरुभ्यो नमः ॥</div>
+<div class="footer"><span class="bl-en lang-en">Sanskrit Stotras · a local library — works offline, no internet needed.</span><span class="bl-mr lang-mr">संस्कृत स्तोत्रे · स्थानिक ग्रंथालय — ऑफलाइन चालते, इंटरनेट लागत नाही.</span></div>
+</div>
+
+<script>
+(function(){
+  var LANG_KEY = 'stotra-lang';
+  function applyLang(l){
+    document.body.setAttribute('data-lang', l);
+    var btns = document.querySelectorAll('[data-setlang]');
+    for(var i = 0; i < btns.length; i++)
+      btns[i].classList.toggle('on', btns[i].getAttribute('data-setlang') === l);
+    try { localStorage.setItem(LANG_KEY, l); } catch(e) {}
+  }
+  var initLang = 'both';
+  try { initLang = localStorage.getItem(LANG_KEY) || 'both'; } catch(e) {}
+  applyLang(initLang);
+  document.addEventListener('click', function(e){
+    var b = e.target.closest ? e.target.closest('[data-setlang]') : null;
+    if(b) applyLang(b.getAttribute('data-setlang'));
+  });
+  function route(){
+    var h = location.hash || '';
+    var m, el = null;
+    if((m = h.match(/^#verse-([A-Za-z0-9-]+)-([0-9]+)$/))){
+      el = document.getElementById('verse-' + m[1] + '-' + m[2]);
+    } else if((m = h.match(/^#stotra-([A-Za-z0-9-]+)$/))){
+      el = document.getElementById('stotra-' + m[1]);
+    }
+    if(!el) el = document.querySelector('.view.active') || document.querySelector('.view');
+    var views = document.querySelectorAll('.view');
+    for(var i = 0; i < views.length; i++) views[i].classList.remove('active');
+    if(el){
+      el.classList.add('active');
+      document.title = el.getAttribute('data-title') || 'Sanskrit Stotras';
+    }
+    window.scrollTo(0, 0);
+  }
+  window.addEventListener('hashchange', route);
+  route();
+  var notes = document.querySelectorAll('textarea[data-notes]');
+  for(var i = 0; i < notes.length; i++)(function(ta){
+    var key = 'stotra-notes|' + ta.getAttribute('data-notes');
+    try { ta.value = localStorage.getItem(key) || ''; } catch(e) {}
+    var saved = ta.parentElement.querySelector('.notes-saved');
+    ta.addEventListener('input', function(){
+      try { localStorage.setItem(key, ta.value); } catch(e) {}
+      if(saved){ saved.textContent = 'Saved \u2713';
+        clearTimeout(ta._t); ta._t = setTimeout(function(){ saved.textContent=''; }, 1500); }
+    });
+  })(notes[i]);
+})();
+</script>
+
+</body>
+</html>

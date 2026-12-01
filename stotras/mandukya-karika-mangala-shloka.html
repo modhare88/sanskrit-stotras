@@ -1,0 +1,782 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Mandukya Karika Mangala Shloka — Sanskrit Stotras: “प्रज्ञानां स्वप्रथानैः स्थिरचरनिकरव्यापिभिर्व्याप्य लोकान्। भुक्त्वा भोगान् स्थविष्ठान् पुनरपि…” — English and Marathi translation, word-by-word analysis and commentary. Sanskrit Stotras Study.">
+<title>Mandukya Karika Mangala Shloka — Sanskrit Stotras</title>
+<style>:root{
+  --paper:#faf6ee; --ink:#2b241c; --muted:#6f6355;
+  --accent:#9a3b1e; --accent-soft:#f5e7d2; --card:#fffdf8;
+  --border:#e5d9c3; --gold:#a8791f;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);
+  font-family:Georgia,'Times New Roman','Noto Serif Devanagari','Tiro Devanagari Sanskrit',serif;
+  line-height:1.7;font-size:17px}
+.deva{font-family:'Tiro Devanagari Sanskrit','Noto Sans Devanagari','Noto Serif Devanagari','Kokila','Mangal',serif}
+.wrap{max-width:780px;margin:0 auto;padding:1.25rem 1.25rem 4rem}
+a{color:var(--accent)}
+.view{display:none}
+.view.active{display:block}
+.view:target{display:block}
+.apphead{display:flex;align-items:center;justify-content:space-between;gap:.6rem;
+  padding:.9rem 0;border-bottom:1px solid var(--border);margin-bottom:1.2rem}
+.apphead a.brand{text-decoration:none;color:var(--ink);font-weight:bold;font-size:1.1rem}
+.apphead a.brand span{color:var(--accent)}
+.topbar{display:flex;align-items:center;gap:.6rem;flex-wrap:wrap;
+  font-size:.95rem;margin-bottom:.6rem}
+.topbar .crumb{color:var(--muted);text-decoration:none}
+.topbar .crumb:hover{color:var(--accent)}
+.topbar .here{font-weight:bold}
+.verse-block{background:var(--card);border:1px solid var(--border);border-radius:12px;
+  padding:1.75rem 1.5rem;text-align:center;margin:1.5rem 0;box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.verse-deva{font-size:1.65rem;line-height:2.1;color:var(--ink)}
+.verse-iast{font-style:italic;color:var(--muted);margin-top:.9rem;line-height:1.9}
+.verse-trans{margin-top:1rem;padding-top:1rem;border-top:1px dashed var(--border);
+  font-size:1.05rem;text-align:left}
+.verse-vigraha{margin-top:.9rem;padding:.8rem 1rem;background:#f7f1e3;border-radius:8px;text-align:left}
+.verse-vigraha .lbl{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.3rem}
+.verse-vigraha .deva{font-size:1.15rem;line-height:2}
+.vig-iast{font-style:italic;color:var(--muted);font-size:.9rem;margin-top:.3rem}
+.trans-label{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.2rem}
+.lang-mr{margin-top:.7rem}
+body[data-lang="en"] .lang-mr{display:none}
+body[data-lang="mr"] .lang-en{display:none}
+.langset{display:flex;gap:.25rem;background:var(--accent-soft);border-radius:20px;padding:.2rem}
+.langset button{border:0;background:transparent;border-radius:14px;padding:.25rem .7rem;
+  font-size:.8rem;cursor:pointer;color:var(--muted);font-family:inherit}
+.langset button.on{background:var(--card);color:var(--accent);font-weight:bold;
+  box-shadow:0 1px 3px rgba(0,0,0,.12)}
+h1{font-size:1.9rem;margin:.4rem 0 .2rem}
+h2{font-size:1.3rem;color:var(--accent);margin:2.2rem 0 .8rem;
+  padding-bottom:.3rem;border-bottom:2px solid var(--accent-soft)}
+.meta{color:var(--muted);font-size:.95rem}
+.word{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.1rem;margin:0 0 .9rem}
+.word-head{display:flex;align-items:baseline;gap:.8rem;flex-wrap:wrap}
+.word-deva{font-size:1.35rem;font-weight:bold;color:var(--accent)}
+.word-iast{font-style:italic;color:var(--muted)}
+.word-grammar{display:inline-block;font-size:.8rem;background:var(--accent-soft);
+  color:#7a4a12;border-radius:20px;padding:.1rem .7rem;margin:.5rem 0}
+.word-meaning{margin:.4rem 0}
+.word-form{font-size:.85rem;color:var(--muted);font-style:italic}
+.word-usage{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin-top:.7rem}
+.word-usage .deva{font-size:1.1rem}
+.usage-iast{font-style:italic;color:var(--muted);font-size:.92rem}
+.usage-meaning{font-size:.95rem}
+.word-xref{font-size:.85rem;color:var(--muted);margin-top:.5rem}
+.commentary{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.2rem;margin:0 0 .9rem}
+.commentary .src{font-weight:bold;color:var(--accent);font-size:.95rem;
+  text-transform:uppercase;letter-spacing:.04em}
+.stotra-card{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:12px;padding:1.4rem;margin:0 0 1rem;text-decoration:none;color:var(--ink);
+  box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.stotra-card:hover{border-color:var(--accent)}
+.stotra-card h3{margin:0 0 .2rem;font-size:1.4rem;color:var(--accent)}
+.stotra-card .deva{font-size:1.2rem;color:var(--muted)}
+.verse-link{display:flex;gap:1rem;align-items:baseline;background:var(--card);
+  border:1px solid var(--border);border-radius:10px;padding:.9rem 1.1rem;
+  margin:0 0 .7rem;text-decoration:none;color:var(--ink)}
+.verse-link:hover{border-color:var(--accent)}
+.verse-num{font-weight:bold;color:var(--accent);min-width:4.5rem;flex-shrink:0}
+.verse-first{font-size:1.05rem}
+.pagenav{display:grid;grid-template-columns:1fr 1fr;gap:.8rem;margin-top:2.5rem}
+.pagenav a{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:10px;padding:.8rem 1rem;text-decoration:none;color:var(--ink)}
+.pagenav a:hover{border-color:var(--accent)}
+.pagenav .lbl{font-size:.8rem;color:var(--muted);text-transform:uppercase;letter-spacing:.05em}
+.pagenav .next{text-align:right}
+.footer{margin-top:3rem;padding-top:1rem;border-top:1px solid var(--border);
+  color:var(--muted);font-size:.85rem;text-align:center}
+.catch{font-size:1.25rem;color:var(--accent);margin:2.2rem 0 .7rem;
+  padding-bottom:.25rem;border-bottom:2px solid var(--accent-soft)}
+.libsearch{position:sticky;top:0;background:var(--paper);padding:.7rem 0 .4rem;z-index:5}
+.libsearch input{width:100%;font-family:inherit;font-size:1.05rem;padding:.7rem 1rem;
+  border:1px solid var(--border);border-radius:24px;background:var(--card);color:var(--ink)}
+.libsearch input:focus{outline:none;border-color:var(--accent)}
+.librow{display:flex;align-items:center;gap:.6rem;margin-top:.5rem;flex-wrap:wrap}
+.libfilters{display:flex;gap:.5rem;flex-wrap:wrap;margin-top:.5rem}
+.libfilters select{font-family:inherit;font-size:.9rem;padding:.4rem .6rem;
+  border:1px solid var(--border);border-radius:16px;background:var(--card);color:var(--ink)}
+.libfilters select:focus{outline:none;border-color:var(--accent)}
+.libcount{font-size:.85rem;color:var(--muted)}
+.libclear{border:1px solid var(--border);background:var(--card);border-radius:16px;
+  padding:.25rem .8rem;font-size:.85rem;cursor:pointer;color:var(--muted);font-family:inherit}
+.libclear:hover{color:var(--accent);border-color:var(--accent)}
+.catchips{display:flex;flex-wrap:wrap;gap:.45rem;margin:.9rem 0 .4rem}
+.catchips a{font-size:.85rem;text-decoration:none;color:var(--ink);background:var(--card);
+  border:1px solid var(--border);border-radius:18px;padding:.28rem .8rem}
+.catchips a:hover{border-color:var(--accent);color:var(--accent)}
+.catchips a .n{color:var(--muted);font-size:.78rem}
+.catdesc{font-size:.92rem;color:var(--muted);margin:-.4rem 0 .8rem}
+.libnoresults{display:none;background:var(--card);border:1px solid var(--border);
+  border-radius:12px;padding:1.5rem;text-align:center;color:var(--muted);margin-top:1rem}
+.hide{display:none!important}
+@media (max-width:600px){ .verse-deva{font-size:1.35rem} h1{font-size:1.5rem} }
+@media print{ .apphead,.pagenav{display:none} }
+.jayjay{text-align:center;color:var(--accent);font-size:1.2rem;letter-spacing:.02em;margin:.2rem 0 1.1rem}
+.jayjay.end{margin:2rem 0 1rem}
+.goto{display:flex;gap:.5rem;align-items:center;flex-wrap:wrap;margin:.9rem 0 .4rem;font-size:.92rem;color:var(--muted)}
+.goto select,.goto input{font:inherit;font-size:.92rem;padding:.2rem .5rem;border:1px solid var(--border);border-radius:8px;background:var(--card);color:var(--ink)}
+.goto input{width:4.5rem}.goto button{font:inherit;font-size:.88rem;border:0;border-radius:14px;padding:.25rem .9rem;background:var(--accent);color:#fff;cursor:pointer}
+body[data-lang="both"] .goto .bl-mr{display:inline;margin:0}body[data-lang="both"] .goto .bl-mr::before{content:" / ";opacity:.6}
+body[data-lang="both"] .verse-num .bl-mr,body[data-lang="both"] .meta .bl-mr{display:inline;margin-top:0}
+body[data-lang="both"] .verse-num .bl-mr::before,body[data-lang="both"] .meta .bl-mr::before{content:" / ";font-weight:normal;opacity:.6}
+body[data-lang="both"] .tag .bl-mr,body[data-lang="both"] .toc a .bl-mr{display:inline;margin:0}
+body[data-lang="both"] .tag .bl-mr::before,body[data-lang="both"] .toc a .bl-mr::before{content:" / ";opacity:.6}
+body[data-lang="both"] .verse-link{flex-wrap:wrap;row-gap:.3rem}body[data-lang="both"] .verse-link .verse-num{min-width:0}
+body[data-lang="both"] .verse-link>span:last-child{flex:1 1 16rem}
+/*CSS-POLISH-2*/body[data-lang="both"] .bl-mr{display:block;margin-top:.12em}/*CSS-BLOCK*/</style>
+</head>
+<body data-lang="both">
+<div class="wrap">
+<div class="apphead">
+  <a class="brand" href="../index.html"><span>&#x1FA94;</span> <span class="bl-en lang-en">Sanskrit Stotras</span><span class="bl-mr lang-mr">संस्कृत स्तोत्रे</span></a>
+  <div class="langset" role="group" aria-label="Language">
+    <button type="button" data-setlang="en">EN</button><button type="button" data-setlang="both" class="on">EN + मराठी</button><button type="button" data-setlang="mr">मराठी</button>
+  </div>
+</div>
+<div class="jayjay deva">॥ श्रीगुरुभ्यो नमः ॥</div>
+
+<section class="view active" id="stotra-mandukya-karika-mangala-shloka" data-title="Mandukya Karika Mangala Shloka — Sanskrit Stotras">
+<div class="topbar">
+  <a class="crumb" href="../index.html"><span class="bl-en lang-en">Library</span><span class="bl-mr lang-mr">ग्रंथालय</span></a><span>&rsaquo;</span>
+  <span class="here"><span class="bl-en lang-en">Mandukya Karika Mangala Shloka</span><span class="bl-mr lang-mr">माण्डूक्यकारिका मङ्गलश्लोकः</span></span>
+</div>
+<h1><span class="bl-en lang-en">Mandukya Karika Mangala Shloka</span><span class="bl-mr lang-mr">माण्डूक्यकारिका मङ्गलश्लोकः</span></h1>
+<div class="deva" style="font-size:1.4rem;color:var(--muted)">माण्डूक्यकारिका मङ्गलश्लोकः</div>
+<p class="meta"><span class="bl-en lang-en">Advaita &amp; Vedantic Stotras · Source: Gaudapada · 1 verses</span><span class="bl-mr lang-mr">अद्वैत आणि वेदान्त स्तोत्रे · स्रोत: गौडपाद · 1 श्लोक</span></p>
+<p>This is the mangala shloka — the auspicious invocatory verse — with which Gaudapada opens his Mandukya Karika (the commentary in verse on the Mandukya Upanishad). It salutes Brahman who, as the inner ruler, pervades all worlds, experiences all enjoyments, and finally withdraws all distinctions into the blissful fourth state (turiya).</p>
+<h2 ><span class="lang-en">Verses</span><span class="lang-mr"><br>श्लोक</span></h2>
+
+<a class="verse-link" href="#verse-mandukya-karika-mangala-shloka-1">
+  <span class="verse-num"><span class="bl-en lang-en">Verse 1</span><span class="bl-mr lang-mr">श्लोक 1</span></span>
+  <span class="deva verse-first">प्रज्ञानां स्वप्रथानैः स्थिरचरनिकरव्यापिभिर्व्याप्य लोकान्। भुक्त्वा भोगान् स्थविष्ठान् पुनरपि धिषणोद्भासितान् कामजान्यान्॥ पीत्वा सर्वान् विशेषान् स्वपिति मधुरभुङ् मायया भोजयन् नो मायासंख्यं तुरीयं परममृतमजं ब्रह्म यत्तन्नतोऽस्मि॥</span>
+</a>
+</section>
+
+<section class="view" id="verse-mandukya-karika-mangala-shloka-1" data-title="Verse 1 — Mandukya Karika Mangala Shloka">
+<div class="topbar">
+  <a class="crumb" href="../index.html"><span class="bl-en lang-en">Library</span><span class="bl-mr lang-mr">ग्रंथालय</span></a><span>&rsaquo;</span>
+  <a class="crumb" href="#stotra-mandukya-karika-mangala-shloka"><span class="bl-en lang-en">Mandukya Karika Mangala Shloka</span><span class="bl-mr lang-mr">मन्दुक्य करिक मन्गल स्ह्लोक</span></a><span>&rsaquo;</span>
+  <span class="here"><span class="bl-en lang-en">Verse 1</span><span class="bl-mr lang-mr">श्लोक 1</span></span>
+</div>
+<h1><span class="bl-en lang-en">Verse 1</span><span class="bl-mr lang-mr">श्लोक 1</span> <span class="meta">of 1</span></h1>
+<div class="verse-block">
+  <div class="deva verse-deva">प्रज्ञानां स्वप्रथानैः स्थिरचरनिकरव्यापिभिर्व्याप्य लोकान्। भुक्त्वा भोगान् स्थविष्ठान् पुनरपि धिषणोद्भासितान् कामजान्यान्॥ पीत्वा सर्वान् विशेषान् स्वपिति मधुरभुङ् मायया भोजयन् नो मायासंख्यं तुरीयं परममृतमजं ब्रह्म यत्तन्नतोऽस्मि॥</div>
+  <div class="verse-iast">prajñānāṃ svaprathānaiḥ sthiracaranikaravyāpibhirvyāpya lokān / bhuktvā bhogān sthaviṣṭhān punarapi dhiṣaṇodbhāsitān kāmajānyān // pītvā sarvān viśeṣān svapiti madhurabhuṅ māyayā bhojayan no māyāsaṃkhyaṃ turīyaṃ paramamṛtamajaṃ brahma yattannato&#x27;smi //</div>
+  <div class="verse-vigraha"><div class="lbl"><span class="bl-en lang-en">सन्धिविग्रह · sandhi-vigraha (word by word)</span><span class="bl-mr lang-mr">सन्धिविग्रह · संधी सोडवून शब्दशः</span></div><div class="deva">प्रज्ञानाम् स्व प्रथानैः स्थिर चर निकर व्यापिभिः व्याप्य लोकान् । भुक्त्वा भोगान् स्थविष्ठान् पुनः अपि धिषणा उद्भासितान् कामजान् अन्यान् ॥ पीत्वा सर्वान् विशेषान् स्वपिति मधुरभुक् मायया भोजयन् नः मायासंख्यम् तुरीयम् परम अमृतम् अजम् ब्रह्म यत् तत् नतः अस्मि ॥</div><div class="vig-iast">prajñānām sva prathānaiḥ sthira cara nikara vyāpibhiḥ vyāpya lokān / bhuktvā bhogān sthaviṣṭhān punaḥ api dhiṣaṇā udbhāsitān kāmajān anyān // pītvā sarvān viśeṣān svapiti madhurabhuk māyayā bhojayan naḥ māyāsaṃkhyam turīyam parama amṛtam ajam brahma yat tat nataḥ asmi //</div></div>
+  <div class="verse-vigraha"><div class="lbl"><span class="bl-en lang-en">अन्वय · anvaya (prose order)</span><span class="bl-mr lang-mr">अन्वय · गद्य क्रम</span></div><div class="deva">प्रज्ञानाम् स्व प्रथानैः स्थिर चर निकर व्यापिभिः व्याप्य लोकान् भुक्त्वा भोगान् स्थविष्ठान् पुनः अपि धिषणा उद्भासितान् कामजान् अन्यान् । पीत्वा सर्वान् विशेषान् स्वपिति मधुरभुक् मायया भोजयन् नः मायासंख्यम् तुरीयम् परम अमृतम् अजम् ब्रह्म यत् तत् नतः अस्मि ।</div><div class="vig-iast">prajñānām sva prathānaiḥ sthira cara nikara vyāpibhiḥ vyāpya lokān bhuktvā bhogān sthaviṣṭhān punaḥ api dhiṣaṇā udbhāsitān kāmajān anyān । pītvā sarvān viśeṣān svapiti madhurabhuk māyayā bhojayan naḥ māyāsaṅkhyam turīyam parama amṛtam ajam brahma yat tat nataḥ asmi ।</div></div>
+  <div class="verse-trans"><div class="lang-en"><div class="trans-label">English</div><p>Having pervaded the worlds by His own manifestations which pervade the multitude of the moving and the unmoving, as their inner consciousness; having enjoyed the gross enjoyments, and again those born of desire and illumined by the intellect; having drunk up all distinctions, He sleeps — the sweet enjoyer — causing us to enjoy through Maya. To that Brahman — uncountable by Maya, the Fourth, the supreme nectar, unborn — I bow.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>स्थिर आणि चर प्राणिसमूहात व्यापणाऱ्या स्वतःच्या प्रथांनी (प्रकाशांनी), त्यांची अंतर्यामी चेतना म्हणून लोकांना व्यापून; स्थूल भोग भोगून, आणि पुन्हा कामापासून उत्पन्न व बुद्धीने प्रकाशित (भोग); सर्व विशेष (भेद) पिऊन टाकून तो झोपतो — मधुर भोक्ता — मायेने आम्हाला भोगवत. त्या ब्रह्माला — मायेने अगणित, तुरीय, परम अमृत, अज — मी नमन करतो.</p></div></div>
+</div>
+
+<h2><span class="bl-en lang-en">Word by word</span><span class="bl-mr lang-mr">शब्दार्थ</span></h2>
+
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">प्रज्ञानाम्</span>
+    <span class="word-iast">prajñānām</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">noun · neuter · genitive plural</span><span class="bl-mr lang-mr">नाम · नपुंसकलिंगी · षष्ठी अनेकवचन</span></span></div>
+  
+  <p class="word-meaning lang-en">of consciousnesses, of the inner witnesses</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>प्रज्ञानांचा</p>
+  <div class="word-usage">
+    <div class="deva">प्रज्ञानां स्वामी ब्रह्म ।</div>
+    <div class="usage-iast">prajñānāṃ svāmī brahma.</div>
+    <div class="usage-meaning lang-en">Brahman is the lord of consciousnesses.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>ब्रह्म प्रज्ञानांचा स्वामी आहे.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">स्व</span>
+    <span class="word-iast">sva</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">pronoun · adjective</span><span class="bl-mr lang-mr">सर्वनाम · विशेषण</span></span></div>
+  
+  <p class="word-meaning lang-en">own</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>स्वतःचा</p>
+  <div class="word-usage">
+    <div class="deva">स्वगृहं गच्छति ।</div>
+    <div class="usage-iast">svagṛhaṃ gacchati.</div>
+    <div class="usage-meaning lang-en">He goes to his own house.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>तो स्वतःच्या घरी जातो.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">प्रथानैः</span>
+    <span class="word-iast">prathānaiḥ</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">noun · masculine · instrumental plural</span><span class="bl-mr lang-mr">नाम · पुल्लिंगी · तृतीया अनेकवचन</span></span></div>
+  
+  <p class="word-meaning lang-en">by manifestations, by expanses</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>प्रथांनी</p>
+  <div class="word-usage">
+    <div class="deva">प्रथानैः व्याप्नोति ।</div>
+    <div class="usage-iast">prathānaiḥ vyāpnoti.</div>
+    <div class="usage-meaning lang-en">He pervades by manifestations.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>तो प्रथांनी व्यापतो.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">स्थिर</span>
+    <span class="word-iast">sthira</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">adjective</span><span class="bl-mr lang-mr">विशेषण</span></span></div>
+  
+  <p class="word-meaning lang-en">unmoving, stationary</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>स्थिर</p>
+  <div class="word-usage">
+    <div class="deva">स्थिरः पर्वतः ।</div>
+    <div class="usage-iast">sthiraḥ parvataḥ.</div>
+    <div class="usage-meaning lang-en">The mountain is steady.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>पर्वत स्थिर आहे.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">चर</span>
+    <span class="word-iast">cara</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">adjective</span><span class="bl-mr lang-mr">विशेषण</span></span></div>
+  
+  <p class="word-meaning lang-en">moving</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>चर</p>
+  <div class="word-usage">
+    <div class="deva">चरः पशुः ।</div>
+    <div class="usage-iast">caraḥ paśuḥ.</div>
+    <div class="usage-meaning lang-en">The moving animal.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>हलणारा पशू.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">निकर</span>
+    <span class="word-iast">nikara</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">noun · masculine</span><span class="bl-mr lang-mr">नाम · पुल्लिंगी</span></span></div>
+  
+  <p class="word-meaning lang-en">multitude, host</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>समूह</p>
+  <div class="word-usage">
+    <div class="deva">निकरः जनानाम् ।</div>
+    <div class="usage-iast">nikaraḥ janānām.</div>
+    <div class="usage-meaning lang-en">A host of people.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>लोकांचा समूह.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">व्यापिभिः</span>
+    <span class="word-iast">vyāpibhiḥ</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">adjective · masculine · instrumental plural</span><span class="bl-mr lang-mr">विशेषण · पुल्लिंगी · तृतीया अनेकवचन</span></span></div>
+  
+  <p class="word-meaning lang-en">by the pervading ones</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>व्यापणाऱ्यांनी</p>
+  <div class="word-usage">
+    <div class="deva">व्यापिभिः गुणैः ।</div>
+    <div class="usage-iast">vyāpibhiḥ guṇaiḥ.</div>
+    <div class="usage-meaning lang-en">By pervading qualities.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>व्यापणाऱ्या गुणांनी.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">व्याप्य</span>
+    <span class="word-iast">vyāpya</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">indeclinable participle (vi-āp)</span><span class="bl-mr lang-mr">अव्यय कृदंत (vi-āp)</span></span></div>
+  
+  <p class="word-meaning lang-en">having pervaded</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>व्यापून</p>
+  <div class="word-usage">
+    <div class="deva">जगत् व्याप्य तिष्ठति ।</div>
+    <div class="usage-iast">jagat vyāpya tiṣṭhati.</div>
+    <div class="usage-meaning lang-en">Having pervaded the world, he stands.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>जग व्यापून तो उभा आहे.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">लोकान्</span>
+    <span class="word-iast">lokān</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">noun · masculine · accusative plural</span><span class="bl-mr lang-mr">नाम · पुल्लिंगी · द्वितीया अनेकवचन</span></span></div>
+  
+  <p class="word-meaning lang-en">worlds</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>लोक</p>
+  <div class="word-usage">
+    <div class="deva">लोकान् पश्यति ।</div>
+    <div class="usage-iast">lokān paśyati.</div>
+    <div class="usage-meaning lang-en">He sees the worlds.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>तो लोक पाहतो.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">भुक्त्वा</span>
+    <span class="word-iast">bhuktvā</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">indeclinable participle (bhuj)</span><span class="bl-mr lang-mr">अव्यय कृदंत (bhuj)</span></span></div>
+  
+  <p class="word-meaning lang-en">having enjoyed</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>भोगून</p>
+  <div class="word-usage">
+    <div class="deva">भोगान् भुक्त्वा ।</div>
+    <div class="usage-iast">bhogān bhuktvā.</div>
+    <div class="usage-meaning lang-en">Having enjoyed pleasures.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>भोग भोगून.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">भोगान्</span>
+    <span class="word-iast">bhogān</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">noun · masculine · accusative plural</span><span class="bl-mr lang-mr">नाम · पुल्लिंगी · द्वितीया अनेकवचन</span></span></div>
+  
+  <p class="word-meaning lang-en">enjoyments</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>भोग</p>
+  <div class="word-usage">
+    <div class="deva">भोगान् त्यजति ।</div>
+    <div class="usage-iast">bhogān tyajati.</div>
+    <div class="usage-meaning lang-en">He abandons enjoyments.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>तो भोग टाकतो.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">स्थविष्ठान्</span>
+    <span class="word-iast">sthaviṣṭhān</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">adjective · masculine · accusative plural</span><span class="bl-mr lang-mr">विशेषण · पुल्लिंगी · द्वितीया अनेकवचन</span></span></div>
+  
+  <p class="word-meaning lang-en">gross, very gross</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>स्थूल</p>
+  <div class="word-usage">
+    <div class="deva">स्थविष्ठान् भोगान् ।</div>
+    <div class="usage-iast">sthaviṣṭhān bhogān.</div>
+    <div class="usage-meaning lang-en">Gross enjoyments.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>स्थूल भोग.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">पुनः</span>
+    <span class="word-iast">punaḥ</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">indeclinable adverb</span><span class="bl-mr lang-mr">अव्यय क्रियाविशेषण</span></span></div>
+  
+  <p class="word-meaning lang-en">again</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>पुन्हा</p>
+  <div class="word-usage">
+    <div class="deva">पुनः आगच्छति ।</div>
+    <div class="usage-iast">punaḥ āgacchati.</div>
+    <div class="usage-meaning lang-en">He comes again.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>तो पुन्हा येतो.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">अपि</span>
+    <span class="word-iast">api</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">indeclinable particle</span><span class="bl-mr lang-mr">अव्यय निपात</span></span></div>
+  
+  <p class="word-meaning lang-en">also, even</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>ही</p>
+  <div class="word-usage">
+    <div class="deva">स अपि ।</div>
+    <div class="usage-iast">sa api.</div>
+    <div class="usage-meaning lang-en">He also.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>तोही.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">धिषणा</span>
+    <span class="word-iast">dhiṣaṇā</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">noun · feminine · instrumental singular</span><span class="bl-mr lang-mr">नाम · स्त्रीलिंगी · तृतीया एकवचन</span></span></div>
+  
+  <p class="word-meaning lang-en">by the intellect</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>बुद्धीने</p>
+  <div class="word-usage">
+    <div class="deva">धिषणा जानाति ।</div>
+    <div class="usage-iast">dhiṣaṇā jānāti.</div>
+    <div class="usage-meaning lang-en">He knows by intellect.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>तो बुद्धीने जाणतो.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">उद्भासितान्</span>
+    <span class="word-iast">udbhāsitān</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">participle · masculine · accusative plural (ud-bhās)</span><span class="bl-mr lang-mr">कृदंत · पुल्लिंगी · द्वितीया अनेकवचन (ud-bhās)</span></span></div>
+  
+  <p class="word-meaning lang-en">illumined, manifested</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>प्रकाशित</p>
+  <div class="word-usage">
+    <div class="deva">उद्भासितान् अर्थान् ।</div>
+    <div class="usage-iast">udbhāsitān arthān.</div>
+    <div class="usage-meaning lang-en">Illumined objects.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>प्रकाशित विषय.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">कामजान्</span>
+    <span class="word-iast">kāmajān</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">adjective · masculine · accusative plural</span><span class="bl-mr lang-mr">विशेषण · पुल्लिंगी · द्वितीया अनेकवचन</span></span></div>
+  
+  <p class="word-meaning lang-en">born of desire</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>कामापासून उत्पन्न</p>
+  <div class="word-usage">
+    <div class="deva">कामजान् भोगान् ।</div>
+    <div class="usage-iast">kāmajān bhogān.</div>
+    <div class="usage-meaning lang-en">Desire-born pleasures.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>कामज भोग.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">अन्यान्</span>
+    <span class="word-iast">anyān</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">pronoun · masculine · accusative plural</span><span class="bl-mr lang-mr">सर्वनाम · पुल्लिंगी · द्वितीया अनेकवचन</span></span></div>
+  
+  <p class="word-meaning lang-en">others</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>इतर</p>
+  <div class="word-usage">
+    <div class="deva">अन्यान् पश्यति ।</div>
+    <div class="usage-iast">anyān paśyati.</div>
+    <div class="usage-meaning lang-en">He sees others.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>तो इतरांना पाहतो.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">पीत्वा</span>
+    <span class="word-iast">pītvā</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">indeclinable participle (pā)</span><span class="bl-mr lang-mr">अव्यय कृदंत (pā)</span></span></div>
+  
+  <p class="word-meaning lang-en">having drunk, having absorbed</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>पिऊन</p>
+  <div class="word-usage">
+    <div class="deva">जलं पीत्वा ।</div>
+    <div class="usage-iast">jalaṃ pītvā.</div>
+    <div class="usage-meaning lang-en">Having drunk water.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>पाणी पिऊन.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">सर्वान्</span>
+    <span class="word-iast">sarvān</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">pronoun · masculine · accusative plural</span><span class="bl-mr lang-mr">सर्वनाम · पुल्लिंगी · द्वितीया अनेकवचन</span></span></div>
+  
+  <p class="word-meaning lang-en">all</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>सर्व</p>
+  <div class="word-usage">
+    <div class="deva">सर्वान् जानाति ।</div>
+    <div class="usage-iast">sarvān jānāti.</div>
+    <div class="usage-meaning lang-en">He knows all.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>तो सर्व जाणतो.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">विशेषान्</span>
+    <span class="word-iast">viśeṣān</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">noun · masculine · accusative plural</span><span class="bl-mr lang-mr">नाम · पुल्लिंगी · द्वितीया अनेकवचन</span></span></div>
+  
+  <p class="word-meaning lang-en">distinctions</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>विशेष</p>
+  <div class="word-usage">
+    <div class="deva">विशेषान् त्यजति ।</div>
+    <div class="usage-iast">viśeṣān tyajati.</div>
+    <div class="usage-meaning lang-en">He abandons distinctions.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>तो भेद टाकतो.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">स्वपिति</span>
+    <span class="word-iast">svapiti</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">verb · 3rd singular · present (svap)</span><span class="bl-mr lang-mr">क्रियापद · तृतीय पुरुष एकवचन · वर्तमानकाळ (svap)</span></span></div>
+  
+  <p class="word-meaning lang-en">sleeps</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>झोपतो</p>
+  <div class="word-usage">
+    <div class="deva">बालः स्वपिति ।</div>
+    <div class="usage-iast">bālaḥ svapiti.</div>
+    <div class="usage-meaning lang-en">The boy sleeps.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>मुलगा झोपतो.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">मधुरभुक्</span>
+    <span class="word-iast">madhurabhuk</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">adjective · masculine · nominative singular</span><span class="bl-mr lang-mr">विशेषण · पुल्लिंगी · प्रथमा एकवचन</span></span></div>
+  
+  <p class="word-meaning lang-en">sweet enjoyer</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>मधुर भोक्ता</p>
+  <div class="word-usage">
+    <div class="deva">मधुरभुक् ईश्वरः ।</div>
+    <div class="usage-iast">madhurabhuk īśvaraḥ.</div>
+    <div class="usage-meaning lang-en">The sweet-enjoying Lord.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>मधुर भोगणारा ईश्वर.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">मायया</span>
+    <span class="word-iast">māyayā</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">noun · feminine · instrumental singular</span><span class="bl-mr lang-mr">नाम · स्त्रीलिंगी · तृतीया एकवचन</span></span></div>
+  
+  <p class="word-meaning lang-en">through Maya</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>मायेने</p>
+  <div class="word-usage">
+    <div class="deva">मायया मोहयति ।</div>
+    <div class="usage-iast">māyayā mohayati.</div>
+    <div class="usage-meaning lang-en">He deludes through Maya.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>तो मायेने मोहित करतो.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">भोजयन्</span>
+    <span class="word-iast">bhojayan</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">participle · masculine · nominative singular (bhuj, causative)</span><span class="bl-mr lang-mr">कृदंत · पुल्लिंगी · प्रथमा एकवचन (bhuj, प्रयोजक)</span></span></div>
+  
+  <p class="word-meaning lang-en">causing to enjoy</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>भोगवणारा</p>
+  <div class="word-usage">
+    <div class="deva">भोजयन् जनान् ।</div>
+    <div class="usage-iast">bhojayan janān.</div>
+    <div class="usage-meaning lang-en">Causing people to enjoy.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>लोकांना भोगवणारा.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">नः</span>
+    <span class="word-iast">naḥ</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">pronoun · 1st plural · accusative/dative</span><span class="bl-mr lang-mr">सर्वनाम · प्रथम पुरुष अनेकवचन · द्वितीया/चतुर्थी</span></span></div>
+  
+  <p class="word-meaning lang-en">us, to us</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>आम्हाला</p>
+  <div class="word-usage">
+    <div class="deva">नः रक्षति ।</div>
+    <div class="usage-iast">naḥ rakṣati.</div>
+    <div class="usage-meaning lang-en">He protects us.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>तो आमचे रक्षण करतो.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">मायासंख्यम्</span>
+    <span class="word-iast">māyāsaṃkhyam</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">adjective · neuter · accusative singular</span><span class="bl-mr lang-mr">विशेषण · नपुंसकलिंगी · द्वितीया एकवचन</span></span></div>
+  
+  <p class="word-meaning lang-en">uncountable by Maya</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>मायेने अगणित</p>
+  <div class="word-usage">
+    <div class="deva">मायासंख्यं ब्रह्म ।</div>
+    <div class="usage-iast">māyāsaṃkhyaṃ brahma.</div>
+    <div class="usage-meaning lang-en">Brahman, uncounted by Maya.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>मायेने अगणित ब्रह्म.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">तुरीयम्</span>
+    <span class="word-iast">turīyam</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">adjective · neuter · accusative singular</span><span class="bl-mr lang-mr">विशेषण · नपुंसकलिंगी · द्वितीया एकवचन</span></span></div>
+  
+  <p class="word-meaning lang-en">the Fourth (state)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>तुरीय</p>
+  <div class="word-usage">
+    <div class="deva">तुरीयं शान्तम् ।</div>
+    <div class="usage-iast">turīyaṃ śāntam.</div>
+    <div class="usage-meaning lang-en">The Fourth is peaceful.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>तुरीय शांत आहे.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">परम</span>
+    <span class="word-iast">parama</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">adjective · neuter · accusative singular</span><span class="bl-mr lang-mr">विशेषण · नपुंसकलिंगी · द्वितीया एकवचन</span></span></div>
+  
+  <p class="word-meaning lang-en">supreme</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>परम</p>
+  <div class="word-usage">
+    <div class="deva">परमं सुखम् ।</div>
+    <div class="usage-iast">paramaṃ sukham.</div>
+    <div class="usage-meaning lang-en">Supreme bliss.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>परम सुख.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">अमृतम्</span>
+    <span class="word-iast">amṛtam</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">adjective · neuter · accusative singular</span><span class="bl-mr lang-mr">विशेषण · नपुंसकलिंगी · द्वितीया एकवचन</span></span></div>
+  
+  <p class="word-meaning lang-en">immortal, nectar</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>अमृत</p>
+  <div class="word-usage">
+    <div class="deva">अमृतं पिबति ।</div>
+    <div class="usage-iast">amṛtaṃ pibati.</div>
+    <div class="usage-meaning lang-en">He drinks nectar.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>तो अमृत पितो.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">अजम्</span>
+    <span class="word-iast">ajam</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">adjective · neuter · accusative singular</span><span class="bl-mr lang-mr">विशेषण · नपुंसकलिंगी · द्वितीया एकवचन</span></span></div>
+  
+  <p class="word-meaning lang-en">unborn</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>अज</p>
+  <div class="word-usage">
+    <div class="deva">अजं ब्रह्म ।</div>
+    <div class="usage-iast">ajaṃ brahma.</div>
+    <div class="usage-meaning lang-en">Unborn Brahman.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>अज ब्रह्म.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">ब्रह्म</span>
+    <span class="word-iast">brahma</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">noun · neuter · accusative singular</span><span class="bl-mr lang-mr">नाम · नपुंसकलिंगी · द्वितीया एकवचन</span></span></div>
+  
+  <p class="word-meaning lang-en">Brahman</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>ब्रह्म</p>
+  <div class="word-usage">
+    <div class="deva">ब्रह्म जानाति ।</div>
+    <div class="usage-iast">brahma jānāti.</div>
+    <div class="usage-meaning lang-en">He knows Brahman.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>तो ब्रह्म जाणतो.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">यत्</span>
+    <span class="word-iast">yat</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">pronoun · neuter · nominative singular</span><span class="bl-mr lang-mr">सर्वनाम · नपुंसकलिंगी · प्रथमा एकवचन</span></span></div>
+  
+  <p class="word-meaning lang-en">which</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>जे</p>
+  <div class="word-usage">
+    <div class="deva">यत् सत्यं ।</div>
+    <div class="usage-iast">yat satyam.</div>
+    <div class="usage-meaning lang-en">Which is true.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>जे सत्य.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">तत्</span>
+    <span class="word-iast">tat</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">pronoun · neuter · accusative singular</span><span class="bl-mr lang-mr">सर्वनाम · नपुंसकलिंगी · द्वितीया एकवचन</span></span></div>
+  
+  <p class="word-meaning lang-en">that</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>ते</p>
+  <div class="word-usage">
+    <div class="deva">तत् नमति ।</div>
+    <div class="usage-iast">tat namati.</div>
+    <div class="usage-meaning lang-en">He bows to that.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>तो त्याला नमन करतो.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">नतः</span>
+    <span class="word-iast">nataḥ</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">participle · masculine · nominative singular (nam)</span><span class="bl-mr lang-mr">कृदंत · पुल्लिंगी · प्रथमा एकवचन (nam)</span></span></div>
+  
+  <p class="word-meaning lang-en">bowed, saluting</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>नमलेला</p>
+  <div class="word-usage">
+    <div class="deva">नतः अस्मि ।</div>
+    <div class="usage-iast">nataḥ asmi.</div>
+    <div class="usage-meaning lang-en">I am bowed.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>मी नमलो आहे.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">अस्मि</span>
+    <span class="word-iast">asmi</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">verb · 1st singular · present (as)</span><span class="bl-mr lang-mr">क्रियापद · प्रथम पुरुष एकवचन · वर्तमानकाळ (म्हणून)</span></span></div>
+  
+  <p class="word-meaning lang-en">I am</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>मी आहे</p>
+  <div class="word-usage">
+    <div class="deva">अहं ब्रह्म अस्मि ।</div>
+    <div class="usage-iast">ahaṃ brahma asmi.</div>
+    <div class="usage-meaning lang-en">I am Brahman.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>मी ब्रह्म आहे.</div>
+  </div>
+  
+</article>
+
+<h2><span class="bl-en lang-en">Spiritual meaning</span><span class="bl-mr lang-mr">आध्यात्मिक अर्थ</span></h2>
+<div class="lang-en"><div class="trans-label">English</div><p>The verse maps the three states (waking, dream, deep sleep) onto Brahman as their witness and substratum, culminating in turiya — the Fourth, beyond Maya&#x27;s counting. &#x27;He sleeps&#x27; is not unconsciousness but the withdrawal of all distinctions into bliss. The salutation is the seeker&#x27;s alignment: I bow to That which I am.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>हा श्लोक तीन अवस्था (जागृती, स्वप्न, सुषुप्ती) ब्रह्मावर — त्यांचा साक्षी आणि आधार म्हणून — बसवतो, आणि मायेच्या गणनापलीकडच्या तुरीयात — चौथ्यात — पराकाष्ठा करतो. &#x27;तो झोपतो&#x27; म्हणजे अचेतना नाही तर सर्व भेदांचा आनंदात विलय. नमन ही साधकाची संरेखन आहे: जे मी आहे त्याला मी नमन करतो.</p></div>
+
+<h2><span class="bl-en lang-en">Commentaries</span><span class="bl-mr lang-mr">टीका</span></h2>
+<div class="commentary"><div class="src">Gaudapada (Advaita)</div><div class="lang-en"><p>Gaudapada&#x27;s invocation establishes the Karika&#x27;s method: to reveal turiya by negating the three states&#x27; superimpositions. Brahman &#x27;pervades&#x27; as prajñāna (consciousness), &#x27;enjoys&#x27; as the experiencer in waking and dream, and &#x27;sleeps&#x27; having &#x27;drunk&#x27; (dissolved) all viśeṣas (distinctions) — yet remains &#x27;māyā-saṃkhya&#x27; (uncounted by Maya), ever the Fourth.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>गौडपादांचे मंगल कारिकेची पद्धत स्थापित करते: तीन अवस्थांच्या अध्यासांचे निराकरण करून तुरीय प्रकट करणे. ब्रह्म &#x27;व्यापते&#x27; प्रज्ञान (चेतना) म्हणून, &#x27;भोगते&#x27; जागृती-स्वप्नातील भोक्ता म्हणून, आणि &#x27;झोपते&#x27; सर्व विशेष पिऊन (विरघळवून) — तरी &#x27;मायासंख्य&#x27; (मायेने अगणित) राहते, नित्य चौथे.</p></div></div><div class="commentary"><div class="src">Shankara (Advaita bhāṣya)</div><div class="lang-en"><p>Shankara explains: the &#x27;sweet enjoyer&#x27; (madhurabhuk) is Īśvara who, through Maya, makes us (naḥ) enjoy the fruits of karma, while Himself remaining unattached — like the sun causing activity. &#x27;Pītvā sarvān viśeṣān svapiti&#x27; — in deep sleep all distinctions are withdrawn into undifferentiated bliss, a foretaste of turiya.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>शंकर स्पष्ट करतात: &#x27;मधुरभुक्&#x27; (गोड भोक्ता) ईश्वर आहे जो मायेने आम्हाला (नः) कर्मफळे भोगवतो, स्वतः अलिप्त राहून — सूर्याप्रमाणे प्रवृत्ती घडवणारा. &#x27;पीत्वा सर्वान् विशेषान् स्वपिति&#x27; — सुषुप्तीत सर्व भेद अभेद आनंदात विलीन होतात, तुरीयाची पूर्वचव.</p></div></div><div class="commentary"><div class="src"><span class="bl-en lang-en">Contemplative note</span><span class="bl-mr lang-mr">चिंतनात्मक टीप</span></div><div class="lang-en"><p>Chant this as a map of your day: morning — He pervades; noon — He enjoys through you; night — He drinks all distinctions and sleeps. And through all three, He is the Fourth — the one who never wakes, dreams, or sleeps, but witnesses all. Bow to That, and the day becomes worship.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>तुमच्या दिवसाचा नकाशा म्हणून याचे पठण करा: सकाळ — तो व्यापतो; दुपार — तो तुमच्यातून भोगतो; रात्र — तो सर्व भेद पिऊन झोपतो. आणि तिन्हींतून तो चौथा आहे — जो कधी जागा होत नाही, स्वप्न पाहत नाही, झोपत नाही, पण सर्वांचा साक्षी आहे. त्याला नमन करा आणि दिवस पूजेत रूपांतरित होतो.</p></div></div>
+
+<div class="pagenav"><a href="#stotra-mandukya-karika-mangala-shloka"><div class="lbl"><span class="bl-en lang-en">← Back</span><span class="bl-mr lang-mr">← मागे</span></div><div><span class="bl-en lang-en">Index</span><span class="bl-mr lang-mr">सूची</span></div></a><a class="next" href="#stotra-mandukya-karika-mangala-shloka"><div class="lbl"><span class="bl-en lang-en">Next →</span><span class="bl-mr lang-mr">पुढील →</span></div><div><span class="bl-en lang-en">Index</span><span class="bl-mr lang-mr">सूची</span></div></a></div>
+</section>
+<div class="jayjay end deva">॥ श्रीगुरुभ्यो नमः ॥</div>
+<div class="footer"><span class="bl-en lang-en">Sanskrit Stotras · a local library — works offline, no internet needed.</span><span class="bl-mr lang-mr">संस्कृत स्तोत्रे · स्थानिक ग्रंथालय — ऑफलाइन चालते, इंटरनेट लागत नाही.</span></div>
+</div>
+
+<script>
+(function(){
+  var LANG_KEY = 'stotra-lang';
+  function applyLang(l){
+    document.body.setAttribute('data-lang', l);
+    var btns = document.querySelectorAll('[data-setlang]');
+    for(var i = 0; i < btns.length; i++)
+      btns[i].classList.toggle('on', btns[i].getAttribute('data-setlang') === l);
+    try { localStorage.setItem(LANG_KEY, l); } catch(e) {}
+  }
+  var initLang = 'both';
+  try { initLang = localStorage.getItem(LANG_KEY) || 'both'; } catch(e) {}
+  applyLang(initLang);
+  document.addEventListener('click', function(e){
+    var b = e.target.closest ? e.target.closest('[data-setlang]') : null;
+    if(b) applyLang(b.getAttribute('data-setlang'));
+  });
+  function route(){
+    var h = location.hash || '';
+    var m, el = null;
+    if((m = h.match(/^#verse-([A-Za-z0-9-]+)-([0-9]+)$/))){
+      el = document.getElementById('verse-' + m[1] + '-' + m[2]);
+    } else if((m = h.match(/^#stotra-([A-Za-z0-9-]+)$/))){
+      el = document.getElementById('stotra-' + m[1]);
+    }
+    if(!el) el = document.querySelector('.view.active') || document.querySelector('.view');
+    var views = document.querySelectorAll('.view');
+    for(var i = 0; i < views.length; i++) views[i].classList.remove('active');
+    if(el){
+      el.classList.add('active');
+      document.title = el.getAttribute('data-title') || 'Sanskrit Stotras';
+    }
+    window.scrollTo(0, 0);
+  }
+  window.addEventListener('hashchange', route);
+  route();
+  var notes = document.querySelectorAll('textarea[data-notes]');
+  for(var i = 0; i < notes.length; i++)(function(ta){
+    var key = 'stotra-notes|' + ta.getAttribute('data-notes');
+    try { ta.value = localStorage.getItem(key) || ''; } catch(e) {}
+    var saved = ta.parentElement.querySelector('.notes-saved');
+    ta.addEventListener('input', function(){
+      try { localStorage.setItem(key, ta.value); } catch(e) {}
+      if(saved){ saved.textContent = 'Saved \u2713';
+        clearTimeout(ta._t); ta._t = setTimeout(function(){ saved.textContent=''; }, 1500); }
+    });
+  })(notes[i]);
+})();
+</script>
+
+</body>
+</html>

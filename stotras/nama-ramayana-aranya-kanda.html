@@ -1,0 +1,1863 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Aranya Kanda — Nama Ramayana: “दण्डकावनजनपावन राम ।” — English and Marathi translation, word-by-word analysis and commentary. Sanskrit Stotras Study.">
+<title>Aranya Kanda — Nama Ramayana</title>
+<style>:root{
+  --paper:#faf6ee; --ink:#2b241c; --muted:#6f6355;
+  --accent:#9a3b1e; --accent-soft:#f5e7d2; --card:#fffdf8;
+  --border:#e5d9c3; --gold:#a8791f;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);
+  font-family:Georgia,'Times New Roman','Noto Serif Devanagari','Tiro Devanagari Sanskrit',serif;
+  line-height:1.7;font-size:17px}
+.deva{font-family:'Tiro Devanagari Sanskrit','Noto Sans Devanagari','Noto Serif Devanagari','Kokila','Mangal',serif}
+.wrap{max-width:780px;margin:0 auto;padding:1.25rem 1.25rem 4rem}
+a{color:var(--accent)}
+.view{display:none}
+.view.active{display:block}
+.view:target{display:block}
+.apphead{display:flex;align-items:center;justify-content:space-between;gap:.6rem;
+  padding:.9rem 0;border-bottom:1px solid var(--border);margin-bottom:1.2rem}
+.apphead a.brand{text-decoration:none;color:var(--ink);font-weight:bold;font-size:1.1rem}
+.apphead a.brand span{color:var(--accent)}
+.topbar{display:flex;align-items:center;gap:.6rem;flex-wrap:wrap;
+  font-size:.95rem;margin-bottom:.6rem}
+.topbar .crumb{color:var(--muted);text-decoration:none}
+.topbar .crumb:hover{color:var(--accent)}
+.topbar .here{font-weight:bold}
+.verse-block{background:var(--card);border:1px solid var(--border);border-radius:12px;
+  padding:1.75rem 1.5rem;text-align:center;margin:1.5rem 0;box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.verse-deva{font-size:1.65rem;line-height:2.1;color:var(--ink)}
+.verse-iast{font-style:italic;color:var(--muted);margin-top:.9rem;line-height:1.9}
+.verse-trans{margin-top:1rem;padding-top:1rem;border-top:1px dashed var(--border);
+  font-size:1.05rem;text-align:left}
+.verse-vigraha{margin-top:.9rem;padding:.8rem 1rem;background:#f7f1e3;border-radius:8px;text-align:left}
+.verse-vigraha .lbl{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.3rem}
+.verse-vigraha .deva{font-size:1.15rem;line-height:2}
+.vig-iast{font-style:italic;color:var(--muted);font-size:.9rem;margin-top:.3rem}
+.trans-label{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.2rem}
+.lang-mr{margin-top:.7rem}
+body[data-lang="en"] .lang-mr{display:none}
+body[data-lang="mr"] .lang-en{display:none}
+.langset{display:flex;gap:.25rem;background:var(--accent-soft);border-radius:20px;padding:.2rem}
+.langset button{border:0;background:transparent;border-radius:14px;padding:.25rem .7rem;
+  font-size:.8rem;cursor:pointer;color:var(--muted);font-family:inherit}
+.langset button.on{background:var(--card);color:var(--accent);font-weight:bold;
+  box-shadow:0 1px 3px rgba(0,0,0,.12)}
+h1{font-size:1.9rem;margin:.4rem 0 .2rem}
+h2{font-size:1.3rem;color:var(--accent);margin:2.2rem 0 .8rem;
+  padding-bottom:.3rem;border-bottom:2px solid var(--accent-soft)}
+.meta{color:var(--muted);font-size:.95rem}
+.word{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.1rem;margin:0 0 .9rem}
+.word-head{display:flex;align-items:baseline;gap:.8rem;flex-wrap:wrap}
+.word-deva{font-size:1.35rem;font-weight:bold;color:var(--accent)}
+.word-iast{font-style:italic;color:var(--muted)}
+.word-grammar{display:inline-block;font-size:.8rem;background:var(--accent-soft);
+  color:#7a4a12;border-radius:20px;padding:.1rem .7rem;margin:.5rem 0}
+.word-meaning{margin:.4rem 0}
+.word-form{font-size:.85rem;color:var(--muted);font-style:italic}
+.word-usage{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin-top:.7rem}
+.word-usage .deva{font-size:1.1rem}
+.usage-iast{font-style:italic;color:var(--muted);font-size:.92rem}
+.usage-meaning{font-size:.95rem}
+.word-xref{font-size:.85rem;color:var(--muted);margin-top:.5rem}
+.commentary{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.2rem;margin:0 0 .9rem}
+.commentary .src{font-weight:bold;color:var(--accent);font-size:.95rem;
+  text-transform:uppercase;letter-spacing:.04em}
+.stotra-card{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:12px;padding:1.4rem;margin:0 0 1rem;text-decoration:none;color:var(--ink);
+  box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.stotra-card:hover{border-color:var(--accent)}
+.stotra-card h3{margin:0 0 .2rem;font-size:1.4rem;color:var(--accent)}
+.stotra-card .deva{font-size:1.2rem;color:var(--muted)}
+.verse-link{display:flex;gap:1rem;align-items:baseline;background:var(--card);
+  border:1px solid var(--border);border-radius:10px;padding:.9rem 1.1rem;
+  margin:0 0 .7rem;text-decoration:none;color:var(--ink)}
+.verse-link:hover{border-color:var(--accent)}
+.verse-num{font-weight:bold;color:var(--accent);min-width:4.5rem;flex-shrink:0}
+.verse-first{font-size:1.05rem}
+.pagenav{display:grid;grid-template-columns:1fr 1fr;gap:.8rem;margin-top:2.5rem}
+.pagenav a{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:10px;padding:.8rem 1rem;text-decoration:none;color:var(--ink)}
+.pagenav a:hover{border-color:var(--accent)}
+.pagenav .lbl{font-size:.8rem;color:var(--muted);text-transform:uppercase;letter-spacing:.05em}
+.pagenav .next{text-align:right}
+.footer{margin-top:3rem;padding-top:1rem;border-top:1px solid var(--border);
+  color:var(--muted);font-size:.85rem;text-align:center}
+.catch{font-size:1.25rem;color:var(--accent);margin:2.2rem 0 .7rem;
+  padding-bottom:.25rem;border-bottom:2px solid var(--accent-soft)}
+.libsearch{position:sticky;top:0;background:var(--paper);padding:.7rem 0 .4rem;z-index:5}
+.libsearch input{width:100%;font-family:inherit;font-size:1.05rem;padding:.7rem 1rem;
+  border:1px solid var(--border);border-radius:24px;background:var(--card);color:var(--ink)}
+.libsearch input:focus{outline:none;border-color:var(--accent)}
+.librow{display:flex;align-items:center;gap:.6rem;margin-top:.5rem;flex-wrap:wrap}
+.libfilters{display:flex;gap:.5rem;flex-wrap:wrap;margin-top:.5rem}
+.libfilters select{font-family:inherit;font-size:.9rem;padding:.4rem .6rem;
+  border:1px solid var(--border);border-radius:16px;background:var(--card);color:var(--ink)}
+.libfilters select:focus{outline:none;border-color:var(--accent)}
+.libcount{font-size:.85rem;color:var(--muted)}
+.libclear{border:1px solid var(--border);background:var(--card);border-radius:16px;
+  padding:.25rem .8rem;font-size:.85rem;cursor:pointer;color:var(--muted);font-family:inherit}
+.libclear:hover{color:var(--accent);border-color:var(--accent)}
+.catchips{display:flex;flex-wrap:wrap;gap:.45rem;margin:.9rem 0 .4rem}
+.catchips a{font-size:.85rem;text-decoration:none;color:var(--ink);background:var(--card);
+  border:1px solid var(--border);border-radius:18px;padding:.28rem .8rem}
+.catchips a:hover{border-color:var(--accent);color:var(--accent)}
+.catchips a .n{color:var(--muted);font-size:.78rem}
+.catdesc{font-size:.92rem;color:var(--muted);margin:-.4rem 0 .8rem}
+.libnoresults{display:none;background:var(--card);border:1px solid var(--border);
+  border-radius:12px;padding:1.5rem;text-align:center;color:var(--muted);margin-top:1rem}
+.hide{display:none!important}
+@media (max-width:600px){ .verse-deva{font-size:1.35rem} h1{font-size:1.5rem} }
+@media print{ .apphead,.pagenav{display:none} }
+.jayjay{text-align:center;color:var(--accent);font-size:1.2rem;letter-spacing:.02em;margin:.2rem 0 1.1rem}
+.jayjay.end{margin:2rem 0 1rem}
+.goto{display:flex;gap:.5rem;align-items:center;flex-wrap:wrap;margin:.9rem 0 .4rem;font-size:.92rem;color:var(--muted)}
+.goto select,.goto input{font:inherit;font-size:.92rem;padding:.2rem .5rem;border:1px solid var(--border);border-radius:8px;background:var(--card);color:var(--ink)}
+.goto input{width:4.5rem}.goto button{font:inherit;font-size:.88rem;border:0;border-radius:14px;padding:.25rem .9rem;background:var(--accent);color:#fff;cursor:pointer}
+body[data-lang="both"] .goto .bl-mr{display:inline;margin:0}body[data-lang="both"] .goto .bl-mr::before{content:" / ";opacity:.6}
+body[data-lang="both"] .verse-num .bl-mr,body[data-lang="both"] .meta .bl-mr{display:inline;margin-top:0}
+body[data-lang="both"] .verse-num .bl-mr::before,body[data-lang="both"] .meta .bl-mr::before{content:" / ";font-weight:normal;opacity:.6}
+body[data-lang="both"] .tag .bl-mr,body[data-lang="both"] .toc a .bl-mr{display:inline;margin:0}
+body[data-lang="both"] .tag .bl-mr::before,body[data-lang="both"] .toc a .bl-mr::before{content:" / ";opacity:.6}
+body[data-lang="both"] .verse-link{flex-wrap:wrap;row-gap:.3rem}body[data-lang="both"] .verse-link .verse-num{min-width:0}
+body[data-lang="both"] .verse-link>span:last-child{flex:1 1 16rem}
+/*CSS-POLISH-2*/body[data-lang="both"] .bl-mr{display:block;margin-top:.12em}/*CSS-BLOCK*/</style>
+</head>
+<body data-lang="both">
+<div class="wrap">
+<div class="apphead">
+  <a class="brand" href="../index.html"><span>&#x1FA94;</span> <span class="bl-en lang-en">Sanskrit Stotras</span><span class="bl-mr lang-mr">संस्कृत स्तोत्रे</span></a>
+  <div class="langset" role="group" aria-label="Language">
+    <button type="button" data-setlang="en">EN</button><button type="button" data-setlang="both" class="on">EN + मराठी</button><button type="button" data-setlang="mr">मराठी</button>
+  </div>
+</div>
+<div class="jayjay deva">॥ श्रीगुरुभ्यो नमः ॥</div>
+
+<section class="view active" id="stotra-nama-ramayana-aranya-kanda" data-title="Aranya Kanda — Nama Ramayana">
+<div class="topbar">
+  <a class="crumb" href="../index.html"><span class="bl-en lang-en">Library</span><span class="bl-mr lang-mr">ग्रंथालय</span></a><span>&rsaquo;</span>
+  <!-- NOTE: part pages live in stotras/, so this is a bare filename, not stotra_file(). -->
+  <a class="crumb" href="nama-ramayana.html"><span class="bl-en lang-en">Nama Ramayana</span><span class="bl-mr lang-mr">नामरामायणम्</span></a><span>&rsaquo;</span>
+  <span class="here">Aranya Kanda</span>
+</div>
+<h1>Aranya Kanda</h1>
+<p class="meta"><span class="bl-en lang-en">Nama Ramayana · 16 verses</span><span class="bl-mr lang-mr">नामरामायणम् · 16 श्लोक</span></p>
+<p>The forest: Daṇḍaka, the sages, Śūrpaṇakhā, the abduction and the search. Verses 35–48, with the kāṇḍa-closing refrain.</p>
+<h2 ><span class="lang-en">Verses</span><span class="lang-mr"><br>श्लोक</span></h2>
+
+<a class="verse-link" href="#verse-nama-ramayana-35">
+  <span class="verse-num"><span class="bl-en lang-en">Verse 35</span><span class="bl-mr lang-mr">श्लोक 35</span></span>
+  <span class="deva verse-first">दण्डकावनजनपावन राम ।</span>
+</a>
+<a class="verse-link" href="#verse-nama-ramayana-36">
+  <span class="verse-num"><span class="bl-en lang-en">Verse 36</span><span class="bl-mr lang-mr">श्लोक 36</span></span>
+  <span class="deva verse-first">दुष्टविराधविनाशन राम ।</span>
+</a>
+<a class="verse-link" href="#verse-nama-ramayana-37">
+  <span class="verse-num"><span class="bl-en lang-en">Verse 37</span><span class="bl-mr lang-mr">श्लोक 37</span></span>
+  <span class="deva verse-first">शरभङ्गसुतीक्ष्णार्चित राम ।</span>
+</a>
+<a class="verse-link" href="#verse-nama-ramayana-38">
+  <span class="verse-num"><span class="bl-en lang-en">Verse 38</span><span class="bl-mr lang-mr">श्लोक 38</span></span>
+  <span class="deva verse-first">अगस्त्यानुग्रहवर्दित राम ।</span>
+</a>
+<a class="verse-link" href="#verse-nama-ramayana-39">
+  <span class="verse-num"><span class="bl-en lang-en">Verse 39</span><span class="bl-mr lang-mr">श्लोक 39</span></span>
+  <span class="deva verse-first">गृध्राधिपसंसेवित राम ।</span>
+</a>
+<a class="verse-link" href="#verse-nama-ramayana-40">
+  <span class="verse-num"><span class="bl-en lang-en">Verse 40</span><span class="bl-mr lang-mr">श्लोक 40</span></span>
+  <span class="deva verse-first">पञ्चवटीतटसुस्थित राम ।</span>
+</a>
+<a class="verse-link" href="#verse-nama-ramayana-41">
+  <span class="verse-num"><span class="bl-en lang-en">Verse 41</span><span class="bl-mr lang-mr">श्लोक 41</span></span>
+  <span class="deva verse-first">शूर्पणखार्त्तिविधायक राम ।</span>
+</a>
+<a class="verse-link" href="#verse-nama-ramayana-42">
+  <span class="verse-num"><span class="bl-en lang-en">Verse 42</span><span class="bl-mr lang-mr">श्लोक 42</span></span>
+  <span class="deva verse-first">खरदूषणमुखसूदक राम ।</span>
+</a>
+<a class="verse-link" href="#verse-nama-ramayana-43">
+  <span class="verse-num"><span class="bl-en lang-en">Verse 43</span><span class="bl-mr lang-mr">श्लोक 43</span></span>
+  <span class="deva verse-first">सीताप्रियहरिणानुग राम ।</span>
+</a>
+<a class="verse-link" href="#verse-nama-ramayana-44">
+  <span class="verse-num"><span class="bl-en lang-en">Verse 44</span><span class="bl-mr lang-mr">श्लोक 44</span></span>
+  <span class="deva verse-first">मारीचार्तिकृताशुग राम ।</span>
+</a>
+<a class="verse-link" href="#verse-nama-ramayana-45">
+  <span class="verse-num"><span class="bl-en lang-en">Verse 45</span><span class="bl-mr lang-mr">श्लोक 45</span></span>
+  <span class="deva verse-first">विनष्टसीतान्वेषक राम ।</span>
+</a>
+<a class="verse-link" href="#verse-nama-ramayana-46">
+  <span class="verse-num"><span class="bl-en lang-en">Verse 46</span><span class="bl-mr lang-mr">श्लोक 46</span></span>
+  <span class="deva verse-first">गृध्राधिपगतिदायक राम ।</span>
+</a>
+<a class="verse-link" href="#verse-nama-ramayana-47">
+  <span class="verse-num"><span class="bl-en lang-en">Verse 47</span><span class="bl-mr lang-mr">श्लोक 47</span></span>
+  <span class="deva verse-first">शबरीदत्तफलाशन राम ।</span>
+</a>
+<a class="verse-link" href="#verse-nama-ramayana-48">
+  <span class="verse-num"><span class="bl-en lang-en">Verse 48</span><span class="bl-mr lang-mr">श्लोक 48</span></span>
+  <span class="deva verse-first">कबन्धबाहुच्छेदन राम ।</span>
+</a>
+<a class="verse-link" href="#verse-nama-ramayana-107">
+  <span class="verse-num"><span class="bl-en lang-en">Verse 107</span><span class="bl-mr lang-mr">श्लोक 107</span></span>
+  <span class="deva verse-first">राम राम जय राजा राम ।</span>
+</a>
+<a class="verse-link" href="#verse-nama-ramayana-108">
+  <span class="verse-num"><span class="bl-en lang-en">Verse 108</span><span class="bl-mr lang-mr">श्लोक 108</span></span>
+  <span class="deva verse-first">राम राम जय सीता राम ।</span>
+</a>
+</section>
+
+<section class="view" id="verse-nama-ramayana-35" data-title="Verse 35 — Nama Ramayana">
+<div class="topbar">
+  <a class="crumb" href="../index.html"><span class="bl-en lang-en">Library</span><span class="bl-mr lang-mr">ग्रंथालय</span></a><span>&rsaquo;</span>
+  <a class="crumb" href="#stotra-nama-ramayana-aranya-kanda"><span class="bl-en lang-en">Nama Ramayana</span><span class="bl-mr lang-mr">नामरामायणम्</span></a><span>&rsaquo;</span>
+  <span class="here"><span class="bl-en lang-en">Verse 35</span><span class="bl-mr lang-mr">श्लोक 35</span></span>
+</div>
+<h1><span class="bl-en lang-en">Verse 35</span><span class="bl-mr lang-mr">श्लोक 35</span> <span class="meta">of 16</span></h1>
+<div class="verse-block">
+  <div class="deva verse-deva">दण्डकावनजनपावन राम ।</div>
+  <div class="verse-iast">daṇḍakāvanajanapāvana rāma |</div>
+  <div class="verse-vigraha"><div class="lbl"><span class="bl-en lang-en">सन्धिविग्रह · sandhi-vigraha (word by word)</span><span class="bl-mr lang-mr">सन्धिविग्रह · संधी सोडवून शब्दशः</span></div><div class="deva">दण्डका । वन । जन । पावन । राम ॥</div><div class="vig-iast">daṇḍakā | vana | jana | pāvana | rāma ||</div></div>
+  <div class="verse-vigraha"><div class="lbl"><span class="bl-en lang-en">अन्वय · anvaya (prose order)</span><span class="bl-mr lang-mr">अन्वय · गद्य क्रम</span></div><div class="deva">दण्डका वन जन पावन राम ।</div><div class="vig-iast">daṇḍakā vana jana pāvana rāma ।</div></div>
+  <div class="verse-trans"><div class="lang-en"><div class="trans-label">English</div><p>O Rāma, the purifier of the Daṇḍaka forest&#x27;s people.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>हे रामा, जो दंडकवनाच्या जनांना पावन करणारा आहे.</p></div></div>
+</div>
+
+<h2><span class="bl-en lang-en">Word by word</span><span class="bl-mr lang-mr">शब्दार्थ</span></h2>
+
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">दण्डक</span>
+    <span class="word-iast">daṇḍaka</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">m./n. proper noun</span><span class="bl-mr lang-mr">पुल्लिंगी/नपुंसकलिंगी विशेषनाम</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: दण्डकावनजनपावन (daṇḍakā + vana + jana + pāvana)</span><span class="bl-mr lang-mr">या श्लोकात: दण्डकावनजनपावन (daṇḍakā + vana + jana + pāvana)</span></div>
+  <p class="word-meaning lang-en">Daṇḍaka (forest)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>दंडकारण्य</p>
+  <div class="word-usage">
+    <div class="deva">दण्डकं वनम्।</div>
+    <div class="usage-iast">daṇḍakaṃ vanam.</div>
+    <div class="usage-meaning lang-en">The Daṇḍaka forest.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>दंडक वन.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">जन</span>
+    <span class="word-iast">jana</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">m. noun</span><span class="bl-mr lang-mr">पुल्लिंगी नाम</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: मिथिलापुरजनमोहक (mithilā + pura + jana + mohaka)</span><span class="bl-mr lang-mr">या श्लोकात: मिथिलापुरजनमोहक (mithilā + pura + jana + mohaka)</span></div>
+  <p class="word-meaning lang-en">person, people</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>जन, लोक</p>
+  <div class="word-usage">
+    <div class="deva">जना धर्मं पालयन्ति।</div>
+    <div class="usage-iast">janā dharmaṃ pālayanti.</div>
+    <div class="usage-meaning lang-en">People uphold dharma.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>लोक धर्म पाळतात.</div>
+  </div>
+  <div class="word-xref"><span class="bl-en lang-en">Also appears in</span><span class="bl-mr lang-mr">येथेही आढळतो</span> <a href="nama-ramayana-bala-kanda.html#verse-nama-ramayana-16"><span class="bl-en lang-en">Verse 16</span><span class="bl-mr lang-mr">श्लोक 16</span></a>; first explained there.</div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">दण्डक</span>
+    <span class="word-iast">daṇḍaka</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">m./n. proper noun</span><span class="bl-mr lang-mr">पुल्लिंगी/नपुंसकलिंगी विशेषनाम</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: दण्डका</span><span class="bl-mr lang-mr">या श्लोकात: दण्डका</span></div>
+  <p class="word-meaning lang-en">Daṇḍaka (forest)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>दंडकारण्य</p>
+  <div class="word-usage">
+    <div class="deva">दण्डकं वनम्।</div>
+    <div class="usage-iast">daṇḍakaṃ vanam.</div>
+    <div class="usage-meaning lang-en">The Daṇḍaka forest.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>दंडक वन.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">पावन</span>
+    <span class="word-iast">pāvana</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">adj., compound member (√pū)</span><span class="bl-mr lang-mr">विशेषण, समास घटक (√pū)</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: पावन</span><span class="bl-mr lang-mr">या श्लोकात: पावन</span></div>
+  <p class="word-meaning lang-en">purifying, holy, sacred</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>पावन</p>
+  <div class="word-usage">
+    <div class="deva">गङ्गाजलं पावनम्।</div>
+    <div class="usage-iast">gaṅgājalaṁ pāvanam.</div>
+    <div class="usage-meaning lang-en">Gaṅgā-water is purifying.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>गंगाजल पावन आहे.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">राम</span>
+    <span class="word-iast">rāma</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">m. proper noun</span><span class="bl-mr lang-mr">पुल्लिंगी विशेषनाम</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: राम</span><span class="bl-mr lang-mr">या श्लोकात: राम</span></div>
+  <p class="word-meaning lang-en">Rāma, prince of Ayodhyā (the refrain-name of every verse)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>राम</p>
+  <div class="word-usage">
+    <div class="deva">रामो धर्मविग्रहवान्।</div>
+    <div class="usage-iast">rāmo dharmavigrahavān.</div>
+    <div class="usage-meaning lang-en">Rāma is the embodiment of dharma.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>राम धर्माचे मूर्तिमंत रूप आहे.</div>
+  </div>
+  
+</article>
+
+<h2><span class="bl-en lang-en">Spiritual meaning</span><span class="bl-mr lang-mr">आध्यात्मिक अर्थ</span></h2>
+<div class="lang-en"><div class="trans-label">English</div><p>daṇḍakā (Daṇḍaka (forest)) + vana (forest) + jana (person, people) + pāvana (purifying, sanctifying): The Araṇya-kāṇḍa opens as Rāma enters the great Daṇḍaka forest, and the sages emerge from their hermitages to welcome the purifier. His very presence sanctifies the wilderness. Do not wait for clean surroundings to begin the good life. The saint purifies the place; the place does not purify the saint.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>दण्डका (दंडकारण्य) + वन (वन) + जन (जन, लोक) + पावन (पावन करणारा): अरण्यकांड रामाच्या महान दंडकवनात प्रवेशाने उघडते, आणि मुनी त्यांचे स्वागत करण्यासाठी आश्रमांतून बाहेर येतात. त्याची उपस्थितीच अरण्याला पावन करते. चांगले जीवन सुरू करण्यासाठी स्वच्छ परिसराची वाट पाहू नका. संत ठिकाणाला पावन करतो; ठिकाण संताला पावन करत नाही.</p></div>
+
+<h2><span class="bl-en lang-en">Commentaries</span><span class="bl-mr lang-mr">टीका</span></h2>
+<div class="commentary"><div class="src"><span class="bl-en lang-en">Devotional (bhakti) reading</span><span class="bl-mr lang-mr">भक्तिपर (भक्ती) वाचन</span></div><div class="lang-en"><p>Do not wait for clean surroundings to begin the good life. The saint purifies the place; the place does not purify the saint. Sing it as the tradition sings it — each name ending in &#x27;राम&#x27;, the refrain gathering every name into one cry of victory.</p></div></div><div class="commentary"><div class="src"><span class="bl-en lang-en">Narrative (Rāmāyaṇa context) reading</span><span class="bl-mr lang-mr">कथात्मक (रामायण-संदर्भ) वाचन</span></div><div class="lang-en"><p>The Araṇya-kāṇḍa opens as Rāma enters the great Daṇḍaka forest, and the sages emerge from their hermitages to welcome the purifier. His very presence sanctifies the wilderness. The poets compressed a whole kāṇḍa into these compounds; unfolding them is itself a form of study.</p></div></div>
+
+<div class="pagenav"><a href="#stotra-nama-ramayana-aranya-kanda"><div class="lbl"><span class="bl-en lang-en">← Back</span><span class="bl-mr lang-mr">← मागे</span></div><div><span class="bl-en lang-en">Index</span><span class="bl-mr lang-mr">सूची</span></div></a><a class="next" href="#verse-nama-ramayana-36"><div class="lbl"><span class="bl-en lang-en">Next →</span><span class="bl-mr lang-mr">पुढील →</span></div><div><span class="bl-en lang-en">Verse 36</span><span class="bl-mr lang-mr">श्लोक 36</span></div></a></div>
+</section>
+<section class="view" id="verse-nama-ramayana-36" data-title="Verse 36 — Nama Ramayana">
+<div class="topbar">
+  <a class="crumb" href="../index.html"><span class="bl-en lang-en">Library</span><span class="bl-mr lang-mr">ग्रंथालय</span></a><span>&rsaquo;</span>
+  <a class="crumb" href="#stotra-nama-ramayana-aranya-kanda"><span class="bl-en lang-en">Nama Ramayana</span><span class="bl-mr lang-mr">नामरामायणम्</span></a><span>&rsaquo;</span>
+  <span class="here"><span class="bl-en lang-en">Verse 36</span><span class="bl-mr lang-mr">श्लोक 36</span></span>
+</div>
+<h1><span class="bl-en lang-en">Verse 36</span><span class="bl-mr lang-mr">श्लोक 36</span> <span class="meta">of 16</span></h1>
+<div class="verse-block">
+  <div class="deva verse-deva">दुष्टविराधविनाशन राम ।</div>
+  <div class="verse-iast">duṣṭavirādhavināśana rāma |</div>
+  <div class="verse-vigraha"><div class="lbl"><span class="bl-en lang-en">सन्धिविग्रह · sandhi-vigraha (word by word)</span><span class="bl-mr lang-mr">सन्धिविग्रह · संधी सोडवून शब्दशः</span></div><div class="deva">दुष्ट । विराध । विनाशन । राम ॥</div><div class="vig-iast">duṣṭa | virādha | vināśana | rāma ||</div></div>
+  <div class="verse-vigraha"><div class="lbl"><span class="bl-en lang-en">अन्वय · anvaya (prose order)</span><span class="bl-mr lang-mr">अन्वय · गद्य क्रम</span></div><div class="deva">दुष्ट विराध विनाशन राम ।</div><div class="vig-iast">duṣṭa virādha vināśana rāma ।</div></div>
+  <div class="verse-trans"><div class="lang-en"><div class="trans-label">English</div><p>O Rāma, the destruction of the wicked Virādha.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>हे रामा, जो दुष्ट विराधाचा विनाश आहे.</p></div></div>
+</div>
+
+<h2><span class="bl-en lang-en">Word by word</span><span class="bl-mr lang-mr">शब्दार्थ</span></h2>
+
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">दुष्ट</span>
+    <span class="word-iast">duṣṭa</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">adj.</span><span class="bl-mr lang-mr">विशेषण</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: दुष्टविराधविनाशन (duṣṭa + virādha + vināśana)</span><span class="bl-mr lang-mr">या श्लोकात: दुष्टविराधविनाशन (duṣṭa + virādha + vināśana)</span></div>
+  <p class="word-meaning lang-en">wicked</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>दुष्ट</p>
+  <div class="word-usage">
+    <div class="deva">दुष्टं त्यज।</div>
+    <div class="usage-iast">duṣṭaṃ tyaja.</div>
+    <div class="usage-meaning lang-en">Shun the wicked.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>दुष्टाचा त्याग कर.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">दुष्ट</span>
+    <span class="word-iast">duṣṭa</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">adj., compound member</span><span class="bl-mr lang-mr">विशेषण, समास घटक</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: दुष्ट</span><span class="bl-mr lang-mr">या श्लोकात: दुष्ट</span></div>
+  <p class="word-meaning lang-en">wicked, evil</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>दुष्ट</p>
+  <div class="word-usage">
+    <div class="deva">रामः दुष्टान् हन्ति।</div>
+    <div class="usage-iast">rāmaḥ duṣṭān hanti.</div>
+    <div class="usage-meaning lang-en">Rāma slays the wicked.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>राम दुष्टांचा वध करतो.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">राम</span>
+    <span class="word-iast">rāma</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">m. proper noun</span><span class="bl-mr lang-mr">पुल्लिंगी विशेषनाम</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: राम</span><span class="bl-mr lang-mr">या श्लोकात: राम</span></div>
+  <p class="word-meaning lang-en">Rāma, prince of Ayodhyā (the refrain-name of every verse)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>राम</p>
+  <div class="word-usage">
+    <div class="deva">रामो धर्मविग्रहवान्।</div>
+    <div class="usage-iast">rāmo dharmavigrahavān.</div>
+    <div class="usage-meaning lang-en">Rāma is the embodiment of dharma.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>राम धर्माचे मूर्तिमंत रूप आहे.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">विनाशन</span>
+    <span class="word-iast">vināśana</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">n. noun, compound member</span><span class="bl-mr lang-mr">नपुंसकलिंगी नाम, समास घटक</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: विनाशन</span><span class="bl-mr lang-mr">या श्लोकात: विनाशन</span></div>
+  <p class="word-meaning lang-en">destruction, ruining</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>नाश</p>
+  <div class="word-usage">
+    <div class="deva">अधर्मस्य विनाशनं रामात्।</div>
+    <div class="usage-iast">adharmasya vināśanaṁ rāmāt.</div>
+    <div class="usage-meaning lang-en">Destruction of unrighteousness comes from Rāma.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>अधर्माचा नाश रामाकडून होतो.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">विराध</span>
+    <span class="word-iast">virādha</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">m. proper noun</span><span class="bl-mr lang-mr">पुल्लिंगी विशेषनाम</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: विराध</span><span class="bl-mr lang-mr">या श्लोकात: विराध</span></div>
+  <p class="word-meaning lang-en">Virādha, the demon (slain by Rāma)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>विराध राक्षस</p>
+  <div class="word-usage">
+    <div class="deva">विराधः रामेण हतः।</div>
+    <div class="usage-iast">virādhaḥ rāmeṇa hataḥ.</div>
+    <div class="usage-meaning lang-en">Virādha was slain by Rāma.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>विराध रामाकडून मारला गेला.</div>
+  </div>
+  
+</article>
+
+<h2><span class="bl-en lang-en">Spiritual meaning</span><span class="bl-mr lang-mr">आध्यात्मिक अर्थ</span></h2>
+<div class="lang-en"><div class="trans-label">English</div><p>duṣṭa (wicked) + virādha (Virādha) + vināśana (destruction): Virādha seizes Sītā at the forest&#x27;s edge; the brothers&#x27; arrows cannot pierce his boon-armoured body, so they bury him alive — and the gandharva Tumburu, freed from the curse, blesses them. Some evils cannot be pierced, only buried. And every buried evil, rightly handled, releases a blessing.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>दुष्ट (दुष्ट) + विराध (विराध) + विनाशन (नाश): विराध वनाच्या कडेला सीतेला पकडतो; भावांच्या बाणांना त्याचे वरदान-कवचित शरीर भेदता येत नाही, म्हणून ते त्याला जिवंत पुरतात — आणि शापमुक्त गंधर्व तुंबरू त्यांना आशीर्वाद देतो. काही दुष्टता भेदता येत नाही, फक्त पुरता येते. आणि योग्य रीतीने हाताळलेली प्रत्येक पुरलेली दुष्टता आशीर्वाद मुक्त करते.</p></div>
+
+<h2><span class="bl-en lang-en">Commentaries</span><span class="bl-mr lang-mr">टीका</span></h2>
+<div class="commentary"><div class="src"><span class="bl-en lang-en">Devotional (bhakti) reading</span><span class="bl-mr lang-mr">भक्तिपर (भक्ती) वाचन</span></div><div class="lang-en"><p>Some evils cannot be pierced, only buried. And every buried evil, rightly handled, releases a blessing. Carry one epithet through the day like a lamp; when the mind darkens, its light returns.</p></div></div><div class="commentary"><div class="src"><span class="bl-en lang-en">Narrative (Rāmāyaṇa context) reading</span><span class="bl-mr lang-mr">कथात्मक (रामायण-संदर्भ) वाचन</span></div><div class="lang-en"><p>Virādha seizes Sītā at the forest&#x27;s edge; the brothers&#x27; arrows cannot pierce his boon-armoured body, so they bury him alive — and the gandharva Tumburu, freed from the curse, blesses them. Read the corresponding passage in Vālmīki when you can — the name is the doorway, the epic is the hall beyond.</p></div></div>
+
+<div class="pagenav"><a href="#verse-nama-ramayana-35"><div class="lbl"><span class="bl-en lang-en">← Previous</span><span class="bl-mr lang-mr">← मागील</span></div><div><span class="bl-en lang-en">Verse 35</span><span class="bl-mr lang-mr">श्लोक 35</span></div></a><a class="next" href="#verse-nama-ramayana-37"><div class="lbl"><span class="bl-en lang-en">Next →</span><span class="bl-mr lang-mr">पुढील →</span></div><div><span class="bl-en lang-en">Verse 37</span><span class="bl-mr lang-mr">श्लोक 37</span></div></a></div>
+</section>
+<section class="view" id="verse-nama-ramayana-37" data-title="Verse 37 — Nama Ramayana">
+<div class="topbar">
+  <a class="crumb" href="../index.html"><span class="bl-en lang-en">Library</span><span class="bl-mr lang-mr">ग्रंथालय</span></a><span>&rsaquo;</span>
+  <a class="crumb" href="#stotra-nama-ramayana-aranya-kanda"><span class="bl-en lang-en">Nama Ramayana</span><span class="bl-mr lang-mr">नामरामायणम्</span></a><span>&rsaquo;</span>
+  <span class="here"><span class="bl-en lang-en">Verse 37</span><span class="bl-mr lang-mr">श्लोक 37</span></span>
+</div>
+<h1><span class="bl-en lang-en">Verse 37</span><span class="bl-mr lang-mr">श्लोक 37</span> <span class="meta">of 16</span></h1>
+<div class="verse-block">
+  <div class="deva verse-deva">शरभङ्गसुतीक्ष्णार्चित राम ।</div>
+  <div class="verse-iast">śarabhaṅgasutīkṣṇārcita rāma |</div>
+  <div class="verse-vigraha"><div class="lbl"><span class="bl-en lang-en">सन्धिविग्रह · sandhi-vigraha (word by word)</span><span class="bl-mr lang-mr">सन्धिविग्रह · संधी सोडवून शब्दशः</span></div><div class="deva">शरभङ्ग । सुतीक्ष्ण । अर्चित । राम ॥</div><div class="vig-iast">śarabhaṅga | sutīkṣṇa | arcita | rāma ||</div></div>
+  <div class="verse-vigraha"><div class="lbl"><span class="bl-en lang-en">अन्वय · anvaya (prose order)</span><span class="bl-mr lang-mr">अन्वय · गद्य क्रम</span></div><div class="deva">शरभङ्ग सुतीक्ष्ण अर्चित राम ।</div><div class="vig-iast">śarabhaṅga sutīkṣṇa arcita rāma ।</div></div>
+  <div class="verse-trans"><div class="lang-en"><div class="trans-label">English</div><p>O Rāma, worshipped by Śarabhaṅga and Sutīkṣṇa.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>हे रामा, ज्याची शरभंग आणि सुतीक्ष्णांनी पूजा केली.</p></div></div>
+</div>
+
+<h2><span class="bl-en lang-en">Word by word</span><span class="bl-mr lang-mr">शब्दार्थ</span></h2>
+
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">शरभङ्ग</span>
+    <span class="word-iast">śarabhaṅga</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">m. proper noun</span><span class="bl-mr lang-mr">पुल्लिंगी विशेषनाम</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: शरभङ्गसुतीक्ष्णार्चित (śarabhaṅga + sutīkṣṇa + arcita)</span><span class="bl-mr lang-mr">या श्लोकात: शरभङ्गसुतीक्ष्णार्चित (śarabhaṅga + sutīkṣṇa + arcita)</span></div>
+  <p class="word-meaning lang-en">Śarabhaṅga</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>शरभंग</p>
+  <div class="word-usage">
+    <div class="deva">शरभङ्गो मुनिः।</div>
+    <div class="usage-iast">śarabhaṅgo muniḥ.</div>
+    <div class="usage-meaning lang-en">Śarabhaṅga was a sage.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>शरभंग मुनी होते.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">राम</span>
+    <span class="word-iast">rāma</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">m. proper noun</span><span class="bl-mr lang-mr">पुल्लिंगी विशेषनाम</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: राम</span><span class="bl-mr lang-mr">या श्लोकात: राम</span></div>
+  <p class="word-meaning lang-en">Rāma, prince of Ayodhyā (the refrain-name of every verse)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>राम</p>
+  <div class="word-usage">
+    <div class="deva">रामो धर्मविग्रहवान्।</div>
+    <div class="usage-iast">rāmo dharmavigrahavān.</div>
+    <div class="usage-meaning lang-en">Rāma is the embodiment of dharma.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>राम धर्माचे मूर्तिमंत रूप आहे.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">शरभङ्ग</span>
+    <span class="word-iast">śarabhaṅga</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">m. proper noun</span><span class="bl-mr lang-mr">पुल्लिंगी विशेषनाम</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: शरभङ्ग</span><span class="bl-mr lang-mr">या श्लोकात: शरभङ्ग</span></div>
+  <p class="word-meaning lang-en">Śarabhaṅga, the sage (visited by Rāma)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>शरभंग ऋषि</p>
+  <div class="word-usage">
+    <div class="deva">शरभङ्गः रामं दृष्ट्वा देहं त्यक्तवान्।</div>
+    <div class="usage-iast">śarabhaṅgaḥ rāmaṁ dṛṣṭvā dehaṁ tyaktavān.</div>
+    <div class="usage-meaning lang-en">Śarabhaṅga left his body seeing Rāma.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>शरभंगाने रामाला पाहून देह त्यागला.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">सुतीक्ष्ण</span>
+    <span class="word-iast">sutīkṣṇa</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">m. proper noun</span><span class="bl-mr lang-mr">पुल्लिंगी विशेषनाम</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: सुतीक्ष्ण</span><span class="bl-mr lang-mr">या श्लोकात: सुतीक्ष्ण</span></div>
+  <p class="word-meaning lang-en">Sutīkṣṇa, the sage (visited by Rāma)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>सुतीक्ष्ण ऋषि</p>
+  <div class="word-usage">
+    <div class="deva">सुतीक्ष्णः रामम् आतिथ्येनापूजयत्।</div>
+    <div class="usage-iast">sutīkṣṇaḥ rāmam ātithyenāpūjayat.</div>
+    <div class="usage-meaning lang-en">Sutīkṣṇa honoured Rāma with hospitality.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>सुतीक्ष्णाने रामाचे आतिथ्य केले.</div>
+  </div>
+  
+</article>
+
+<h2><span class="bl-en lang-en">Spiritual meaning</span><span class="bl-mr lang-mr">आध्यात्मिक अर्थ</span></h2>
+<div class="lang-en"><div class="trans-label">English</div><p>śarabhaṅga (Śarabhaṅga) + sutīkṣṇa (Sutīkṣṇa) + arcita (worshipped): The aged Śarabhaṅga waits for Rāma&#x27;s darśana before casting off his body into the fire; Sutīkṣṇa then guides the brothers onward. The forest is a rosary of sages, each bead a welcome. The old wait for the young to arrive before they depart. Honour the elders by arriving in time.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>शरभङ्ग (शरभंग) + सुतीक्ष्ण (सुतीक्ष्ण) + अर्चित (पूजिलेला): वृद्ध शरभंग रामाच्या दर्शनाची वाट पाहतात आणि मग देह अग्नीत टाकतात; सुतीक्ष्ण मग भावांना पुढे नेतो. वन ही मुनींची माळा आहे, प्रत्येक मणी एक स्वागत. वृद्ध तरुणांच्या आगमनाची वाट पाहतात मगच जातात. वेळेत पोहोचून वडिलधार्‍यांचा सन्मान करा.</p></div>
+
+<h2><span class="bl-en lang-en">Commentaries</span><span class="bl-mr lang-mr">टीका</span></h2>
+<div class="commentary"><div class="src"><span class="bl-en lang-en">Devotional (bhakti) reading</span><span class="bl-mr lang-mr">भक्तिपर (भक्ती) वाचन</span></div><div class="lang-en"><p>The old wait for the young to arrive before they depart. Honour the elders by arriving in time. Take this name into today&#x27;s japa: repeat the epithet slowly, and let its meaning settle before the next verse.</p></div></div><div class="commentary"><div class="src"><span class="bl-en lang-en">Narrative (Rāmāyaṇa context) reading</span><span class="bl-mr lang-mr">कथात्मक (रामायण-संदर्भ) वाचन</span></div><div class="lang-en"><p>The aged Śarabhaṅga waits for Rāma&#x27;s darśana before casting off his body into the fire; Sutīkṣṇa then guides the brothers onward. The forest is a rosary of sages, each bead a welcome. This is how the Rāmāyaṇa remembers it — hold the episode beside the epithet, and the name will never be empty.</p></div></div>
+
+<div class="pagenav"><a href="#verse-nama-ramayana-36"><div class="lbl"><span class="bl-en lang-en">← Previous</span><span class="bl-mr lang-mr">← मागील</span></div><div><span class="bl-en lang-en">Verse 36</span><span class="bl-mr lang-mr">श्लोक 36</span></div></a><a class="next" href="#verse-nama-ramayana-38"><div class="lbl"><span class="bl-en lang-en">Next →</span><span class="bl-mr lang-mr">पुढील →</span></div><div><span class="bl-en lang-en">Verse 38</span><span class="bl-mr lang-mr">श्लोक 38</span></div></a></div>
+</section>
+<section class="view" id="verse-nama-ramayana-38" data-title="Verse 38 — Nama Ramayana">
+<div class="topbar">
+  <a class="crumb" href="../index.html"><span class="bl-en lang-en">Library</span><span class="bl-mr lang-mr">ग्रंथालय</span></a><span>&rsaquo;</span>
+  <a class="crumb" href="#stotra-nama-ramayana-aranya-kanda"><span class="bl-en lang-en">Nama Ramayana</span><span class="bl-mr lang-mr">नामरामायणम्</span></a><span>&rsaquo;</span>
+  <span class="here"><span class="bl-en lang-en">Verse 38</span><span class="bl-mr lang-mr">श्लोक 38</span></span>
+</div>
+<h1><span class="bl-en lang-en">Verse 38</span><span class="bl-mr lang-mr">श्लोक 38</span> <span class="meta">of 16</span></h1>
+<div class="verse-block">
+  <div class="deva verse-deva">अगस्त्यानुग्रहवर्दित राम ।</div>
+  <div class="verse-iast">agastyānugrahavardita rāma |</div>
+  <div class="verse-vigraha"><div class="lbl"><span class="bl-en lang-en">सन्धिविग्रह · sandhi-vigraha (word by word)</span><span class="bl-mr lang-mr">सन्धिविग्रह · संधी सोडवून शब्दशः</span></div><div class="deva">अगस्त्य । अनुग्रह । वर्धित । राम ॥</div><div class="vig-iast">agastya | anugraha | vardhita | rāma ||</div></div>
+  <div class="verse-vigraha"><div class="lbl"><span class="bl-en lang-en">अन्वय · anvaya (prose order)</span><span class="bl-mr lang-mr">अन्वय · गद्य क्रम</span></div><div class="deva">अगस्त्य अनुग्रह वर्धित राम ।</div><div class="vig-iast">agastya anugraha vardhita rāma ।</div></div>
+  <div class="verse-trans"><div class="lang-en"><div class="trans-label">English</div><p>O Rāma, prospered by Agastya&#x27;s grace.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>हे रामा, जो अगस्त्यांच्या अनुग्रहाने वर्धित आहे.</p></div></div>
+</div>
+
+<h2><span class="bl-en lang-en">Word by word</span><span class="bl-mr lang-mr">शब्दार्थ</span></h2>
+
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">अगस्त्य</span>
+    <span class="word-iast">agastya</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">m. proper noun</span><span class="bl-mr lang-mr">पुल्लिंगी विशेषनाम</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: अगस्त्यानुग्रहवर्दित (agastya + anugraha + vardhita)</span><span class="bl-mr lang-mr">या श्लोकात: अगस्त्यानुग्रहवर्दित (agastya + anugraha + vardhita)</span></div>
+  <p class="word-meaning lang-en">Agastya</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>अगस्त्य</p>
+  <div class="word-usage">
+    <div class="deva">अगस्त्यो महर्षिः।</div>
+    <div class="usage-iast">agastyo maharṣiḥ.</div>
+    <div class="usage-meaning lang-en">Agastya is a great sage.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>अगस्त्य महर्षी आहेत.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">अगस्त्य</span>
+    <span class="word-iast">agastya</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">m. proper noun</span><span class="bl-mr lang-mr">पुल्लिंगी विशेषनाम</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: अगस्त्य</span><span class="bl-mr lang-mr">या श्लोकात: अगस्त्य</span></div>
+  <p class="word-meaning lang-en">Agastya, the great sage-seer</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>अगस्त्य ऋषि</p>
+  <div class="word-usage">
+    <div class="deva">अगस्त्यः दक्षिणस्यां दिशि वसति।</div>
+    <div class="usage-iast">agastyaḥ dakṣiṇasyāṁ diśi vasati.</div>
+    <div class="usage-meaning lang-en">Agastya dwells in the southern quarter.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>अगस्त्य दक्षिण दिशेला वसतो.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">अनुग्रह</span>
+    <span class="word-iast">anugraha</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">m. noun, compound member</span><span class="bl-mr lang-mr">पुल्लिंगी नाम, समास घटक</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: अनुग्रह</span><span class="bl-mr lang-mr">या श्लोकात: अनुग्रह</span></div>
+  <p class="word-meaning lang-en">grace, favour, kindness</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>कृपा</p>
+  <div class="word-usage">
+    <div class="deva">गुरोः अनुग्रहः शिष्यं तारयति।</div>
+    <div class="usage-iast">guroḥ anugrahaḥ śiṣyaṁ tārayati.</div>
+    <div class="usage-meaning lang-en">The teacher’s grace saves the pupil.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>गुरूंची कृपा शिष्याला तारते.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">राम</span>
+    <span class="word-iast">rāma</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">m. proper noun</span><span class="bl-mr lang-mr">पुल्लिंगी विशेषनाम</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: राम</span><span class="bl-mr lang-mr">या श्लोकात: राम</span></div>
+  <p class="word-meaning lang-en">Rāma, prince of Ayodhyā (the refrain-name of every verse)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>राम</p>
+  <div class="word-usage">
+    <div class="deva">रामो धर्मविग्रहवान्।</div>
+    <div class="usage-iast">rāmo dharmavigrahavān.</div>
+    <div class="usage-meaning lang-en">Rāma is the embodiment of dharma.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>राम धर्माचे मूर्तिमंत रूप आहे.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">वर्धित</span>
+    <span class="word-iast">vardhita</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">adj. (causative past participle of √vṛdh), compound member</span><span class="bl-mr lang-mr">विशेषण (प्रयोजक भूतकाळ कृदंत √vṛdh चे), समास घटक</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: वर्धित</span><span class="bl-mr lang-mr">या श्लोकात: वर्धित</span></div>
+  <p class="word-meaning lang-en">increased, augmented, raised</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>वाढवलेला</p>
+  <div class="word-usage">
+    <div class="deva">रामकीर्तिः लोकेषु वर्धिता।</div>
+    <div class="usage-iast">rāmakīrtiḥ lokeṣu vardhitā.</div>
+    <div class="usage-meaning lang-en">Rāma’s glory was spread in the worlds.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>रामाची कीर्ती लोकांत वाढली.</div>
+  </div>
+  
+</article>
+
+<h2><span class="bl-en lang-en">Spiritual meaning</span><span class="bl-mr lang-mr">आध्यात्मिक अर्थ</span></h2>
+<div class="lang-en"><div class="trans-label">English</div><p>agastya (Agastya) + anugraha (grace, favour) + vardhita (increased, prospered): Agastya gives Rāma the divine weapons — Viṣṇu&#x27;s bow, the inexhaustible quivers — and counsel for the trials ahead. Grace here takes the form of equipment: heaven arms its champion. Grace is not only comfort; it is armament. What heaven gives, it gives for the battle ahead.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>अगस्त्य (अगस्त्य) + अनुग्रह (अनुग्रह, कृपा) + वर्धित (वाढलेला): अगस्त्य रामाला दिव्यास्त्रे देतात — विष्णूचे धनुष्य, अक्षय भाते — आणि पुढील परीक्षांसाठी उपदेश. इथे कृपा सज्जतेचे रूप घेते : स्वर्ग आपल्या योद्ध्याला शस्त्रसज्ज करतो. कृपा ही केवळ सांत्वन नव्हे; ती शस्त्रसज्जता आहे. स्वर्ग जे देते ते पुढील लढाईसाठी देते.</p></div>
+
+<h2><span class="bl-en lang-en">Commentaries</span><span class="bl-mr lang-mr">टीका</span></h2>
+<div class="commentary"><div class="src"><span class="bl-en lang-en">Devotional (bhakti) reading</span><span class="bl-mr lang-mr">भक्तिपर (भक्ती) वाचन</span></div><div class="lang-en"><p>Grace is not only comfort; it is armament. What heaven gives, it gives for the battle ahead. Sing it as the tradition sings it — each name ending in &#x27;राम&#x27;, the refrain gathering every name into one cry of victory.</p></div></div><div class="commentary"><div class="src"><span class="bl-en lang-en">Narrative (Rāmāyaṇa context) reading</span><span class="bl-mr lang-mr">कथात्मक (रामायण-संदर्भ) वाचन</span></div><div class="lang-en"><p>Agastya gives Rāma the divine weapons — Viṣṇu&#x27;s bow, the inexhaustible quivers — and counsel for the trials ahead. Grace here takes the form of equipment: heaven arms its champion. The poets compressed a whole kāṇḍa into these compounds; unfolding them is itself a form of study.</p></div></div>
+
+<div class="pagenav"><a href="#verse-nama-ramayana-37"><div class="lbl"><span class="bl-en lang-en">← Previous</span><span class="bl-mr lang-mr">← मागील</span></div><div><span class="bl-en lang-en">Verse 37</span><span class="bl-mr lang-mr">श्लोक 37</span></div></a><a class="next" href="#verse-nama-ramayana-39"><div class="lbl"><span class="bl-en lang-en">Next →</span><span class="bl-mr lang-mr">पुढील →</span></div><div><span class="bl-en lang-en">Verse 39</span><span class="bl-mr lang-mr">श्लोक 39</span></div></a></div>
+</section>
+<section class="view" id="verse-nama-ramayana-39" data-title="Verse 39 — Nama Ramayana">
+<div class="topbar">
+  <a class="crumb" href="../index.html"><span class="bl-en lang-en">Library</span><span class="bl-mr lang-mr">ग्रंथालय</span></a><span>&rsaquo;</span>
+  <a class="crumb" href="#stotra-nama-ramayana-aranya-kanda"><span class="bl-en lang-en">Nama Ramayana</span><span class="bl-mr lang-mr">नामरामायणम्</span></a><span>&rsaquo;</span>
+  <span class="here"><span class="bl-en lang-en">Verse 39</span><span class="bl-mr lang-mr">श्लोक 39</span></span>
+</div>
+<h1><span class="bl-en lang-en">Verse 39</span><span class="bl-mr lang-mr">श्लोक 39</span> <span class="meta">of 16</span></h1>
+<div class="verse-block">
+  <div class="deva verse-deva">गृध्राधिपसंसेवित राम ।</div>
+  <div class="verse-iast">gṛdhrādhipasaṃsevita rāma |</div>
+  <div class="verse-vigraha"><div class="lbl"><span class="bl-en lang-en">सन्धिविग्रह · sandhi-vigraha (word by word)</span><span class="bl-mr lang-mr">सन्धिविग्रह · संधी सोडवून शब्दशः</span></div><div class="deva">गृध्र । अधिप । संसेवित । राम ॥</div><div class="vig-iast">gṛdhra | adhipa | saṃsevita | rāma ||</div></div>
+  <div class="verse-vigraha"><div class="lbl"><span class="bl-en lang-en">अन्वय · anvaya (prose order)</span><span class="bl-mr lang-mr">अन्वय · गद्य क्रम</span></div><div class="deva">गृध्र अधिप संसेवित राम ।</div><div class="vig-iast">gṛdhra adhipa saṃsevita rāma ।</div></div>
+  <div class="verse-trans"><div class="lang-en"><div class="trans-label">English</div><p>O Rāma, honoured by the vulture-king (Jaṭāyu).</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>हे रामा, ज्याचा गृध्राधिपतीने (जटायूने) सन्मान केला.</p></div></div>
+</div>
+
+<h2><span class="bl-en lang-en">Word by word</span><span class="bl-mr lang-mr">शब्दार्थ</span></h2>
+
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">गृध्र</span>
+    <span class="word-iast">gṛdhra</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">m. noun</span><span class="bl-mr lang-mr">पुल्लिंगी नाम</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: गृध्राधिपसंसेवित (gṛdhra + adhipa + saṃsevita)</span><span class="bl-mr lang-mr">या श्लोकात: गृध्राधिपसंसेवित (gṛdhra + adhipa + saṃsevita)</span></div>
+  <p class="word-meaning lang-en">vulture</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>गिधाड</p>
+  <div class="word-usage">
+    <div class="deva">गृध्र आकाशे।</div>
+    <div class="usage-iast">gṛdhra ākāśe.</div>
+    <div class="usage-meaning lang-en">The vulture is in the sky.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>गिधाड आकाशात आहे.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">अधिप</span>
+    <span class="word-iast">adhipa</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">m. noun, compound member (adhi + √pā)</span><span class="bl-mr lang-mr">पुल्लिंगी नाम, समास घटक (adhi + √pā)</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: अधिप</span><span class="bl-mr lang-mr">या श्लोकात: अधिप</span></div>
+  <p class="word-meaning lang-en">overlord, ruler, master</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>अधिपती</p>
+  <div class="word-usage">
+    <div class="deva">रामः अयोध्यायाः अधिपः।</div>
+    <div class="usage-iast">rāmaḥ ayodhyāyāḥ adhipaḥ.</div>
+    <div class="usage-meaning lang-en">Rāma is the overlord of Ayodhyā.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>राम अयोध्येचा अधिपती आहे.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">गृध्र</span>
+    <span class="word-iast">gṛdhra</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">m. noun, compound member</span><span class="bl-mr lang-mr">पुल्लिंगी नाम, समास घटक</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: गृध्र</span><span class="bl-mr lang-mr">या श्लोकात: गृध्र</span></div>
+  <p class="word-meaning lang-en">vulture (Jaṭāyu)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>गिधाड</p>
+  <div class="word-usage">
+    <div class="deva">गृध्रः जटायुः सीतार्थं युयुधे।</div>
+    <div class="usage-iast">gṛdhraḥ jaṭāyuḥ sītārthaṁ yuyudhe.</div>
+    <div class="usage-meaning lang-en">The vulture Jaṭāyu fought for Sītā.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>गिधाड जटायू सीतेसाठी लढला.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">राम</span>
+    <span class="word-iast">rāma</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">m. proper noun</span><span class="bl-mr lang-mr">पुल्लिंगी विशेषनाम</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: राम</span><span class="bl-mr lang-mr">या श्लोकात: राम</span></div>
+  <p class="word-meaning lang-en">Rāma, prince of Ayodhyā (the refrain-name of every verse)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>राम</p>
+  <div class="word-usage">
+    <div class="deva">रामो धर्मविग्रहवान्।</div>
+    <div class="usage-iast">rāmo dharmavigrahavān.</div>
+    <div class="usage-meaning lang-en">Rāma is the embodiment of dharma.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>राम धर्माचे मूर्तिमंत रूप आहे.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">संसेवित</span>
+    <span class="word-iast">saṁsevita</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">adj. (past participle), compound member</span><span class="bl-mr lang-mr">विशेषण (भूतकाळ कृदंत), समास घटक</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: संसेवित</span><span class="bl-mr lang-mr">या श्लोकात: संसेवित</span></div>
+  <p class="word-meaning lang-en">well-served, honoured</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>सेविलेला</p>
+  <div class="word-usage">
+    <div class="deva">गुरुः शिष्यैः संसेवितः।</div>
+    <div class="usage-iast">guruḥ śiṣyaiḥ saṁsevitaḥ.</div>
+    <div class="usage-meaning lang-en">The teacher was well served by pupils.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>गुरूंची शिष्यांनी चांगली सेवा केली.</div>
+  </div>
+  
+</article>
+
+<h2><span class="bl-en lang-en">Spiritual meaning</span><span class="bl-mr lang-mr">आध्यात्मिक अर्थ</span></h2>
+<div class="lang-en"><div class="trans-label">English</div><p>gṛdhra (vulture) + adhipa (lord, chief) + saṃsevita (served, honoured): Jaṭāyu, the ancient vulture-king and Daśaratha&#x27;s friend, offers his service as guardian of the Pañcavaṭī dwelling. The old bird&#x27;s loyalty will later cost him his life — and win him liberation. Loyalty does not calculate the cost. The old vulture serves without knowing the price — that is why his service is priceless.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>गृध्र (गिधाड) + अधिप (अधिपती) + संसेवित (सेविलेला): प्राचीन गृध्रराज आणि दशरथाचा मित्र जटायू पंचवटी निवासाचा रक्षक म्हणून सेवा अर्पण करतो. वृद्ध पक्ष्याची निष्ठा नंतर त्याच्या जिवाची किंमत देईल — आणि त्याला मोक्ष मिळवून देईल. निष्ठा किंमत मोजत नाही. वृद्ध गिधाड किंमत न जाणता सेवा करतो — म्हणूनच त्याची सेवा अमूल्य आहे.</p></div>
+
+<h2><span class="bl-en lang-en">Commentaries</span><span class="bl-mr lang-mr">टीका</span></h2>
+<div class="commentary"><div class="src"><span class="bl-en lang-en">Devotional (bhakti) reading</span><span class="bl-mr lang-mr">भक्तिपर (भक्ती) वाचन</span></div><div class="lang-en"><p>Loyalty does not calculate the cost. The old vulture serves without knowing the price — that is why his service is priceless. Carry one epithet through the day like a lamp; when the mind darkens, its light returns.</p></div></div><div class="commentary"><div class="src"><span class="bl-en lang-en">Narrative (Rāmāyaṇa context) reading</span><span class="bl-mr lang-mr">कथात्मक (रामायण-संदर्भ) वाचन</span></div><div class="lang-en"><p>Jaṭāyu, the ancient vulture-king and Daśaratha&#x27;s friend, offers his service as guardian of the Pañcavaṭī dwelling. The old bird&#x27;s loyalty will later cost him his life — and win him liberation. Read the corresponding passage in Vālmīki when you can — the name is the doorway, the epic is the hall beyond.</p></div></div>
+
+<div class="pagenav"><a href="#verse-nama-ramayana-38"><div class="lbl"><span class="bl-en lang-en">← Previous</span><span class="bl-mr lang-mr">← मागील</span></div><div><span class="bl-en lang-en">Verse 38</span><span class="bl-mr lang-mr">श्लोक 38</span></div></a><a class="next" href="#verse-nama-ramayana-40"><div class="lbl"><span class="bl-en lang-en">Next →</span><span class="bl-mr lang-mr">पुढील →</span></div><div><span class="bl-en lang-en">Verse 40</span><span class="bl-mr lang-mr">श्लोक 40</span></div></a></div>
+</section>
+<section class="view" id="verse-nama-ramayana-40" data-title="Verse 40 — Nama Ramayana">
+<div class="topbar">
+  <a class="crumb" href="../index.html"><span class="bl-en lang-en">Library</span><span class="bl-mr lang-mr">ग्रंथालय</span></a><span>&rsaquo;</span>
+  <a class="crumb" href="#stotra-nama-ramayana-aranya-kanda"><span class="bl-en lang-en">Nama Ramayana</span><span class="bl-mr lang-mr">नामरामायणम्</span></a><span>&rsaquo;</span>
+  <span class="here"><span class="bl-en lang-en">Verse 40</span><span class="bl-mr lang-mr">श्लोक 40</span></span>
+</div>
+<h1><span class="bl-en lang-en">Verse 40</span><span class="bl-mr lang-mr">श्लोक 40</span> <span class="meta">of 16</span></h1>
+<div class="verse-block">
+  <div class="deva verse-deva">पञ्चवटीतटसुस्थित राम ।</div>
+  <div class="verse-iast">pañcavaṭītaṭasusthita rāma |</div>
+  <div class="verse-vigraha"><div class="lbl"><span class="bl-en lang-en">सन्धिविग्रह · sandhi-vigraha (word by word)</span><span class="bl-mr lang-mr">सन्धिविग्रह · संधी सोडवून शब्दशः</span></div><div class="deva">पञ्चवटी । तट । सुस्थित । राम ॥</div><div class="vig-iast">pañcavaṭī | taṭa | susthita | rāma ||</div></div>
+  <div class="verse-vigraha"><div class="lbl"><span class="bl-en lang-en">अन्वय · anvaya (prose order)</span><span class="bl-mr lang-mr">अन्वय · गद्य क्रम</span></div><div class="deva">पञ्चवटी तट सुस्थित राम ।</div><div class="vig-iast">pañcavaṭī taṭa susthita rāma ।</div></div>
+  <div class="verse-trans"><div class="lang-en"><div class="trans-label">English</div><p>O Rāma, well settled on Pañcavaṭī&#x27;s bank.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>हे रामा, जो पंचवटीच्या तटावर सुस्थित आहे.</p></div></div>
+</div>
+
+<h2><span class="bl-en lang-en">Word by word</span><span class="bl-mr lang-mr">शब्दार्थ</span></h2>
+
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">पञ्चवटी</span>
+    <span class="word-iast">pañcavaṭī</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">f. proper noun</span><span class="bl-mr lang-mr">स्त्रीलिंगी विशेषनाम</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: पञ्चवटीतटसुस्थित (pañcavaṭī + taṭa + susthita)</span><span class="bl-mr lang-mr">या श्लोकात: पञ्चवटीतटसुस्थित (pañcavaṭī + taṭa + susthita)</span></div>
+  <p class="word-meaning lang-en">Pañcavaṭī</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>पंचवटी</p>
+  <div class="word-usage">
+    <div class="deva">पञ्चवट्यां रामो वसति स्म।</div>
+    <div class="usage-iast">pañcavaṭyāṃ rāmo vasati sma.</div>
+    <div class="usage-meaning lang-en">Rāma dwelt at Pañcavaṭī.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>राम पंचवटीत राहिला.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">तट</span>
+    <span class="word-iast">taṭa</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">m. noun, compound member</span><span class="bl-mr lang-mr">पुल्लिंगी नाम, समास घटक</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: तट</span><span class="bl-mr lang-mr">या श्लोकात: तट</span></div>
+  <p class="word-meaning lang-en">bank, shore; vicinity</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>तट, काठ</p>
+  <div class="word-usage">
+    <div class="deva">गङ्गायाः तटे आश्रमः।</div>
+    <div class="usage-iast">gaṅgāyāḥ taṭe āśramaḥ.</div>
+    <div class="usage-meaning lang-en">The hermitage is on the Gaṅgā’s bank.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>गंगेच्या तटावर आश्रम आहे.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">पञ्चवटी</span>
+    <span class="word-iast">pañcavaṭī</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">f. proper noun</span><span class="bl-mr lang-mr">स्त्रीलिंगी विशेषनाम</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: पञ्चवटी</span><span class="bl-mr lang-mr">या श्लोकात: पञ्चवटी</span></div>
+  <p class="word-meaning lang-en">Pañcavaṭī, the forest grove of exile</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>पंचवटी</p>
+  <div class="word-usage">
+    <div class="deva">रामः पञ्चवट्यां वसति स्म।</div>
+    <div class="usage-iast">rāmaḥ pañcavaṭyāṁ vasati sma.</div>
+    <div class="usage-meaning lang-en">Rāma lived at Pañcavaṭī.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>राम पंचवटीत राहत होता.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">राम</span>
+    <span class="word-iast">rāma</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">m. proper noun</span><span class="bl-mr lang-mr">पुल्लिंगी विशेषनाम</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: राम</span><span class="bl-mr lang-mr">या श्लोकात: राम</span></div>
+  <p class="word-meaning lang-en">Rāma, prince of Ayodhyā (the refrain-name of every verse)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>राम</p>
+  <div class="word-usage">
+    <div class="deva">रामो धर्मविग्रहवान्।</div>
+    <div class="usage-iast">rāmo dharmavigrahavān.</div>
+    <div class="usage-meaning lang-en">Rāma is the embodiment of dharma.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>राम धर्माचे मूर्तिमंत रूप आहे.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">सुस्थित</span>
+    <span class="word-iast">susthita</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">adj. (past participle of su + √sthā), compound member</span><span class="bl-mr lang-mr">विशेषण (भूतकाळ कृदंत su चे + √sthā), समास घटक</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: सुस्थित</span><span class="bl-mr lang-mr">या श्लोकात: सुस्थित</span></div>
+  <p class="word-meaning lang-en">well-situated, well-established</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>सुस्थित</p>
+  <div class="word-usage">
+    <div class="deva">आश्रमः नदीतटे सुस्थितः।</div>
+    <div class="usage-iast">āśramaḥ nadītaṭe susthitaḥ.</div>
+    <div class="usage-meaning lang-en">The hermitage is well situated on the riverbank.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>आश्रम नदीकाठी सुस्थित आहे.</div>
+  </div>
+  
+</article>
+
+<h2><span class="bl-en lang-en">Spiritual meaning</span><span class="bl-mr lang-mr">आध्यात्मिक अर्थ</span></h2>
+<div class="lang-en"><div class="trans-label">English</div><p>pañcavaṭī (Pañcavaṭī) + taṭa (bank, shore) + susthita (well situated, settled): On Agastya&#x27;s advice they settle at Pañcavaṭī, on the Godāvarī&#x27;s bank — the beautiful, fatal dwelling where the epic&#x27;s storm will break. For a while, it is paradise. Paradise is always temporary in stories — and in life. Dwell in it fully while it lasts; do not cling when it ends.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>पञ्चवटी (पंचवटी) + तट (तट, किनारा) + सुस्थित (सुस्थित): अगस्त्यांच्या सल्ल्याने ते गोदावरीच्या तीरावर पंचवटीत स्थायिक होतात — ते सुंदर, घातक निवास जिथे महाकाव्याचे वादळ फुटेल. काही काळ, ते स्वर्ग असते. कथांत — आणि जीवनात — स्वर्ग नेहमी तात्पुरता असतो. तो असेपर्यंत पूर्णपणे त्यात राहा; संपल्यावर चिकटून राहू नका.</p></div>
+
+<h2><span class="bl-en lang-en">Commentaries</span><span class="bl-mr lang-mr">टीका</span></h2>
+<div class="commentary"><div class="src"><span class="bl-en lang-en">Devotional (bhakti) reading</span><span class="bl-mr lang-mr">भक्तिपर (भक्ती) वाचन</span></div><div class="lang-en"><p>Paradise is always temporary in stories — and in life. Dwell in it fully while it lasts; do not cling when it ends. Take this name into today&#x27;s japa: repeat the epithet slowly, and let its meaning settle before the next verse.</p></div></div><div class="commentary"><div class="src"><span class="bl-en lang-en">Narrative (Rāmāyaṇa context) reading</span><span class="bl-mr lang-mr">कथात्मक (रामायण-संदर्भ) वाचन</span></div><div class="lang-en"><p>On Agastya&#x27;s advice they settle at Pañcavaṭī, on the Godāvarī&#x27;s bank — the beautiful, fatal dwelling where the epic&#x27;s storm will break. For a while, it is paradise. This is how the Rāmāyaṇa remembers it — hold the episode beside the epithet, and the name will never be empty.</p></div></div>
+
+<div class="pagenav"><a href="#verse-nama-ramayana-39"><div class="lbl"><span class="bl-en lang-en">← Previous</span><span class="bl-mr lang-mr">← मागील</span></div><div><span class="bl-en lang-en">Verse 39</span><span class="bl-mr lang-mr">श्लोक 39</span></div></a><a class="next" href="#verse-nama-ramayana-41"><div class="lbl"><span class="bl-en lang-en">Next →</span><span class="bl-mr lang-mr">पुढील →</span></div><div><span class="bl-en lang-en">Verse 41</span><span class="bl-mr lang-mr">श्लोक 41</span></div></a></div>
+</section>
+<section class="view" id="verse-nama-ramayana-41" data-title="Verse 41 — Nama Ramayana">
+<div class="topbar">
+  <a class="crumb" href="../index.html"><span class="bl-en lang-en">Library</span><span class="bl-mr lang-mr">ग्रंथालय</span></a><span>&rsaquo;</span>
+  <a class="crumb" href="#stotra-nama-ramayana-aranya-kanda"><span class="bl-en lang-en">Nama Ramayana</span><span class="bl-mr lang-mr">नामरामायणम्</span></a><span>&rsaquo;</span>
+  <span class="here"><span class="bl-en lang-en">Verse 41</span><span class="bl-mr lang-mr">श्लोक 41</span></span>
+</div>
+<h1><span class="bl-en lang-en">Verse 41</span><span class="bl-mr lang-mr">श्लोक 41</span> <span class="meta">of 16</span></h1>
+<div class="verse-block">
+  <div class="deva verse-deva">शूर्पणखार्त्तिविधायक राम ।</div>
+  <div class="verse-iast">śūrpaṇakhārttividhāyaka rāma |</div>
+  <div class="verse-vigraha"><div class="lbl"><span class="bl-en lang-en">सन्धिविग्रह · sandhi-vigraha (word by word)</span><span class="bl-mr lang-mr">सन्धिविग्रह · संधी सोडवून शब्दशः</span></div><div class="deva">शूर्पणखा । आर्त्ति । विधायक । राम ॥</div><div class="vig-iast">śūrpaṇakhā | ārtti | vidhāyaka | rāma ||</div></div>
+  <div class="verse-vigraha"><div class="lbl"><span class="bl-en lang-en">अन्वय · anvaya (prose order)</span><span class="bl-mr lang-mr">अन्वय · गद्य क्रम</span></div><div class="deva">शूर्पणखा आर्त्ति विधायक राम ।</div><div class="vig-iast">śūrpaṇakhā ārtti vidhāyaka rāma ।</div></div>
+  <div class="verse-trans"><div class="lang-en"><div class="trans-label">English</div><p>O Rāma, who caused Śūrpaṇakhā distress.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>हे रामा, ज्याने शूर्पणखेला आर्त्ति (दुःख) दिली.</p></div></div>
+</div>
+
+<h2><span class="bl-en lang-en">Word by word</span><span class="bl-mr lang-mr">शब्दार्थ</span></h2>
+
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">शूर्पणखा</span>
+    <span class="word-iast">śūrpaṇakhā</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">f. proper noun</span><span class="bl-mr lang-mr">स्त्रीलिंगी विशेषनाम</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: शूर्पणखार्त्तिविधायक (śūrpaṇakhā + ārtti + vidhāyaka)</span><span class="bl-mr lang-mr">या श्लोकात: शूर्पणखार्त्तिविधायक (śūrpaṇakhā + ārtti + vidhāyaka)</span></div>
+  <p class="word-meaning lang-en">Śūrpaṇakhā</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>शूर्पणखा</p>
+  <div class="word-usage">
+    <div class="deva">शूर्पणखा रावणभगिनी।</div>
+    <div class="usage-iast">śūrpaṇakhā rāvaṇabhaginī.</div>
+    <div class="usage-meaning lang-en">Śūrpaṇakhā is Rāvaṇa&#x27;s sister.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>शूर्पणखा रावणाची बहीण आहे.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">आर्त्ति</span>
+    <span class="word-iast">ārtti</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">f. noun, compound member</span><span class="bl-mr lang-mr">स्त्रीलिंगी नाम, समास घटक</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: आर्त्ति</span><span class="bl-mr lang-mr">या श्लोकात: आर्त्ति</span></div>
+  <p class="word-meaning lang-en">pain, distress, suffering</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>दुःख, पीडा</p>
+  <div class="word-usage">
+    <div class="deva">रामः आर्त्तिं हरति।</div>
+    <div class="usage-iast">rāmaḥ ārttiṁ harati.</div>
+    <div class="usage-meaning lang-en">Rāma removes suffering.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>राम दुःख हरतो.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">राम</span>
+    <span class="word-iast">rāma</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">m. proper noun</span><span class="bl-mr lang-mr">पुल्लिंगी विशेषनाम</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: राम</span><span class="bl-mr lang-mr">या श्लोकात: राम</span></div>
+  <p class="word-meaning lang-en">Rāma, prince of Ayodhyā (the refrain-name of every verse)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>राम</p>
+  <div class="word-usage">
+    <div class="deva">रामो धर्मविग्रहवान्।</div>
+    <div class="usage-iast">rāmo dharmavigrahavān.</div>
+    <div class="usage-meaning lang-en">Rāma is the embodiment of dharma.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>राम धर्माचे मूर्तिमंत रूप आहे.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">विधायक</span>
+    <span class="word-iast">vidhāyaka</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">adj., compound member (vi + √dhā)</span><span class="bl-mr lang-mr">विशेषण, समास घटक (vi + √dhā)</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: विधायक</span><span class="bl-mr lang-mr">या श्लोकात: विधायक</span></div>
+  <p class="word-meaning lang-en">maker, causer, ordainer</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>करणारा</p>
+  <div class="word-usage">
+    <div class="deva">रामः धर्मस्य विधायकः।</div>
+    <div class="usage-iast">rāmaḥ dharmasya vidhāyakaḥ.</div>
+    <div class="usage-meaning lang-en">Rāma is the ordainer of dharma.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>राम धर्माचा विधायक आहे.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">शूर्पणखा</span>
+    <span class="word-iast">śūrpaṇakhā</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">f. proper noun</span><span class="bl-mr lang-mr">स्त्रीलिंगी विशेषनाम</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: शूर्पणखा</span><span class="bl-mr lang-mr">या श्लोकात: शूर्पणखा</span></div>
+  <p class="word-meaning lang-en">Śūrpaṇakhā, Rāvaṇa’s sister</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>शूर्पणखा</p>
+  <div class="word-usage">
+    <div class="deva">शूर्पणखा रामम् उपागच्छत्।</div>
+    <div class="usage-iast">śūrpaṇakhā rāmam upāgacchat.</div>
+    <div class="usage-meaning lang-en">Śūrpaṇakhā approached Rāma.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>शूर्पणखा रामाकडे आली.</div>
+  </div>
+  
+</article>
+
+<h2><span class="bl-en lang-en">Spiritual meaning</span><span class="bl-mr lang-mr">आध्यात्मिक अर्थ</span></h2>
+<div class="lang-en"><div class="trans-label">English</div><p>śūrpaṇakhā (Śūrpaṇakhā) + ārtti (distress, torment) + vidhāyaka (causing, effecting): Śūrpaṇakhā&#x27;s advances are mocked, and Lakṣmaṇa disfigures her at Rāma&#x27;s nod — the ārti, the torment, that sends her screaming to Khara. The epic&#x27;s catastrophe begins with a mutilation. Small cruelties have long shadows. Even necessary harshness should be mourned, not mocked.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>शूर्पणखा (शूर्पणखा) + आर्त्ति (आर्ति, दुःख) + विधायक (करणारा): शूर्पणखेच्या प्रणययाचनेला थट्टा केली जाते, आणि रामाच्या संकेतीवरून लक्ष्मण तिचे विरूपण करतो — ती आर्त्ति, ते दुःख, जे तिला किंचाळत खराकडे पाठवते. महाकाव्याची आपत्ती एका विरूपणाने सुरू होते. लहान क्रूरतेच्या लांब सावल्या असतात. आवश्यक कठोरताही शोक करावी, थट्टा नव्हे.</p></div>
+
+<h2><span class="bl-en lang-en">Commentaries</span><span class="bl-mr lang-mr">टीका</span></h2>
+<div class="commentary"><div class="src"><span class="bl-en lang-en">Devotional (bhakti) reading</span><span class="bl-mr lang-mr">भक्तिपर (भक्ती) वाचन</span></div><div class="lang-en"><p>Small cruelties have long shadows. Even necessary harshness should be mourned, not mocked. Sing it as the tradition sings it — each name ending in &#x27;राम&#x27;, the refrain gathering every name into one cry of victory.</p></div></div><div class="commentary"><div class="src"><span class="bl-en lang-en">Narrative (Rāmāyaṇa context) reading</span><span class="bl-mr lang-mr">कथात्मक (रामायण-संदर्भ) वाचन</span></div><div class="lang-en"><p>Śūrpaṇakhā&#x27;s advances are mocked, and Lakṣmaṇa disfigures her at Rāma&#x27;s nod — the ārti, the torment, that sends her screaming to Khara. The epic&#x27;s catastrophe begins with a mutilation. The poets compressed a whole kāṇḍa into these compounds; unfolding them is itself a form of study.</p></div></div>
+
+<div class="pagenav"><a href="#verse-nama-ramayana-40"><div class="lbl"><span class="bl-en lang-en">← Previous</span><span class="bl-mr lang-mr">← मागील</span></div><div><span class="bl-en lang-en">Verse 40</span><span class="bl-mr lang-mr">श्लोक 40</span></div></a><a class="next" href="#verse-nama-ramayana-42"><div class="lbl"><span class="bl-en lang-en">Next →</span><span class="bl-mr lang-mr">पुढील →</span></div><div><span class="bl-en lang-en">Verse 42</span><span class="bl-mr lang-mr">श्लोक 42</span></div></a></div>
+</section>
+<section class="view" id="verse-nama-ramayana-42" data-title="Verse 42 — Nama Ramayana">
+<div class="topbar">
+  <a class="crumb" href="../index.html"><span class="bl-en lang-en">Library</span><span class="bl-mr lang-mr">ग्रंथालय</span></a><span>&rsaquo;</span>
+  <a class="crumb" href="#stotra-nama-ramayana-aranya-kanda"><span class="bl-en lang-en">Nama Ramayana</span><span class="bl-mr lang-mr">नामरामायणम्</span></a><span>&rsaquo;</span>
+  <span class="here"><span class="bl-en lang-en">Verse 42</span><span class="bl-mr lang-mr">श्लोक 42</span></span>
+</div>
+<h1><span class="bl-en lang-en">Verse 42</span><span class="bl-mr lang-mr">श्लोक 42</span> <span class="meta">of 16</span></h1>
+<div class="verse-block">
+  <div class="deva verse-deva">खरदूषणमुखसूदक राम ।</div>
+  <div class="verse-iast">kharadūṣaṇamukhasūdaka rāma |</div>
+  <div class="verse-vigraha"><div class="lbl"><span class="bl-en lang-en">सन्धिविग्रह · sandhi-vigraha (word by word)</span><span class="bl-mr lang-mr">सन्धिविग्रह · संधी सोडवून शब्दशः</span></div><div class="deva">खर । दूषण । मुख । सूदक । राम ॥</div><div class="vig-iast">khara | dūṣaṇa | mukha | sūdaka | rāma ||</div></div>
+  <div class="verse-vigraha"><div class="lbl"><span class="bl-en lang-en">अन्वय · anvaya (prose order)</span><span class="bl-mr lang-mr">अन्वय · गद्य क्रम</span></div><div class="deva">खर दूषण मुख सूदक राम ।</div><div class="vig-iast">khara dūṣaṇa mukha sūdaka rāma ।</div></div>
+  <div class="verse-trans"><div class="lang-en"><div class="trans-label">English</div><p>O Rāma, the slayer of Khara, Dūṣaṇa and their chiefs.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>हे रामा, जो खर, दूषण आणि त्यांच्या मुखियांचा वध करणारा आहे.</p></div></div>
+</div>
+
+<h2><span class="bl-en lang-en">Word by word</span><span class="bl-mr lang-mr">शब्दार्थ</span></h2>
+
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">खर</span>
+    <span class="word-iast">khara</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">m. proper noun</span><span class="bl-mr lang-mr">पुल्लिंगी विशेषनाम</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: खरदूषणमुखसूदक (khara + dūṣaṇa + mukha + sūdaka)</span><span class="bl-mr lang-mr">या श्लोकात: खरदूषणमुखसूदक (khara + dūṣaṇa + mukha + sūdaka)</span></div>
+  <p class="word-meaning lang-en">Khara</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>खर</p>
+  <div class="word-usage">
+    <div class="deva">खरो राक्षसः।</div>
+    <div class="usage-iast">kharo rākṣasaḥ.</div>
+    <div class="usage-meaning lang-en">Khara was a demon.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>खर राक्षस होता.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">मुख</span>
+    <span class="word-iast">mukha</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">n. noun</span><span class="bl-mr lang-mr">नपुंसकलिंगी नाम</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: भरद्वाजमुखानन्दक (bharadvāja + mukha + ānandaka)</span><span class="bl-mr lang-mr">या श्लोकात: भरद्वाजमुखानन्दक (bharadvāja + mukha + ānandaka)</span></div>
+  <p class="word-meaning lang-en">face, mouth; (in compounds) foremost</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>मुख; प्रमुख</p>
+  <div class="word-usage">
+    <div class="deva">मुखं प्रसन्नं कुरु।</div>
+    <div class="usage-iast">mukhaṃ prasannaṃ kuru.</div>
+    <div class="usage-meaning lang-en">Keep your face cheerful.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>मुख प्रसन्न ठेव.</div>
+  </div>
+  <div class="word-xref"><span class="bl-en lang-en">Also appears in</span><span class="bl-mr lang-mr">येथेही आढळतो</span> <a href="nama-ramayana-ayodhya-kanda.html#verse-nama-ramayana-29"><span class="bl-en lang-en">Verse 29</span><span class="bl-mr lang-mr">श्लोक 29</span></a>; first explained there.</div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">खर</span>
+    <span class="word-iast">khara</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">m. proper noun</span><span class="bl-mr lang-mr">पुल्लिंगी विशेषनाम</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: खर</span><span class="bl-mr lang-mr">या श्लोकात: खर</span></div>
+  <p class="word-meaning lang-en">Khara, the demon (slain by Rāma)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>खर राक्षस</p>
+  <div class="word-usage">
+    <div class="deva">खरः रामेण हतः।</div>
+    <div class="usage-iast">kharaḥ rāmeṇa hataḥ.</div>
+    <div class="usage-meaning lang-en">Khara was slain by Rāma.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>खर रामाकडून मारला गेला.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">दूषण</span>
+    <span class="word-iast">dūṣaṇa</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">m. proper noun</span><span class="bl-mr lang-mr">पुल्लिंगी विशेषनाम</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: दूषण</span><span class="bl-mr lang-mr">या श्लोकात: दूषण</span></div>
+  <p class="word-meaning lang-en">Dūṣaṇa, the demon (slain by Rāma)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>दूषण राक्षस</p>
+  <div class="word-usage">
+    <div class="deva">दूषणः खरेण सह हतः।</div>
+    <div class="usage-iast">dūṣaṇaḥ khareṇa saha hataḥ.</div>
+    <div class="usage-meaning lang-en">Dūṣaṇa was slain along with Khara.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>दूषण खरासह मारला गेला.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">राम</span>
+    <span class="word-iast">rāma</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">m. proper noun</span><span class="bl-mr lang-mr">पुल्लिंगी विशेषनाम</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: राम</span><span class="bl-mr lang-mr">या श्लोकात: राम</span></div>
+  <p class="word-meaning lang-en">Rāma, prince of Ayodhyā (the refrain-name of every verse)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>राम</p>
+  <div class="word-usage">
+    <div class="deva">रामो धर्मविग्रहवान्।</div>
+    <div class="usage-iast">rāmo dharmavigrahavān.</div>
+    <div class="usage-meaning lang-en">Rāma is the embodiment of dharma.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>राम धर्माचे मूर्तिमंत रूप आहे.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">सूदक</span>
+    <span class="word-iast">sūdaka</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">m. noun, compound member (√sūd)</span><span class="bl-mr lang-mr">पुल्लिंगी नाम, समास घटक (√sūd)</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: सूदक</span><span class="bl-mr lang-mr">या श्लोकात: सूदक</span></div>
+  <p class="word-meaning lang-en">slayer, destroyer</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>वधकर्ता</p>
+  <div class="word-usage">
+    <div class="deva">रामः खरादीनां सूदकः।</div>
+    <div class="usage-iast">rāmaḥ kharādīnāṁ sūdakaḥ.</div>
+    <div class="usage-meaning lang-en">Rāma is the slayer of Khara and the rest.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>राम खरादींचा वधकर्ता आहे.</div>
+  </div>
+  
+</article>
+
+<h2><span class="bl-en lang-en">Spiritual meaning</span><span class="bl-mr lang-mr">आध्यात्मिक अर्थ</span></h2>
+<div class="lang-en"><div class="trans-label">English</div><p>khara (Khara) + dūṣaṇa (Dūṣaṇa) + mukha (face, mouth; (in compounds) foremost) + sūdaka (slayer): Fourteen thousand demons fall to Rāma alone in the Janasthāna battle — Khara, Dūṣaṇa and Triśiras with their hosts. The gods rain flowers on the solitary warrior. One man, established in dharma, outweighs an army. Numbers are not strength; righteousness is.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>खर (खर) + दूषण (दूषण) + मुख (मुख; प्रमुख) + सूदक (वध करणारा): जनस्थानच्या लढाईत चौदा हजार राक्षस एकट्या रामाकडून पडतात — खर, दूषण आणि त्रिशिरा त्यांच्या सैन्यासह. देव एकाकी योद्ध्यावर फुले वर्षावतात. धर्मात स्थित एक माणूस सैन्यापेक्षा भारी असतो. संख्या ही शक्ती नव्हे; नीती ही शक्ती आहे.</p></div>
+
+<h2><span class="bl-en lang-en">Commentaries</span><span class="bl-mr lang-mr">टीका</span></h2>
+<div class="commentary"><div class="src"><span class="bl-en lang-en">Devotional (bhakti) reading</span><span class="bl-mr lang-mr">भक्तिपर (भक्ती) वाचन</span></div><div class="lang-en"><p>One man, established in dharma, outweighs an army. Numbers are not strength; righteousness is. Carry one epithet through the day like a lamp; when the mind darkens, its light returns.</p></div></div><div class="commentary"><div class="src"><span class="bl-en lang-en">Narrative (Rāmāyaṇa context) reading</span><span class="bl-mr lang-mr">कथात्मक (रामायण-संदर्भ) वाचन</span></div><div class="lang-en"><p>Fourteen thousand demons fall to Rāma alone in the Janasthāna battle — Khara, Dūṣaṇa and Triśiras with their hosts. The gods rain flowers on the solitary warrior. Read the corresponding passage in Vālmīki when you can — the name is the doorway, the epic is the hall beyond.</p></div></div>
+
+<div class="pagenav"><a href="#verse-nama-ramayana-41"><div class="lbl"><span class="bl-en lang-en">← Previous</span><span class="bl-mr lang-mr">← मागील</span></div><div><span class="bl-en lang-en">Verse 41</span><span class="bl-mr lang-mr">श्लोक 41</span></div></a><a class="next" href="#verse-nama-ramayana-43"><div class="lbl"><span class="bl-en lang-en">Next →</span><span class="bl-mr lang-mr">पुढील →</span></div><div><span class="bl-en lang-en">Verse 43</span><span class="bl-mr lang-mr">श्लोक 43</span></div></a></div>
+</section>
+<section class="view" id="verse-nama-ramayana-43" data-title="Verse 43 — Nama Ramayana">
+<div class="topbar">
+  <a class="crumb" href="../index.html"><span class="bl-en lang-en">Library</span><span class="bl-mr lang-mr">ग्रंथालय</span></a><span>&rsaquo;</span>
+  <a class="crumb" href="#stotra-nama-ramayana-aranya-kanda"><span class="bl-en lang-en">Nama Ramayana</span><span class="bl-mr lang-mr">नामरामायणम्</span></a><span>&rsaquo;</span>
+  <span class="here"><span class="bl-en lang-en">Verse 43</span><span class="bl-mr lang-mr">श्लोक 43</span></span>
+</div>
+<h1><span class="bl-en lang-en">Verse 43</span><span class="bl-mr lang-mr">श्लोक 43</span> <span class="meta">of 16</span></h1>
+<div class="verse-block">
+  <div class="deva verse-deva">सीताप्रियहरिणानुग राम ।</div>
+  <div class="verse-iast">sītāpriyahariṇānuga rāma |</div>
+  <div class="verse-vigraha"><div class="lbl"><span class="bl-en lang-en">सन्धिविग्रह · sandhi-vigraha (word by word)</span><span class="bl-mr lang-mr">सन्धिविग्रह · संधी सोडवून शब्दशः</span></div><div class="deva">सीता । प्रिय । हरिण । अनुग । राम ॥</div><div class="vig-iast">sītā | priya | hariṇa | anuga | rāma ||</div></div>
+  <div class="verse-vigraha"><div class="lbl"><span class="bl-en lang-en">अन्वय · anvaya (prose order)</span><span class="bl-mr lang-mr">अन्वय · गद्य क्रम</span></div><div class="deva">सीता प्रिय हरिण अनुग राम ।</div><div class="vig-iast">sītā priya hariṇa anuga rāma ।</div></div>
+  <div class="verse-trans"><div class="lang-en"><div class="trans-label">English</div><p>O Rāma, who pursued the deer dear to Sītā.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>हे रामा, ज्याने सीतेला प्रिय हरिणाचा पाठलाग केला.</p></div></div>
+</div>
+
+<h2><span class="bl-en lang-en">Word by word</span><span class="bl-mr lang-mr">शब्दार्थ</span></h2>
+
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">प्रिय</span>
+    <span class="word-iast">priya</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">adj.</span><span class="bl-mr lang-mr">विशेषण</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: विश्वामित्रप्रियधन (viśvāmitra + priya + dhana)</span><span class="bl-mr lang-mr">या श्लोकात: विश्वामित्रप्रियधन (viśvāmitra + priya + dhana)</span></div>
+  <p class="word-meaning lang-en">dear, beloved</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>प्रिय</p>
+  <div class="word-usage">
+    <div class="deva">प्रियं मित्रं स्मरामि।</div>
+    <div class="usage-iast">priyaṃ mitraṃ smarāmi.</div>
+    <div class="usage-meaning lang-en">I remember my dear friend.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>प्रिय मित्राची मी आठवण करतो.</div>
+  </div>
+  <div class="word-xref"><span class="bl-en lang-en">Also appears in</span><span class="bl-mr lang-mr">येथेही आढळतो</span> <a href="nama-ramayana-bala-kanda.html#verse-nama-ramayana-8"><span class="bl-en lang-en">Verse 8</span><span class="bl-mr lang-mr">श्लोक 8</span></a>; first explained there.</div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">हरिण</span>
+    <span class="word-iast">hariṇa</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">m. noun</span><span class="bl-mr lang-mr">पुल्लिंगी नाम</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: सीताप्रियहरिणानुग (sītā + priya + hariṇa + anuga)</span><span class="bl-mr lang-mr">या श्लोकात: सीताप्रियहरिणानुग (sītā + priya + hariṇa + anuga)</span></div>
+  <p class="word-meaning lang-en">deer</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>हरिण</p>
+  <div class="word-usage">
+    <div class="deva">हरिणो वने धावति।</div>
+    <div class="usage-iast">hariṇo vane dhāvati.</div>
+    <div class="usage-meaning lang-en">The deer runs in the forest.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>हरिण वनात धावते.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">अनुग</span>
+    <span class="word-iast">anuga</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">adj./m. noun, compound member (anu + √gam)</span><span class="bl-mr lang-mr">विशेषण/पुल्लिंगी नाम, समास घटक (anu + √gam)</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: अनुग</span><span class="bl-mr lang-mr">या श्लोकात: अनुग</span></div>
+  <p class="word-meaning lang-en">following; a follower</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>अनुयायी</p>
+  <div class="word-usage">
+    <div class="deva">लक्ष्मणः रामस्य अनुगः।</div>
+    <div class="usage-iast">lakṣmaṇaḥ rāmasya anugaḥ.</div>
+    <div class="usage-meaning lang-en">Lakṣmaṇa is Rāma’s follower.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>लक्ष्मण रामाचा अनुयायी आहे.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">राम</span>
+    <span class="word-iast">rāma</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">m. proper noun</span><span class="bl-mr lang-mr">पुल्लिंगी विशेषनाम</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: राम</span><span class="bl-mr lang-mr">या श्लोकात: राम</span></div>
+  <p class="word-meaning lang-en">Rāma, prince of Ayodhyā (the refrain-name of every verse)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>राम</p>
+  <div class="word-usage">
+    <div class="deva">रामो धर्मविग्रहवान्।</div>
+    <div class="usage-iast">rāmo dharmavigrahavān.</div>
+    <div class="usage-meaning lang-en">Rāma is the embodiment of dharma.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>राम धर्माचे मूर्तिमंत रूप आहे.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">सीता</span>
+    <span class="word-iast">sītā</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">f. proper noun</span><span class="bl-mr lang-mr">स्त्रीलिंगी विशेषनाम</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: सीता</span><span class="bl-mr lang-mr">या श्लोकात: सीता</span></div>
+  <p class="word-meaning lang-en">Sītā, Rāma’s wife</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>सीता</p>
+  <div class="word-usage">
+    <div class="deva">सीता रामस्य पत्नी।</div>
+    <div class="usage-iast">sītā rāmasya patnī.</div>
+    <div class="usage-meaning lang-en">Sītā is Rāma’s wife.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>सीता रामाची पत्नी आहे.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">हरिण</span>
+    <span class="word-iast">hariṇa</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">m. noun, compound member</span><span class="bl-mr lang-mr">पुल्लिंगी नाम, समास घटक</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: हरिण</span><span class="bl-mr lang-mr">या श्लोकात: हरिण</span></div>
+  <p class="word-meaning lang-en">deer, antelope</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>हरीण</p>
+  <div class="word-usage">
+    <div class="deva">मारीचः हरिणरूपेण आगच्छत्।</div>
+    <div class="usage-iast">mārīcaḥ hariṇarūpeṇa āgacchat.</div>
+    <div class="usage-meaning lang-en">Mārīca came in deer-form.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>मारीच हरणाच्या रूपात आला.</div>
+  </div>
+  
+</article>
+
+<h2><span class="bl-en lang-en">Spiritual meaning</span><span class="bl-mr lang-mr">आध्यात्मिक अर्थ</span></h2>
+<div class="lang-en"><div class="trans-label">English</div><p>sītā (Sītā) + priya (dear, beloved) + hariṇa (deer) + anuga (following, pursuing): The golden deer — Mārīca in disguise — captivates Sītā, and Rāma, against his better judgement, pursues it to please her. Love&#x27;s indulgence becomes fate&#x27;s instrument. Even the wise err when love pleads. The pursuit of the glittering unreal is humanity&#x27;s oldest story.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>सीता (सीता) + प्रिय (प्रिय) + हरिण (हरिण) + अनुग (पाठलाग करणारा): सुवर्णमृग — वेशातील मारीच — सीतेला मोहित करतो, आणि राम, आपल्या चांगल्या निर्णयाविरुद्ध, तिला संतुष्ट करण्यासाठी त्याचा पाठलाग करतो. प्रेमाची सवलत दैवाचे साधन बनते. प्रेम विनवते तेव्हा ज्ञानीही चुकतो. चकचकीत असत्याचा पाठलाग ही मानवतेची सर्वांत जुनी कथा आहे.</p></div>
+
+<h2><span class="bl-en lang-en">Commentaries</span><span class="bl-mr lang-mr">टीका</span></h2>
+<div class="commentary"><div class="src"><span class="bl-en lang-en">Devotional (bhakti) reading</span><span class="bl-mr lang-mr">भक्तिपर (भक्ती) वाचन</span></div><div class="lang-en"><p>Even the wise err when love pleads. The pursuit of the glittering unreal is humanity&#x27;s oldest story. Take this name into today&#x27;s japa: repeat the epithet slowly, and let its meaning settle before the next verse.</p></div></div><div class="commentary"><div class="src"><span class="bl-en lang-en">Narrative (Rāmāyaṇa context) reading</span><span class="bl-mr lang-mr">कथात्मक (रामायण-संदर्भ) वाचन</span></div><div class="lang-en"><p>The golden deer — Mārīca in disguise — captivates Sītā, and Rāma, against his better judgement, pursues it to please her. Love&#x27;s indulgence becomes fate&#x27;s instrument. This is how the Rāmāyaṇa remembers it — hold the episode beside the epithet, and the name will never be empty.</p></div></div>
+
+<div class="pagenav"><a href="#verse-nama-ramayana-42"><div class="lbl"><span class="bl-en lang-en">← Previous</span><span class="bl-mr lang-mr">← मागील</span></div><div><span class="bl-en lang-en">Verse 42</span><span class="bl-mr lang-mr">श्लोक 42</span></div></a><a class="next" href="#verse-nama-ramayana-44"><div class="lbl"><span class="bl-en lang-en">Next →</span><span class="bl-mr lang-mr">पुढील →</span></div><div><span class="bl-en lang-en">Verse 44</span><span class="bl-mr lang-mr">श्लोक 44</span></div></a></div>
+</section>
+<section class="view" id="verse-nama-ramayana-44" data-title="Verse 44 — Nama Ramayana">
+<div class="topbar">
+  <a class="crumb" href="../index.html"><span class="bl-en lang-en">Library</span><span class="bl-mr lang-mr">ग्रंथालय</span></a><span>&rsaquo;</span>
+  <a class="crumb" href="#stotra-nama-ramayana-aranya-kanda"><span class="bl-en lang-en">Nama Ramayana</span><span class="bl-mr lang-mr">नामरामायणम्</span></a><span>&rsaquo;</span>
+  <span class="here"><span class="bl-en lang-en">Verse 44</span><span class="bl-mr lang-mr">श्लोक 44</span></span>
+</div>
+<h1><span class="bl-en lang-en">Verse 44</span><span class="bl-mr lang-mr">श्लोक 44</span> <span class="meta">of 16</span></h1>
+<div class="verse-block">
+  <div class="deva verse-deva">मारीचार्तिकृताशुग राम ।</div>
+  <div class="verse-iast">mārīcārtikṛtāśuga rāma |</div>
+  <div class="verse-vigraha"><div class="lbl"><span class="bl-en lang-en">सन्धिविग्रह · sandhi-vigraha (word by word)</span><span class="bl-mr lang-mr">सन्धिविग्रह · संधी सोडवून शब्दशः</span></div><div class="deva">मारीच । आर्त्ति । कृत । आशुग । राम ॥</div><div class="vig-iast">mārīca | ārtti | kṛta | āśuga | rāma ||</div></div>
+  <div class="verse-vigraha"><div class="lbl"><span class="bl-en lang-en">अन्वय · anvaya (prose order)</span><span class="bl-mr lang-mr">अन्वय · गद्य क्रम</span></div><div class="deva">मारीच आर्त्ति कृत आशुग राम ।</div><div class="vig-iast">mārīca ārtti kṛta āśuga rāma ।</div></div>
+  <div class="verse-trans"><div class="lang-en"><div class="trans-label">English</div><p>O Rāma, whose swift arrow tormented Mārīca.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>हे रामा, ज्याच्या वेगवान बाणाने मारीच पीडित झाला.</p></div></div>
+</div>
+
+<h2><span class="bl-en lang-en">Word by word</span><span class="bl-mr lang-mr">शब्दार्थ</span></h2>
+
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">आशुग</span>
+    <span class="word-iast">āśuga</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">adj.</span><span class="bl-mr lang-mr">विशेषण</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: मारीचार्तिकृताशुग (mārīca + ārtti + kṛta + āśuga)</span><span class="bl-mr lang-mr">या श्लोकात: मारीचार्तिकृताशुग (mārīca + ārtti + kṛta + āśuga)</span></div>
+  <p class="word-meaning lang-en">swift-going</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>वेगवान</p>
+  <div class="word-usage">
+    <div class="deva">आशुगो वायुः।</div>
+    <div class="usage-iast">āśugo vāyuḥ.</div>
+    <div class="usage-meaning lang-en">The wind is swift.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>वारा वेगवान आहे.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">आर्त्ति</span>
+    <span class="word-iast">ārtti</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">f. noun, compound member</span><span class="bl-mr lang-mr">स्त्रीलिंगी नाम, समास घटक</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: आर्त्ति</span><span class="bl-mr lang-mr">या श्लोकात: आर्त्ति</span></div>
+  <p class="word-meaning lang-en">pain, distress, suffering</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>दुःख, पीडा</p>
+  <div class="word-usage">
+    <div class="deva">रामः आर्त्तिं हरति।</div>
+    <div class="usage-iast">rāmaḥ ārttiṁ harati.</div>
+    <div class="usage-meaning lang-en">Rāma removes suffering.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>राम दुःख हरतो.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">आशुग</span>
+    <span class="word-iast">āśuga</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">adj., compound member (āśu + √gam)</span><span class="bl-mr lang-mr">विशेषण, समास घटक (āśu + √gam)</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: आशुग</span><span class="bl-mr lang-mr">या श्लोकात: आशुग</span></div>
+  <p class="word-meaning lang-en">swift-going, fleet</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>वेगवान</p>
+  <div class="word-usage">
+    <div class="deva">आशुगः अश्वः धावति।</div>
+    <div class="usage-iast">āśugaḥ aśvaḥ dhāvati.</div>
+    <div class="usage-meaning lang-en">The fleet horse runs.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>वेगवान घोडा धावतो.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">कृत</span>
+    <span class="word-iast">kṛta</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">adj. (past participle of √kṛ), compound member</span><span class="bl-mr lang-mr">विशेषण (भूतकाळ कृदंत √kṛ चे), समास घटक</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: कृत</span><span class="bl-mr lang-mr">या श्लोकात: कृत</span></div>
+  <p class="word-meaning lang-en">done, made, performed</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>केलेला</p>
+  <div class="word-usage">
+    <div class="deva">कर्म कृतं फलं ददाति।</div>
+    <div class="usage-iast">karma kṛtaṁ phalaṁ dadāti.</div>
+    <div class="usage-meaning lang-en">A deed done bears fruit.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>केलेले कर्म फळ देते.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">मारीच</span>
+    <span class="word-iast">mārīca</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">m. proper noun</span><span class="bl-mr lang-mr">पुल्लिंगी विशेषनाम</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: मारीच</span><span class="bl-mr lang-mr">या श्लोकात: मारीच</span></div>
+  <p class="word-meaning lang-en">Mārīca, the demon (slain by Rāma)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>मारीच राक्षस</p>
+  <div class="word-usage">
+    <div class="deva">मारीचः मृगरूपेण आगतः।</div>
+    <div class="usage-iast">mārīcaḥ mṛgarūpeṇa āgataḥ.</div>
+    <div class="usage-meaning lang-en">Mārīca came in deer-form.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>मारीच हरणाच्या रूपात आला.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">राम</span>
+    <span class="word-iast">rāma</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">m. proper noun</span><span class="bl-mr lang-mr">पुल्लिंगी विशेषनाम</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: राम</span><span class="bl-mr lang-mr">या श्लोकात: राम</span></div>
+  <p class="word-meaning lang-en">Rāma, prince of Ayodhyā (the refrain-name of every verse)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>राम</p>
+  <div class="word-usage">
+    <div class="deva">रामो धर्मविग्रहवान्।</div>
+    <div class="usage-iast">rāmo dharmavigrahavān.</div>
+    <div class="usage-meaning lang-en">Rāma is the embodiment of dharma.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>राम धर्माचे मूर्तिमंत रूप आहे.</div>
+  </div>
+  
+</article>
+
+<h2><span class="bl-en lang-en">Spiritual meaning</span><span class="bl-mr lang-mr">आध्यात्मिक अर्थ</span></h2>
+<div class="lang-en"><div class="trans-label">English</div><p>mārīca (Mārīca) + ārtti (distress, torment) + kṛta (done, made) + āśuga (swift-going): The āśuga — the swift-goer, the arrow — finds Mārīca, who dies crying &#x27;Hā Sīte! Hā Lakṣmaṇa!&#x27; in Rāma&#x27;s voice, the false cry that draws Lakṣmaṇa away. The torment is brief; the consequence is not. The dying demon&#x27;s last act is deception. Evil, even in defeat, tries to arrange the next disaster.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>मारीच (मारीच) + आर्त्ति (आर्ति, दुःख) + कृत (केलेला) + आशुग (वेगवान): आशुग — वेगवान जाणारा, बाण — मारीचाला भेटतो, जो रामाच्या आवाजात &#x27;हा सीते! हा लक्ष्मणा!&#x27; ओरडत मरतो, त्या खोट्या किंकाळीने लक्ष्मण दूर जातो. पीडा अल्प; परिणाम नव्हे. मरणाऱ्या राक्षसाचे शेवटचे कृत्य कपट असते. दुष्टता, पराभवातही, पुढील आपत्तीची व्यवस्था करण्याचा प्रयत्न करते.</p></div>
+
+<h2><span class="bl-en lang-en">Commentaries</span><span class="bl-mr lang-mr">टीका</span></h2>
+<div class="commentary"><div class="src"><span class="bl-en lang-en">Devotional (bhakti) reading</span><span class="bl-mr lang-mr">भक्तिपर (भक्ती) वाचन</span></div><div class="lang-en"><p>The dying demon&#x27;s last act is deception. Evil, even in defeat, tries to arrange the next disaster. Sing it as the tradition sings it — each name ending in &#x27;राम&#x27;, the refrain gathering every name into one cry of victory.</p></div></div><div class="commentary"><div class="src"><span class="bl-en lang-en">Narrative (Rāmāyaṇa context) reading</span><span class="bl-mr lang-mr">कथात्मक (रामायण-संदर्भ) वाचन</span></div><div class="lang-en"><p>The āśuga — the swift-goer, the arrow — finds Mārīca, who dies crying &#x27;Hā Sīte! Hā Lakṣmaṇa!&#x27; in Rāma&#x27;s voice, the false cry that draws Lakṣmaṇa away. The torment is brief; the consequence is not. The poets compressed a whole kāṇḍa into these compounds; unfolding them is itself a form of study.</p></div></div>
+
+<div class="pagenav"><a href="#verse-nama-ramayana-43"><div class="lbl"><span class="bl-en lang-en">← Previous</span><span class="bl-mr lang-mr">← मागील</span></div><div><span class="bl-en lang-en">Verse 43</span><span class="bl-mr lang-mr">श्लोक 43</span></div></a><a class="next" href="#verse-nama-ramayana-45"><div class="lbl"><span class="bl-en lang-en">Next →</span><span class="bl-mr lang-mr">पुढील →</span></div><div><span class="bl-en lang-en">Verse 45</span><span class="bl-mr lang-mr">श्लोक 45</span></div></a></div>
+</section>
+<section class="view" id="verse-nama-ramayana-45" data-title="Verse 45 — Nama Ramayana">
+<div class="topbar">
+  <a class="crumb" href="../index.html"><span class="bl-en lang-en">Library</span><span class="bl-mr lang-mr">ग्रंथालय</span></a><span>&rsaquo;</span>
+  <a class="crumb" href="#stotra-nama-ramayana-aranya-kanda"><span class="bl-en lang-en">Nama Ramayana</span><span class="bl-mr lang-mr">नामरामायणम्</span></a><span>&rsaquo;</span>
+  <span class="here"><span class="bl-en lang-en">Verse 45</span><span class="bl-mr lang-mr">श्लोक 45</span></span>
+</div>
+<h1><span class="bl-en lang-en">Verse 45</span><span class="bl-mr lang-mr">श्लोक 45</span> <span class="meta">of 16</span></h1>
+<div class="verse-block">
+  <div class="deva verse-deva">विनष्टसीतान्वेषक राम ।</div>
+  <div class="verse-iast">vinaṣṭasītānveṣaka rāma |</div>
+  <div class="verse-vigraha"><div class="lbl"><span class="bl-en lang-en">सन्धिविग्रह · sandhi-vigraha (word by word)</span><span class="bl-mr lang-mr">सन्धिविग्रह · संधी सोडवून शब्दशः</span></div><div class="deva">विनष्ट । सीता । अन्वेषक । राम ॥</div><div class="vig-iast">vinaṣṭa | sītā | anveṣaka | rāma ||</div></div>
+  <div class="verse-vigraha"><div class="lbl"><span class="bl-en lang-en">अन्वय · anvaya (prose order)</span><span class="bl-mr lang-mr">अन्वय · गद्य क्रम</span></div><div class="deva">विनष्ट सीता अन्वेषक राम ।</div><div class="vig-iast">vinaṣṭa sītā anveṣaka rāma ।</div></div>
+  <div class="verse-trans"><div class="lang-en"><div class="trans-label">English</div><p>O Rāma, the seeker of the lost Sītā.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>हे रामा, जो विनष्ट सीतेचा अन्वेषक आहे.</p></div></div>
+</div>
+
+<h2><span class="bl-en lang-en">Word by word</span><span class="bl-mr lang-mr">शब्दार्थ</span></h2>
+
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">विनष्ट</span>
+    <span class="word-iast">vinaṣṭa</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">past pass. participle</span><span class="bl-mr lang-mr">भूतकालवाचक कर्मणि कृदंत</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: विनष्टसीतान्वेषक (vinaṣṭa + sītā + anveṣaka)</span><span class="bl-mr lang-mr">या श्लोकात: विनष्टसीतान्वेषक (vinaṣṭa + sītā + anveṣaka)</span></div>
+  <p class="word-meaning lang-en">lost, perished</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>नष्ट झालेला</p>
+  <div class="word-usage">
+    <div class="deva">विनष्टं धनम्।</div>
+    <div class="usage-iast">vinaṣṭaṃ dhanam.</div>
+    <div class="usage-meaning lang-en">The lost wealth.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>नष्ट झालेले धन.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">अन्वेषक</span>
+    <span class="word-iast">anveṣaka</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">m. noun, compound member (anu + √iṣ)</span><span class="bl-mr lang-mr">पुल्लिंगी नाम, समास घटक (anu + √iṣ)</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: अन्वेषक</span><span class="bl-mr lang-mr">या श्लोकात: अन्वेषक</span></div>
+  <p class="word-meaning lang-en">seeker, searcher</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>शोधक</p>
+  <div class="word-usage">
+    <div class="deva">हनुमान् सीतायाः अन्वेषकः।</div>
+    <div class="usage-iast">hanumān sītāyāḥ anveṣakaḥ.</div>
+    <div class="usage-meaning lang-en">Hanumān is Sītā’s seeker.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>हनुमान सीतेचा शोधक आहे.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">राम</span>
+    <span class="word-iast">rāma</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">m. proper noun</span><span class="bl-mr lang-mr">पुल्लिंगी विशेषनाम</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: राम</span><span class="bl-mr lang-mr">या श्लोकात: राम</span></div>
+  <p class="word-meaning lang-en">Rāma, prince of Ayodhyā (the refrain-name of every verse)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>राम</p>
+  <div class="word-usage">
+    <div class="deva">रामो धर्मविग्रहवान्।</div>
+    <div class="usage-iast">rāmo dharmavigrahavān.</div>
+    <div class="usage-meaning lang-en">Rāma is the embodiment of dharma.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>राम धर्माचे मूर्तिमंत रूप आहे.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">विनष्ट</span>
+    <span class="word-iast">vinaṣṭa</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">adj. (past participle of vi + √naś), compound member</span><span class="bl-mr lang-mr">विशेषण (भूतकाळ कृदंत vi चे + √naś), समास घटक</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: विनष्ट</span><span class="bl-mr lang-mr">या श्लोकात: विनष्ट</span></div>
+  <p class="word-meaning lang-en">destroyed, perished, ruined</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>नष्ट</p>
+  <div class="word-usage">
+    <div class="deva">राक्षसाः रामेण विनष्टाः।</div>
+    <div class="usage-iast">rākṣasāḥ rāmeṇa vinaṣṭāḥ.</div>
+    <div class="usage-meaning lang-en">The demons were destroyed by Rāma.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>राक्षस रामाकडून नष्ट झाले.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">सीता</span>
+    <span class="word-iast">sītā</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">f. proper noun</span><span class="bl-mr lang-mr">स्त्रीलिंगी विशेषनाम</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: सीता</span><span class="bl-mr lang-mr">या श्लोकात: सीता</span></div>
+  <p class="word-meaning lang-en">Sītā, Rāma’s wife</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>सीता</p>
+  <div class="word-usage">
+    <div class="deva">सीता रामस्य पत्नी।</div>
+    <div class="usage-iast">sītā rāmasya patnī.</div>
+    <div class="usage-meaning lang-en">Sītā is Rāma’s wife.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>सीता रामाची पत्नी आहे.</div>
+  </div>
+  
+</article>
+
+<h2><span class="bl-en lang-en">Spiritual meaning</span><span class="bl-mr lang-mr">आध्यात्मिक अर्थ</span></h2>
+<div class="lang-en"><div class="trans-label">English</div><p>vinaṣṭa (lost, perished) + sītā (Sītā) + anveṣaka (seeker, searching): Rāma returns to the empty hut and becomes the seeker — questioning trees, rivers, deer: &#x27;Have you seen Sītā?&#x27; The Lord of the universe wanders weeping, and the forest weeps with Him. God Himself has wept in separation. Your grief, too, is therefore not undivine.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>विनष्ट (नष्ट झालेला) + सीता (सीता) + अन्वेषक (शोधणारा): राम रिकाम्या कुटीत परततो आणि शोधक बनतो — झाडांना, नद्यांना, हरिणांना विचारतो : &#x27;सीतेला पाहिलेत का?&#x27; विश्वाचा स्वामी रडत भटकतो, आणि वन त्याच्यासोबत रडते. देवाने स्वतः वियोगात रडले आहे. म्हणून तुमचे दुःखही अदैवी नाही.</p></div>
+
+<h2><span class="bl-en lang-en">Commentaries</span><span class="bl-mr lang-mr">टीका</span></h2>
+<div class="commentary"><div class="src"><span class="bl-en lang-en">Devotional (bhakti) reading</span><span class="bl-mr lang-mr">भक्तिपर (भक्ती) वाचन</span></div><div class="lang-en"><p>God Himself has wept in separation. Your grief, too, is therefore not undivine. Carry one epithet through the day like a lamp; when the mind darkens, its light returns.</p></div></div><div class="commentary"><div class="src"><span class="bl-en lang-en">Narrative (Rāmāyaṇa context) reading</span><span class="bl-mr lang-mr">कथात्मक (रामायण-संदर्भ) वाचन</span></div><div class="lang-en"><p>Rāma returns to the empty hut and becomes the seeker — questioning trees, rivers, deer: &#x27;Have you seen Sītā?&#x27; The Lord of the universe wanders weeping, and the forest weeps with Him. Read the corresponding passage in Vālmīki when you can — the name is the doorway, the epic is the hall beyond.</p></div></div>
+
+<div class="pagenav"><a href="#verse-nama-ramayana-44"><div class="lbl"><span class="bl-en lang-en">← Previous</span><span class="bl-mr lang-mr">← मागील</span></div><div><span class="bl-en lang-en">Verse 44</span><span class="bl-mr lang-mr">श्लोक 44</span></div></a><a class="next" href="#verse-nama-ramayana-46"><div class="lbl"><span class="bl-en lang-en">Next →</span><span class="bl-mr lang-mr">पुढील →</span></div><div><span class="bl-en lang-en">Verse 46</span><span class="bl-mr lang-mr">श्लोक 46</span></div></a></div>
+</section>
+<section class="view" id="verse-nama-ramayana-46" data-title="Verse 46 — Nama Ramayana">
+<div class="topbar">
+  <a class="crumb" href="../index.html"><span class="bl-en lang-en">Library</span><span class="bl-mr lang-mr">ग्रंथालय</span></a><span>&rsaquo;</span>
+  <a class="crumb" href="#stotra-nama-ramayana-aranya-kanda"><span class="bl-en lang-en">Nama Ramayana</span><span class="bl-mr lang-mr">नामरामायणम्</span></a><span>&rsaquo;</span>
+  <span class="here"><span class="bl-en lang-en">Verse 46</span><span class="bl-mr lang-mr">श्लोक 46</span></span>
+</div>
+<h1><span class="bl-en lang-en">Verse 46</span><span class="bl-mr lang-mr">श्लोक 46</span> <span class="meta">of 16</span></h1>
+<div class="verse-block">
+  <div class="deva verse-deva">गृध्राधिपगतिदायक राम ।</div>
+  <div class="verse-iast">gṛdhrādhipagatidāyaka rāma |</div>
+  <div class="verse-vigraha"><div class="lbl"><span class="bl-en lang-en">सन्धिविग्रह · sandhi-vigraha (word by word)</span><span class="bl-mr lang-mr">सन्धिविग्रह · संधी सोडवून शब्दशः</span></div><div class="deva">गृध्र । अधिप । गति । दायक । राम ॥</div><div class="vig-iast">gṛdhra | adhipa | gati | dāyaka | rāma ||</div></div>
+  <div class="verse-vigraha"><div class="lbl"><span class="bl-en lang-en">अन्वय · anvaya (prose order)</span><span class="bl-mr lang-mr">अन्वय · गद्य क्रम</span></div><div class="deva">गृध्र अधिप गति दायक राम ।</div><div class="vig-iast">gṛdhra adhipa gati dāyaka rāma ।</div></div>
+  <div class="verse-trans"><div class="lang-en"><div class="trans-label">English</div><p>O Rāma, who granted the vulture-king his (final) goal.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>हे रामा, ज्याने गृध्राधिपतीला (जटायूला) गती दिली.</p></div></div>
+</div>
+
+<h2><span class="bl-en lang-en">Word by word</span><span class="bl-mr lang-mr">शब्दार्थ</span></h2>
+
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">गति</span>
+    <span class="word-iast">gati</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">f. noun</span><span class="bl-mr lang-mr">स्त्रीलिंगी नाम</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: गृध्राधिपगतिदायक (gṛdhra + adhipa + gati + dāyaka)</span><span class="bl-mr lang-mr">या श्लोकात: गृध्राधिपगतिदायक (gṛdhra + adhipa + gati + dāyaka)</span></div>
+  <p class="word-meaning lang-en">going, course; goal</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>गती</p>
+  <div class="word-usage">
+    <div class="deva">सद्गतिं लभ।</div>
+    <div class="usage-iast">sadgatiṃ labha.</div>
+    <div class="usage-meaning lang-en">Attain a good goal.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>सद्गती मिळव.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">अधिप</span>
+    <span class="word-iast">adhipa</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">m. noun, compound member (adhi + √pā)</span><span class="bl-mr lang-mr">पुल्लिंगी नाम, समास घटक (adhi + √pā)</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: अधिप</span><span class="bl-mr lang-mr">या श्लोकात: अधिप</span></div>
+  <p class="word-meaning lang-en">overlord, ruler, master</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>अधिपती</p>
+  <div class="word-usage">
+    <div class="deva">रामः अयोध्यायाः अधिपः।</div>
+    <div class="usage-iast">rāmaḥ ayodhyāyāḥ adhipaḥ.</div>
+    <div class="usage-meaning lang-en">Rāma is the overlord of Ayodhyā.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>राम अयोध्येचा अधिपती आहे.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">गति</span>
+    <span class="word-iast">gati</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">f. noun, compound member (√gam)</span><span class="bl-mr lang-mr">स्त्रीलिंगी नाम, समास घटक (√gam)</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: गति</span><span class="bl-mr lang-mr">या श्लोकात: गति</span></div>
+  <p class="word-meaning lang-en">going; course, fate; refuge</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>गती</p>
+  <div class="word-usage">
+    <div class="deva">रामः शरणागतानां गतिः।</div>
+    <div class="usage-iast">rāmaḥ śaraṇāgatānāṁ gatiḥ.</div>
+    <div class="usage-meaning lang-en">Rāma is the refuge of the surrendered.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>राम शरणागतांची गती आहे.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">गृध्र</span>
+    <span class="word-iast">gṛdhra</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">m. noun, compound member</span><span class="bl-mr lang-mr">पुल्लिंगी नाम, समास घटक</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: गृध्र</span><span class="bl-mr lang-mr">या श्लोकात: गृध्र</span></div>
+  <p class="word-meaning lang-en">vulture (Jaṭāyu)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>गिधाड</p>
+  <div class="word-usage">
+    <div class="deva">गृध्रः जटायुः सीतार्थं युयुधे।</div>
+    <div class="usage-iast">gṛdhraḥ jaṭāyuḥ sītārthaṁ yuyudhe.</div>
+    <div class="usage-meaning lang-en">The vulture Jaṭāyu fought for Sītā.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>गिधाड जटायू सीतेसाठी लढला.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">दायक</span>
+    <span class="word-iast">dāyaka</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">m. noun, compound member (√dā)</span><span class="bl-mr lang-mr">पुल्लिंगी नाम, समास घटक (√dā)</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: दायक</span><span class="bl-mr lang-mr">या श्लोकात: दायक</span></div>
+  <p class="word-meaning lang-en">giver, bestower</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>दाता</p>
+  <div class="word-usage">
+    <div class="deva">रामः अभीष्टानां दायकः।</div>
+    <div class="usage-iast">rāmaḥ abhīṣṭānāṁ dāyakaḥ.</div>
+    <div class="usage-meaning lang-en">Rāma is the giver of wishes.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>राम इच्छितांचा दाता आहे.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">राम</span>
+    <span class="word-iast">rāma</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">m. proper noun</span><span class="bl-mr lang-mr">पुल्लिंगी विशेषनाम</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: राम</span><span class="bl-mr lang-mr">या श्लोकात: राम</span></div>
+  <p class="word-meaning lang-en">Rāma, prince of Ayodhyā (the refrain-name of every verse)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>राम</p>
+  <div class="word-usage">
+    <div class="deva">रामो धर्मविग्रहवान्।</div>
+    <div class="usage-iast">rāmo dharmavigrahavān.</div>
+    <div class="usage-meaning lang-en">Rāma is the embodiment of dharma.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>राम धर्माचे मूर्तिमंत रूप आहे.</div>
+  </div>
+  
+</article>
+
+<h2><span class="bl-en lang-en">Spiritual meaning</span><span class="bl-mr lang-mr">आध्यात्मिक अर्थ</span></h2>
+<div class="lang-en"><div class="trans-label">English</div><p>gṛdhra (vulture) + adhipa (lord, chief) + gati (going, course; goal) + dāyaka (giver, bestower): The dying Jaṭāyu, his wings severed by Rāvaṇa, tells Rāma which way Sītā was taken — then Rāma performs his funeral rites Himself and grants him the highest gati. A bird attains what yogīs seek. Devotion outranks birth. The vulture who served attains what the learned merely discuss.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>गृध्र (गिधाड) + अधिप (अधिपती) + गति (गती) + दायक (देणारा): मरणासन्न जटायू, रावणाने ज्याचे पंख छाटले, रामाला सीता कोणत्या दिशेने नेली ते सांगतो — मग राम स्वतः त्याचे अंत्यसंस्कार करतो आणि त्याला सर्वोच्च गती देतो. एक पक्षी त्या पदाला पोहोचतो जे योगी शोधतात. भक्ती जन्मापेक्षा श्रेष्ठ आहे. सेवा करणारा गिधाड त्या पदाला पोहोचतो ज्याची विद्वान केवळ चर्चा करतात.</p></div>
+
+<h2><span class="bl-en lang-en">Commentaries</span><span class="bl-mr lang-mr">टीका</span></h2>
+<div class="commentary"><div class="src"><span class="bl-en lang-en">Devotional (bhakti) reading</span><span class="bl-mr lang-mr">भक्तिपर (भक्ती) वाचन</span></div><div class="lang-en"><p>Devotion outranks birth. The vulture who served attains what the learned merely discuss. Take this name into today&#x27;s japa: repeat the epithet slowly, and let its meaning settle before the next verse.</p></div></div><div class="commentary"><div class="src"><span class="bl-en lang-en">Narrative (Rāmāyaṇa context) reading</span><span class="bl-mr lang-mr">कथात्मक (रामायण-संदर्भ) वाचन</span></div><div class="lang-en"><p>The dying Jaṭāyu, his wings severed by Rāvaṇa, tells Rāma which way Sītā was taken — then Rāma performs his funeral rites Himself and grants him the highest gati. A bird attains what yogīs seek. This is how the Rāmāyaṇa remembers it — hold the episode beside the epithet, and the name will never be empty.</p></div></div>
+
+<div class="pagenav"><a href="#verse-nama-ramayana-45"><div class="lbl"><span class="bl-en lang-en">← Previous</span><span class="bl-mr lang-mr">← मागील</span></div><div><span class="bl-en lang-en">Verse 45</span><span class="bl-mr lang-mr">श्लोक 45</span></div></a><a class="next" href="#verse-nama-ramayana-47"><div class="lbl"><span class="bl-en lang-en">Next →</span><span class="bl-mr lang-mr">पुढील →</span></div><div><span class="bl-en lang-en">Verse 47</span><span class="bl-mr lang-mr">श्लोक 47</span></div></a></div>
+</section>
+<section class="view" id="verse-nama-ramayana-47" data-title="Verse 47 — Nama Ramayana">
+<div class="topbar">
+  <a class="crumb" href="../index.html"><span class="bl-en lang-en">Library</span><span class="bl-mr lang-mr">ग्रंथालय</span></a><span>&rsaquo;</span>
+  <a class="crumb" href="#stotra-nama-ramayana-aranya-kanda"><span class="bl-en lang-en">Nama Ramayana</span><span class="bl-mr lang-mr">नामरामायणम्</span></a><span>&rsaquo;</span>
+  <span class="here"><span class="bl-en lang-en">Verse 47</span><span class="bl-mr lang-mr">श्लोक 47</span></span>
+</div>
+<h1><span class="bl-en lang-en">Verse 47</span><span class="bl-mr lang-mr">श्लोक 47</span> <span class="meta">of 16</span></h1>
+<div class="verse-block">
+  <div class="deva verse-deva">शबरीदत्तफलाशन राम ।</div>
+  <div class="verse-iast">śabarīdattaphalāśana rāma |</div>
+  <div class="verse-vigraha"><div class="lbl"><span class="bl-en lang-en">सन्धिविग्रह · sandhi-vigraha (word by word)</span><span class="bl-mr lang-mr">सन्धिविग्रह · संधी सोडवून शब्दशः</span></div><div class="deva">शबरी । दत्त । फल । अशन । राम ॥</div><div class="vig-iast">śabarī | datta | phala | aśana | rāma ||</div></div>
+  <div class="verse-vigraha"><div class="lbl"><span class="bl-en lang-en">अन्वय · anvaya (prose order)</span><span class="bl-mr lang-mr">अन्वय · गद्य क्रम</span></div><div class="deva">शबरी दत्त फल अशन राम ।</div><div class="vig-iast">śabarī datta phala aśana rāma ।</div></div>
+  <div class="verse-trans"><div class="lang-en"><div class="trans-label">English</div><p>O Rāma, who ate the fruits given by Śabarī.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>हे रामा, ज्याने शबरीने दिलेली फळे खाल्ली.</p></div></div>
+</div>
+
+<h2><span class="bl-en lang-en">Word by word</span><span class="bl-mr lang-mr">शब्दार्थ</span></h2>
+
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">शबरी</span>
+    <span class="word-iast">śabarī</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">f. proper noun</span><span class="bl-mr lang-mr">स्त्रीलिंगी विशेषनाम</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: शबरीदत्तफलाशन (śabarī + datta + phala + aśana)</span><span class="bl-mr lang-mr">या श्लोकात: शबरीदत्तफलाशन (śabarī + datta + phala + aśana)</span></div>
+  <p class="word-meaning lang-en">Śabarī</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>शबरी</p>
+  <div class="word-usage">
+    <div class="deva">शबरी रामभक्ता।</div>
+    <div class="usage-iast">śabarī rāmabhaktā.</div>
+    <div class="usage-meaning lang-en">Śabarī is Rāma&#x27;s devotee.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>शबरी रामभक्त आहे.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">अशन</span>
+    <span class="word-iast">aśana</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">n. noun, compound member</span><span class="bl-mr lang-mr">नपुंसकलिंगी नाम, समास घटक</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: अशन</span><span class="bl-mr lang-mr">या श्लोकात: अशन</span></div>
+  <p class="word-meaning lang-en">food, eating</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>अन्न</p>
+  <div class="word-usage">
+    <div class="deva">अशनं प्राणिनां जीवनम्।</div>
+    <div class="usage-iast">aśanaṁ prāṇināṁ jīvanam.</div>
+    <div class="usage-meaning lang-en">Food is the life of creatures.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>अन्न हे प्राण्यांचे जीवन आहे.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">दत्त</span>
+    <span class="word-iast">datta</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">adj. (past participle of √dā), compound member</span><span class="bl-mr lang-mr">विशेषण (भूतकाळ कृदंत √dā चे), समास घटक</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: दत्त</span><span class="bl-mr lang-mr">या श्लोकात: दत्त</span></div>
+  <p class="word-meaning lang-en">given, granted</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>दिलेला</p>
+  <div class="word-usage">
+    <div class="deva">वरः रामेण दत्तः।</div>
+    <div class="usage-iast">varaḥ rāmeṇa dattaḥ.</div>
+    <div class="usage-meaning lang-en">The boon was granted by Rāma.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>वर रामाने दिला.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">राम</span>
+    <span class="word-iast">rāma</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">m. proper noun</span><span class="bl-mr lang-mr">पुल्लिंगी विशेषनाम</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: राम</span><span class="bl-mr lang-mr">या श्लोकात: राम</span></div>
+  <p class="word-meaning lang-en">Rāma, prince of Ayodhyā (the refrain-name of every verse)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>राम</p>
+  <div class="word-usage">
+    <div class="deva">रामो धर्मविग्रहवान्।</div>
+    <div class="usage-iast">rāmo dharmavigrahavān.</div>
+    <div class="usage-meaning lang-en">Rāma is the embodiment of dharma.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>राम धर्माचे मूर्तिमंत रूप आहे.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">शबरी</span>
+    <span class="word-iast">śabarī</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">f. proper noun</span><span class="bl-mr lang-mr">स्त्रीलिंगी विशेषनाम</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: शबरी</span><span class="bl-mr lang-mr">या श्लोकात: शबरी</span></div>
+  <p class="word-meaning lang-en">Śabarī, the devotee (who served Rāma)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>शबरी</p>
+  <div class="word-usage">
+    <div class="deva">शबरी रामं भक्त्या असेवत।</div>
+    <div class="usage-iast">śabarī rāmaṁ bhaktyā asevata.</div>
+    <div class="usage-meaning lang-en">Śabarī served Rāma with devotion.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>शबरीने भक्तीने रामाची सेवा केली.</div>
+  </div>
+  
+</article>
+
+<h2><span class="bl-en lang-en">Spiritual meaning</span><span class="bl-mr lang-mr">आध्यात्मिक अर्थ</span></h2>
+<div class="lang-en"><div class="trans-label">English</div><p>śabarī (Śabarī) + datta (given) + phala (fruit) + aśana (eating, food): The aged Śabarī, disciple of Matanga, has waited a lifetime with fruits gathered daily; Rāma eats them with delight and grants her liberation. Taste, offered in love, becomes prasāda. God is not embarrassed by humble offerings. The tasted ber-fruit of a forest woman outshines royal feasts.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>शबरी (शबरी) + दत्त (दिलेला) + फल (फळ) + अशन (भोजन): मतंगांची शिष्या वृद्ध शबरी रोज गोळा केलेली फळे घेऊन आयुष्यभर वाट पाहत होती; राम ती आनंदाने खातो आणि तिला मोक्ष देतो. प्रेमाने अर्पण केलेली चव प्रसाद बनते. देवाला सामान्य अर्पणाची लाज वाटत नाही. वनस्त्रीचे चाखलेले बोर राजेशाही मेजवानीपेक्षा श्रेष्ठ ठरते.</p></div>
+
+<h2><span class="bl-en lang-en">Commentaries</span><span class="bl-mr lang-mr">टीका</span></h2>
+<div class="commentary"><div class="src"><span class="bl-en lang-en">Devotional (bhakti) reading</span><span class="bl-mr lang-mr">भक्तिपर (भक्ती) वाचन</span></div><div class="lang-en"><p>God is not embarrassed by humble offerings. The tasted ber-fruit of a forest woman outshines royal feasts. Sing it as the tradition sings it — each name ending in &#x27;राम&#x27;, the refrain gathering every name into one cry of victory.</p></div></div><div class="commentary"><div class="src"><span class="bl-en lang-en">Narrative (Rāmāyaṇa context) reading</span><span class="bl-mr lang-mr">कथात्मक (रामायण-संदर्भ) वाचन</span></div><div class="lang-en"><p>The aged Śabarī, disciple of Matanga, has waited a lifetime with fruits gathered daily; Rāma eats them with delight and grants her liberation. Taste, offered in love, becomes prasāda. The poets compressed a whole kāṇḍa into these compounds; unfolding them is itself a form of study.</p></div></div>
+
+<div class="pagenav"><a href="#verse-nama-ramayana-46"><div class="lbl"><span class="bl-en lang-en">← Previous</span><span class="bl-mr lang-mr">← मागील</span></div><div><span class="bl-en lang-en">Verse 46</span><span class="bl-mr lang-mr">श्लोक 46</span></div></a><a class="next" href="#verse-nama-ramayana-48"><div class="lbl"><span class="bl-en lang-en">Next →</span><span class="bl-mr lang-mr">पुढील →</span></div><div><span class="bl-en lang-en">Verse 48</span><span class="bl-mr lang-mr">श्लोक 48</span></div></a></div>
+</section>
+<section class="view" id="verse-nama-ramayana-48" data-title="Verse 48 — Nama Ramayana">
+<div class="topbar">
+  <a class="crumb" href="../index.html"><span class="bl-en lang-en">Library</span><span class="bl-mr lang-mr">ग्रंथालय</span></a><span>&rsaquo;</span>
+  <a class="crumb" href="#stotra-nama-ramayana-aranya-kanda"><span class="bl-en lang-en">Nama Ramayana</span><span class="bl-mr lang-mr">नामरामायणम्</span></a><span>&rsaquo;</span>
+  <span class="here"><span class="bl-en lang-en">Verse 48</span><span class="bl-mr lang-mr">श्लोक 48</span></span>
+</div>
+<h1><span class="bl-en lang-en">Verse 48</span><span class="bl-mr lang-mr">श्लोक 48</span> <span class="meta">of 16</span></h1>
+<div class="verse-block">
+  <div class="deva verse-deva">कबन्धबाहुच्छेदन राम ।</div>
+  <div class="verse-iast">kabandhabāhucchedana rāma |</div>
+  <div class="verse-vigraha"><div class="lbl"><span class="bl-en lang-en">सन्धिविग्रह · sandhi-vigraha (word by word)</span><span class="bl-mr lang-mr">सन्धिविग्रह · संधी सोडवून शब्दशः</span></div><div class="deva">कबन्ध । बाहु । छेदन । राम ॥</div><div class="vig-iast">kabandha | bāhu | chedana | rāma ||</div></div>
+  <div class="verse-vigraha"><div class="lbl"><span class="bl-en lang-en">अन्वय · anvaya (prose order)</span><span class="bl-mr lang-mr">अन्वय · गद्य क्रम</span></div><div class="deva">कबन्ध बाहु छेदन राम ।</div><div class="vig-iast">kabandha bāhu chedana rāma ।</div></div>
+  <div class="verse-trans"><div class="lang-en"><div class="trans-label">English</div><p>O Rāma, the severer of Kabandha&#x27;s arms.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>हे रामा, जो कबंधाच्या बाहूंचा छेदक आहे.</p></div></div>
+</div>
+
+<h2><span class="bl-en lang-en">Word by word</span><span class="bl-mr lang-mr">शब्दार्थ</span></h2>
+
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">कबन्ध</span>
+    <span class="word-iast">kabandha</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">m. proper noun</span><span class="bl-mr lang-mr">पुल्लिंगी विशेषनाम</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: कबन्धबाहुच्छेदन (kabandha + bāhu + chedana)</span><span class="bl-mr lang-mr">या श्लोकात: कबन्धबाहुच्छेदन (kabandha + bāhu + chedana)</span></div>
+  <p class="word-meaning lang-en">Kabandha</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>कबंध</p>
+  <div class="word-usage">
+    <div class="deva">कबन्धो राक्षसः।</div>
+    <div class="usage-iast">kabandho rākṣasaḥ.</div>
+    <div class="usage-meaning lang-en">Kabandha was a demon.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>कबंध राक्षस होता.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">कबन्ध</span>
+    <span class="word-iast">kabandha</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">m. proper noun</span><span class="bl-mr lang-mr">पुल्लिंगी विशेषनाम</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: कबन्ध</span><span class="bl-mr lang-mr">या श्लोकात: कबन्ध</span></div>
+  <p class="word-meaning lang-en">Kabandha, the headless demon (liberated by Rāma)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>कबंध राक्षस</p>
+  <div class="word-usage">
+    <div class="deva">कबन्धः रामेण मोक्षितः।</div>
+    <div class="usage-iast">kabandhaḥ rāmeṇa mokṣitaḥ.</div>
+    <div class="usage-meaning lang-en">Kabandha was liberated by Rāma.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>कबंध रामाकडून मुक्त झाला.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">छेदन</span>
+    <span class="word-iast">chedana</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">n. noun, compound member</span><span class="bl-mr lang-mr">नपुंसकलिंगी नाम, समास घटक</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: छेदन</span><span class="bl-mr lang-mr">या श्लोकात: छेदन</span></div>
+  <p class="word-meaning lang-en">cutting, severing</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>छेदन</p>
+  <div class="word-usage">
+    <div class="deva">बाणस्य छेदनं कार्यम्।</div>
+    <div class="usage-iast">bāṇasya chedanaṁ kāryam.</div>
+    <div class="usage-meaning lang-en">The cutting of the arrow must be done.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>बाणाचे छेदन करावे.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">राम</span>
+    <span class="word-iast">rāma</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">m. proper noun</span><span class="bl-mr lang-mr">पुल्लिंगी विशेषनाम</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: राम</span><span class="bl-mr lang-mr">या श्लोकात: राम</span></div>
+  <p class="word-meaning lang-en">Rāma, prince of Ayodhyā (the refrain-name of every verse)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>राम</p>
+  <div class="word-usage">
+    <div class="deva">रामो धर्मविग्रहवान्।</div>
+    <div class="usage-iast">rāmo dharmavigrahavān.</div>
+    <div class="usage-meaning lang-en">Rāma is the embodiment of dharma.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>राम धर्माचे मूर्तिमंत रूप आहे.</div>
+  </div>
+  
+</article>
+
+<h2><span class="bl-en lang-en">Spiritual meaning</span><span class="bl-mr lang-mr">आध्यात्मिक अर्थ</span></h2>
+<div class="lang-en"><div class="trans-label">English</div><p>kabandha (Kabandha) + bāhu (arm) + chedana (cutting): The headless Kabandha sweeps the brothers into his embrace; they sever his mile-long arms, burn his body, and free the gandharva Danu inside — who directs them to Sugrīva. Every monster slain becomes a guide. What you overcome instructs you. The severed arms of the past point the way forward.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>कबन्ध (कबंध) + बाहु (बाहू) + छेदन (छेदन): शिरहीन कबंध भावांना आपल्या मिठीत ओढतो; ते त्याचे योजनभर लांब बाहू छाटतात, देह जाळतात, आणि आतला गंधर्व दनु मुक्त होतो — जो त्यांना सुग्रीवाकडे पाठवतो. वधलेला प्रत्येक राक्षस मार्गदर्शक बनतो. तुम्ही जे जिंकता ते तुम्हाला शिकवते. भूतकाळाचे छाटलेले बाहू पुढचा मार्ग दाखवतात.</p></div>
+
+<h2><span class="bl-en lang-en">Commentaries</span><span class="bl-mr lang-mr">टीका</span></h2>
+<div class="commentary"><div class="src"><span class="bl-en lang-en">Devotional (bhakti) reading</span><span class="bl-mr lang-mr">भक्तिपर (भक्ती) वाचन</span></div><div class="lang-en"><p>What you overcome instructs you. The severed arms of the past point the way forward. Carry one epithet through the day like a lamp; when the mind darkens, its light returns.</p></div></div><div class="commentary"><div class="src"><span class="bl-en lang-en">Narrative (Rāmāyaṇa context) reading</span><span class="bl-mr lang-mr">कथात्मक (रामायण-संदर्भ) वाचन</span></div><div class="lang-en"><p>The headless Kabandha sweeps the brothers into his embrace; they sever his mile-long arms, burn his body, and free the gandharva Danu inside — who directs them to Sugrīva. Every monster slain becomes a guide. Read the corresponding passage in Vālmīki when you can — the name is the doorway, the epic is the hall beyond.</p></div></div>
+
+<div class="pagenav"><a href="#verse-nama-ramayana-47"><div class="lbl"><span class="bl-en lang-en">← Previous</span><span class="bl-mr lang-mr">← मागील</span></div><div><span class="bl-en lang-en">Verse 47</span><span class="bl-mr lang-mr">श्लोक 47</span></div></a><a class="next" href="#verse-nama-ramayana-107"><div class="lbl"><span class="bl-en lang-en">Next →</span><span class="bl-mr lang-mr">पुढील →</span></div><div><span class="bl-en lang-en">Verse 107</span><span class="bl-mr lang-mr">श्लोक 107</span></div></a></div>
+</section>
+<section class="view" id="verse-nama-ramayana-107" data-title="Verse 107 — Nama Ramayana">
+<div class="topbar">
+  <a class="crumb" href="../index.html"><span class="bl-en lang-en">Library</span><span class="bl-mr lang-mr">ग्रंथालय</span></a><span>&rsaquo;</span>
+  <a class="crumb" href="#stotra-nama-ramayana-aranya-kanda"><span class="bl-en lang-en">Nama Ramayana</span><span class="bl-mr lang-mr">नामरामायणम्</span></a><span>&rsaquo;</span>
+  <span class="here"><span class="bl-en lang-en">Verse 107</span><span class="bl-mr lang-mr">श्लोक 107</span></span>
+</div>
+<h1><span class="bl-en lang-en">Verse 107</span><span class="bl-mr lang-mr">श्लोक 107</span> <span class="meta">of 16</span></h1>
+<div class="verse-block">
+  <div class="deva verse-deva">राम राम जय राजा राम ।</div>
+  <div class="verse-iast">rāma rāma jaya rājā rāma |</div>
+  <div class="verse-vigraha"><div class="lbl"><span class="bl-en lang-en">सन्धिविग्रह · sandhi-vigraha (word by word)</span><span class="bl-mr lang-mr">सन्धिविग्रह · संधी सोडवून शब्दशः</span></div><div class="deva">राम । राम । जय । राजा । राम ॥</div><div class="vig-iast">rāma | rāma | jaya | rājā | rāma ||</div></div>
+  <div class="verse-vigraha"><div class="lbl"><span class="bl-en lang-en">अन्वय · anvaya (prose order)</span><span class="bl-mr lang-mr">अन्वय · गद्य क्रम</span></div><div class="deva">राम राम जय राजा राम ।</div><div class="vig-iast">rāma rāma jaya rājā rāma ।</div></div>
+  <div class="verse-trans"><div class="lang-en"><div class="trans-label">English</div><p>Victory to Rāma, victory to King Rāma!</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>रामाचा जय, राजा रामाचा जय!</p></div></div>
+</div>
+
+<h2><span class="bl-en lang-en">Word by word</span><span class="bl-mr lang-mr">शब्दार्थ</span></h2>
+
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">जय</span>
+    <span class="word-iast">jaya</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">m. noun</span><span class="bl-mr lang-mr">पुल्लिंगी नाम</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: जय</span><span class="bl-mr lang-mr">या श्लोकात: जय</span></div>
+  <p class="word-meaning lang-en">victory</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>जय</p>
+  <div class="word-usage">
+    <div class="deva">धर्मस्य जयः।</div>
+    <div class="usage-iast">dharmasya jayaḥ.</div>
+    <div class="usage-meaning lang-en">Victory to dharma.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>धर्माचा जय.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">राजन्</span>
+    <span class="word-iast">rājan</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">m. noun</span><span class="bl-mr lang-mr">पुल्लिंगी नाम</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: राजा</span><span class="bl-mr lang-mr">या श्लोकात: राजा</span></div>
+  <p class="word-meaning lang-en">king</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>राजा</p>
+  <div class="word-usage">
+    <div class="deva">राजा प्रजाः पालयति।</div>
+    <div class="usage-iast">rājā prajāḥ pālayati.</div>
+    <div class="usage-meaning lang-en">The king protects his subjects.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>राजा प्रजांचे पालन करतो.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">राम</span>
+    <span class="word-iast">rāma</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">m. proper noun</span><span class="bl-mr lang-mr">पुल्लिंगी विशेषनाम</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: राम</span><span class="bl-mr lang-mr">या श्लोकात: राम</span></div>
+  <p class="word-meaning lang-en">Rāma, prince of Ayodhyā (the refrain-name of every verse)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>राम</p>
+  <div class="word-usage">
+    <div class="deva">रामो धर्मविग्रहवान्।</div>
+    <div class="usage-iast">rāmo dharmavigrahavān.</div>
+    <div class="usage-meaning lang-en">Rāma is the embodiment of dharma.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>राम धर्माचे मूर्तिमंत रूप आहे.</div>
+  </div>
+  
+</article>
+
+<h2><span class="bl-en lang-en">Spiritual meaning</span><span class="bl-mr lang-mr">आध्यात्मिक अर्थ</span></h2>
+<div class="lang-en"><div class="trans-label">English</div><p>The congregational refrain: after every kāṇḍa the singers cry victory — Rāma Rāma jaya rājā Rāma. The king of the story becomes the king of the singers&#x27; hearts. Cry victory until you feel it. The refrain is not commentary on the story; it is the story&#x27;s fruit.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>सामूहिक ध्रुवपद : प्रत्येक कांडानंतर गायक जयजयकार करतात — राम राम जय राजा राम. कथेचा राजा गायकांच्या हृदयांचा राजा बनतो. जोपर्यंत वाटत नाही तोपर्यंत जयजयकार करा. ध्रुवपद कथेवरील भाष्य नव्हे; ते कथेचे फळ आहे.</p></div>
+
+<h2><span class="bl-en lang-en">Commentaries</span><span class="bl-mr lang-mr">टीका</span></h2>
+<div class="commentary"><div class="src"><span class="bl-en lang-en">Devotional (bhakti) reading</span><span class="bl-mr lang-mr">भक्तिपर (भक्ती) वाचन</span></div><div class="lang-en"><p>Cry victory until you feel it. The refrain is not commentary on the story; it is the story&#x27;s fruit. Sing it as the tradition sings it — each name ending in &#x27;राम&#x27;, the refrain gathering every name into one cry of victory.</p></div></div><div class="commentary"><div class="src"><span class="bl-en lang-en">Narrative (Rāmāyaṇa context) reading</span><span class="bl-mr lang-mr">कथात्मक (रामायण-संदर्भ) वाचन</span></div><div class="lang-en"><p>The congregational refrain: after every kāṇḍa the singers cry victory — Rāma Rāma jaya rājā Rāma. The king of the story becomes the king of the singers&#x27; hearts. The poets compressed a whole kāṇḍa into these compounds; unfolding them is itself a form of study.</p></div></div>
+
+<div class="pagenav"><a href="#verse-nama-ramayana-48"><div class="lbl"><span class="bl-en lang-en">← Previous</span><span class="bl-mr lang-mr">← मागील</span></div><div><span class="bl-en lang-en">Verse 48</span><span class="bl-mr lang-mr">श्लोक 48</span></div></a><a class="next" href="#verse-nama-ramayana-108"><div class="lbl"><span class="bl-en lang-en">Next →</span><span class="bl-mr lang-mr">पुढील →</span></div><div><span class="bl-en lang-en">Verse 108</span><span class="bl-mr lang-mr">श्लोक 108</span></div></a></div>
+</section>
+<section class="view" id="verse-nama-ramayana-108" data-title="Verse 108 — Nama Ramayana">
+<div class="topbar">
+  <a class="crumb" href="../index.html"><span class="bl-en lang-en">Library</span><span class="bl-mr lang-mr">ग्रंथालय</span></a><span>&rsaquo;</span>
+  <a class="crumb" href="#stotra-nama-ramayana-aranya-kanda"><span class="bl-en lang-en">Nama Ramayana</span><span class="bl-mr lang-mr">नामरामायणम्</span></a><span>&rsaquo;</span>
+  <span class="here"><span class="bl-en lang-en">Verse 108</span><span class="bl-mr lang-mr">श्लोक 108</span></span>
+</div>
+<h1><span class="bl-en lang-en">Verse 108</span><span class="bl-mr lang-mr">श्लोक 108</span> <span class="meta">of 16</span></h1>
+<div class="verse-block">
+  <div class="deva verse-deva">राम राम जय सीता राम ।</div>
+  <div class="verse-iast">rāma rāma jaya sītā rāma |</div>
+  <div class="verse-vigraha"><div class="lbl"><span class="bl-en lang-en">सन्धिविग्रह · sandhi-vigraha (word by word)</span><span class="bl-mr lang-mr">सन्धिविग्रह · संधी सोडवून शब्दशः</span></div><div class="deva">राम । राम । जय । सीता । राम ॥</div><div class="vig-iast">rāma | rāma | jaya | sītā | rāma ||</div></div>
+  <div class="verse-vigraha"><div class="lbl"><span class="bl-en lang-en">अन्वय · anvaya (prose order)</span><span class="bl-mr lang-mr">अन्वय · गद्य क्रम</span></div><div class="deva">राम राम जय सीता राम ।</div><div class="vig-iast">rāma rāma jaya sītā rāma ।</div></div>
+  <div class="verse-trans"><div class="lang-en"><div class="trans-label">English</div><p>Victory to Rāma, victory to Sītā-Rāma!</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>रामाचा जय, सीता-रामाचा जय!</p></div></div>
+</div>
+
+<h2><span class="bl-en lang-en">Word by word</span><span class="bl-mr lang-mr">शब्दार्थ</span></h2>
+
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">जय</span>
+    <span class="word-iast">jaya</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">m. noun</span><span class="bl-mr lang-mr">पुल्लिंगी नाम</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: जय</span><span class="bl-mr lang-mr">या श्लोकात: जय</span></div>
+  <p class="word-meaning lang-en">victory</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>जय</p>
+  <div class="word-usage">
+    <div class="deva">धर्मस्य जयः।</div>
+    <div class="usage-iast">dharmasya jayaḥ.</div>
+    <div class="usage-meaning lang-en">Victory to dharma.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>धर्माचा जय.</div>
+  </div>
+  <div class="word-xref"><span class="bl-en lang-en">Also appears in</span><span class="bl-mr lang-mr">येथेही आढळतो</span> <a href="nama-ramayana-uttara-kanda.html#verse-nama-ramayana-107"><span class="bl-en lang-en">Verse 107</span><span class="bl-mr lang-mr">श्लोक 107</span></a>; first explained there.</div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">राम</span>
+    <span class="word-iast">rāma</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">m. proper noun</span><span class="bl-mr lang-mr">पुल्लिंगी विशेषनाम</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: राम</span><span class="bl-mr lang-mr">या श्लोकात: राम</span></div>
+  <p class="word-meaning lang-en">Rāma, prince of Ayodhyā (the refrain-name of every verse)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>राम</p>
+  <div class="word-usage">
+    <div class="deva">रामो धर्मविग्रहवान्।</div>
+    <div class="usage-iast">rāmo dharmavigrahavān.</div>
+    <div class="usage-meaning lang-en">Rāma is the embodiment of dharma.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>राम धर्माचे मूर्तिमंत रूप आहे.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">सीता</span>
+    <span class="word-iast">sītā</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">f. proper noun</span><span class="bl-mr lang-mr">स्त्रीलिंगी विशेषनाम</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: सीता</span><span class="bl-mr lang-mr">या श्लोकात: सीता</span></div>
+  <p class="word-meaning lang-en">Sītā, Rāma’s wife</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>सीता</p>
+  <div class="word-usage">
+    <div class="deva">सीता रामस्य पत्नी।</div>
+    <div class="usage-iast">sītā rāmasya patnī.</div>
+    <div class="usage-meaning lang-en">Sītā is Rāma’s wife.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>सीता रामाची पत्नी आहे.</div>
+  </div>
+  
+</article>
+
+<h2><span class="bl-en lang-en">Spiritual meaning</span><span class="bl-mr lang-mr">आध्यात्मिक अर्थ</span></h2>
+<div class="lang-en"><div class="trans-label">English</div><p>The closing cry pairs them at last: Sītā-Rāma, the divine couple enthroned together. The chant that began with the Absolute ends with the Couple. Never chant Rāma&#x27;s name alone at the end. The journey is complete only when Sītā stands beside Him.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>शेवटचा जयघोष त्यांना अखेर जोडतो : सीता-राम, दिव्य दांपत्य एकत्र सिंहासनावर. परमतत्त्वाने सुरू झालेले कीर्तन दांपत्याने संपते. शेवटी रामाचे नाव एकटे कधीच जपू नका. सीता त्याच्याशेजारी उभी राहिली तेव्हाच यात्रा पूर्ण होते.</p></div>
+
+<h2><span class="bl-en lang-en">Commentaries</span><span class="bl-mr lang-mr">टीका</span></h2>
+<div class="commentary"><div class="src"><span class="bl-en lang-en">Devotional (bhakti) reading</span><span class="bl-mr lang-mr">भक्तिपर (भक्ती) वाचन</span></div><div class="lang-en"><p>Never chant Rāma&#x27;s name alone at the end. The journey is complete only when Sītā stands beside Him. Carry one epithet through the day like a lamp; when the mind darkens, its light returns.</p></div></div><div class="commentary"><div class="src"><span class="bl-en lang-en">Narrative (Rāmāyaṇa context) reading</span><span class="bl-mr lang-mr">कथात्मक (रामायण-संदर्भ) वाचन</span></div><div class="lang-en"><p>The closing cry pairs them at last: Sītā-Rāma, the divine couple enthroned together. The chant that began with the Absolute ends with the Couple. Read the corresponding passage in Vālmīki when you can — the name is the doorway, the epic is the hall beyond.</p></div></div>
+
+<div class="pagenav"><a href="#verse-nama-ramayana-107"><div class="lbl"><span class="bl-en lang-en">← Previous</span><span class="bl-mr lang-mr">← मागील</span></div><div><span class="bl-en lang-en">Verse 107</span><span class="bl-mr lang-mr">श्लोक 107</span></div></a><a class="next" href="#stotra-nama-ramayana-aranya-kanda"><div class="lbl"><span class="bl-en lang-en">Next →</span><span class="bl-mr lang-mr">पुढील →</span></div><div><span class="bl-en lang-en">Index</span><span class="bl-mr lang-mr">सूची</span></div></a></div>
+</section>
+<div class="jayjay end deva">॥ श्रीगुरुभ्यो नमः ॥</div>
+<div class="footer"><span class="bl-en lang-en">Sanskrit Stotras · a local library — works offline, no internet needed.</span><span class="bl-mr lang-mr">संस्कृत स्तोत्रे · स्थानिक ग्रंथालय — ऑफलाइन चालते, इंटरनेट लागत नाही.</span></div>
+</div>
+
+<script>
+(function(){
+  var LANG_KEY = 'stotra-lang';
+  function applyLang(l){
+    document.body.setAttribute('data-lang', l);
+    var btns = document.querySelectorAll('[data-setlang]');
+    for(var i = 0; i < btns.length; i++)
+      btns[i].classList.toggle('on', btns[i].getAttribute('data-setlang') === l);
+    try { localStorage.setItem(LANG_KEY, l); } catch(e) {}
+  }
+  var initLang = 'both';
+  try { initLang = localStorage.getItem(LANG_KEY) || 'both'; } catch(e) {}
+  applyLang(initLang);
+  document.addEventListener('click', function(e){
+    var b = e.target.closest ? e.target.closest('[data-setlang]') : null;
+    if(b) applyLang(b.getAttribute('data-setlang'));
+  });
+  function route(){
+    var h = location.hash || '';
+    var m, el = null;
+    if((m = h.match(/^#verse-([A-Za-z0-9-]+)-([0-9]+)$/))){
+      el = document.getElementById('verse-' + m[1] + '-' + m[2]);
+    } else if((m = h.match(/^#stotra-([A-Za-z0-9-]+)$/))){
+      el = document.getElementById('stotra-' + m[1]);
+    }
+    if(!el) el = document.querySelector('.view.active') || document.querySelector('.view');
+    var views = document.querySelectorAll('.view');
+    for(var i = 0; i < views.length; i++) views[i].classList.remove('active');
+    if(el){
+      el.classList.add('active');
+      document.title = el.getAttribute('data-title') || 'Sanskrit Stotras';
+    }
+    window.scrollTo(0, 0);
+  }
+  window.addEventListener('hashchange', route);
+  route();
+  var notes = document.querySelectorAll('textarea[data-notes]');
+  for(var i = 0; i < notes.length; i++)(function(ta){
+    var key = 'stotra-notes|' + ta.getAttribute('data-notes');
+    try { ta.value = localStorage.getItem(key) || ''; } catch(e) {}
+    var saved = ta.parentElement.querySelector('.notes-saved');
+    ta.addEventListener('input', function(){
+      try { localStorage.setItem(key, ta.value); } catch(e) {}
+      if(saved){ saved.textContent = 'Saved \u2713';
+        clearTimeout(ta._t); ta._t = setTimeout(function(){ saved.textContent=''; }, 1500); }
+    });
+  })(notes[i]);
+})();
+</script>
+
+</body>
+</html>

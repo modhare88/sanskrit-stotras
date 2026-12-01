@@ -1,0 +1,2057 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Bilvashtakam — Sanskrit Stotras: “त्रिदलं त्रिगुणाकारं” — English and Marathi translation, word-by-word analysis and commentary. Sanskrit Stotras Study.">
+<title>Bilvashtakam — Sanskrit Stotras</title>
+<style>:root{
+  --paper:#faf6ee; --ink:#2b241c; --muted:#6f6355;
+  --accent:#9a3b1e; --accent-soft:#f5e7d2; --card:#fffdf8;
+  --border:#e5d9c3; --gold:#a8791f;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);
+  font-family:Georgia,'Times New Roman','Noto Serif Devanagari','Tiro Devanagari Sanskrit',serif;
+  line-height:1.7;font-size:17px}
+.deva{font-family:'Tiro Devanagari Sanskrit','Noto Sans Devanagari','Noto Serif Devanagari','Kokila','Mangal',serif}
+.wrap{max-width:780px;margin:0 auto;padding:1.25rem 1.25rem 4rem}
+a{color:var(--accent)}
+.view{display:none}
+.view.active{display:block}
+.view:target{display:block}
+.apphead{display:flex;align-items:center;justify-content:space-between;gap:.6rem;
+  padding:.9rem 0;border-bottom:1px solid var(--border);margin-bottom:1.2rem}
+.apphead a.brand{text-decoration:none;color:var(--ink);font-weight:bold;font-size:1.1rem}
+.apphead a.brand span{color:var(--accent)}
+.topbar{display:flex;align-items:center;gap:.6rem;flex-wrap:wrap;
+  font-size:.95rem;margin-bottom:.6rem}
+.topbar .crumb{color:var(--muted);text-decoration:none}
+.topbar .crumb:hover{color:var(--accent)}
+.topbar .here{font-weight:bold}
+.verse-block{background:var(--card);border:1px solid var(--border);border-radius:12px;
+  padding:1.75rem 1.5rem;text-align:center;margin:1.5rem 0;box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.verse-deva{font-size:1.65rem;line-height:2.1;color:var(--ink)}
+.verse-iast{font-style:italic;color:var(--muted);margin-top:.9rem;line-height:1.9}
+.verse-trans{margin-top:1rem;padding-top:1rem;border-top:1px dashed var(--border);
+  font-size:1.05rem;text-align:left}
+.verse-vigraha{margin-top:.9rem;padding:.8rem 1rem;background:#f7f1e3;border-radius:8px;text-align:left}
+.verse-vigraha .lbl{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.3rem}
+.verse-vigraha .deva{font-size:1.15rem;line-height:2}
+.vig-iast{font-style:italic;color:var(--muted);font-size:.9rem;margin-top:.3rem}
+.trans-label{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.2rem}
+.lang-mr{margin-top:.7rem}
+body[data-lang="en"] .lang-mr{display:none}
+body[data-lang="mr"] .lang-en{display:none}
+.langset{display:flex;gap:.25rem;background:var(--accent-soft);border-radius:20px;padding:.2rem}
+.langset button{border:0;background:transparent;border-radius:14px;padding:.25rem .7rem;
+  font-size:.8rem;cursor:pointer;color:var(--muted);font-family:inherit}
+.langset button.on{background:var(--card);color:var(--accent);font-weight:bold;
+  box-shadow:0 1px 3px rgba(0,0,0,.12)}
+h1{font-size:1.9rem;margin:.4rem 0 .2rem}
+h2{font-size:1.3rem;color:var(--accent);margin:2.2rem 0 .8rem;
+  padding-bottom:.3rem;border-bottom:2px solid var(--accent-soft)}
+.meta{color:var(--muted);font-size:.95rem}
+.word{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.1rem;margin:0 0 .9rem}
+.word-head{display:flex;align-items:baseline;gap:.8rem;flex-wrap:wrap}
+.word-deva{font-size:1.35rem;font-weight:bold;color:var(--accent)}
+.word-iast{font-style:italic;color:var(--muted)}
+.word-grammar{display:inline-block;font-size:.8rem;background:var(--accent-soft);
+  color:#7a4a12;border-radius:20px;padding:.1rem .7rem;margin:.5rem 0}
+.word-meaning{margin:.4rem 0}
+.word-form{font-size:.85rem;color:var(--muted);font-style:italic}
+.word-usage{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin-top:.7rem}
+.word-usage .deva{font-size:1.1rem}
+.usage-iast{font-style:italic;color:var(--muted);font-size:.92rem}
+.usage-meaning{font-size:.95rem}
+.word-xref{font-size:.85rem;color:var(--muted);margin-top:.5rem}
+.commentary{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.2rem;margin:0 0 .9rem}
+.commentary .src{font-weight:bold;color:var(--accent);font-size:.95rem;
+  text-transform:uppercase;letter-spacing:.04em}
+.stotra-card{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:12px;padding:1.4rem;margin:0 0 1rem;text-decoration:none;color:var(--ink);
+  box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.stotra-card:hover{border-color:var(--accent)}
+.stotra-card h3{margin:0 0 .2rem;font-size:1.4rem;color:var(--accent)}
+.stotra-card .deva{font-size:1.2rem;color:var(--muted)}
+.verse-link{display:flex;gap:1rem;align-items:baseline;background:var(--card);
+  border:1px solid var(--border);border-radius:10px;padding:.9rem 1.1rem;
+  margin:0 0 .7rem;text-decoration:none;color:var(--ink)}
+.verse-link:hover{border-color:var(--accent)}
+.verse-num{font-weight:bold;color:var(--accent);min-width:4.5rem;flex-shrink:0}
+.verse-first{font-size:1.05rem}
+.pagenav{display:grid;grid-template-columns:1fr 1fr;gap:.8rem;margin-top:2.5rem}
+.pagenav a{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:10px;padding:.8rem 1rem;text-decoration:none;color:var(--ink)}
+.pagenav a:hover{border-color:var(--accent)}
+.pagenav .lbl{font-size:.8rem;color:var(--muted);text-transform:uppercase;letter-spacing:.05em}
+.pagenav .next{text-align:right}
+.footer{margin-top:3rem;padding-top:1rem;border-top:1px solid var(--border);
+  color:var(--muted);font-size:.85rem;text-align:center}
+.catch{font-size:1.25rem;color:var(--accent);margin:2.2rem 0 .7rem;
+  padding-bottom:.25rem;border-bottom:2px solid var(--accent-soft)}
+.libsearch{position:sticky;top:0;background:var(--paper);padding:.7rem 0 .4rem;z-index:5}
+.libsearch input{width:100%;font-family:inherit;font-size:1.05rem;padding:.7rem 1rem;
+  border:1px solid var(--border);border-radius:24px;background:var(--card);color:var(--ink)}
+.libsearch input:focus{outline:none;border-color:var(--accent)}
+.librow{display:flex;align-items:center;gap:.6rem;margin-top:.5rem;flex-wrap:wrap}
+.libfilters{display:flex;gap:.5rem;flex-wrap:wrap;margin-top:.5rem}
+.libfilters select{font-family:inherit;font-size:.9rem;padding:.4rem .6rem;
+  border:1px solid var(--border);border-radius:16px;background:var(--card);color:var(--ink)}
+.libfilters select:focus{outline:none;border-color:var(--accent)}
+.libcount{font-size:.85rem;color:var(--muted)}
+.libclear{border:1px solid var(--border);background:var(--card);border-radius:16px;
+  padding:.25rem .8rem;font-size:.85rem;cursor:pointer;color:var(--muted);font-family:inherit}
+.libclear:hover{color:var(--accent);border-color:var(--accent)}
+.catchips{display:flex;flex-wrap:wrap;gap:.45rem;margin:.9rem 0 .4rem}
+.catchips a{font-size:.85rem;text-decoration:none;color:var(--ink);background:var(--card);
+  border:1px solid var(--border);border-radius:18px;padding:.28rem .8rem}
+.catchips a:hover{border-color:var(--accent);color:var(--accent)}
+.catchips a .n{color:var(--muted);font-size:.78rem}
+.catdesc{font-size:.92rem;color:var(--muted);margin:-.4rem 0 .8rem}
+.libnoresults{display:none;background:var(--card);border:1px solid var(--border);
+  border-radius:12px;padding:1.5rem;text-align:center;color:var(--muted);margin-top:1rem}
+.hide{display:none!important}
+@media (max-width:600px){ .verse-deva{font-size:1.35rem} h1{font-size:1.5rem} }
+@media print{ .apphead,.pagenav{display:none} }
+.jayjay{text-align:center;color:var(--accent);font-size:1.2rem;letter-spacing:.02em;margin:.2rem 0 1.1rem}
+.jayjay.end{margin:2rem 0 1rem}
+.goto{display:flex;gap:.5rem;align-items:center;flex-wrap:wrap;margin:.9rem 0 .4rem;font-size:.92rem;color:var(--muted)}
+.goto select,.goto input{font:inherit;font-size:.92rem;padding:.2rem .5rem;border:1px solid var(--border);border-radius:8px;background:var(--card);color:var(--ink)}
+.goto input{width:4.5rem}.goto button{font:inherit;font-size:.88rem;border:0;border-radius:14px;padding:.25rem .9rem;background:var(--accent);color:#fff;cursor:pointer}
+body[data-lang="both"] .goto .bl-mr{display:inline;margin:0}body[data-lang="both"] .goto .bl-mr::before{content:" / ";opacity:.6}
+body[data-lang="both"] .verse-num .bl-mr,body[data-lang="both"] .meta .bl-mr{display:inline;margin-top:0}
+body[data-lang="both"] .verse-num .bl-mr::before,body[data-lang="both"] .meta .bl-mr::before{content:" / ";font-weight:normal;opacity:.6}
+body[data-lang="both"] .tag .bl-mr,body[data-lang="both"] .toc a .bl-mr{display:inline;margin:0}
+body[data-lang="both"] .tag .bl-mr::before,body[data-lang="both"] .toc a .bl-mr::before{content:" / ";opacity:.6}
+body[data-lang="both"] .verse-link{flex-wrap:wrap;row-gap:.3rem}body[data-lang="both"] .verse-link .verse-num{min-width:0}
+body[data-lang="both"] .verse-link>span:last-child{flex:1 1 16rem}
+/*CSS-POLISH-2*/body[data-lang="both"] .bl-mr{display:block;margin-top:.12em}/*CSS-BLOCK*/</style>
+</head>
+<body data-lang="both">
+<div class="wrap">
+<div class="apphead">
+  <a class="brand" href="../index.html"><span>&#x1FA94;</span> <span class="bl-en lang-en">Sanskrit Stotras</span><span class="bl-mr lang-mr">संस्कृत स्तोत्रे</span></a>
+  <div class="langset" role="group" aria-label="Language">
+    <button type="button" data-setlang="en">EN</button><button type="button" data-setlang="both" class="on">EN + मराठी</button><button type="button" data-setlang="mr">मराठी</button>
+  </div>
+</div>
+<div class="jayjay deva">॥ श्रीगुरुभ्यो नमः ॥</div>
+
+<section class="view active" id="stotra-bilvashtakam" data-title="Bilvashtakam — Sanskrit Stotras">
+<div class="topbar">
+  <a class="crumb" href="../index.html"><span class="bl-en lang-en">Library</span><span class="bl-mr lang-mr">ग्रंथालय</span></a><span>&rsaquo;</span>
+  <span class="here"><span class="bl-en lang-en">Bilvashtakam</span><span class="bl-mr lang-mr">श्रीबिल्वाष्टकम्</span></span>
+</div>
+<h1><span class="bl-en lang-en">Bilvashtakam</span><span class="bl-mr lang-mr">श्रीबिल्वाष्टकम्</span></h1>
+<div class="deva" style="font-size:1.4rem;color:var(--muted)">श्रीबिल्वाष्टकम्</div>
+<p class="meta"><span class="bl-en lang-en">Shiva Stotras · Source: Traditional (attributed to Adi Shankaracharya) · 9 verses</span><span class="bl-mr lang-mr">शिव स्तोत्रे · स्रोत: Traditional (attributed to Adi Shankaracharya) · 9 श्लोक</span></p>
+<p>The bilva (bel) leaf, with its three leaflets, is Shiva&#x27;s most beloved offering — the leaflets signify his three eyes, the three guṇas, and his trident. The Bilvashtakam, traditionally ascribed to Adi Shankaracharya, is recited while offering bilva leaves: a single leaf is declared equal to the merit of great sacrifices — a Soma yajna, a hundred Vajapeyas, the gift of ten million elephants. Every verse closes with the refrain &#x27;eka-bilvaṃ śivārpaṇam&#x27; — I offer this one bilva leaf to Shiva.</p>
+<h2 ><span class="lang-en">Verses</span><span class="lang-mr"><br>श्लोक</span></h2>
+
+<a class="verse-link" href="#verse-bilvashtakam-1">
+  <span class="verse-num"><span class="bl-en lang-en">Verse 1</span><span class="bl-mr lang-mr">श्लोक 1</span></span>
+  <span class="deva verse-first">त्रिदलं त्रिगुणाकारं</span>
+</a>
+<a class="verse-link" href="#verse-bilvashtakam-2">
+  <span class="verse-num"><span class="bl-en lang-en">Verse 2</span><span class="bl-mr lang-mr">श्लोक 2</span></span>
+  <span class="deva verse-first">त्रिशाखैर्बिल्वपत्रैश्च</span>
+</a>
+<a class="verse-link" href="#verse-bilvashtakam-3">
+  <span class="verse-num"><span class="bl-en lang-en">Verse 3</span><span class="bl-mr lang-mr">श्लोक 3</span></span>
+  <span class="deva verse-first">अखण्डबिल्वपत्रेण</span>
+</a>
+<a class="verse-link" href="#verse-bilvashtakam-4">
+  <span class="verse-num"><span class="bl-en lang-en">Verse 4</span><span class="bl-mr lang-mr">श्लोक 4</span></span>
+  <span class="deva verse-first">शालग्रामशिलामेकां</span>
+</a>
+<a class="verse-link" href="#verse-bilvashtakam-5">
+  <span class="verse-num"><span class="bl-en lang-en">Verse 5</span><span class="bl-mr lang-mr">श्लोक 5</span></span>
+  <span class="deva verse-first">दन्तिकोटिसहस्राणि</span>
+</a>
+<a class="verse-link" href="#verse-bilvashtakam-6">
+  <span class="verse-num"><span class="bl-en lang-en">Verse 6</span><span class="bl-mr lang-mr">श्लोक 6</span></span>
+  <span class="deva verse-first">पार्वत्याः स्वेदतोत्पन्नं</span>
+</a>
+<a class="verse-link" href="#verse-bilvashtakam-7">
+  <span class="verse-num"><span class="bl-en lang-en">Verse 7</span><span class="bl-mr lang-mr">श्लोक 7</span></span>
+  <span class="deva verse-first">दर्शनं बिल्ववृक्षस्य</span>
+</a>
+<a class="verse-link" href="#verse-bilvashtakam-8">
+  <span class="verse-num"><span class="bl-en lang-en">Verse 8</span><span class="bl-mr lang-mr">श्लोक 8</span></span>
+  <span class="deva verse-first">मूलतो ब्रह्मरूपाय</span>
+</a>
+<a class="verse-link" href="#verse-bilvashtakam-9">
+  <span class="verse-num"><span class="bl-en lang-en">Verse 9</span><span class="bl-mr lang-mr">श्लोक 9</span></span>
+  <span class="deva verse-first">बिल्वाष्टकमिदं पुण्यं</span>
+</a>
+</section>
+
+<section class="view" id="verse-bilvashtakam-1" data-title="Verse 1 — Bilvashtakam">
+<div class="topbar">
+  <a class="crumb" href="../index.html"><span class="bl-en lang-en">Library</span><span class="bl-mr lang-mr">ग्रंथालय</span></a><span>&rsaquo;</span>
+  <a class="crumb" href="#stotra-bilvashtakam"><span class="bl-en lang-en">Bilvashtakam</span><span class="bl-mr lang-mr">बिल्वस्ह्तकम</span></a><span>&rsaquo;</span>
+  <span class="here"><span class="bl-en lang-en">Verse 1</span><span class="bl-mr lang-mr">श्लोक 1</span></span>
+</div>
+<h1><span class="bl-en lang-en">Verse 1</span><span class="bl-mr lang-mr">श्लोक 1</span> <span class="meta">of 9</span></h1>
+<div class="verse-block">
+  <div class="deva verse-deva">त्रिदलं त्रिगुणाकारं<br>त्रिनेत्रं च त्र्यायुधम् ।<br>त्रिजन्मपापसंहारं<br>एकबिल्वं शिवार्पणम्</div>
+  <div class="verse-iast">tridalaṃ triguṇākāraṃ<br>trinetraṃ ca tryāyudham /<br>trijanmapāpasaṃhāraṃ<br>ekabilvaṃ śivārpaṇam</div>
+  <div class="verse-vigraha"><div class="lbl"><span class="bl-en lang-en">सन्धिविग्रह · sandhi-vigraha (word by word)</span><span class="bl-mr lang-mr">सन्धिविग्रह · संधी सोडवून शब्दशः</span></div><div class="deva">त्रिदलम् त्रिगुणाकारम् त्रिनेत्रम् च त्र्यायुधम् ।<br>त्रिजन्मपापसंहारम् एकबिल्वम् शिवार्पणम्</div><div class="vig-iast">tridalam triguṇākāram trinetram ca tryāyudham /<br>trijanmapāpasaṃhāram ekabilvam śivārpaṇam</div></div>
+  <div class="verse-vigraha"><div class="lbl"><span class="bl-en lang-en">अन्वय · anvaya (prose order)</span><span class="bl-mr lang-mr">अन्वय · गद्य क्रम</span></div><div class="deva">त्रिदलम् त्रिगुणाकारम् त्रिनेत्रम् च त्र्यायुधम् (अस्ति) । त्रिजन्मपापसंहारम् एकबिल्वम् शिवार्पणम् (अस्ति) ।</div><div class="vig-iast">tridalam triguṇākāram trinetram ca tryāyudham (asti) । trijanmapāpasaṃhāram ekabilvam śivārpaṇam (asti) ।</div></div>
+  <div class="verse-trans"><div class="lang-en"><div class="trans-label">English</div><p>Three-petalled, of the form of the three guṇas, three-eyed, and bearing the three-pointed weapon — the destroyer of the sins of three births: I offer one bilva leaf to Śiva.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>तीन दलांचे, त्रिगुणांच्या आकाराचे, त्रिनेत्र, आणि त्रिशूळ धारण करणारे — तीन जन्मांच्या पापांचा नाश करणारे (असे बिल्वपत्र): मी एक बिल्वपत्र शिवाला अर्पण करतो.</p></div></div>
+</div>
+
+<h2><span class="bl-en lang-en">Word by word</span><span class="bl-mr lang-mr">शब्दार्थ</span></h2>
+
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">त्रिदलम्</span>
+    <span class="word-iast">tridalam</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">adjective · neuter · accusative singular (bahuvrīhi, agreeing with बिल्वम्)</span><span class="bl-mr lang-mr">विशेषण · नपुंसकलिंगी · द्वितीया एकवचन (बहुव्रीही, जुळणारा बिल्वम् सह)</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: त्रिदलम् in त्रिदलं (final -म् assimilates before the following त्रि-)</span><span class="bl-mr lang-mr">या श्लोकात: त्रिदलम् in त्रिदलं (final -म् assimilates before the following त्रि-)</span></div>
+  <p class="word-meaning lang-en">three-petalled, three-leafleted (tri + dala, &#x27;petal/leaf&#x27;)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>तीन दलांचे, तीन पानांचे (त्रि + दल)</p>
+  <div class="word-usage">
+    <div class="deva">वृक्षे त्रिदलं पत्रं शोभते।</div>
+    <div class="usage-iast">vṛkṣe tridalaṃ patraṃ śobhate.</div>
+    <div class="usage-meaning lang-en">The three-petalled leaf shines on the tree.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>झाडावर तीन दलांचे पान शोभते.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">त्रिगुणाकारम्</span>
+    <span class="word-iast">triguṇākāram</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">adjective · neuter · accusative singular</span><span class="bl-mr lang-mr">विशेषण · नपुंसकलिंगी · द्वितीया एकवचन</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: त्रिगुणाकारम् in त्रिगुणाकारं</span><span class="bl-mr lang-mr">या श्लोकात: त्रिगुणाकारम् in त्रिगुणाकारं</span></div>
+  <p class="word-meaning lang-en">having the form (ākāra) of the three guṇas — sattva, rajas, tamas</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>त्रिगुणांच्या (सत्त्व, रज, तम) आकाराचे</p>
+  <div class="word-usage">
+    <div class="deva">त्रिगुणाकारं जगत् ब्रह्मणः प्रतिबिम्बम्।</div>
+    <div class="usage-iast">triguṇākāraṃ jagat brahmaṇaḥ pratibimbam.</div>
+    <div class="usage-meaning lang-en">The world, of the form of the three guṇas, is a reflection of Brahman.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>त्रिगुणांच्या आकाराचे जग हे ब्रह्माचे प्रतिबिंब आहे.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">त्रिनेत्रम्</span>
+    <span class="word-iast">trinetram</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">adjective · neuter · accusative singular</span><span class="bl-mr lang-mr">विशेषण · नपुंसकलिंगी · द्वितीया एकवचन</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: त्रिनेत्रम् in त्रिनेत्रं</span><span class="bl-mr lang-mr">या श्लोकात: त्रिनेत्रम् in त्रिनेत्रं</span></div>
+  <p class="word-meaning lang-en">three-eyed (tri + netra)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>त्रिनेत्र, तीन डोळ्यांचे</p>
+  <div class="word-usage">
+    <div class="deva">त्रिनेत्रं शिवरूपं ध्यायेत्।</div>
+    <div class="usage-iast">trinetraṃ śivarūpaṃ dhyāyet.</div>
+    <div class="usage-meaning lang-en">One should meditate on the three-eyed form of Śiva.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>त्रिनेत्र शिवरूपाचे ध्यान करावे.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">च</span>
+    <span class="word-iast">ca</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">indeclinable conjunction</span><span class="bl-mr lang-mr">अव्यय उभयान्वयी अव्यय</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: च in त्रिनेत्रं च</span><span class="bl-mr lang-mr">या श्लोकात: च in त्रिनेत्रं च</span></div>
+  <p class="word-meaning lang-en">and</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>आणि</p>
+  <div class="word-usage">
+    <div class="deva">रामश्च कृष्णश्च गच्छतः।</div>
+    <div class="usage-iast">rāmaśca kṛṣṇaśca gacchataḥ.</div>
+    <div class="usage-meaning lang-en">Rāma and Kṛṣṇa go.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>राम आणि कृष्ण जातात.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">त्र्यायुधम्</span>
+    <span class="word-iast">tryāyudham</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">adjective · neuter · accusative singular</span><span class="bl-mr lang-mr">विशेषण · नपुंसकलिंगी · द्वितीया एकवचन</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: त्र्यायुधम् in त्र्यायुधम् (tri + āyudha → tryāyudha by yaṇ-sandhi: i + ā → yā)</span><span class="bl-mr lang-mr">या श्लोकात: त्र्यायुधम् in त्र्यायुधम् (tri + āyudha → tryāyudha by yaṇ-sandhi: i + ā → yā)</span></div>
+  <p class="word-meaning lang-en">bearing the three-pointed weapon, i.e. the trident (triśūla)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>त्रिशूळ धारण करणारे</p>
+  <div class="word-usage">
+    <div class="deva">त्र्यायुधं देवं प्रणमामि।</div>
+    <div class="usage-iast">tryāyudhaṃ devaṃ praṇamāmi.</div>
+    <div class="usage-meaning lang-en">I salute the god bearing the three-pointed weapon.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>त्रिशूळधारी देवाला मी नमस्कार करतो.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">त्रिजन्मपापसंहारम्</span>
+    <span class="word-iast">trijanmapāpasaṃhāram</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">noun · masculine · accusative singular (tatpuruṣa compound: tri-janma-pāpa-saṃhāra)</span><span class="bl-mr lang-mr">नाम · पुल्लिंगी · द्वितीया एकवचन (तत्पुरुष समास: tri-janma-pāpa-saṃhāra)</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: त्रिजन्मपापसंहारम् in त्रिजन्मपापसंहारं</span><span class="bl-mr lang-mr">या श्लोकात: त्रिजन्मपापसंहारम् in त्रिजन्मपापसंहारं</span></div>
+  <p class="word-meaning lang-en">the destroyer (saṃhāra) of the sins (pāpa) of three births (trijanma)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>तीन जन्मांच्या पापांचा नाश करणारे</p>
+  <div class="word-usage">
+    <div class="deva">हरिनाम त्रिजन्मपापसंहारं भवति।</div>
+    <div class="usage-iast">harināma trijanmapāpasaṃhāraṃ bhavati.</div>
+    <div class="usage-meaning lang-en">The name of Hari becomes the destroyer of the sins of three births.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>हरीचे नाव तीन जन्मांच्या पापांचा नाश करणारे ठरते.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">एकबिल्वम्</span>
+    <span class="word-iast">ekabilvam</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">noun · neuter · accusative singular (karmadhāraya: eka + bilva)</span><span class="bl-mr lang-mr">नाम · नपुंसकलिंगी · द्वितीया एकवचन (कर्मधारय: eka + bilva)</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: एकबिल्वम् in एकबिल्वं</span><span class="bl-mr lang-mr">या श्लोकात: एकबिल्वम् in एकबिल्वं</span></div>
+  <p class="word-meaning lang-en">one bilva leaf</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>एक बिल्वपत्र</p>
+  <div class="word-usage">
+    <div class="deva">एकबिल्वं शिवाय समर्पयामि।</div>
+    <div class="usage-iast">ekabilvaṃ śivāya samarpayāmi.</div>
+    <div class="usage-meaning lang-en">I dedicate one bilva leaf to Śiva.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>मी एक बिल्वपत्र शिवाला समर्पण करतो.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">शिवार्पणम्</span>
+    <span class="word-iast">śivārpaṇam</span>
+  </div>
+  <div><span class="word-grammar">noun · neuter · accusative singular, used predicatively</span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: शिवार्पणम् in शिवार्पणम् (śiva + arpaṇa → śivārpaṇam)</span><span class="bl-mr lang-mr">या श्लोकात: शिवार्पणम् in शिवार्पणम् (śiva + arpaṇa → śivārpaṇam)</span></div>
+  <p class="word-meaning lang-en">(as) an offering to Śiva (arpaṇa = offering, dedication)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>शिवाला अर्पण</p>
+  <div class="word-usage">
+    <div class="deva">पुष्पं शिवार्पणं कुरु।</div>
+    <div class="usage-iast">puṣpaṃ śivārpaṇaṃ kuru.</div>
+    <div class="usage-meaning lang-en">Make the flower an offering to Śiva.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>फूल शिवाला अर्पण कर.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">एकबिल्वम्</span>
+    <span class="word-iast">ekabilvam</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">noun · neuter · accusative singular (एक + बिल्व)</span><span class="bl-mr lang-mr">नाम · नपुंसकलिंगी · द्वितीया एकवचन (एक + बिल्व)</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: एकबिल्वम्</span><span class="bl-mr lang-mr">या श्लोकात: एकबिल्वम्</span></div>
+  <p class="word-meaning lang-en">one bilva leaf</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>एक बेलाचे पान</p>
+  <div class="word-usage">
+    <div class="deva">एकबिल्वम् शिवार्पणम्।</div>
+    <div class="usage-iast">ekabilvam śivārpaṇam.</div>
+    <div class="usage-meaning lang-en">I offer one bilva leaf to Śiva.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>मी शंकराला एक बेलाचे पान अर्पण करतो.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">त्रिगुणाकारम्</span>
+    <span class="word-iast">triguṇākāram</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">adjective · neuter · nominative/accusative singular (त्रि-गुण-आकार)</span><span class="bl-mr lang-mr">विशेषण · नपुंसकलिंगी · प्रथमा/द्वितीया एकवचन (त्रि-गुण-आकार)</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: त्रिगुणाकारम्</span><span class="bl-mr lang-mr">या श्लोकात: त्रिगुणाकारम्</span></div>
+  <p class="word-meaning lang-en">of the form of the three guṇas</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>तीन गुणांच्या रूपाचे</p>
+  <div class="word-usage">
+    <div class="deva">त्रिगुणाकारम् बिल्वपत्रम्।</div>
+    <div class="usage-iast">triguṇākāram bilvapatram.</div>
+    <div class="usage-meaning lang-en">The bilva leaf, of the form of the three guṇas.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>तीन गुणांच्या रूपाचे बेलाचे पान.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">त्रिजन्मपापसंहारम्</span>
+    <span class="word-iast">trijanmapāpasaṃhāram</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">adjective · neuter · nominative/accusative singular (त्रि-जन्मन्-पाप-संहार)</span><span class="bl-mr lang-mr">विशेषण · नपुंसकलिंगी · प्रथमा/द्वितीया एकवचन (त्रि-जन्मन्-पाप-संहार)</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: त्रिजन्मपापसंहारम्</span><span class="bl-mr lang-mr">या श्लोकात: त्रिजन्मपापसंहारम्</span></div>
+  <p class="word-meaning lang-en">destroying the sins of three births</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>तीन जन्मांच्या पापांचा नाश करणारे</p>
+  <div class="word-usage">
+    <div class="deva">त्रिजन्मपापसंहारम् एकबिल्वम्।</div>
+    <div class="usage-iast">trijanmapāpasaṃhāram ekabilvam.</div>
+    <div class="usage-meaning lang-en">One bilva leaf — the destroyer of the sins of three births.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>तीन जन्मांच्या पापांचा नाश करणारे एक बेलाचे पान.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">त्रिदलम्</span>
+    <span class="word-iast">tridalam</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">adjective · neuter · nominative/accusative singular (त्रि-दल)</span><span class="bl-mr lang-mr">विशेषण · नपुंसकलिंगी · प्रथमा/द्वितीया एकवचन (त्रि-दल)</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: त्रिदलम्</span><span class="bl-mr lang-mr">या श्लोकात: त्रिदलम्</span></div>
+  <p class="word-meaning lang-en">three-petalled</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>तीन पाकळ्यांचे</p>
+  <div class="word-usage">
+    <div class="deva">त्रिदलम् बिल्वपत्रं शिवाय दद्यात्।</div>
+    <div class="usage-iast">tridalam bilvapatraṃ śivāya dadyāt.</div>
+    <div class="usage-meaning lang-en">One should give the three-petalled bilva leaf to Śiva.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>तीन पाकळ्यांचे बेलाचे पान शंकराला द्यावे.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">त्रिनेत्रम्</span>
+    <span class="word-iast">trinetram</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">adjective · neuter · nominative/accusative singular (त्रि-नेत्र)</span><span class="bl-mr lang-mr">विशेषण · नपुंसकलिंगी · प्रथमा/द्वितीया एकवचन (त्रि-नेत्र)</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: त्रिनेत्रम्</span><span class="bl-mr lang-mr">या श्लोकात: त्रिनेत्रम्</span></div>
+  <p class="word-meaning lang-en">three-eyed</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>तीन डोळ्यांचे</p>
+  <div class="word-usage">
+    <div class="deva">त्रिनेत्रम् शिवं ध्यायेत्।</div>
+    <div class="usage-iast">trinetram śivaṃ dhyāyet.</div>
+    <div class="usage-meaning lang-en">One should meditate on the three-eyed Śiva.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>तीन डोळ्यांच्या शंकराचे ध्यान करावे.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">त्र्यायुधम्</span>
+    <span class="word-iast">tryāyudham</span>
+  </div>
+  <div><span class="word-grammar">adjective · neuter · nominative/accusative singular (त्रि-आयुध; &#x27;bearing the three(-pointed) weapon&#x27;)</span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: त्र्यायुधम्</span><span class="bl-mr lang-mr">या श्लोकात: त्र्यायुधम्</span></div>
+  <p class="word-meaning lang-en">bearing the three-pointed weapon (the trident)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>त्रिशूळ धारण करणारे</p>
+  <div class="word-usage">
+    <div class="deva">त्र्यायुधम् देवं नमामि।</div>
+    <div class="usage-iast">tryāyudham devaṃ namāmi.</div>
+    <div class="usage-meaning lang-en">I bow to the god who bears the three-pointed weapon.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>त्रिशूळ धारण करणाऱ्या देवाला मी नमस्कार करतो.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">शिवार्पणम्</span>
+    <span class="word-iast">śivārpaṇam</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">noun · neuter · nominative singular (शिव-अर्पण) — &#x27;I offer to Śiva&#x27;</span><span class="bl-mr lang-mr">नाम · नपुंसकलिंगी · प्रथमा एकवचन (शिव-अर्पण) — 'अर्पण करणे ला Śiva'</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: शिवार्पणम्</span><span class="bl-mr lang-mr">या श्लोकात: शिवार्पणम्</span></div>
+  <p class="word-meaning lang-en">an offering to Śiva; I offer to Śiva</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>शंकराला अर्पण</p>
+  <div class="word-usage">
+    <div class="deva">एकबिल्वम् शिवार्पणम्।</div>
+    <div class="usage-iast">ekabilvam śivārpaṇam.</div>
+    <div class="usage-meaning lang-en">I offer one bilva leaf to Śiva.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>मी शंकराला एक बेलाचे पान अर्पण करतो.</div>
+  </div>
+  
+</article>
+
+<h2><span class="bl-en lang-en">Spiritual meaning</span><span class="bl-mr lang-mr">आध्यात्मिक अर्थ</span></h2>
+<div class="lang-en"><div class="trans-label">English</div><p>The opening verse reads the bilva leaf as a map of Śiva himself: three leaflets for his three eyes, the three guṇas his play unfolds through, and the three points of his trident. The leaf is thus not a mere plant but a yantra — a natural diagram of the deity. Its power &#x27;destroys the sins of three births&#x27; because offering it is an act of recognition: the devotee sees Śiva in the leaf, and in that seeing, past, present and future karmas (the &#x27;three births&#x27;) lose their grip.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>पहिल्या श्लोकात बिल्वपत्र हे शिवाचेच रूपक मानले आहे: तीन दलके म्हणजे त्याचे तीन डोळे, त्रिगुण ज्यांतून त्याची लीला प्रकटते, आणि त्रिशूळाची तीन टोके. त्यामुळे पान हे केवळ वनस्पती नसून यंत्र आहे — देवतेचा नैसर्गिक नकाशा. ते &#x27;तीन जन्मांच्या पापांचा नाश&#x27; करते, कारण अर्पण ही ओळखीची कृती आहे: भक्त पानात शिवाला पाहतो, आणि त्या दर्शनात भूत, वर्तमान, भविष्याची कर्मे (तीन जन्मे) शिथिल होतात.</p></div>
+
+<h2><span class="bl-en lang-en">Commentaries</span><span class="bl-mr lang-mr">टीका</span></h2>
+<div class="commentary"><div class="src"><span class="bl-en lang-en">Traditional Śaiva reading</span><span class="bl-mr lang-mr">पारंपरिक शैव वाचन</span></div><div class="lang-en"><p>The bilva leaf&#x27;s three leaflets are Śiva&#x27;s own signature in nature: the commentators map them to his three eyes (sun, moon, fire), the three guṇas, and the triśūla. Offering the leaf is therefore offering Śiva back to Śiva — the deity worshipped through his own emblem, which is why a single leaf carries the fruit of the greatest rites.</p></div></div><div class="commentary"><div class="src">Symbolic/philosophical reading</div><div class="lang-en"><p>&#x27;Three&#x27; runs through the verse as the structure of manifestation: three guṇas, three times, three states of consciousness (waking, dream, deep sleep). The leaf&#x27;s power over &#x27;three births&#x27; suggests that sincere offering collapses the devotee&#x27;s identification with the triple stream of time — a small, concrete step toward the timeless.</p></div></div>
+
+<div class="pagenav"><a href="#stotra-bilvashtakam"><div class="lbl"><span class="bl-en lang-en">← Back</span><span class="bl-mr lang-mr">← मागे</span></div><div><span class="bl-en lang-en">Index</span><span class="bl-mr lang-mr">सूची</span></div></a><a class="next" href="#verse-bilvashtakam-2"><div class="lbl"><span class="bl-en lang-en">Next →</span><span class="bl-mr lang-mr">पुढील →</span></div><div><span class="bl-en lang-en">Verse 2</span><span class="bl-mr lang-mr">श्लोक 2</span></div></a></div>
+</section>
+<section class="view" id="verse-bilvashtakam-2" data-title="Verse 2 — Bilvashtakam">
+<div class="topbar">
+  <a class="crumb" href="../index.html"><span class="bl-en lang-en">Library</span><span class="bl-mr lang-mr">ग्रंथालय</span></a><span>&rsaquo;</span>
+  <a class="crumb" href="#stotra-bilvashtakam"><span class="bl-en lang-en">Bilvashtakam</span><span class="bl-mr lang-mr">बिल्वस्ह्तकम</span></a><span>&rsaquo;</span>
+  <span class="here"><span class="bl-en lang-en">Verse 2</span><span class="bl-mr lang-mr">श्लोक 2</span></span>
+</div>
+<h1><span class="bl-en lang-en">Verse 2</span><span class="bl-mr lang-mr">श्लोक 2</span> <span class="meta">of 9</span></h1>
+<div class="verse-block">
+  <div class="deva verse-deva">त्रिशाखैर्बिल्वपत्रैश्च<br>ह्यच्छिद्रैः कोमलैः शुभैः ।<br>शिवपूजां करिष्यामि<br>एकबिल्वं शिवार्पणम्</div>
+  <div class="verse-iast">triśākhairbilvapatraiśca<br>hyacchidraiḥ komalaiḥ śubhaiḥ /<br>śivapūjāṃ kariṣyāmi<br>ekabilvaṃ śivārpaṇam</div>
+  <div class="verse-vigraha"><div class="lbl"><span class="bl-en lang-en">सन्धिविग्रह · sandhi-vigraha (word by word)</span><span class="bl-mr lang-mr">सन्धिविग्रह · संधी सोडवून शब्दशः</span></div><div class="deva">त्रिशाखैः बिल्वपत्रैः च हि अच्छिद्रैः कोमलैः शुभैः ।<br>शिवपूजाम् करिष्यामि एकबिल्वम् शिवार्पणम्</div><div class="vig-iast">triśākhaiḥ bilvapatraiḥ ca hi acchidraiḥ komalaiḥ śubhaiḥ /<br>śivapūjām kariṣyāmi ekabilvam śivārpaṇam</div></div>
+  <div class="verse-vigraha"><div class="lbl"><span class="bl-en lang-en">अन्वय · anvaya (prose order)</span><span class="bl-mr lang-mr">अन्वय · गद्य क्रम</span></div><div class="deva">त्रिशाखैः बिल्वपत्रैः च हि अच्छिद्रैः कोमलैः शुभैः शिवपूजाम् करिष्यामि एकबिल्वम् शिवार्पणम् ।</div><div class="vig-iast">triśākhaiḥ bilvapatraiḥ ca hi acchidraiḥ komalaiḥ śubhaiḥ śivapūjām kariṣyāmi ekabilvam śivārpaṇam ।</div></div>
+  <div class="verse-trans"><div class="lang-en"><div class="trans-label">English</div><p>With three-branched bilva leaves — indeed, unpierced, tender and auspicious — I shall perform the worship of Śiva: I offer one bilva leaf to Śiva.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>तीन फांद्यांच्या बिल्वपत्रांनी — खरोखरच, छिद्र नसलेली, कोमल आणि शुभ अशा (पत्रांनी) — मी शिवाची पूजा करीन: मी एक बिल्वपत्र शिवाला अर्पण करतो.</p></div></div>
+</div>
+
+<h2><span class="bl-en lang-en">Word by word</span><span class="bl-mr lang-mr">शब्दार्थ</span></h2>
+
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">त्रिशाखैः</span>
+    <span class="word-iast">triśākhaiḥ</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">adjective · instrumental plural (masc./neut.) of triśākha</span><span class="bl-mr lang-mr">triśākha चे विशेषण · तृतीया अनेकवचन (पुल्लिंगी/नपुंसकलिंगी) रूप</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: त्रिशाखैः in त्रिशाखैर्बिल्वपत्रैः (visarga → र् before the voiced ब्)</span><span class="bl-mr lang-mr">या श्लोकात: त्रिशाखैः in त्रिशाखैर्बिल्वपत्रैः (visarga → र् before the voiced ब्)</span></div>
+  <p class="word-meaning lang-en">three-branched (tri + śākhā, &#x27;branch&#x27;)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>तीन फांद्यांच्या (पत्रांनी)</p>
+  <div class="word-usage">
+    <div class="deva">त्रिशाखैः पत्रैः पूजां करोमि।</div>
+    <div class="usage-iast">triśākhaiḥ patraiḥ pūjāṃ karomi.</div>
+    <div class="usage-meaning lang-en">I perform worship with three-branched leaves.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>तीन फांद्यांच्या पानांनी पूजा करतो.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">बिल्वपत्रैः</span>
+    <span class="word-iast">bilvapatraiḥ</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">noun · neuter · instrumental plural of bilvapatra</span><span class="bl-mr lang-mr">bilvapatra चे नाम · नपुंसकलिंगी · तृतीया अनेकवचन रूप</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: बिल्वपत्रैः in त्रिशाखैर्बिल्वपत्रैः and बिल्वपत्रैश्च (visarga → श् before च्)</span><span class="bl-mr lang-mr">या श्लोकात: बिल्वपत्रैः in त्रिशाखैर्बिल्वपत्रैः and बिल्वपत्रैश्च (visarga → श् before च्)</span></div>
+  <p class="word-meaning lang-en">with bilva leaves</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>बिल्वपत्रांनी</p>
+  <div class="word-usage">
+    <div class="deva">बिल्वपत्रैः शिवं पूजयेत्।</div>
+    <div class="usage-iast">bilvapatraiḥ śivaṃ pūjayet.</div>
+    <div class="usage-meaning lang-en">One should worship Śiva with bilva leaves.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>बिल्वपत्रांनी शिवाची पूजा करावी.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">हि</span>
+    <span class="word-iast">hi</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">indeclinable particle</span><span class="bl-mr lang-mr">अव्यय निपात</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: हि in ह्यच्छिद्रैः (हि + अच्छिद्रैः → ह्यच्छिद्रैः, i + a → ya)</span><span class="bl-mr lang-mr">या श्लोकात: हि in ह्यच्छिद्रैः (हि + अच्छिद्रैः → ह्यच्छिद्रैः, i + a → ya)</span></div>
+  <p class="word-meaning lang-en">indeed, surely, for (emphatic)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>खरोखरच, निश्चयेच</p>
+  <div class="word-usage">
+    <div class="deva">स हि विद्वान् अस्ति।</div>
+    <div class="usage-iast">sa hi vidvān asti.</div>
+    <div class="usage-meaning lang-en">He is indeed learned.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>तो खरोखरच विद्वान आहे.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">अच्छिद्रैः</span>
+    <span class="word-iast">acchidraiḥ</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">adjective · instrumental plural of acchidra</span><span class="bl-mr lang-mr">acchidra चे विशेषण · तृतीया अनेकवचन रूप</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: अच्छिद्रैः in ह्यच्छिद्रैः</span><span class="bl-mr lang-mr">या श्लोकात: अच्छिद्रैः in ह्यच्छिद्रैः</span></div>
+  <p class="word-meaning lang-en">unpierced, flawless, unbroken (a + chidra, &#x27;hole&#x27;)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>छिद्र नसलेली, निर्दोष (अशी)</p>
+  <div class="word-usage">
+    <div class="deva">अच्छिद्रैः पुष्पैः देवं पूजयेत्।</div>
+    <div class="usage-iast">acchidraiḥ puṣpaiḥ devaṃ pūjayet.</div>
+    <div class="usage-meaning lang-en">One should worship the deity with unblemished flowers.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>निर्दोष फुलांनी देवाची पूजा करावी.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">कोमलैः</span>
+    <span class="word-iast">komalaiḥ</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">adjective · instrumental plural of komala</span><span class="bl-mr lang-mr">komala चे विशेषण · तृतीया अनेकवचन रूप</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: कोमलैः (no sandhi change)</span><span class="bl-mr lang-mr">या श्लोकात: कोमलैः (no संधी बदल)</span></div>
+  <p class="word-meaning lang-en">tender, soft, delicate</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>कोमल (अशी)</p>
+  <div class="word-usage">
+    <div class="deva">कोमलैः करैः शिशुं स्पृशति।</div>
+    <div class="usage-iast">komalaiḥ karaiḥ śiśuṃ spṛśati.</div>
+    <div class="usage-meaning lang-en">She touches the baby with tender hands.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>कोमल हातांनी बाळाला स्पर्श करते.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">शुभैः</span>
+    <span class="word-iast">śubhaiḥ</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">adjective · instrumental plural of śubha</span><span class="bl-mr lang-mr">śubha चे विशेषण · तृतीया अनेकवचन रूप</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: शुभैः (no sandhi change)</span><span class="bl-mr lang-mr">या श्लोकात: शुभैः (no संधी बदल)</span></div>
+  <p class="word-meaning lang-en">auspicious, pure, bright</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>शुभ, मंगल (अशी)</p>
+  <div class="word-usage">
+    <div class="deva">शुभैः वचनैः मनः प्रसीदति।</div>
+    <div class="usage-iast">śubhaiḥ vacanaiḥ manaḥ prasīdati.</div>
+    <div class="usage-meaning lang-en">The mind becomes calm with auspicious words.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>शुभ वचनांनी मन प्रसन्न होते.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">शिवपूजाम्</span>
+    <span class="word-iast">śivapūjām</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">noun · feminine · accusative singular (ṣaṣṭhī-tatpuruṣa: śivasya pūjā)</span><span class="bl-mr lang-mr">नाम · स्त्रीलिंगी · द्वितीया एकवचन (ṣaṣṭhī-tatpuruṣa: śivasya pūjā)</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: शिवपूजाम् in शिवपूजां</span><span class="bl-mr lang-mr">या श्लोकात: शिवपूजाम् in शिवपूजां</span></div>
+  <p class="word-meaning lang-en">the worship of Śiva</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>शिवाची पूजा</p>
+  <div class="word-usage">
+    <div class="deva">शिवपूजां प्रातः करोमि।</div>
+    <div class="usage-iast">śivapūjāṃ prātaḥ karomi.</div>
+    <div class="usage-meaning lang-en">I perform the worship of Śiva in the morning.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>सकाळी शिवाची पूजा करतो.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">करिष्यामि</span>
+    <span class="word-iast">kariṣyāmi</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">verb · 1st person singular, future tense (lṛṭ) of √kṛ, &#x27;to do&#x27;</span><span class="bl-mr lang-mr">√kṛ चे क्रियापद · प्रथम पुरुष एकवचन, भविष्यकाळ (lṛṭ), 'करणे'</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: करिष्यामि (no sandhi change)</span><span class="bl-mr lang-mr">या श्लोकात: करिष्यामि (no संधी बदल)</span></div>
+  <p class="word-meaning lang-en">I shall do, I shall perform</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>मी करीन</p>
+  <div class="word-usage">
+    <div class="deva">श्वः पूजां करिष्यामि।</div>
+    <div class="usage-iast">śvaḥ pūjāṃ kariṣyāmi.</div>
+    <div class="usage-meaning lang-en">Tomorrow I shall perform the worship.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>उद्या पूजा करीन.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">अच्छिद्रैः</span>
+    <span class="word-iast">acchidraiḥ</span>
+  </div>
+  <div><span class="word-grammar">adjective · masculine/neuter · instrumental plural of अच्छिद्र (&#x27;unpierced&#x27;)</span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: अच्छिद्रैः</span><span class="bl-mr lang-mr">या श्लोकात: अच्छिद्रैः</span></div>
+  <p class="word-meaning lang-en">with unpierced, unbroken (leaves)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>छिद्र नसलेल्या (पानांनी)</p>
+  <div class="word-usage">
+    <div class="deva">अच्छिद्रैः बिल्वपत्रैः पूजयेत्।</div>
+    <div class="usage-iast">acchidraiḥ bilvapatraiḥ pūjayet.</div>
+    <div class="usage-meaning lang-en">One should worship with unpierced bilva leaves.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>छिद्र नसलेल्या बेलाच्या पानांनी पूजा करावी.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">एकबिल्वम्</span>
+    <span class="word-iast">ekabilvam</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">noun · neuter · accusative singular (एक + बिल्व)</span><span class="bl-mr lang-mr">नाम · नपुंसकलिंगी · द्वितीया एकवचन (एक + बिल्व)</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: एकबिल्वम्</span><span class="bl-mr lang-mr">या श्लोकात: एकबिल्वम्</span></div>
+  <p class="word-meaning lang-en">one bilva leaf</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>एक बेलाचे पान</p>
+  <div class="word-usage">
+    <div class="deva">एकबिल्वम् शिवार्पणम्।</div>
+    <div class="usage-iast">ekabilvam śivārpaṇam.</div>
+    <div class="usage-meaning lang-en">I offer one bilva leaf to Śiva.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>मी शंकराला एक बेलाचे पान अर्पण करतो.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">त्रिशाखैः</span>
+    <span class="word-iast">triśākhaiḥ</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">adjective · masculine/neuter · instrumental plural of त्रिशाख (&#x27;three-branched&#x27;)</span><span class="bl-mr lang-mr">त्रिशाख (three-branched) चे विशेषण · पुल्लिंगी/नपुंसकलिंगी · तृतीया अनेकवचन रूप</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: त्रिशाखैः</span><span class="bl-mr lang-mr">या श्लोकात: त्रिशाखैः</span></div>
+  <p class="word-meaning lang-en">with three-branched (leaves)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>तीन फांद्या असलेल्या (पानांनी)</p>
+  <div class="word-usage">
+    <div class="deva">त्रिशाखैः बिल्वपत्रैः यजेत्।</div>
+    <div class="usage-iast">triśākhaiḥ bilvapatraiḥ yajet.</div>
+    <div class="usage-meaning lang-en">One should sacrifice with three-branched bilva leaves.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>तीन फांद्यांच्या बेलाच्या पानांनी यज्ञ करावा.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">बिल्वपत्रैः</span>
+    <span class="word-iast">bilvapatraiḥ</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">noun · neuter · instrumental plural of बिल्वपत्र</span><span class="bl-mr lang-mr">बिल्वपत्र चे नाम · नपुंसकलिंगी · तृतीया अनेकवचन रूप</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: बिल्वपत्रैः</span><span class="bl-mr lang-mr">या श्लोकात: बिल्वपत्रैः</span></div>
+  <p class="word-meaning lang-en">with bilva leaves</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>बेलाच्या पानांनी</p>
+  <div class="word-usage">
+    <div class="deva">बिल्वपत्रैः शिवं पूजयेत्।</div>
+    <div class="usage-iast">bilvapatraiḥ śivaṃ pūjayet.</div>
+    <div class="usage-meaning lang-en">One should worship Śiva with bilva leaves.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>बेलाच्या पानांनी शंकराची पूजा करावी.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">शिवपूजाम्</span>
+    <span class="word-iast">śivapūjām</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">noun · feminine · accusative singular (शिव-पूजा)</span><span class="bl-mr lang-mr">नाम · स्त्रीलिंगी · द्वितीया एकवचन (शिव-पूजा)</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: शिवपूजाम्</span><span class="bl-mr lang-mr">या श्लोकात: शिवपूजाम्</span></div>
+  <p class="word-meaning lang-en">the worship of Śiva</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>शंकराची पूजा</p>
+  <div class="word-usage">
+    <div class="deva">शिवपूजाम् करिष्यामि।</div>
+    <div class="usage-iast">śivapūjām kariṣyāmi.</div>
+    <div class="usage-meaning lang-en">I shall perform the worship of Śiva.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>मी शंकराची पूजा करीन.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">शिवार्पणम्</span>
+    <span class="word-iast">śivārpaṇam</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">noun · neuter · nominative singular (शिव-अर्पण) — &#x27;I offer to Śiva&#x27;</span><span class="bl-mr lang-mr">नाम · नपुंसकलिंगी · प्रथमा एकवचन (शिव-अर्पण) — 'अर्पण करणे ला Śiva'</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: शिवार्पणम्</span><span class="bl-mr lang-mr">या श्लोकात: शिवार्पणम्</span></div>
+  <p class="word-meaning lang-en">an offering to Śiva; I offer to Śiva</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>शंकराला अर्पण</p>
+  <div class="word-usage">
+    <div class="deva">एकबिल्वम् शिवार्पणम्।</div>
+    <div class="usage-iast">ekabilvam śivārpaṇam.</div>
+    <div class="usage-meaning lang-en">I offer one bilva leaf to Śiva.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>मी शंकराला एक बेलाचे पान अर्पण करतो.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">च</span>
+    <span class="word-iast">ca</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">indeclinable particle (conjunction)</span><span class="bl-mr lang-mr">अव्यय निपात (उभयान्वयी अव्यय)</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: च</span><span class="bl-mr lang-mr">या श्लोकात: च</span></div>
+  <p class="word-meaning lang-en">and; also</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>आणि; सुद्धा</p>
+  <div class="word-usage">
+    <div class="deva">गङ्गा यमुना च नद्यौ स्तः।</div>
+    <div class="usage-iast">gaṅgā yamunā ca nadyau staḥ.</div>
+    <div class="usage-meaning lang-en">Ganga and Yamuna are rivers.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>गंगा आणि यमुना या नद्या आहेत.</div>
+  </div>
+  <div class="word-xref"><span class="bl-en lang-en">Common word · same meaning in every verse.</span><span class="bl-mr lang-mr">सामान्य शब्द · अर्थ प्रत्येक श्लोकात तोच.</span></div>
+</article>
+
+<h2><span class="bl-en lang-en">Spiritual meaning</span><span class="bl-mr lang-mr">आध्यात्मिक अर्थ</span></h2>
+<div class="lang-en"><div class="trans-label">English</div><p>This verse turns ritual detail into spiritual instruction: the leaves must be unpierced (akhaṇḍa, whole), tender and auspicious — qualities the offering asks of the offerer too. An unbroken leaf symbolizes an undivided mind; tenderness, a heart softened by devotion; auspiciousness, intention purified of selfish motive. &#x27;I shall worship&#x27; is a vow (saṅkalpa): worship begins not with the leaf in the hand but with the resolve in the heart.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>हा श्लोक विधीच्या तपशिलाला आध्यात्मिक शिकवण बनवतो: पाने छिद्रहीन (अखंड), कोमल आणि शुभ असावीत — हे गुण अर्पण करणाऱ्याकडूनही अपेक्षित आहेत. अखंड पान म्हणजे अविभक्त मनाचे प्रतीक; कोमलता म्हणजे भक्तीने मृदू झालेले हृदय; शुभता म्हणजे स्वार्थापासून शुद्ध झालेला हेतू. &#x27;मी पूजा करीन&#x27; हा संकल्प आहे: पूजा हातातील पानाने नव्हे, तर हृदयातील निश्चयाने सुरू होते.</p></div>
+
+<h2><span class="bl-en lang-en">Commentaries</span><span class="bl-mr lang-mr">टीका</span></h2>
+<div class="commentary"><div class="src"><span class="bl-en lang-en">Traditional Śaiva reading</span><span class="bl-mr lang-mr">पारंपरिक शैव वाचन</span></div><div class="lang-en"><p>The dharmaśāstra rule is that only whole, unblemished leaves are fit for Śiva; a torn leaf is like a broken vow. The verse&#x27;s stress on &#x27;unpierced&#x27; (acchidra) leaves records this discipline — worship is exact because the deity deserves the best of what one has, not the remainder.</p></div></div><div class="commentary"><div class="src">Symbolic/philosophical reading</div><div class="lang-en"><p>Read inwardly, the three adjectives describe the ideal devotee: &#x27;unpierced&#x27; — a mind not perforated by doubt and distraction; &#x27;tender&#x27; — not hardened by pride; &#x27;auspicious&#x27; — turned toward the good. The outer ritual is a rehearsal; the real pūjā is the shaping of the self into a fit offering.</p></div></div>
+
+<div class="pagenav"><a href="#verse-bilvashtakam-1"><div class="lbl"><span class="bl-en lang-en">← Previous</span><span class="bl-mr lang-mr">← मागील</span></div><div><span class="bl-en lang-en">Verse 1</span><span class="bl-mr lang-mr">श्लोक 1</span></div></a><a class="next" href="#verse-bilvashtakam-3"><div class="lbl"><span class="bl-en lang-en">Next →</span><span class="bl-mr lang-mr">पुढील →</span></div><div><span class="bl-en lang-en">Verse 3</span><span class="bl-mr lang-mr">श्लोक 3</span></div></a></div>
+</section>
+<section class="view" id="verse-bilvashtakam-3" data-title="Verse 3 — Bilvashtakam">
+<div class="topbar">
+  <a class="crumb" href="../index.html"><span class="bl-en lang-en">Library</span><span class="bl-mr lang-mr">ग्रंथालय</span></a><span>&rsaquo;</span>
+  <a class="crumb" href="#stotra-bilvashtakam"><span class="bl-en lang-en">Bilvashtakam</span><span class="bl-mr lang-mr">बिल्वस्ह्तकम</span></a><span>&rsaquo;</span>
+  <span class="here"><span class="bl-en lang-en">Verse 3</span><span class="bl-mr lang-mr">श्लोक 3</span></span>
+</div>
+<h1><span class="bl-en lang-en">Verse 3</span><span class="bl-mr lang-mr">श्लोक 3</span> <span class="meta">of 9</span></h1>
+<div class="verse-block">
+  <div class="deva verse-deva">अखण्डबिल्वपत्रेण<br>पूजिते नन्दिकेश्वरे ।<br>शुध्यन्ति सर्वपापेभ्यः<br>एकबिल्वं शिवार्पणम्</div>
+  <div class="verse-iast">akhaṇḍabilvapatreṇa<br>pūjite nandikeśvare /<br>śuddhyanti sarvapāpebhyo<br>ekabilvaṃ śivārpaṇam</div>
+  <div class="verse-vigraha"><div class="lbl"><span class="bl-en lang-en">सन्धिविग्रह · sandhi-vigraha (word by word)</span><span class="bl-mr lang-mr">सन्धिविग्रह · संधी सोडवून शब्दशः</span></div><div class="deva">अखण्डबिल्वपत्रेण पूजिते नन्दिकेश्वरे ।<br>शुध्यन्ति सर्वपापेभ्यः एकबिल्वम् शिवार्पणम्</div><div class="vig-iast">akhaṇḍabilvapatreṇa pūjite nandikeśvare /<br>śuddhyanti sarvapāpebhyaḥ ekabilvam śivārpaṇam</div></div>
+  <div class="verse-vigraha"><div class="lbl"><span class="bl-en lang-en">अन्वय · anvaya (prose order)</span><span class="bl-mr lang-mr">अन्वय · गद्य क्रम</span></div><div class="deva">अखण्डबिल्वपत्रेण पूजिते नन्दिकेश्वरे शुध्यन्ति सर्वपापेभ्यः एकबिल्वम् शिवार्पणम् ।</div><div class="vig-iast">akhaṇḍabilvapatreṇa pūjite nandikeśvare śudhyanti sarvapāpebhyaḥ ekabilvam śivārpaṇam ।</div></div>
+  <div class="verse-trans"><div class="lang-en"><div class="trans-label">English</div><p>When Nandikeśvara is worshipped with an unbroken bilva leaf, (devotees) are purified of all sins: I offer one bilva leaf to Śiva.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>अखंड बिल्वपत्राने नंदिकेश्वराची पूजा केली असता (भक्त) सर्व पापांपासून शुद्ध होतात: मी एक बिल्वपत्र शिवाला अर्पण करतो.</p></div></div>
+</div>
+
+<h2><span class="bl-en lang-en">Word by word</span><span class="bl-mr lang-mr">शब्दार्थ</span></h2>
+
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">अखण्डबिल्वपत्रेण</span>
+    <span class="word-iast">akhaṇḍabilvapatreṇa</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">noun · neuter · instrumental singular (compound: akhaṇḍa + bilva + patra)</span><span class="bl-mr lang-mr">नाम · नपुंसकलिंगी · तृतीया एकवचन (समास: akhaṇḍa + bilva + patra)</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: अखण्डबिल्वपत्रेण (no sandhi change)</span><span class="bl-mr lang-mr">या श्लोकात: अखण्डबिल्वपत्रेण (no संधी बदल)</span></div>
+  <p class="word-meaning lang-en">with an unbroken/whole bilva leaf (akhaṇḍa = undivided, entire)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>अखंड बिल्वपत्राने</p>
+  <div class="word-usage">
+    <div class="deva">अखण्डबिल्वपत्रेण हरं पूजयामि।</div>
+    <div class="usage-iast">akhaṇḍabilvapatreṇa haraṃ pūjayāmi.</div>
+    <div class="usage-meaning lang-en">I worship Hara with an unbroken bilva leaf.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>अखंड बिल्वपत्राने हराची पूजा करतो.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">पूजिते</span>
+    <span class="word-iast">pūjite</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">past passive participle · locative singular (masc./neut.) of √pūj, &#x27;to worship&#x27;</span><span class="bl-mr lang-mr">भूतकालवाचक कर्मणि कृदंत · सप्तमी एकवचन (पुल्लिंगी/नपुंसकलिंगी) √pūj चे, 'उपासना करणे'</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: पूजिते (no sandhi change)</span><span class="bl-mr lang-mr">या श्लोकात: पूजिते (no संधी बदल)</span></div>
+  <p class="word-meaning lang-en">when (he) is worshipped — locative absolute construction</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>पूजा केली असता</p>
+  <div class="word-usage">
+    <div class="deva">पूजिते गुरौ शिष्यः सिद्धिं लभते।</div>
+    <div class="usage-iast">pūjite gurau śiṣyaḥ siddhiṃ labhate.</div>
+    <div class="usage-meaning lang-en">When the guru is worshipped, the disciple attains success.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>गुरूची पूजा केली असता शिष्याला सिद्धी मिळते.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">नन्दिकेश्वरे</span>
+    <span class="word-iast">nandikeśvare</span>
+  </div>
+  <div><span class="word-grammar">noun · masculine · locative singular (nandi + īśvara)</span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: नन्दिकेश्वरे (no sandhi change)</span><span class="bl-mr lang-mr">या श्लोकात: नन्दिकेश्वरे (no संधी बदल)</span></div>
+  <p class="word-meaning lang-en">in Nandikeśvara — &#x27;lord of Nandi&#x27;, i.e. Śiva (Nandi is his bull)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>नंदिकेश्वरामध्ये (शिवामध्ये)</p>
+  <div class="word-usage">
+    <div class="deva">नन्दिकेश्वरे भक्तिः दृढा भवतु।</div>
+    <div class="usage-iast">nandikeśvare bhaktiḥ dṛḍhā bhavatu.</div>
+    <div class="usage-meaning lang-en">May devotion to Nandikeśvara be firm.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>नंदिकेश्वरावरील भक्ती दृढ होवो.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">शुध्यन्ति</span>
+    <span class="word-iast">śudhyanti</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">verb · 3rd person plural, present (laṭ) of √śudh, 4th class</span><span class="bl-mr lang-mr">क्रियापद · तृतीय पुरुष अनेकवचन, वर्तमानकाळ (laṭ) √śudh चे, चौथा गण</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: शुध्यन्ति (no sandhi change)</span><span class="bl-mr lang-mr">या श्लोकात: शुध्यन्ति (no संधी बदल)</span></div>
+  <p class="word-meaning lang-en">they become pure, they are purified</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>ते शुद्ध होतात</p>
+  <div class="word-usage">
+    <div class="deva">गङ्गाजले स्नाताः शुध्यन्ति।</div>
+    <div class="usage-iast">gaṅgājale snātāḥ śudhyanti.</div>
+    <div class="usage-meaning lang-en">Those bathed in the Gaṅgā waters become pure.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>गंगेच्या पाण्यात स्नान केलेले शुद्ध होतात.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">सर्वपापेभ्यः</span>
+    <span class="word-iast">sarvapāpebhyaḥ</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">noun · neuter · ablative plural of sarvapāpa</span><span class="bl-mr lang-mr">sarvapāpa चे नाम · नपुंसकलिंगी · पंचमी अनेकवचन रूप</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: सर्वपापेभ्यः in सर्वपापेभ्यः (ablative plural; no change before एक)</span><span class="bl-mr lang-mr">या श्लोकात: सर्वपापेभ्यः in सर्वपापेभ्यः (ablative plural; no change before एक)</span></div>
+  <p class="word-meaning lang-en">from all sins (sarva + pāpa)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>सर्व पापांपासून</p>
+  <div class="word-usage">
+    <div class="deva">सर्वपापेभ्यो मुक्तो भव।</div>
+    <div class="usage-iast">sarvapāpebhyo mukto bhava.</div>
+    <div class="usage-meaning lang-en">Become free from all sins.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>सर्व पापांपासून मुक्त हो.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">एकबिल्वम्</span>
+    <span class="word-iast">ekabilvam</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">noun · neuter · accusative singular (एक + बिल्व)</span><span class="bl-mr lang-mr">नाम · नपुंसकलिंगी · द्वितीया एकवचन (एक + बिल्व)</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: एकबिल्वम्</span><span class="bl-mr lang-mr">या श्लोकात: एकबिल्वम्</span></div>
+  <p class="word-meaning lang-en">one bilva leaf</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>एक बेलाचे पान</p>
+  <div class="word-usage">
+    <div class="deva">एकबिल्वम् शिवार्पणम्।</div>
+    <div class="usage-iast">ekabilvam śivārpaṇam.</div>
+    <div class="usage-meaning lang-en">I offer one bilva leaf to Śiva.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>मी शंकराला एक बेलाचे पान अर्पण करतो.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">शिवार्पणम्</span>
+    <span class="word-iast">śivārpaṇam</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">noun · neuter · nominative singular (शिव-अर्पण) — &#x27;I offer to Śiva&#x27;</span><span class="bl-mr lang-mr">नाम · नपुंसकलिंगी · प्रथमा एकवचन (शिव-अर्पण) — 'अर्पण करणे ला Śiva'</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: शिवार्पणम्</span><span class="bl-mr lang-mr">या श्लोकात: शिवार्पणम्</span></div>
+  <p class="word-meaning lang-en">an offering to Śiva; I offer to Śiva</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>शंकराला अर्पण</p>
+  <div class="word-usage">
+    <div class="deva">एकबिल्वम् शिवार्पणम्।</div>
+    <div class="usage-iast">ekabilvam śivārpaṇam.</div>
+    <div class="usage-meaning lang-en">I offer one bilva leaf to Śiva.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>मी शंकराला एक बेलाचे पान अर्पण करतो.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">सर्वपापेभ्यः</span>
+    <span class="word-iast">sarvapāpebhyaḥ</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">noun · neuter · ablative plural (सर्व-पाप)</span><span class="bl-mr lang-mr">नाम · नपुंसकलिंगी · पंचमी अनेकवचन (सर्व-पाप)</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: सर्वपापेभ्यः</span><span class="bl-mr lang-mr">या श्लोकात: सर्वपापेभ्यः</span></div>
+  <p class="word-meaning lang-en">from all sins</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>सर्व पापांपासून</p>
+  <div class="word-usage">
+    <div class="deva">सर्वपापेभ्यः मुच्यते भक्तः।</div>
+    <div class="usage-iast">sarvapāpebhyaḥ mucyate bhaktaḥ.</div>
+    <div class="usage-meaning lang-en">The devotee is freed from all sins.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>भक्त सर्व पापांपासून मुक्त होतो.</div>
+  </div>
+  
+</article>
+
+<h2><span class="bl-en lang-en">Spiritual meaning</span><span class="bl-mr lang-mr">आध्यात्मिक अर्थ</span></h2>
+<div class="lang-en"><div class="trans-label">English</div><p>The verse states the doctrine of pūjā-phala, the fruit of worship: a single sincere act, rightly done, purifies &#x27;from all sins&#x27;. The locative absolute (&#x27;when Nandikeśvara is worshipped&#x27;) makes purification a consequence, not a bargain — grace follows worship the way light follows the opening of a door. Nandi, the bull, is dharma itself; his &#x27;lord&#x27; is worshipped through dharma rightly upheld, and the worshipper is cleansed because the act realigns him with dharma.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>हा श्लोक पूजाफलाचा सिद्धान्त सांगतो: एकच निष्ठावान, योग्य कृती &#x27;सर्व पापांपासून&#x27; शुद्ध करते. सप्तमी-निरपेक्ष प्रयोग (&#x27;नंदिकेश्वराची पूजा केली असता&#x27;) शुद्धीला परिणाम बनवतो, सौदा नव्हे — दार उघडल्यावर प्रकाश येतो तशी कृपा पूजेमागोमाग येते. नंदी बैल म्हणजे धर्मच; त्याच्या स्वामीची पूजा योग्य धर्मपालनातून होते, आणि उपासक शुद्ध होतो कारण कृती त्याला धर्माशी पुन्हा जोडते.</p></div>
+
+<h2><span class="bl-en lang-en">Commentaries</span><span class="bl-mr lang-mr">टीका</span></h2>
+<div class="commentary"><div class="src"><span class="bl-en lang-en">Traditional Śaiva reading</span><span class="bl-mr lang-mr">पारंपरिक शैव वाचन</span></div><div class="lang-en"><p>Nandikeśvara is Śiva as the master of Nandi, the ever-watchful gatekeeper of Kailāsa. To worship &#x27;Nandikeśvara&#x27; is to approach Śiva through his dharmic order — no one reaches the Lord bypassing dharma. The promised purification is therefore not magical but moral: right worship restores right alignment.</p></div></div><div class="commentary"><div class="src">Symbolic/philosophical reading</div><div class="lang-en"><p>&#x27;Unbroken leaf&#x27; and &#x27;purified of all sins&#x27; mirror each other: wholeness offered, wholeness received. Sin (pāpa) here is fragmentation — the scattered, self-contradicting life; purity (śuddhi) is integration. One whole-hearted act of devotion gathers the fragments, and the person becomes, like the leaf, akhaṇḍa — undivided.</p></div></div>
+
+<div class="pagenav"><a href="#verse-bilvashtakam-2"><div class="lbl"><span class="bl-en lang-en">← Previous</span><span class="bl-mr lang-mr">← मागील</span></div><div><span class="bl-en lang-en">Verse 2</span><span class="bl-mr lang-mr">श्लोक 2</span></div></a><a class="next" href="#verse-bilvashtakam-4"><div class="lbl"><span class="bl-en lang-en">Next →</span><span class="bl-mr lang-mr">पुढील →</span></div><div><span class="bl-en lang-en">Verse 4</span><span class="bl-mr lang-mr">श्लोक 4</span></div></a></div>
+</section>
+<section class="view" id="verse-bilvashtakam-4" data-title="Verse 4 — Bilvashtakam">
+<div class="topbar">
+  <a class="crumb" href="../index.html"><span class="bl-en lang-en">Library</span><span class="bl-mr lang-mr">ग्रंथालय</span></a><span>&rsaquo;</span>
+  <a class="crumb" href="#stotra-bilvashtakam"><span class="bl-en lang-en">Bilvashtakam</span><span class="bl-mr lang-mr">बिल्वस्ह्तकम</span></a><span>&rsaquo;</span>
+  <span class="here"><span class="bl-en lang-en">Verse 4</span><span class="bl-mr lang-mr">श्लोक 4</span></span>
+</div>
+<h1><span class="bl-en lang-en">Verse 4</span><span class="bl-mr lang-mr">श्लोक 4</span> <span class="meta">of 9</span></h1>
+<div class="verse-block">
+  <div class="deva verse-deva">शालग्रामशिलामेकां<br>विप्राणां जातु अर्पयेत् ।<br>सोमयज्ञमहापुण्यं<br>एकबिल्वं शिवार्पणम्</div>
+  <div class="verse-iast">śālagrāmaśilāmekāṃ<br>viprāṇāṃ jātu arpayet /<br>somayajñamahāpuṇyaṃ<br>ekabilvaṃ śivārpaṇam</div>
+  <div class="verse-vigraha"><div class="lbl"><span class="bl-en lang-en">सन्धिविग्रह · sandhi-vigraha (word by word)</span><span class="bl-mr lang-mr">सन्धिविग्रह · संधी सोडवून शब्दशः</span></div><div class="deva">शालग्रामशिलाम् एकाम् विप्राणाम् जातु अर्पयेत् ।<br>सोमयज्ञमहापुण्यम् एकबिल्वम् शिवार्पणम्</div><div class="vig-iast">śālagrāmaśilām ekām viprāṇām jātu arpayet /<br>somayajñamahāpuṇyam ekabilvam śivārpaṇam</div></div>
+  <div class="verse-vigraha"><div class="lbl"><span class="bl-en lang-en">अन्वय · anvaya (prose order)</span><span class="bl-mr lang-mr">अन्वय · गद्य क्रम</span></div><div class="deva">शालग्रामशिलाम् एकाम् विप्राणाम् जातु अर्पयेत् । सोमयज्ञमहापुण्यम् एकबिल्वम् शिवार्पणम् (अस्ति) ।</div><div class="vig-iast">śālagrāmaśilām ekām viprāṇām jātu arpayet । somayajñamahāpuṇyam ekabilvam śivārpaṇam (asti) ।</div></div>
+  <div class="verse-trans"><div class="lang-en"><div class="trans-label">English</div><p>If one should ever offer a single śālagrāma stone to the brāhmaṇas — (that is the) great merit of a Soma sacrifice: I offer one bilva leaf to Śiva.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>जर कोणी ब्राह्मणांना एक शालग्राम शिला कधी अर्पण केली — (ते) सोमयज्ञाचे महापुण्य (होय): मी एक बिल्वपत्र शिवाला अर्पण करतो.</p></div></div>
+</div>
+
+<h2><span class="bl-en lang-en">Word by word</span><span class="bl-mr lang-mr">शब्दार्थ</span></h2>
+
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">शालग्रामशिलाम्</span>
+    <span class="word-iast">śālagrāmaśilām</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">noun · feminine · accusative singular (śālagrāma + śilā)</span><span class="bl-mr lang-mr">नाम · स्त्रीलिंगी · द्वितीया एकवचन (śālagrāma + śilā)</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: शालग्रामशिलाम् in शालग्रामशिलामेकां (final -म् assimilates before एकां)</span><span class="bl-mr lang-mr">या श्लोकात: शालग्रामशिलाम् in शालग्रामशिलामेकां (final -म् assimilates before एकां)</span></div>
+  <p class="word-meaning lang-en">a śālagrāma stone — the sacred ammonite fossil from the Gaṇḍakī river, worshipped as Viṣṇu</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>शालग्राम शिला</p>
+  <div class="word-usage">
+    <div class="deva">शालग्रामशिलां गृहे पूजयामि।</div>
+    <div class="usage-iast">śālagrāmaśilāṃ gṛhe pūjayāmi.</div>
+    <div class="usage-meaning lang-en">I worship the śālagrāma stone at home.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>घरी शालग्राम शिलेची पूजा करतो.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">एकाम्</span>
+    <span class="word-iast">ekām</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">pronoun/adjective · feminine · accusative singular of eka</span><span class="bl-mr lang-mr">eka चे सर्वनाम/विशेषण · स्त्रीलिंगी · द्वितीया एकवचन रूप</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: एकाम् in शिलामेकां</span><span class="bl-mr lang-mr">या श्लोकात: एकाम् in शिलामेकां</span></div>
+  <p class="word-meaning lang-en">one, a single</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>एक (स्त्रीलिंगी)</p>
+  <div class="word-usage">
+    <div class="deva">एकां मालां गुरवे ददामि।</div>
+    <div class="usage-iast">ekāṃ mālāṃ gurave dadāmi.</div>
+    <div class="usage-meaning lang-en">I give a single garland to the guru.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>गुरूंना एक माळ देतो.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">विप्राणाम्</span>
+    <span class="word-iast">viprāṇām</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">noun · masculine · genitive plural of vipra</span><span class="bl-mr lang-mr">vipra चे नाम · पुल्लिंगी · षष्ठी अनेकवचन रूप</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: विप्राणाम् in विप्राणां</span><span class="bl-mr lang-mr">या श्लोकात: विप्राणाम् in विप्राणां</span></div>
+  <p class="word-meaning lang-en">of the brāhmaṇas, the learned (vipra = &#x27;inspired, wise&#x27;)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>ब्राह्मणांची / विद्वानांची</p>
+  <div class="word-usage">
+    <div class="deva">विप्राणां सेवा पुण्यदा।</div>
+    <div class="usage-iast">viprāṇāṃ sevā puṇyadā.</div>
+    <div class="usage-meaning lang-en">Service to the learned gives merit.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>विद्वानांची सेवा पुण्य देणारी आहे.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">जातु</span>
+    <span class="word-iast">jātu</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">indeclinable</span><span class="bl-mr lang-mr">अव्यय</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: जातु (indeclinable; no sandhi change before अर्पयेत्)</span><span class="bl-mr lang-mr">या श्लोकात: जातु (indeclinable; no sandhi change before अर्पयेत्)</span></div>
+  <p class="word-meaning lang-en">ever, at any time, perhaps</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>कधीही, कदाचित</p>
+  <div class="word-usage">
+    <div class="deva">जातु न विस्मरामि।</div>
+    <div class="usage-iast">jātu na vismarāmi.</div>
+    <div class="usage-meaning lang-en">I shall never ever forget.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>मी कधीही विसरणार नाही.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">अर्पयेत्</span>
+    <span class="word-iast">arpayet</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">verb · 3rd person singular, optative (vidhiliṅ) of the causative of √ṛ (arpaya)</span><span class="bl-mr lang-mr">√ṛ ('arpaya') चे क्रियापद रूप: · तृतीय पुरुष एकवचन, विध्यर्थ (vidhiliṅ) चे प्रयोजक</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: अर्पयेत् (जातु अर्पयेत् — no sandhi change)</span><span class="bl-mr lang-mr">या श्लोकात: अर्पयेत् (जातु अर्पयेत् — no sandhi change)</span></div>
+  <p class="word-meaning lang-en">one should offer, may one offer</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>अर्पण करावे</p>
+  <div class="word-usage">
+    <div class="deva">देवाय पुष्पमर्पयेत्।</div>
+    <div class="usage-iast">devāya puṣpamarpayet.</div>
+    <div class="usage-meaning lang-en">One should offer a flower to the deity.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>देवाला फूल अर्पण करावे.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">सोमयज्ञमहापुण्यम्</span>
+    <span class="word-iast">somayajñamahāpuṇyam</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">noun · neuter · nominative/accusative singular (soma + yajña + mahā + puṇya)</span><span class="bl-mr lang-mr">नाम · नपुंसकलिंगी · प्रथमा/द्वितीया एकवचन (soma + yajña + mahā + puṇya)</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: सोमयज्ञमहापुण्यम् in सोमयज्ञमहापुण्यं</span><span class="bl-mr lang-mr">या श्लोकात: सोमयज्ञमहापुण्यम् in सोमयज्ञमहापुण्यं</span></div>
+  <p class="word-meaning lang-en">the great merit (mahāpuṇya) of the Soma sacrifice — the most prestigious Vedic rite</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>सोमयज्ञाचे महापुण्य</p>
+  <div class="word-usage">
+    <div class="deva">सोमयज्ञमहापुण्यं दुर्लभम्।</div>
+    <div class="usage-iast">somayajñamahāpuṇyaṃ durlabham.</div>
+    <div class="usage-meaning lang-en">The great merit of the Soma sacrifice is hard to obtain.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>सोमयज्ञाचे महापुण्य दुर्लभ आहे.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">एकबिल्वम्</span>
+    <span class="word-iast">ekabilvam</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">noun · neuter · accusative singular (एक + बिल्व)</span><span class="bl-mr lang-mr">नाम · नपुंसकलिंगी · द्वितीया एकवचन (एक + बिल्व)</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: एकबिल्वम्</span><span class="bl-mr lang-mr">या श्लोकात: एकबिल्वम्</span></div>
+  <p class="word-meaning lang-en">one bilva leaf</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>एक बेलाचे पान</p>
+  <div class="word-usage">
+    <div class="deva">एकबिल्वम् शिवार्पणम्।</div>
+    <div class="usage-iast">ekabilvam śivārpaṇam.</div>
+    <div class="usage-meaning lang-en">I offer one bilva leaf to Śiva.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>मी शंकराला एक बेलाचे पान अर्पण करतो.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">एकाम्</span>
+    <span class="word-iast">ekām</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">numeral · feminine · accusative singular of एक</span><span class="bl-mr lang-mr">एक चे संख्यावाचक · स्त्रीलिंगी · द्वितीया एकवचन रूप</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: एकाम्</span><span class="bl-mr lang-mr">या श्लोकात: एकाम्</span></div>
+  <p class="word-meaning lang-en">one (feminine object)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>एक (स्त्रीलिंगी)</p>
+  <div class="word-usage">
+    <div class="deva">एकाम् शिलाम् अर्पयेत्।</div>
+    <div class="usage-iast">ekām śilām arpayet.</div>
+    <div class="usage-meaning lang-en">One should offer one stone.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>एक शिला अर्पण करावी.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">विप्राणाम्</span>
+    <span class="word-iast">viprāṇām</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">noun · masculine · genitive plural of विप्र</span><span class="bl-mr lang-mr">विप्र चे नाम · पुल्लिंगी · षष्ठी अनेकवचन रूप</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: विप्राणाम्</span><span class="bl-mr lang-mr">या श्लोकात: विप्राणाम्</span></div>
+  <p class="word-meaning lang-en">of the brāhmaṇas, of the learned priests</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>ब्राह्मणांचे</p>
+  <div class="word-usage">
+    <div class="deva">विप्राणाम् पूजनं पुण्यदम्।</div>
+    <div class="usage-iast">viprāṇām pūjanaṃ puṇyadam.</div>
+    <div class="usage-meaning lang-en">Worship of the brāhmaṇas bestows merit.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>ब्राह्मणांची पूजा पुण्य देणारी आहे.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">शालग्रामशिलाम्</span>
+    <span class="word-iast">śālagrāmaśilām</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">noun · feminine · accusative singular (शालग्राम-शिला)</span><span class="bl-mr lang-mr">नाम · स्त्रीलिंगी · द्वितीया एकवचन (शालग्राम-शिला)</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: शालग्रामशिलाम्</span><span class="bl-mr lang-mr">या श्लोकात: शालग्रामशिलाम्</span></div>
+  <p class="word-meaning lang-en">a śālagrāma stone (sacred fossil worshipped as Viṣṇu)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>शालिग्राम शिला</p>
+  <div class="word-usage">
+    <div class="deva">शालग्रामशिलाम् अर्चयेत्।</div>
+    <div class="usage-iast">śālagrāmaśilām arcayet.</div>
+    <div class="usage-meaning lang-en">One should honour the śālagrāma stone.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>शालिग्राम शिलेची पूजा करावी.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">शिवार्पणम्</span>
+    <span class="word-iast">śivārpaṇam</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">noun · neuter · nominative singular (शिव-अर्पण) — &#x27;I offer to Śiva&#x27;</span><span class="bl-mr lang-mr">नाम · नपुंसकलिंगी · प्रथमा एकवचन (शिव-अर्पण) — 'अर्पण करणे ला Śiva'</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: शिवार्पणम्</span><span class="bl-mr lang-mr">या श्लोकात: शिवार्पणम्</span></div>
+  <p class="word-meaning lang-en">an offering to Śiva; I offer to Śiva</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>शंकराला अर्पण</p>
+  <div class="word-usage">
+    <div class="deva">एकबिल्वम् शिवार्पणम्।</div>
+    <div class="usage-iast">ekabilvam śivārpaṇam.</div>
+    <div class="usage-meaning lang-en">I offer one bilva leaf to Śiva.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>मी शंकराला एक बेलाचे पान अर्पण करतो.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">सोमयज्ञमहापुण्यम्</span>
+    <span class="word-iast">somayajñamahāpuṇyam</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">noun · neuter · nominative singular (सोम-यज्ञ-महा-पुण्य)</span><span class="bl-mr lang-mr">नाम · नपुंसकलिंगी · प्रथमा एकवचन (सोम-यज्ञ-महा-पुण्य)</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: सोमयज्ञमहापुण्यम्</span><span class="bl-mr lang-mr">या श्लोकात: सोमयज्ञमहापुण्यम्</span></div>
+  <p class="word-meaning lang-en">the great merit of a Soma sacrifice</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>सोमयज्ञाचे महापुण्य</p>
+  <div class="word-usage">
+    <div class="deva">सोमयज्ञमहापुण्यम् लभते।</div>
+    <div class="usage-iast">somayajñamahāpuṇyam labhate.</div>
+    <div class="usage-meaning lang-en">He obtains the great merit of a Soma sacrifice.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>त्याला सोमयज्ञाचे महापुण्य मिळते.</div>
+  </div>
+  
+</article>
+
+<h2><span class="bl-en lang-en">Spiritual meaning</span><span class="bl-mr lang-mr">आध्यात्मिक अर्थ</span></h2>
+<div class="lang-en"><div class="trans-label">English</div><p>The verse uses the logic of equivalence (tulya-phala): the merit of an enormously costly Vedic sacrifice is declared equal to a single leaf offered with devotion. This is the bhakti revolution in miniature — sincerity outweighs expenditure. The śālagrāma (Viṣṇu&#x27;s emblem) given to brāhmaṇas and the bilva leaf given to Śiva also quietly affirm that the two great streams of Hindu worship honor one another; devotion is not sectarian.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>हा श्लोक तुल्यफलाचा तर्क वापरतो: प्रचंड खर्चिक वैदिक यज्ञाचे पुण्य भक्तीने अर्पण केलेल्या एका पानाइतके घोषित केले आहे. ही भक्तीची क्रांतीच संक्षेपात — निष्ठा खर्चापेक्षा मोठी ठरते. ब्राह्मणांना दिलेली शालग्राम शिला (विष्णूचे प्रतीक) आणि शिवाला दिलेले बिल्वपत्र हे हिंदू उपासनेच्या दोन महान प्रवाहांचा परस्पर सन्मानही शांतपणे सांगतात; भक्ती पंथवादी नसते.</p></div>
+
+<h2><span class="bl-en lang-en">Commentaries</span><span class="bl-mr lang-mr">टीका</span></h2>
+<div class="commentary"><div class="src"><span class="bl-en lang-en">Traditional Śaiva reading</span><span class="bl-mr lang-mr">पारंपरिक शैव वाचन</span></div><div class="lang-en"><p>The Soma yajña required vast wealth, priests and days of ritual — beyond the reach of most. By equating its fruit with one bilva leaf, the stotra opens Śiva&#x27;s grace to the poorest devotee. The śālagrāma detail is deliberate: even Viṣṇu&#x27;s own sacred stone, gifted charitably, earns no more than Śiva&#x27;s leaf — a gentle assertion of Śiva&#x27;s supreme accessibility.</p></div></div><div class="commentary"><div class="src">Symbolic/philosophical reading</div><div class="lang-en"><p>The verse dematerializes merit: puṇya is relocated from the scale of the gift to the depth of the giving. A &#x27;single&#x27; (eka) leaf, given whole-heartedly, outweighs mountains of ritual — because what is weighed is not the object but the self-surrender it carries. Quantity belongs to the marketplace; quality belongs to the heart.</p></div></div>
+
+<div class="pagenav"><a href="#verse-bilvashtakam-3"><div class="lbl"><span class="bl-en lang-en">← Previous</span><span class="bl-mr lang-mr">← मागील</span></div><div><span class="bl-en lang-en">Verse 3</span><span class="bl-mr lang-mr">श्लोक 3</span></div></a><a class="next" href="#verse-bilvashtakam-5"><div class="lbl"><span class="bl-en lang-en">Next →</span><span class="bl-mr lang-mr">पुढील →</span></div><div><span class="bl-en lang-en">Verse 5</span><span class="bl-mr lang-mr">श्लोक 5</span></div></a></div>
+</section>
+<section class="view" id="verse-bilvashtakam-5" data-title="Verse 5 — Bilvashtakam">
+<div class="topbar">
+  <a class="crumb" href="../index.html"><span class="bl-en lang-en">Library</span><span class="bl-mr lang-mr">ग्रंथालय</span></a><span>&rsaquo;</span>
+  <a class="crumb" href="#stotra-bilvashtakam"><span class="bl-en lang-en">Bilvashtakam</span><span class="bl-mr lang-mr">बिल्वस्ह्तकम</span></a><span>&rsaquo;</span>
+  <span class="here"><span class="bl-en lang-en">Verse 5</span><span class="bl-mr lang-mr">श्लोक 5</span></span>
+</div>
+<h1><span class="bl-en lang-en">Verse 5</span><span class="bl-mr lang-mr">श्लोक 5</span> <span class="meta">of 9</span></h1>
+<div class="verse-block">
+  <div class="deva verse-deva">दन्तिकोटिसहस्राणि<br>वाजपेयशतानि च ।<br>कोटिकन्यामहादानं<br>एकबिल्वं शिवार्पणम्</div>
+  <div class="verse-iast">dantikoṭisahasrāṇi<br>vājapeyaśatāni ca /<br>koṭikanyāmahādānaṃ<br>ekabilvaṃ śivārpaṇam</div>
+  <div class="verse-vigraha"><div class="lbl"><span class="bl-en lang-en">सन्धिविग्रह · sandhi-vigraha (word by word)</span><span class="bl-mr lang-mr">सन्धिविग्रह · संधी सोडवून शब्दशः</span></div><div class="deva">दन्तिकोटिसहस्राणि वाजपेयशतानि च ।<br>कोटिकन्यामहादानम् एकबिल्वम् शिवार्पणम्</div><div class="vig-iast">dantikoṭisahasrāṇi vājapeyaśatāni ca /<br>koṭikanyāmahādānam ekabilvam śivārpaṇam</div></div>
+  <div class="verse-vigraha"><div class="lbl"><span class="bl-en lang-en">अन्वय · anvaya (prose order)</span><span class="bl-mr lang-mr">अन्वय · गद्य क्रम</span></div><div class="deva">दन्तिकोटिसहस्राणि वाजपेयशतानि च कोटिकन्यामहादानम् एकबिल्वम् शिवार्पणम् (अस्ति) ।</div><div class="vig-iast">dantikoṭisahasrāṇi vājapeyaśatāni ca koṭikanyāmahādānam ekabilvam śivārpaṇam (asti) ।</div></div>
+  <div class="verse-trans"><div class="lang-en"><div class="trans-label">English</div><p>Thousands of crores of elephants, hundreds of Vājapeya sacrifices, and the great gift of a crore of maidens — (all equal) one bilva leaf offered to Śiva.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>हजारो कोटी हत्ती, शेकडो वाजपेय यज्ञ, आणि कोटी कन्यांचे महादान — (या सर्वांइतके) शिवाला अर्पण केलेले एक बिल्वपत्र.</p></div></div>
+</div>
+
+<h2><span class="bl-en lang-en">Word by word</span><span class="bl-mr lang-mr">शब्दार्थ</span></h2>
+
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">दन्तिकोटिसहस्राणि</span>
+    <span class="word-iast">dantikoṭisahasrāṇi</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">noun · neuter · nominative/accusative plural (compound: dantin + koṭi + sahasra)</span><span class="bl-mr lang-mr">नाम · नपुंसकलिंगी · प्रथमा/द्वितीया अनेकवचन (समास: dantin + koṭi + sahasra)</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: दन्तिकोटिसहस्राणि (no sandhi change)</span><span class="bl-mr lang-mr">या श्लोकात: दन्तिकोटिसहस्राणि (no संधी बदल)</span></div>
+  <p class="word-meaning lang-en">thousands of crores of elephants (dantin = &#x27;tusked one&#x27;, elephant; koṭi = ten million)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>हजारो कोटी हत्ती</p>
+  <div class="word-usage">
+    <div class="deva">दन्तिकोटिसहस्राणि राज्ञः सैन्ये आसन्।</div>
+    <div class="usage-iast">dantikoṭisahasrāṇi rājñaḥ sainye āsan.</div>
+    <div class="usage-meaning lang-en">Thousands of crores of elephants were in the king&#x27;s army.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>राजाच्या सैन्यात हजारो कोटी हत्ती होते.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">वाजपेयशतानि</span>
+    <span class="word-iast">vājapeyaśatāni</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">noun · neuter · nominative/accusative plural (vājapeya + śata)</span><span class="bl-mr lang-mr">नाम · नपुंसकलिंगी · प्रथमा/द्वितीया अनेकवचन (vājapeya + śata)</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: वाजपेयशतानि (no sandhi change)</span><span class="bl-mr lang-mr">या श्लोकात: वाजपेयशतानि (no संधी बदल)</span></div>
+  <p class="word-meaning lang-en">hundreds of Vājapeya sacrifices (the vājapeya is a prestigious Soma rite conferring imperial status)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>शेकडो वाजपेय यज्ञ</p>
+  <div class="word-usage">
+    <div class="deva">वाजपेयशतानि चक्रे नृपः।</div>
+    <div class="usage-iast">vājapeyaśatāni cakre nṛpaḥ.</div>
+    <div class="usage-meaning lang-en">The king performed hundreds of Vājapeya rites.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>राजाने शेकडो वाजपेय यज्ञ केले.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">कोटिकन्यामहादानम्</span>
+    <span class="word-iast">koṭikanyāmahādānam</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">noun · neuter · nominative/accusative singular (koṭi + kanyā + mahā + dāna)</span><span class="bl-mr lang-mr">नाम · नपुंसकलिंगी · प्रथमा/द्वितीया एकवचन (koṭi + kanyā + mahā + dāna)</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: कोटिकन्यामहादानम् in कोटिकन्यामहादानं</span><span class="bl-mr lang-mr">या श्लोकात: कोटिकन्यामहादानम् in कोटिकन्यामहादानं</span></div>
+  <p class="word-meaning lang-en">the great gift of a crore of maidens — i.e. the merit of performing kanyādāna (giving a daughter in marriage) on a colossal scale</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>कोटी कन्यांचे महादान</p>
+  <div class="word-usage">
+    <div class="deva">कोटिकन्यामहादानं महत् पुण्यम्।</div>
+    <div class="usage-iast">koṭikanyāmahādānaṃ mahat puṇyam.</div>
+    <div class="usage-meaning lang-en">The great gift of a crore of maidens is immense merit.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>कोटी कन्यांचे महादान हे मोठे पुण्य आहे.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">एकबिल्वम्</span>
+    <span class="word-iast">ekabilvam</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">noun · neuter · accusative singular (एक + बिल्व)</span><span class="bl-mr lang-mr">नाम · नपुंसकलिंगी · द्वितीया एकवचन (एक + बिल्व)</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: एकबिल्वम्</span><span class="bl-mr lang-mr">या श्लोकात: एकबिल्वम्</span></div>
+  <p class="word-meaning lang-en">one bilva leaf</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>एक बेलाचे पान</p>
+  <div class="word-usage">
+    <div class="deva">एकबिल्वम् शिवार्पणम्।</div>
+    <div class="usage-iast">ekabilvam śivārpaṇam.</div>
+    <div class="usage-meaning lang-en">I offer one bilva leaf to Śiva.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>मी शंकराला एक बेलाचे पान अर्पण करतो.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">कोटिकन्यामहादानम्</span>
+    <span class="word-iast">koṭikanyāmahādānam</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">noun · neuter · nominative singular (कोटि-कन्या-महा-दान)</span><span class="bl-mr lang-mr">नाम · नपुंसकलिंगी · प्रथमा एकवचन (कोटि-कन्या-महा-दान)</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: कोटिकन्यामहादानम्</span><span class="bl-mr lang-mr">या श्लोकात: कोटिकन्यामहादानम्</span></div>
+  <p class="word-meaning lang-en">the great gift of a crore of maidens (in marriage)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>कोटी कन्यादानाचे महादान</p>
+  <div class="word-usage">
+    <div class="deva">कोटिकन्यामहादानम् एकबिल्वसमम्।</div>
+    <div class="usage-iast">koṭikanyāmahādānam ekabilvasamam.</div>
+    <div class="usage-meaning lang-en">The great gift of a crore of maidens equals one bilva leaf.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>कोटी कन्यादान हे एका बेलाच्या पानाइतके आहे.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">शिवार्पणम्</span>
+    <span class="word-iast">śivārpaṇam</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">noun · neuter · nominative singular (शिव-अर्पण) — &#x27;I offer to Śiva&#x27;</span><span class="bl-mr lang-mr">नाम · नपुंसकलिंगी · प्रथमा एकवचन (शिव-अर्पण) — 'अर्पण करणे ला Śiva'</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: शिवार्पणम्</span><span class="bl-mr lang-mr">या श्लोकात: शिवार्पणम्</span></div>
+  <p class="word-meaning lang-en">an offering to Śiva; I offer to Śiva</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>शंकराला अर्पण</p>
+  <div class="word-usage">
+    <div class="deva">एकबिल्वम् शिवार्पणम्।</div>
+    <div class="usage-iast">ekabilvam śivārpaṇam.</div>
+    <div class="usage-meaning lang-en">I offer one bilva leaf to Śiva.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>मी शंकराला एक बेलाचे पान अर्पण करतो.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">च</span>
+    <span class="word-iast">ca</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">indeclinable particle (conjunction)</span><span class="bl-mr lang-mr">अव्यय निपात (उभयान्वयी अव्यय)</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: च</span><span class="bl-mr lang-mr">या श्लोकात: च</span></div>
+  <p class="word-meaning lang-en">and; also</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>आणि; सुद्धा</p>
+  <div class="word-usage">
+    <div class="deva">गङ्गा यमुना च नद्यौ स्तः।</div>
+    <div class="usage-iast">gaṅgā yamunā ca nadyau staḥ.</div>
+    <div class="usage-meaning lang-en">Ganga and Yamuna are rivers.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>गंगा आणि यमुना या नद्या आहेत.</div>
+  </div>
+  <div class="word-xref"><span class="bl-en lang-en">Common word · same meaning in every verse.</span><span class="bl-mr lang-mr">सामान्य शब्द · अर्थ प्रत्येक श्लोकात तोच.</span></div>
+</article>
+
+<h2><span class="bl-en lang-en">Spiritual meaning</span><span class="bl-mr lang-mr">आध्यात्मिक अर्थ</span></h2>
+<div class="lang-en"><div class="trans-label">English</div><p>The verse escalates the comparisons deliberately to absurd heights — not thousands of coins but thousands of crores of elephants; not one rite but hundreds of imperial sacrifices; not one marriage-gift but a crore. The hyperbole is the teaching: no accumulation, however vast, can purchase what one sincere offering obtains. Grace is not for sale at any price — which means it is free to the one who comes with an empty, open hand.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>श्लोक तुलना जाणूनबुजून हास्यास्पद उंचीवर नेतो — हजारो नाणी नव्हेत, तर हजारो कोटी हत्ती; एक विधी नव्हे, तर शेकडो साम्राज्यिक यज्ञ; एक कन्यादान नव्हे, तर कोटी. ही अतिशयोक्तीच शिकवण आहे: कितीही प्रचंड संचयाने ते विकत घेता येणार नाही जे एका निष्ठावान अर्पणाने मिळते. कृपा कोणत्याही किमतीला विकली जात नाही — म्हणजेच रिकाम्या, उघड्या हाताने येणाऱ्याला ती मोफत आहे.</p></div>
+
+<h2><span class="bl-en lang-en">Commentaries</span><span class="bl-mr lang-mr">टीका</span></h2>
+<div class="commentary"><div class="src"><span class="bl-en lang-en">Traditional Śaiva reading</span><span class="bl-mr lang-mr">पारंपरिक शैव वाचन</span></div><div class="lang-en"><p>The three examples are the three classic fields of merit: wealth given (elephants), rites performed (vājapeya), and dharma upheld (kanyādāna). Declaring all three equal to one leaf does not abolish them — it crowns devotion (bhakti) as the sovereign form of dharma, before which even the greatest karmas bow.</p></div></div><div class="commentary"><div class="src">Symbolic/philosophical reading</div><div class="lang-en"><p>The verse is a meditation on incommensurability: the infinite cannot be bought in finite installments. Every &#x27;crore&#x27; named here measures the measurable; the leaf measures the immeasurable — love. The moment the devotee stops calculating merit, merit becomes incalculable.</p></div></div>
+
+<div class="pagenav"><a href="#verse-bilvashtakam-4"><div class="lbl"><span class="bl-en lang-en">← Previous</span><span class="bl-mr lang-mr">← मागील</span></div><div><span class="bl-en lang-en">Verse 4</span><span class="bl-mr lang-mr">श्लोक 4</span></div></a><a class="next" href="#verse-bilvashtakam-6"><div class="lbl"><span class="bl-en lang-en">Next →</span><span class="bl-mr lang-mr">पुढील →</span></div><div><span class="bl-en lang-en">Verse 6</span><span class="bl-mr lang-mr">श्लोक 6</span></div></a></div>
+</section>
+<section class="view" id="verse-bilvashtakam-6" data-title="Verse 6 — Bilvashtakam">
+<div class="topbar">
+  <a class="crumb" href="../index.html"><span class="bl-en lang-en">Library</span><span class="bl-mr lang-mr">ग्रंथालय</span></a><span>&rsaquo;</span>
+  <a class="crumb" href="#stotra-bilvashtakam"><span class="bl-en lang-en">Bilvashtakam</span><span class="bl-mr lang-mr">बिल्वस्ह्तकम</span></a><span>&rsaquo;</span>
+  <span class="here"><span class="bl-en lang-en">Verse 6</span><span class="bl-mr lang-mr">श्लोक 6</span></span>
+</div>
+<h1><span class="bl-en lang-en">Verse 6</span><span class="bl-mr lang-mr">श्लोक 6</span> <span class="meta">of 9</span></h1>
+<div class="verse-block">
+  <div class="deva verse-deva">पार्वत्याः स्वेदतोत्पन्नं<br>महादेवस्य च प्रियम् ।<br>बिल्ववृक्षं नमस्यामि<br>एकबिल्वं शिवार्पणम्</div>
+  <div class="verse-iast">pārvatyāḥ svedatotpannaṃ<br>mahādevasya ca priyam /<br>bilvavṛkṣaṃ namasyāmi<br>ekabilvaṃ śivārpaṇam</div>
+  <div class="verse-vigraha"><div class="lbl"><span class="bl-en lang-en">सन्धिविग्रह · sandhi-vigraha (word by word)</span><span class="bl-mr lang-mr">सन्धिविग्रह · संधी सोडवून शब्दशः</span></div><div class="deva">पार्वत्याः स्वेदतः उत्पन्नम् महादेवस्य च प्रियम् ।<br>बिल्ववृक्षम् नमस्यामि एकबिल्वम् शिवार्पणम्</div><div class="vig-iast">pārvatyāḥ svedataḥ utpannam mahādevasya ca priyam /<br>bilvavṛkṣam namasyāmi ekabilvam śivārpaṇam</div></div>
+  <div class="verse-vigraha"><div class="lbl"><span class="bl-en lang-en">अन्वय · anvaya (prose order)</span><span class="bl-mr lang-mr">अन्वय · गद्य क्रम</span></div><div class="deva">पार्वत्याः स्वेदतः उत्पन्नम् महादेवस्य च प्रियम् बिल्ववृक्षम् नमस्यामि एकबिल्वम् शिवार्पणम् ।</div><div class="vig-iast">pārvatyāḥ svedataḥ utpannam mahādevasya ca priyam bilvavṛkṣam namasyāmi ekabilvam śivārpaṇam ।</div></div>
+  <div class="verse-trans"><div class="lang-en"><div class="trans-label">English</div><p>Born from the sweat of Pārvatī, and dear to Mahādeva — I bow to the bilva tree: I offer one bilva leaf to Śiva.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>पार्वतीच्या घामापासून उत्पन्न झालेले, आणि महादेवाला प्रिय (असलेले) — बिल्ववृक्षाला मी नमस्कार करतो: मी एक बिल्वपत्र शिवाला अर्पण करतो.</p></div></div>
+</div>
+
+<h2><span class="bl-en lang-en">Word by word</span><span class="bl-mr lang-mr">शब्दार्थ</span></h2>
+
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">पार्वत्याः</span>
+    <span class="word-iast">pārvatyāḥ</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">noun · feminine · genitive singular of pārvatī</span><span class="bl-mr lang-mr">pārvatī चे नाम · स्त्रीलिंगी · षष्ठी एकवचन रूप</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: पार्वत्याः (no sandhi change before स्वेदतः)</span><span class="bl-mr lang-mr">या श्लोकात: पार्वत्याः (no sandhi change before स्वेदतः)</span></div>
+  <p class="word-meaning lang-en">of Pārvatī — the Daughter of the Mountain, Śiva&#x27;s consort</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>पार्वतीची</p>
+  <div class="word-usage">
+    <div class="deva">पार्वत्याः करुणा अनन्ता।</div>
+    <div class="usage-iast">pārvatyāḥ karuṇā anantā.</div>
+    <div class="usage-meaning lang-en">Pārvatī&#x27;s compassion is endless.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>पार्वतीची करुणा अनंत आहे.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">स्वेदतः</span>
+    <span class="word-iast">svedataḥ</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">indeclinable (tasil suffix -tas on sveda)</span><span class="bl-mr lang-mr">अव्यय (tasil प्रत्यय -tas on sveda)</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: स्वेदतः in स्वेदतोत्पन्नं (स्वेदतः + उत्पन्नम् → स्वेदतोत्पन्नम्, aḥ + u → o)</span><span class="bl-mr lang-mr">या श्लोकात: स्वेदतः in स्वेदतोत्पन्नं (स्वेदतः + उत्पन्नम् → स्वेदतोत्पन्नम्, aḥ + u → o)</span></div>
+  <p class="word-meaning lang-en">from sweat, out of perspiration</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>घामापासून</p>
+  <div class="word-usage">
+    <div class="deva">स्वेदतः श्रमः ज्ञायते।</div>
+    <div class="usage-iast">svedataḥ śramaḥ jñāyate.</div>
+    <div class="usage-meaning lang-en">Exertion is known from sweat.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>घामावरून श्रम कळतो.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">उत्पन्नम्</span>
+    <span class="word-iast">utpannam</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">past passive participle · neuter · nominative/accusative singular of ud-√pad (4th class)</span><span class="bl-mr lang-mr">ud-√pad ('चौथा गण') चे भूतकालवाचक कर्मणि कृदंत · नपुंसकलिंगी · प्रथमा/द्वितीया एकवचन रूप</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: उत्पन्नम् in स्वेदतोत्पन्नं</span><span class="bl-mr lang-mr">या श्लोकात: उत्पन्नम् in स्वेदतोत्पन्नं</span></div>
+  <p class="word-meaning lang-en">born, produced, arisen</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>उत्पन्न झालेले</p>
+  <div class="word-usage">
+    <div class="deva">कमलं पङ्कादुत्पन्नं भवति।</div>
+    <div class="usage-iast">kamalaṃ paṅkādutpannaṃ bhavati.</div>
+    <div class="usage-meaning lang-en">The lotus is born from mud.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>कमळ चिखलापासून उत्पन्न होते.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">महादेवस्य</span>
+    <span class="word-iast">mahādevasya</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">noun · masculine · genitive singular (mahā + deva)</span><span class="bl-mr lang-mr">नाम · पुल्लिंगी · षष्ठी एकवचन (mahā + deva)</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: महादेवस्य (no sandhi change before च)</span><span class="bl-mr lang-mr">या श्लोकात: महादेवस्य (no sandhi change before च)</span></div>
+  <p class="word-meaning lang-en">of Mahādeva, the Great God (= Śiva)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>महादेवाच्या</p>
+  <div class="word-usage">
+    <div class="deva">महादेवस्य लीलाः अनन्ताः।</div>
+    <div class="usage-iast">mahādevasya līlāḥ anantāḥ.</div>
+    <div class="usage-meaning lang-en">The plays of Mahādeva are endless.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>महादेवाच्या लीला अनंत आहेत.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">प्रियम्</span>
+    <span class="word-iast">priyam</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">adjective · neuter · nominative/accusative singular of priya</span><span class="bl-mr lang-mr">priya चे विशेषण · नपुंसकलिंगी · प्रथमा/द्वितीया एकवचन रूप</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: प्रियम् in प्रियम् (no sandhi change)</span><span class="bl-mr lang-mr">या श्लोकात: प्रियम् in प्रियम् (no संधी बदल)</span></div>
+  <p class="word-meaning lang-en">dear, beloved, pleasing</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>प्रिय, आवडते (असे)</p>
+  <div class="word-usage">
+    <div class="deva">सत्यं प्रियं वदेत्।</div>
+    <div class="usage-iast">satyaṃ priyaṃ vadet.</div>
+    <div class="usage-meaning lang-en">One should speak truth that is dear (pleasing).</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>प्रिय असे सत्य बोलावे.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">बिल्ववृक्षम्</span>
+    <span class="word-iast">bilvavṛkṣam</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">noun · masculine · accusative singular (bilva + vṛkṣa)</span><span class="bl-mr lang-mr">नाम · पुल्लिंगी · द्वितीया एकवचन (bilva + vṛkṣa)</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: बिल्ववृक्षम् in बिल्ववृक्षं</span><span class="bl-mr lang-mr">या श्लोकात: बिल्ववृक्षम् in बिल्ववृक्षं</span></div>
+  <p class="word-meaning lang-en">the bilva tree (Aegle marmelos, the bel tree)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>बिल्ववृक्षाला</p>
+  <div class="word-usage">
+    <div class="deva">बिल्ववृक्षं शिवालये रोपयामि।</div>
+    <div class="usage-iast">bilvavṛkṣaṃ śivālaye ropayāmi.</div>
+    <div class="usage-meaning lang-en">I plant a bilva tree at the Śiva temple.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>शिवालयात बिल्ववृक्ष लावतो.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">नमस्यामि</span>
+    <span class="word-iast">namasyāmi</span>
+  </div>
+  <div><span class="word-grammar">verb · denominative, 1st person singular present of namas (&#x27;reverence&#x27;)</span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: नमस्यामि (no sandhi change)</span><span class="bl-mr lang-mr">या श्लोकात: नमस्यामि (no संधी बदल)</span></div>
+  <p class="word-meaning lang-en">I bow, I salute reverently</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>मी नमस्कार करतो</p>
+  <div class="word-usage">
+    <div class="deva">गुरुं नमस्यामि।</div>
+    <div class="usage-iast">guruṃ namasyāmi.</div>
+    <div class="usage-meaning lang-en">I bow to the guru.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>गुरूंना नमस्कार करतो.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">उत्पन्नम्</span>
+    <span class="word-iast">utpannam</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">past passive participle · neuter · nominative singular of उद्-√पद् (&#x27;to be born&#x27;)</span><span class="bl-mr lang-mr">उद्-√पद् (जन्म घेणे) चे भूतकालवाचक कर्मणि कृदंत · नपुंसकलिंगी · प्रथमा एकवचन रूप</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: उत्पन्नम्</span><span class="bl-mr lang-mr">या श्लोकात: उत्पन्नम्</span></div>
+  <p class="word-meaning lang-en">born, produced, arisen</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>उत्पन्न झालेले</p>
+  <div class="word-usage">
+    <div class="deva">बिल्ववृक्षम् पार्वत्याः स्वेदतः उत्पन्नम्।</div>
+    <div class="usage-iast">bilvavṛkṣam pārvatyāḥ svedataḥ utpannam.</div>
+    <div class="usage-meaning lang-en">The bilva tree was born from Pārvatī&#x27;s sweat.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>बेलाचे झाड पार्वतीच्या घामातून उत्पन्न झाले.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">एकबिल्वम्</span>
+    <span class="word-iast">ekabilvam</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">noun · neuter · accusative singular (एक + बिल्व)</span><span class="bl-mr lang-mr">नाम · नपुंसकलिंगी · द्वितीया एकवचन (एक + बिल्व)</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: एकबिल्वम्</span><span class="bl-mr lang-mr">या श्लोकात: एकबिल्वम्</span></div>
+  <p class="word-meaning lang-en">one bilva leaf</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>एक बेलाचे पान</p>
+  <div class="word-usage">
+    <div class="deva">एकबिल्वम् शिवार्पणम्।</div>
+    <div class="usage-iast">ekabilvam śivārpaṇam.</div>
+    <div class="usage-meaning lang-en">I offer one bilva leaf to Śiva.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>मी शंकराला एक बेलाचे पान अर्पण करतो.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">बिल्ववृक्षम्</span>
+    <span class="word-iast">bilvavṛkṣam</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">noun · masculine · accusative singular (बिल्व-वृक्ष)</span><span class="bl-mr lang-mr">नाम · पुल्लिंगी · द्वितीया एकवचन (बिल्व-वृक्ष)</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: बिल्ववृक्षम्</span><span class="bl-mr lang-mr">या श्लोकात: बिल्ववृक्षम्</span></div>
+  <p class="word-meaning lang-en">the bilva tree</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>बेलाचे झाड</p>
+  <div class="word-usage">
+    <div class="deva">बिल्ववृक्षम् नमस्यामि।</div>
+    <div class="usage-iast">bilvavṛkṣam namasyāmi.</div>
+    <div class="usage-meaning lang-en">I bow to the bilva tree.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>मी बेलाच्या झाडाला नमन करतो.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">शिवार्पणम्</span>
+    <span class="word-iast">śivārpaṇam</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">noun · neuter · nominative singular (शिव-अर्पण) — &#x27;I offer to Śiva&#x27;</span><span class="bl-mr lang-mr">नाम · नपुंसकलिंगी · प्रथमा एकवचन (शिव-अर्पण) — 'अर्पण करणे ला Śiva'</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: शिवार्पणम्</span><span class="bl-mr lang-mr">या श्लोकात: शिवार्पणम्</span></div>
+  <p class="word-meaning lang-en">an offering to Śiva; I offer to Śiva</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>शंकराला अर्पण</p>
+  <div class="word-usage">
+    <div class="deva">एकबिल्वम् शिवार्पणम्।</div>
+    <div class="usage-iast">ekabilvam śivārpaṇam.</div>
+    <div class="usage-meaning lang-en">I offer one bilva leaf to Śiva.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>मी शंकराला एक बेलाचे पान अर्पण करतो.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">स्वेदतः</span>
+    <span class="word-iast">svedataḥ</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">indeclinable (avyaya) · ablative sense from स्वेद</span><span class="bl-mr lang-mr">अव्यय (avyaya) · पंचमी अर्थ स्वेद पासून</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: स्वेदतः</span><span class="bl-mr lang-mr">या श्लोकात: स्वेदतः</span></div>
+  <p class="word-meaning lang-en">from sweat</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>घामातून</p>
+  <div class="word-usage">
+    <div class="deva">स्वेदतः उत्पन्नम् बिल्ववृक्षम्।</div>
+    <div class="usage-iast">svedataḥ utpannam bilvavṛkṣam.</div>
+    <div class="usage-meaning lang-en">The bilva tree, born from sweat.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>घामातून उत्पन्न झालेले बेलाचे झाड.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">च</span>
+    <span class="word-iast">ca</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">indeclinable particle (conjunction)</span><span class="bl-mr lang-mr">अव्यय निपात (उभयान्वयी अव्यय)</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: च</span><span class="bl-mr lang-mr">या श्लोकात: च</span></div>
+  <p class="word-meaning lang-en">and; also</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>आणि; सुद्धा</p>
+  <div class="word-usage">
+    <div class="deva">गङ्गा यमुना च नद्यौ स्तः।</div>
+    <div class="usage-iast">gaṅgā yamunā ca nadyau staḥ.</div>
+    <div class="usage-meaning lang-en">Ganga and Yamuna are rivers.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>गंगा आणि यमुना या नद्या आहेत.</div>
+  </div>
+  <div class="word-xref"><span class="bl-en lang-en">Common word · same meaning in every verse.</span><span class="bl-mr lang-mr">सामान्य शब्द · अर्थ प्रत्येक श्लोकात तोच.</span></div>
+</article>
+
+<h2><span class="bl-en lang-en">Spiritual meaning</span><span class="bl-mr lang-mr">आध्यात्मिक अर्थ</span></h2>
+<div class="lang-en"><div class="trans-label">English</div><p>The mythic origin — the tree born from Pārvatī&#x27;s sweat — makes the bilva her own bodily gift: nature as the Goddess&#x27;s body, offered back to God. Devotion here becomes ecological before the word existed: the tree is not a resource but a relative, worthy of a bow (namasyāmi) before a single leaf is plucked. To worship with the bilva is to remember that the material of worship is itself sacred, sweated into being by the Divine Mother.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>पौराणिक उत्पत्ती — पार्वतीच्या घामापासून जन्मलेले झाड — बिल्वाला तिचेच शारीरिक दान बनवते: निसर्ग म्हणजे देवीचे शरीर, देवाला परत अर्पण केलेले. येथील भक्ती &#x27;पर्यावरणीय&#x27; हा शब्द येण्यापूर्वीच तशी आहे: झाड हे साधन नसून नातेवाईक आहे, एक पान तोडण्यापूर्वी नमस्काराला (नमस्यामि) पात्र. बिल्वाने पूजा करणे म्हणजे हे स्मरण की पूजेचे द्रव्य स्वतःच पवित्र आहे, दिव्य मातेने घाम गाळून निर्माण केलेले.</p></div>
+
+<h2><span class="bl-en lang-en">Commentaries</span><span class="bl-mr lang-mr">टीका</span></h2>
+<div class="commentary"><div class="src"><span class="bl-en lang-en">Traditional Śaiva reading</span><span class="bl-mr lang-mr">पारंपरिक शैव वाचन</span></div><div class="lang-en"><p>The Purāṇic story: Pārvatī&#x27;s perspiration, falling during her austerities, gave birth to the bilva tree — hence Śiva holds it dearest, as it carries his consort&#x27;s essence. This is why the tree itself is worshipped (vṛkṣa-pūjā) before its leaves are used; one honors the mother before taking the child&#x27;s gift.</p></div></div><div class="commentary"><div class="src">Symbolic/philosophical reading</div><div class="lang-en"><p>Sweat is effort made visible — tapas, spiritual exertion. That the sacred tree is born of the Goddess&#x27;s tapas suggests that the instruments of worship are themselves products of spiritual labor: grace grows, like the tree, out of sustained practice. The devotee bows to the tree because it embodies the truth that effort ripens into offering.</p></div></div>
+
+<div class="pagenav"><a href="#verse-bilvashtakam-5"><div class="lbl"><span class="bl-en lang-en">← Previous</span><span class="bl-mr lang-mr">← मागील</span></div><div><span class="bl-en lang-en">Verse 5</span><span class="bl-mr lang-mr">श्लोक 5</span></div></a><a class="next" href="#verse-bilvashtakam-7"><div class="lbl"><span class="bl-en lang-en">Next →</span><span class="bl-mr lang-mr">पुढील →</span></div><div><span class="bl-en lang-en">Verse 7</span><span class="bl-mr lang-mr">श्लोक 7</span></div></a></div>
+</section>
+<section class="view" id="verse-bilvashtakam-7" data-title="Verse 7 — Bilvashtakam">
+<div class="topbar">
+  <a class="crumb" href="../index.html"><span class="bl-en lang-en">Library</span><span class="bl-mr lang-mr">ग्रंथालय</span></a><span>&rsaquo;</span>
+  <a class="crumb" href="#stotra-bilvashtakam"><span class="bl-en lang-en">Bilvashtakam</span><span class="bl-mr lang-mr">बिल्वस्ह्तकम</span></a><span>&rsaquo;</span>
+  <span class="here"><span class="bl-en lang-en">Verse 7</span><span class="bl-mr lang-mr">श्लोक 7</span></span>
+</div>
+<h1><span class="bl-en lang-en">Verse 7</span><span class="bl-mr lang-mr">श्लोक 7</span> <span class="meta">of 9</span></h1>
+<div class="verse-block">
+  <div class="deva verse-deva">दर्शनं बिल्ववृक्षस्य<br>स्पर्शनं पापनाशनम् ।<br>अघोरपापसंहारं<br>एकबिल्वं शिवार्पणम्</div>
+  <div class="verse-iast">darśanaṃ bilvavṛkṣasya<br>sparśanaṃ pāpanāśanam /<br>aghorapāpasaṃhāraṃ<br>ekabilvaṃ śivārpaṇam</div>
+  <div class="verse-vigraha"><div class="lbl"><span class="bl-en lang-en">सन्धिविग्रह · sandhi-vigraha (word by word)</span><span class="bl-mr lang-mr">सन्धिविग्रह · संधी सोडवून शब्दशः</span></div><div class="deva">दर्शनम् बिल्ववृक्षस्य स्पर्शनम् पापनाशनम् ।<br>अघोरपापसंहारम् एकबिल्वम् शिवार्पणम्</div><div class="vig-iast">darśanam bilvavṛkṣasya sparśanam pāpanāśanam /<br>aghorapāpasaṃhāram ekabilvam śivārpaṇam</div></div>
+  <div class="verse-vigraha"><div class="lbl"><span class="bl-en lang-en">अन्वय · anvaya (prose order)</span><span class="bl-mr lang-mr">अन्वय · गद्य क्रम</span></div><div class="deva">दर्शनम् बिल्ववृक्षस्य स्पर्शनम् पापनाशनम् (अस्ति) । अघोरपापसंहारम् एकबिल्वम् शिवार्पणम् (अस्ति) ।</div><div class="vig-iast">darśanam bilvavṛkṣasya sparśanam pāpanāśanam (asti) । aghorapāpasaṃhāram ekabilvam śivārpaṇam (asti) ।</div></div>
+  <div class="verse-trans"><div class="lang-en"><div class="trans-label">English</div><p>The very sight of the bilva tree — (its) touch destroys sin; the destroyer of terrible sins: I offer one bilva leaf to Śiva.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>बिल्ववृक्षाचे दर्शनच — (त्याचा) स्पर्श पापांचा नाश करतो; घोर पापांचा संहार करणारे (असे पत्र): मी एक बिल्वपत्र शिवाला अर्पण करतो.</p></div></div>
+</div>
+
+<h2><span class="bl-en lang-en">Word by word</span><span class="bl-mr lang-mr">शब्दार्थ</span></h2>
+
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">दर्शनम्</span>
+    <span class="word-iast">darśanam</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">noun · neuter · nominative singular of darśana</span><span class="bl-mr lang-mr">darśana चे नाम · नपुंसकलिंगी · प्रथमा एकवचन रूप</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: दर्शनम् in दर्शनं</span><span class="bl-mr lang-mr">या श्लोकात: दर्शनम् in दर्शनं</span></div>
+  <p class="word-meaning lang-en">sight, seeing; sacred beholding (darśan)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>दर्शन</p>
+  <div class="word-usage">
+    <div class="deva">दर्शनं देवस्य पुण्यदम्।</div>
+    <div class="usage-iast">darśanaṃ devasya puṇyadam.</div>
+    <div class="usage-meaning lang-en">The beholding of the deity gives merit.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>देवाचे दर्शन पुण्य देणारे आहे.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">बिल्ववृक्षस्य</span>
+    <span class="word-iast">bilvavṛkṣasya</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">noun · masculine · genitive singular</span><span class="bl-mr lang-mr">नाम · पुल्लिंगी · षष्ठी एकवचन</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: बिल्ववृक्षस्य (no sandhi change before स्पर्शनम्)</span><span class="bl-mr lang-mr">या श्लोकात: बिल्ववृक्षस्य (no sandhi change before स्पर्शनम्)</span></div>
+  <p class="word-meaning lang-en">of the bilva tree</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>बिल्ववृक्षाची</p>
+  <div class="word-usage">
+    <div class="deva">बिल्ववृक्षस्य छायायां विश्रामः सुखदः।</div>
+    <div class="usage-iast">bilvavṛkṣasya chāyāyāṃ viśrāmaḥ sukhadaḥ.</div>
+    <div class="usage-meaning lang-en">Rest in the bilva tree&#x27;s shade is pleasant.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>बिल्ववृक्षाच्या सावलीत विश्रांती सुखद आहे.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">स्पर्शनम्</span>
+    <span class="word-iast">sparśanam</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">noun · neuter · nominative singular of sparśana</span><span class="bl-mr lang-mr">sparśana चे नाम · नपुंसकलिंगी · प्रथमा एकवचन रूप</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: स्पर्शनम् in स्पर्शनं</span><span class="bl-mr lang-mr">या श्लोकात: स्पर्शनम् in स्पर्शनं</span></div>
+  <p class="word-meaning lang-en">touch, touching, contact</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>स्पर्श</p>
+  <div class="word-usage">
+    <div class="deva">गुरोः स्पर्शनं वरदम्।</div>
+    <div class="usage-iast">guroḥ sparśanaṃ varadam.</div>
+    <div class="usage-meaning lang-en">The guru&#x27;s touch bestows blessing.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>गुरूंचा स्पर्श वरदायी आहे.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">पापनाशनम्</span>
+    <span class="word-iast">pāpanāśanam</span>
+  </div>
+  <div><span class="word-grammar">adjective/noun · neuter · nominative singular (pāpa + nāśana, &#x27;destroying&#x27;)</span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: पापनाशनम् in पापनाशनम्</span><span class="bl-mr lang-mr">या श्लोकात: पापनाशनम् in पापनाशनम्</span></div>
+  <p class="word-meaning lang-en">destroying sin, sin-destroying</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>पापनाशक</p>
+  <div class="word-usage">
+    <div class="deva">गङ्गाजलं पापनाशनम्।</div>
+    <div class="usage-iast">gaṅgājalaṃ pāpanāśanam.</div>
+    <div class="usage-meaning lang-en">Gaṅgā water is sin-destroying.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>गंगेचे पाणी पापनाशक आहे.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">अघोरपापसंहारम्</span>
+    <span class="word-iast">aghorapāpasaṃhāram</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">adjective/noun · neuter · accusative singular (a-ghora + pāpa + saṃhāra)</span><span class="bl-mr lang-mr">विशेषण/नाम · नपुंसकलिंगी · द्वितीया एकवचन (a-ghora + pāpa + saṃhāra)</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: अघोरपापसंहारम् in अघोरपापसंहारं</span><span class="bl-mr lang-mr">या श्लोकात: अघोरपापसंहारम् in अघोरपापसंहारं</span></div>
+  <p class="word-meaning lang-en">the destroyer of terrible (aghora) sins — aghora also names Śiva&#x27;s benevolent &#x27;non-terrible&#x27; face</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>घोर पापांचा संहार करणारे</p>
+  <div class="word-usage">
+    <div class="deva">मन्त्रोऽयमघोरपापसंहारः।</div>
+    <div class="usage-iast">mantro&#x27;yamaghorapāpasaṃhāraḥ.</div>
+    <div class="usage-meaning lang-en">This mantra is the destroyer of terrible sins.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>हा मंत्र घोर पापांचा संहार करणारा आहे.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">अघोरपापसंहारम्</span>
+    <span class="word-iast">aghorapāpasaṃhāram</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">adjective · neuter · nominative/accusative singular (अघोर-पाप-संहार)</span><span class="bl-mr lang-mr">विशेषण · नपुंसकलिंगी · प्रथमा/द्वितीया एकवचन (अघोर-पाप-संहार)</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: अघोरपापसंहारम्</span><span class="bl-mr lang-mr">या श्लोकात: अघोरपापसंहारम्</span></div>
+  <p class="word-meaning lang-en">destroying terrible sins</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>भयंकर पापांचा नाश करणारे</p>
+  <div class="word-usage">
+    <div class="deva">अघोरपापसंहारम् दर्शनम्।</div>
+    <div class="usage-iast">aghorapāpasaṃhāram darśanam.</div>
+    <div class="usage-meaning lang-en">The sight (of the tree) destroys terrible sins.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>भयंकर पापांचा नाश करणारे दर्शन.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">एकबिल्वम्</span>
+    <span class="word-iast">ekabilvam</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">noun · neuter · accusative singular (एक + बिल्व)</span><span class="bl-mr lang-mr">नाम · नपुंसकलिंगी · द्वितीया एकवचन (एक + बिल्व)</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: एकबिल्वम्</span><span class="bl-mr lang-mr">या श्लोकात: एकबिल्वम्</span></div>
+  <p class="word-meaning lang-en">one bilva leaf</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>एक बेलाचे पान</p>
+  <div class="word-usage">
+    <div class="deva">एकबिल्वम् शिवार्पणम्।</div>
+    <div class="usage-iast">ekabilvam śivārpaṇam.</div>
+    <div class="usage-meaning lang-en">I offer one bilva leaf to Śiva.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>मी शंकराला एक बेलाचे पान अर्पण करतो.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">दर्शनम्</span>
+    <span class="word-iast">darśanam</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">noun · neuter · nominative singular (√दृश्)</span><span class="bl-mr lang-mr">नाम · नपुंसकलिंगी · प्रथमा एकवचन (√दृश्)</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: दर्शनम्</span><span class="bl-mr lang-mr">या श्लोकात: दर्शनम्</span></div>
+  <p class="word-meaning lang-en">sight, seeing, vision</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>दर्शन</p>
+  <div class="word-usage">
+    <div class="deva">बिल्ववृक्षस्य दर्शनम् पावनम्।</div>
+    <div class="usage-iast">bilvavṛkṣasya darśanam pāvanam.</div>
+    <div class="usage-meaning lang-en">The sight of the bilva tree is purifying.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>बेलाच्या झाडाचे दर्शन पवित्र करणारे आहे.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">पापनाशनम्</span>
+    <span class="word-iast">pāpanāśanam</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">adjective · neuter · nominative/accusative singular (पाप-नाशन)</span><span class="bl-mr lang-mr">विशेषण · नपुंसकलिंगी · प्रथमा/द्वितीया एकवचन (पाप-नाशन)</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: पापनाशनम्</span><span class="bl-mr lang-mr">या श्लोकात: पापनाशनम्</span></div>
+  <p class="word-meaning lang-en">destroying sin</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>पाप नष्ट करणारे</p>
+  <div class="word-usage">
+    <div class="deva">स्पर्शनम् पापनाशनम्।</div>
+    <div class="usage-iast">sparśanam pāpanāśanam.</div>
+    <div class="usage-meaning lang-en">Touch (of the tree) destroys sin.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>पाप नष्ट करणारा स्पर्श.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">शिवार्पणम्</span>
+    <span class="word-iast">śivārpaṇam</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">noun · neuter · nominative singular (शिव-अर्पण) — &#x27;I offer to Śiva&#x27;</span><span class="bl-mr lang-mr">नाम · नपुंसकलिंगी · प्रथमा एकवचन (शिव-अर्पण) — 'अर्पण करणे ला Śiva'</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: शिवार्पणम्</span><span class="bl-mr lang-mr">या श्लोकात: शिवार्पणम्</span></div>
+  <p class="word-meaning lang-en">an offering to Śiva; I offer to Śiva</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>शंकराला अर्पण</p>
+  <div class="word-usage">
+    <div class="deva">एकबिल्वम् शिवार्पणम्।</div>
+    <div class="usage-iast">ekabilvam śivārpaṇam.</div>
+    <div class="usage-meaning lang-en">I offer one bilva leaf to Śiva.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>मी शंकराला एक बेलाचे पान अर्पण करतो.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">स्पर्शनम्</span>
+    <span class="word-iast">sparśanam</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">noun · neuter · nominative singular (√स्पृश्)</span><span class="bl-mr lang-mr">नाम · नपुंसकलिंगी · प्रथमा एकवचन (√स्पृश्)</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: स्पर्शनम्</span><span class="bl-mr lang-mr">या श्लोकात: स्पर्शनम्</span></div>
+  <p class="word-meaning lang-en">touch, touching</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>स्पर्श</p>
+  <div class="word-usage">
+    <div class="deva">स्पर्शनम् पापनाशनम् उच्यते।</div>
+    <div class="usage-iast">sparśanam pāpanāśanam ucyate.</div>
+    <div class="usage-meaning lang-en">Touch is said to destroy sin.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>स्पर्श पाप नष्ट करतो, असे म्हणतात.</div>
+  </div>
+  
+</article>
+
+<h2><span class="bl-en lang-en">Spiritual meaning</span><span class="bl-mr lang-mr">आध्यात्मिक अर्थ</span></h2>
+<div class="lang-en"><div class="trans-label">English</div><p>This verse extends grace beyond ritual: not only the offered leaf but the tree itself — seen, touched — purifies. Holiness radiates; it cannot be contained in the rite. The progression sight → touch → offering maps the devotee&#x27;s journey from distant admiration to intimate contact to self-giving. And &#x27;aghora&#x27; is a quiet pun: Śiva&#x27;s gentle, &#x27;non-terrible&#x27; face (Aghora) is precisely what destroys the terrible — fear is dissolved not by force but by the presence of the fearless.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>हा श्लोक कृपेला विधीपुरती मर्यादित ठेवत नाही: केवळ अर्पण केलेले पानच नव्हे, तर झाड स्वतः — पाहिलेले, स्पर्शिलेले — शुद्ध करते. पावित्र्य प्रसरते; ते विधीत बंदिस्त होऊ शकत नाही. दर्शन → स्पर्श → अर्पण ही प्रगती भक्ताच्या प्रवासाचा नकाशा आहे: दूरच्या प्रशंसेपासून जवळच्या संपर्कापर्यंत, मग आत्मसमर्पणापर्यंत. आणि &#x27;अघोर&#x27; हा शांत श्लेष आहे: शिवाचे सौम्य, &#x27;अघोर&#x27; (भयंकर नसलेले) मुखच भयंकराचा नाश करते — भीती बळाने नव्हे, तर निर्भयाच्या सान्निध्याने विरघळते.</p></div>
+
+<h2><span class="bl-en lang-en">Commentaries</span><span class="bl-mr lang-mr">टीका</span></h2>
+<div class="commentary"><div class="src"><span class="bl-en lang-en">Traditional Śaiva reading</span><span class="bl-mr lang-mr">पारंपरिक शैव वाचन</span></div><div class="lang-en"><p>The verse establishes the bilva as a tīrtha in plant form: like a holy river, its mere sight and touch carry purifying power (sparśa-māhātmya). Hence traditional households plant the bel tree in the courtyard — living near it is itself a discipline, a constant silent darśan.</p></div></div><div class="commentary"><div class="src">Symbolic/philosophical reading</div><div class="lang-en"><p>Sight and touch stand for the two modes of knowing: distant contemplation and direct experience. Both &#x27;destroy sin&#x27; because both undo the fundamental error — the sense of separation. To truly see or touch the sacred is already to be touched back by it; purification is the natural resonance of contact with wholeness.</p></div></div>
+
+<div class="pagenav"><a href="#verse-bilvashtakam-6"><div class="lbl"><span class="bl-en lang-en">← Previous</span><span class="bl-mr lang-mr">← मागील</span></div><div><span class="bl-en lang-en">Verse 6</span><span class="bl-mr lang-mr">श्लोक 6</span></div></a><a class="next" href="#verse-bilvashtakam-8"><div class="lbl"><span class="bl-en lang-en">Next →</span><span class="bl-mr lang-mr">पुढील →</span></div><div><span class="bl-en lang-en">Verse 8</span><span class="bl-mr lang-mr">श्लोक 8</span></div></a></div>
+</section>
+<section class="view" id="verse-bilvashtakam-8" data-title="Verse 8 — Bilvashtakam">
+<div class="topbar">
+  <a class="crumb" href="../index.html"><span class="bl-en lang-en">Library</span><span class="bl-mr lang-mr">ग्रंथालय</span></a><span>&rsaquo;</span>
+  <a class="crumb" href="#stotra-bilvashtakam"><span class="bl-en lang-en">Bilvashtakam</span><span class="bl-mr lang-mr">बिल्वस्ह्तकम</span></a><span>&rsaquo;</span>
+  <span class="here"><span class="bl-en lang-en">Verse 8</span><span class="bl-mr lang-mr">श्लोक 8</span></span>
+</div>
+<h1><span class="bl-en lang-en">Verse 8</span><span class="bl-mr lang-mr">श्लोक 8</span> <span class="meta">of 9</span></h1>
+<div class="verse-block">
+  <div class="deva verse-deva">मूलतो ब्रह्मरूपाय<br>मध्यतो विष्णुरूपिणे ।<br>अग्रतः शिवरूपाय<br>एकबिल्वं शिवार्पणम्</div>
+  <div class="verse-iast">mūlato brahmarūpāya<br>madhyato viṣṇurūpiṇe /<br>agrataḥ śivarūpāya<br>ekabilvaṃ śivārpaṇam</div>
+  <div class="verse-vigraha"><div class="lbl"><span class="bl-en lang-en">सन्धिविग्रह · sandhi-vigraha (word by word)</span><span class="bl-mr lang-mr">सन्धिविग्रह · संधी सोडवून शब्दशः</span></div><div class="deva">मूलतः ब्रह्मरूपाय मध्यतः विष्णुरूपिणे ।<br>अग्रतः शिवरूपाय एकबिल्वम् शिवार्पणम्</div><div class="vig-iast">mūlataḥ brahmarūpāya madhyataḥ viṣṇurūpiṇe /<br>agrataḥ śivarūpāya ekabilvam śivārpaṇam</div></div>
+  <div class="verse-vigraha"><div class="lbl"><span class="bl-en lang-en">अन्वय · anvaya (prose order)</span><span class="bl-mr lang-mr">अन्वय · गद्य क्रम</span></div><div class="deva">मूलतः ब्रह्मरूपाय मध्यतः विष्णुरूपिणे अग्रतः शिवरूपाय एकबिल्वम् शिवार्पणम् (अस्ति) ।</div><div class="vig-iast">mūlataḥ brahmarūpāya madhyataḥ viṣṇurūpiṇe agrataḥ śivarūpāya ekabilvam śivārpaṇam (asti) ।</div></div>
+  <div class="verse-trans"><div class="lang-en"><div class="trans-label">English</div><p>At the root, in the form of Brahmā; in the middle, in the form of Viṣṇu; at the tip, in the form of Śiva: I offer one bilva leaf to Śiva.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>मुळाशी ब्रह्माच्या रूपात, मध्यभागी विष्णूच्या रूपात, टोकाशी शिवाच्या रूपात (असलेल्या वृक्षाचे पत्र): मी एक बिल्वपत्र शिवाला अर्पण करतो.</p></div></div>
+</div>
+
+<h2><span class="bl-en lang-en">Word by word</span><span class="bl-mr lang-mr">शब्दार्थ</span></h2>
+
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">मूलतः</span>
+    <span class="word-iast">mūlataḥ</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">indeclinable (tasil -tas suffix on mūla, &#x27;root&#x27;)</span><span class="bl-mr lang-mr">अव्यय (tasil -tas प्रत्यय on mūla, 'धातू')</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: मूलतः in मूलतो (मूलतः + ब्रह्मरूपाय → मूलतो ब्रह्मरूपाय, aḥ + b → o)</span><span class="bl-mr lang-mr">या श्लोकात: मूलतः in मूलतो (मूलतः + ब्रह्मरूपाय → मूलतो ब्रह्मरूपाय, aḥ + b → o)</span></div>
+  <p class="word-meaning lang-en">at the root, from the root</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>मुळाशी</p>
+  <div class="word-usage">
+    <div class="deva">मूलतो वृक्षं सिञ्चेत्।</div>
+    <div class="usage-iast">mūlato vṛkṣaṃ siñcet.</div>
+    <div class="usage-meaning lang-en">One should water the tree at the root.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>मुळाशी झाडाला पाणी घालावे.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">ब्रह्मरूपाय</span>
+    <span class="word-iast">brahmarūpāya</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">adjective · masculine · dative singular (brahman + rūpa)</span><span class="bl-mr lang-mr">विशेषण · पुल्लिंगी · चतुर्थी एकवचन (brahman + rūpa)</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: ब्रह्मरूपाय (no sandhi change)</span><span class="bl-mr lang-mr">या श्लोकात: ब्रह्मरूपाय (no संधी बदल)</span></div>
+  <p class="word-meaning lang-en">to him whose form is Brahmā (the Creator)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>ब्रह्मरूपाला</p>
+  <div class="word-usage">
+    <div class="deva">ब्रह्मरूपाय नमः।</div>
+    <div class="usage-iast">brahmarūpāya namaḥ.</div>
+    <div class="usage-meaning lang-en">Salutation to him whose form is Brahmā.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>ब्रह्मरूपाला नमस्कार.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">मध्यतः</span>
+    <span class="word-iast">madhyataḥ</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">indeclinable (tasil suffix on madhya, &#x27;middle&#x27;)</span><span class="bl-mr lang-mr">अव्यय (tasil प्रत्यय on madhya, 'आत्मनेपदी')</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: मध्यतः in मध्यतो (मध्यतः + विष्णुरूपिणे → मध्यतो विष्णुरूपिणे)</span><span class="bl-mr lang-mr">या श्लोकात: मध्यतः in मध्यतो (मध्यतः + विष्णुरूपिणे → मध्यतो विष्णुरूपिणे)</span></div>
+  <p class="word-meaning lang-en">in the middle</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>मध्यभागी</p>
+  <div class="word-usage">
+    <div class="deva">मध्यतो नदीं तरति।</div>
+    <div class="usage-iast">madhyato nadīṃ tarati.</div>
+    <div class="usage-meaning lang-en">He crosses the river at its middle.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>नदीच्या मध्यभागी तो पार होतो.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">विष्णुरूपिणे</span>
+    <span class="word-iast">viṣṇurūpiṇe</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">adjective · masculine · dative singular of viṣṇurūpin (viṣṇu + rūpin, &#x27;having the form of&#x27;)</span><span class="bl-mr lang-mr">viṣṇurūpin ('viṣṇu + rūpin, 'असलेले रूप चे) चे विशेषण · पुल्लिंगी · चतुर्थी एकवचन रूप</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: विष्णुरूपिणे (no sandhi change)</span><span class="bl-mr lang-mr">या श्लोकात: विष्णुरूपिणे (no संधी बदल)</span></div>
+  <p class="word-meaning lang-en">to him having the form of Viṣṇu</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>विष्णुरूपाला</p>
+  <div class="word-usage">
+    <div class="deva">विष्णुरूपिणे नमः।</div>
+    <div class="usage-iast">viṣṇurūpiṇe namaḥ.</div>
+    <div class="usage-meaning lang-en">Salutation to him having Viṣṇu&#x27;s form.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>विष्णुरूपाला नमस्कार.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">अग्रतः</span>
+    <span class="word-iast">agrataḥ</span>
+  </div>
+  <div><span class="word-grammar">indeclinable (tasil suffix on agra, &#x27;tip, front&#x27;)</span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: अग्रतः in अग्रतः (no sandhi change before शिवरूपाय)</span><span class="bl-mr lang-mr">या श्लोकात: अग्रतः in अग्रतः (no sandhi change before शिवरूपाय)</span></div>
+  <p class="word-meaning lang-en">at the tip, at the forefront</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>टोकाशी, आघाडीवर</p>
+  <div class="word-usage">
+    <div class="deva">अग्रतः सेनां नयति।</div>
+    <div class="usage-iast">agrataḥ senāṃ nayati.</div>
+    <div class="usage-meaning lang-en">He leads the army at the front.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>तो सैन्याचे आघाडीवर नेतृत्व करतो.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">शिवरूपाय</span>
+    <span class="word-iast">śivarūpāya</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">adjective · masculine · dative singular (śiva + rūpa)</span><span class="bl-mr lang-mr">विशेषण · पुल्लिंगी · चतुर्थी एकवचन (śiva + rūpa)</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: शिवरूपाय (no sandhi change)</span><span class="bl-mr lang-mr">या श्लोकात: शिवरूपाय (no संधी बदल)</span></div>
+  <p class="word-meaning lang-en">to him whose form is Śiva</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>शिवरूपाला</p>
+  <div class="word-usage">
+    <div class="deva">शिवरूपाय नमः।</div>
+    <div class="usage-iast">śivarūpāya namaḥ.</div>
+    <div class="usage-meaning lang-en">Salutation to him whose form is Śiva.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>शिवरूपाला नमस्कार.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">अग्रतः</span>
+    <span class="word-iast">agrataḥ</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">indeclinable (avyaya)</span><span class="bl-mr lang-mr">अव्यय (avyaya)</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: अग्रतः</span><span class="bl-mr lang-mr">या श्लोकात: अग्रतः</span></div>
+  <p class="word-meaning lang-en">at the tip, in front, before</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>टोकाला, समोर</p>
+  <div class="word-usage">
+    <div class="deva">अग्रतः शिवरूपाय नमः।</div>
+    <div class="usage-iast">agrataḥ śivarūpāya namaḥ.</div>
+    <div class="usage-meaning lang-en">At the tip — salutation to him of Śiva&#x27;s form.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>टोकाला — शिवरूपाला नमस्कार.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">एकबिल्वम्</span>
+    <span class="word-iast">ekabilvam</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">noun · neuter · accusative singular (एक + बिल्व)</span><span class="bl-mr lang-mr">नाम · नपुंसकलिंगी · द्वितीया एकवचन (एक + बिल्व)</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: एकबिल्वम्</span><span class="bl-mr lang-mr">या श्लोकात: एकबिल्वम्</span></div>
+  <p class="word-meaning lang-en">one bilva leaf</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>एक बेलाचे पान</p>
+  <div class="word-usage">
+    <div class="deva">एकबिल्वम् शिवार्पणम्।</div>
+    <div class="usage-iast">ekabilvam śivārpaṇam.</div>
+    <div class="usage-meaning lang-en">I offer one bilva leaf to Śiva.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>मी शंकराला एक बेलाचे पान अर्पण करतो.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">मध्यतः</span>
+    <span class="word-iast">madhyataḥ</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">indeclinable (avyaya)</span><span class="bl-mr lang-mr">अव्यय (avyaya)</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: मध्यतः</span><span class="bl-mr lang-mr">या श्लोकात: मध्यतः</span></div>
+  <p class="word-meaning lang-en">in the middle</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>मध्यभागी</p>
+  <div class="word-usage">
+    <div class="deva">मध्यतः विष्णुरूपिणे नमः।</div>
+    <div class="usage-iast">madhyataḥ viṣṇurūpiṇe namaḥ.</div>
+    <div class="usage-meaning lang-en">In the middle — salutation to him of Viṣṇu&#x27;s form.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>मध्यभागी — विष्णुरूपीला नमस्कार.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">मूलतः</span>
+    <span class="word-iast">mūlataḥ</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">indeclinable (avyaya)</span><span class="bl-mr lang-mr">अव्यय (avyaya)</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: मूलतः</span><span class="bl-mr lang-mr">या श्लोकात: मूलतः</span></div>
+  <p class="word-meaning lang-en">at the root, from the root</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>मुळाशी</p>
+  <div class="word-usage">
+    <div class="deva">मूलतः ब्रह्मा तिष्ठति।</div>
+    <div class="usage-iast">mūlataḥ brahmā tiṣṭhati.</div>
+    <div class="usage-meaning lang-en">Brahmā dwells at the root.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>मुळाशी ब्रह्मा वास करतो.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">शिवार्पणम्</span>
+    <span class="word-iast">śivārpaṇam</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">noun · neuter · nominative singular (शिव-अर्पण) — &#x27;I offer to Śiva&#x27;</span><span class="bl-mr lang-mr">नाम · नपुंसकलिंगी · प्रथमा एकवचन (शिव-अर्पण) — 'अर्पण करणे ला Śiva'</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: शिवार्पणम्</span><span class="bl-mr lang-mr">या श्लोकात: शिवार्पणम्</span></div>
+  <p class="word-meaning lang-en">an offering to Śiva; I offer to Śiva</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>शंकराला अर्पण</p>
+  <div class="word-usage">
+    <div class="deva">एकबिल्वम् शिवार्पणम्।</div>
+    <div class="usage-iast">ekabilvam śivārpaṇam.</div>
+    <div class="usage-meaning lang-en">I offer one bilva leaf to Śiva.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>मी शंकराला एक बेलाचे पान अर्पण करतो.</div>
+  </div>
+  
+</article>
+
+<h2><span class="bl-en lang-en">Spiritual meaning</span><span class="bl-mr lang-mr">आध्यात्मिक अर्थ</span></h2>
+<div class="lang-en"><div class="trans-label">English</div><p>The tree becomes the trimūrti in vertical order: Brahmā the creator at the root (origin), Viṣṇu the preserver in the middle (sustenance), Śiva the transformer at the tip (culmination). Every leaf plucked from it thus carries the whole cosmic process. The dative case (&#x27;to him whose form is...&#x27;) turns botany into liturgy: the devotee addresses the tree as the gods themselves, seeing creation, preservation and dissolution standing in a single living column.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>वृक्ष उभ्या क्रमाने त्रिमूर्ती बनतो: मुळाशी ब्रह्मा निर्माता (उत्पत्ती), मध्यभागी विष्णू पालनकर्ता (स्थिती), टोकाशी शिव परिवर्तनकर्ता (परिणती). त्यावरून तोडलेले प्रत्येक पान अशा रीतीने संपूर्ण वैश्विक प्रक्रिया वाहून नेते. चतुर्थी विभक्ती (&#x27;ज्याचे रूप... त्याला&#x27;) वनस्पतिशास्त्राला पूजाविधी बनवते: भक्त झाडालाच देवतांसंबोधतो, सृष्टी, स्थिती आणि लय एकाच जिवंत स्तंभात उभे पाहतो.</p></div>
+
+<h2><span class="bl-en lang-en">Commentaries</span><span class="bl-mr lang-mr">टीका</span></h2>
+<div class="commentary"><div class="src"><span class="bl-en lang-en">Traditional Śaiva reading</span><span class="bl-mr lang-mr">पारंपरिक शैव वाचन</span></div><div class="lang-en"><p>This is the classic trimūrti-vyāpti, the &#x27;pervasion&#x27; doctrine: the three gods dwell respectively in the tree&#x27;s root, middle and crown, as they dwell in the three worlds and the three states of time. Plucking a leaf is therefore plucking a fruit of the whole cosmos — which is why it is offered only to Śiva, in whom the three resolve.</p></div></div><div class="commentary"><div class="src">Symbolic/philosophical reading</div><div class="lang-en"><p>Read as a map of spiritual growth: the root (Brahmā) is one&#x27;s origin and tradition, the middle (Viṣṇu) the sustaining practice of the present, the tip (Śiva) the flowering of realization toward the sky. The tree models the devotee&#x27;s own life — rooted, sustained, and finally opening upward into transcendence.</p></div></div>
+
+<div class="pagenav"><a href="#verse-bilvashtakam-7"><div class="lbl"><span class="bl-en lang-en">← Previous</span><span class="bl-mr lang-mr">← मागील</span></div><div><span class="bl-en lang-en">Verse 7</span><span class="bl-mr lang-mr">श्लोक 7</span></div></a><a class="next" href="#verse-bilvashtakam-9"><div class="lbl"><span class="bl-en lang-en">Next →</span><span class="bl-mr lang-mr">पुढील →</span></div><div><span class="bl-en lang-en">Verse 9</span><span class="bl-mr lang-mr">श्लोक 9</span></div></a></div>
+</section>
+<section class="view" id="verse-bilvashtakam-9" data-title="Verse 9 — Bilvashtakam">
+<div class="topbar">
+  <a class="crumb" href="../index.html"><span class="bl-en lang-en">Library</span><span class="bl-mr lang-mr">ग्रंथालय</span></a><span>&rsaquo;</span>
+  <a class="crumb" href="#stotra-bilvashtakam"><span class="bl-en lang-en">Bilvashtakam</span><span class="bl-mr lang-mr">बिल्वस्ह्तकम</span></a><span>&rsaquo;</span>
+  <span class="here"><span class="bl-en lang-en">Verse 9</span><span class="bl-mr lang-mr">श्लोक 9</span></span>
+</div>
+<h1><span class="bl-en lang-en">Verse 9</span><span class="bl-mr lang-mr">श्लोक 9</span> <span class="meta">of 9</span></h1>
+<div class="verse-block">
+  <div class="deva verse-deva">बिल्वाष्टकमिदं पुण्यं<br>यः पठेच्छिवसन्निधौ ।<br>सर्वपापविनिर्मुक्तः<br>शिवलोकमवाप्नुयात्</div>
+  <div class="verse-iast">bilvāṣṭakamidaṃ puṇyaṃ<br>yaḥ paṭhecchivasannidhau /<br>sarvapāpavinirmuktaḥ<br>śivalokamavāpnuyāt</div>
+  <div class="verse-vigraha"><div class="lbl"><span class="bl-en lang-en">सन्धिविग्रह · sandhi-vigraha (word by word)</span><span class="bl-mr lang-mr">सन्धिविग्रह · संधी सोडवून शब्दशः</span></div><div class="deva">बिल्वाष्टकम् इदम् पुण्यम् यः पठेत् शिवसन्निधौ ।<br>सर्वपापविनिर्मुक्तः शिवलोकम् अवाप्नुयात्</div><div class="vig-iast">bilvāṣṭakam idam puṇyam yaḥ paṭhet śivasannidhau /<br>sarvapāpavinirmuktaḥ śivalokam avāpnuyāt</div></div>
+  <div class="verse-vigraha"><div class="lbl"><span class="bl-en lang-en">अन्वय · anvaya (prose order)</span><span class="bl-mr lang-mr">अन्वय · गद्य क्रम</span></div><div class="deva">बिल्वाष्टकम् इदम् पुण्यम् यः पठेत् शिवसन्निधौ । सर्वपापविनिर्मुक्तः शिवलोकम् अवाप्नुयात् ।</div><div class="vig-iast">bilvāṣṭakam idam puṇyam yaḥ paṭhet śivasannidhau । sarvapāpavinirmuktaḥ śivalokam avāpnuyāt ।</div></div>
+  <div class="verse-trans"><div class="lang-en"><div class="trans-label">English</div><p>Whoever recites this holy Bilvāṣṭakam in the presence of Śiva — freed from all sins, he attains the world of Śiva.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>जो कोणी हे पवित्र बिल्वाष्टक शिवाच्या सान्निध्यात पठण करील — सर्व पापांपासून मुक्त होऊन तो शिवलोकाला प्राप्त होईल.</p></div></div>
+</div>
+
+<h2><span class="bl-en lang-en">Word by word</span><span class="bl-mr lang-mr">शब्दार्थ</span></h2>
+
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">बिल्वाष्टकम्</span>
+    <span class="word-iast">bilvāṣṭakam</span>
+  </div>
+  <div><span class="word-grammar">noun · neuter · accusative/nominative singular (bilva + aṣṭaka, &#x27;octad&#x27;)</span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: बिल्वाष्टकम् in बिल्वाष्टकमिदं (बिल्वाष्टकम् + इदम् → बिल्वाष्टकमिदं, m + i → mi)</span><span class="bl-mr lang-mr">या श्लोकात: बिल्वाष्टकम् in बिल्वाष्टकमिदं (बिल्वाष्टकम् + इदम् → बिल्वाष्टकमिदं, m + i → mi)</span></div>
+  <p class="word-meaning lang-en">the Bilvāṣṭakam — the eight-verse hymn of the bilva</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>बिल्वाष्टक</p>
+  <div class="word-usage">
+    <div class="deva">बिल्वाष्टकं नित्यं पठेत्।</div>
+    <div class="usage-iast">bilvāṣṭakaṃ nityaṃ paṭhet.</div>
+    <div class="usage-meaning lang-en">One should recite the Bilvāṣṭakam daily.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>बिल्वाष्टक नित्य पठण करावे.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">इदम्</span>
+    <span class="word-iast">idam</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">demonstrative pronoun · neuter · nominative/accusative singular</span><span class="bl-mr lang-mr">दर्शक सर्वनाम · नपुंसकलिंगी · प्रथमा/द्वितीया एकवचन</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: इदम् in बिल्वाष्टकमिदं</span><span class="bl-mr lang-mr">या श्लोकात: इदम् in बिल्वाष्टकमिदं</span></div>
+  <p class="word-meaning lang-en">this</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>हे</p>
+  <div class="word-usage">
+    <div class="deva">इदं पुस्तकं मम।</div>
+    <div class="usage-iast">idaṃ pustakaṃ mama.</div>
+    <div class="usage-meaning lang-en">This book is mine.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>हे पुस्तक माझे आहे.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">पुण्यम्</span>
+    <span class="word-iast">puṇyam</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">adjective · neuter · nominative/accusative singular</span><span class="bl-mr lang-mr">विशेषण · नपुंसकलिंगी · प्रथमा/द्वितीया एकवचन</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: पुण्यम् in पुण्यं</span><span class="bl-mr lang-mr">या श्लोकात: पुण्यम् in पुण्यं</span></div>
+  <p class="word-meaning lang-en">holy, meritorious, auspicious</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>पवित्र, पुण्यकारक</p>
+  <div class="word-usage">
+    <div class="deva">पुण्यं कर्म आचरेत्।</div>
+    <div class="usage-iast">puṇyaṃ karma ācaret.</div>
+    <div class="usage-meaning lang-en">One should perform meritorious deeds.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>पुण्यकारक कर्म करावे.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">यः</span>
+    <span class="word-iast">yaḥ</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">relative pronoun · masculine · nominative singular</span><span class="bl-mr lang-mr">संबंधी सर्वनाम · पुल्लिंगी · प्रथमा एकवचन</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: यः in यः (no sandhi change before पठेत्)</span><span class="bl-mr lang-mr">या श्लोकात: यः in यः (no sandhi change before पठेत्)</span></div>
+  <p class="word-meaning lang-en">who, whoever</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>जो</p>
+  <div class="word-usage">
+    <div class="deva">यः पठति स लभते।</div>
+    <div class="usage-iast">yaḥ paṭhati sa labhate.</div>
+    <div class="usage-meaning lang-en">Whoever recites, attains.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>जो पठण करतो तो प्राप्त करतो.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">पठेत्</span>
+    <span class="word-iast">paṭhet</span>
+  </div>
+  <div><span class="word-grammar">verb · 3rd person singular, optative (vidhiliṅ) of √paṭh, &#x27;to recite&#x27;</span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: पठेत् in पठेच्छिवसन्निधौ (पठेत् + शिवसन्निधौ → पठेच्छिवसन्निधौ, t + ś → cch)</span><span class="bl-mr lang-mr">या श्लोकात: पठेत् in पठेच्छिवसन्निधौ (पठेत् + शिवसन्निधौ → पठेच्छिवसन्निधौ, t + ś → cch)</span></div>
+  <p class="word-meaning lang-en">should recite, recites (prescriptive)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>पठण करावे</p>
+  <div class="word-usage">
+    <div class="deva">स्तोत्रं सायं पठेत्।</div>
+    <div class="usage-iast">stotraṃ sāyaṃ paṭhet.</div>
+    <div class="usage-meaning lang-en">One should recite the hymn in the evening.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>सायंकाळी स्तोत्र पठण करावे.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">शिवसन्निधौ</span>
+    <span class="word-iast">śivasannidhau</span>
+  </div>
+  <div><span class="word-grammar">noun · masculine · locative singular (śiva + sannidhi, &#x27;proximity&#x27;)</span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: शिवसन्निधौ in पठेच्छिवसन्निधौ</span><span class="bl-mr lang-mr">या श्लोकात: शिवसन्निधौ in पठेच्छिवसन्निधौ</span></div>
+  <p class="word-meaning lang-en">in the presence/proximity of Śiva — before his image or shrine</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>शिवाच्या सान्निध्यात</p>
+  <div class="word-usage">
+    <div class="deva">शिवसन्निधौ ध्यानं कुरु।</div>
+    <div class="usage-iast">śivasannidhau dhyānaṃ kuru.</div>
+    <div class="usage-meaning lang-en">Meditate in the presence of Śiva.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>शिवाच्या सान्निध्यात ध्यान कर.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">सर्वपापविनिर्मुक्तः</span>
+    <span class="word-iast">sarvapāpavinirmuktaḥ</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">adjective · masculine · nominative singular (sarva + pāpa + vinirmukta, PPP of vi-nir-√muc)</span><span class="bl-mr lang-mr">विशेषण · पुल्लिंगी · प्रथमा एकवचन (sarva + pāpa + vinirmukta, भूतकालवाचक कर्मणि कृदंत vi-nir-√muc चे)</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: सर्वपापविनिर्मुक्तः (no sandhi change before शिवलोकम्)</span><span class="bl-mr lang-mr">या श्लोकात: सर्वपापविनिर्मुक्तः (no sandhi change before शिवलोकम्)</span></div>
+  <p class="word-meaning lang-en">freed, released from all sins</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>सर्व पापांपासून मुक्त</p>
+  <div class="word-usage">
+    <div class="deva">सर्वपापविनिर्मुक्तः सुखी भवति।</div>
+    <div class="usage-iast">sarvapāpavinirmuktaḥ sukhī bhavati.</div>
+    <div class="usage-meaning lang-en">One freed from all sins becomes happy.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>सर्व पापांपासून मुक्त झालेला सुखी होतो.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">शिवलोकम्</span>
+    <span class="word-iast">śivalokam</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">noun · masculine · accusative singular (śiva + loka)</span><span class="bl-mr lang-mr">नाम · पुल्लिंगी · द्वितीया एकवचन (śiva + loka)</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: शिवलोकम् in शिवलोकमवाप्नुयात् (शिवलोकम् + अवाप्नुयात् → शिवलोकमवाप्नुयात्)</span><span class="bl-mr lang-mr">या श्लोकात: शिवलोकम् in शिवलोकमवाप्नुयात् (शिवलोकम् + अवाप्नुयात् → शिवलोकमवाप्नुयात्)</span></div>
+  <p class="word-meaning lang-en">the world/realm of Śiva — Kailāsa, the goal of the devotee</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>शिवलोकाला</p>
+  <div class="word-usage">
+    <div class="deva">भक्तः शिवलोकं गच्छति।</div>
+    <div class="usage-iast">bhaktaḥ śivalokaṃ gacchati.</div>
+    <div class="usage-meaning lang-en">The devotee goes to Śiva&#x27;s world.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>भक्त शिवलोकाला जातो.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">अवाप्नुयात्</span>
+    <span class="word-iast">avāpnuyāt</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">verb · 3rd person singular, optative of ava-√āp (5th class)</span><span class="bl-mr lang-mr">ava-√āp ('पाचवा गण') चे क्रियापद · तृतीय पुरुष एकवचन, विध्यर्थ</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: अवाप्नुयात् in शिवलोकमवाप्नुयात्</span><span class="bl-mr lang-mr">या श्लोकात: अवाप्नुयात् in शिवलोकमवाप्नुयात्</span></div>
+  <p class="word-meaning lang-en">may attain, attains</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>प्राप्त होवो</p>
+  <div class="word-usage">
+    <div class="deva">यत्नेन सिद्धिमवाप्नुयात्।</div>
+    <div class="usage-iast">yatnena siddhimavāpnuyāt.</div>
+    <div class="usage-meaning lang-en">By effort one may attain success.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>प्रयत्नाने सिद्धी प्राप्त होवो.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">अवाप्नुयात्</span>
+    <span class="word-iast">avāpnuyāt</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">verb · अव-√आप् (&#x27;to attain&#x27;) · optative, 3rd person singular</span><span class="bl-mr lang-mr">क्रियापद · अव-√आप् ('प्राप्त करणे') · विध्यर्थ, तृतीय पुरुष एकवचन</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: अवाप्नुयात्</span><span class="bl-mr lang-mr">या श्लोकात: अवाप्नुयात्</span></div>
+  <p class="word-meaning lang-en">may attain, should obtain</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>प्राप्त करो</p>
+  <div class="word-usage">
+    <div class="deva">शिवलोकम् अवाप्नुयात्।</div>
+    <div class="usage-iast">śivalokam avāpnuyāt.</div>
+    <div class="usage-meaning lang-en">May he attain the world of Śiva.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>त्याला शिवलोक प्राप्त होवो.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">बिल्वाष्टकम्</span>
+    <span class="word-iast">bilvāṣṭakam</span>
+  </div>
+  <div><span class="word-grammar">noun · neuter · nominative singular (बिल्व-अष्टक) — title of this hymn</span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: बिल्वाष्टकम्</span><span class="bl-mr lang-mr">या श्लोकात: बिल्वाष्टकम्</span></div>
+  <p class="word-meaning lang-en">the Bilvāṣṭakam (hymn of eight verses on the bilva)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>बिल्वाष्टक (हे स्तोत्र)</p>
+  <div class="word-usage">
+    <div class="deva">बिल्वाष्टकम् इदं पुण्यम्।</div>
+    <div class="usage-iast">bilvāṣṭakam idaṃ puṇyam.</div>
+    <div class="usage-meaning lang-en">This Bilvāṣṭakam is holy.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>हे बिल्वाष्टक पवित्र आहे.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">शिवलोकम्</span>
+    <span class="word-iast">śivalokam</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">noun · masculine · accusative singular (शिव-लोक)</span><span class="bl-mr lang-mr">नाम · पुल्लिंगी · द्वितीया एकवचन (शिव-लोक)</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: शिवलोकम्</span><span class="bl-mr lang-mr">या श्लोकात: शिवलोकम्</span></div>
+  <p class="word-meaning lang-en">the world of Śiva</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>शिवलोक</p>
+  <div class="word-usage">
+    <div class="deva">शिवलोकम् अवाप्नुयात् भक्तः।</div>
+    <div class="usage-iast">śivalokam avāpnuyāt bhaktaḥ.</div>
+    <div class="usage-meaning lang-en">May the devotee attain the world of Śiva.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>भक्ताला शिवलोक प्राप्त होवो.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">शिवसन्निधौ</span>
+    <span class="word-iast">śivasannidhau</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">noun · masculine · locative singular (शिव-सन्निधि)</span><span class="bl-mr lang-mr">नाम · पुल्लिंगी · सप्तमी एकवचन (शिव-सन्निधि)</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: शिवसन्निधौ</span><span class="bl-mr lang-mr">या श्लोकात: शिवसन्निधौ</span></div>
+  <p class="word-meaning lang-en">in the presence of Śiva</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>शंकराच्या सान्निध्यात</p>
+  <div class="word-usage">
+    <div class="deva">शिवसन्निधौ यः पठेत्।</div>
+    <div class="usage-iast">śivasannidhau yaḥ paṭhet.</div>
+    <div class="usage-meaning lang-en">Whoever recites in the presence of Śiva.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>जो शंकराच्या सान्निध्यात पठण करतो.</div>
+  </div>
+  
+</article>
+
+<h2><span class="bl-en lang-en">Spiritual meaning</span><span class="bl-mr lang-mr">आध्यात्मिक अर्थ</span></h2>
+<div class="lang-en"><div class="trans-label">English</div><p>The phalaśruti closes the circle: the hymn that began by calling the leaf a destroyer of sins ends by promising the reciter freedom from all sins and entry into Śiva&#x27;s world. &#x27;In the presence of Śiva&#x27; need not mean a temple — recited with attention, the hymn itself becomes the sannidhi, the presence. The final promise is not escapism but homecoming: śivaloka is the state where the divided self, like the unbroken leaf, is whole again.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>फलश्रुती वर्तुळ पूर्ण करते: पानाला पापांचा नाशक म्हणणारे स्तोत्र पठणकर्त्याला सर्व पापांपासून मुक्ती आणि शिवाच्या लोकात प्रवेश यांचे आश्वासन देऊन संपते. &#x27;शिवाच्या सान्निध्यात&#x27; म्हणजे मंदिरच असावे असे नाही — लक्षपूर्वक पठण केले असता स्तोत्र स्वतःच सान्निधी बनते. अंतिम आश्वासन पलायनवाद नसून गृहागमन आहे: शिवलोक ही अशी अवस्था जिथे विभक्त आत्मा, अखंड पानाप्रमाणे, पुन्हा पूर्ण होतो.</p></div>
+
+<h2><span class="bl-en lang-en">Commentaries</span><span class="bl-mr lang-mr">टीका</span></h2>
+<div class="commentary"><div class="src"><span class="bl-en lang-en">Traditional Śaiva reading</span><span class="bl-mr lang-mr">पारंपरिक शैव वाचन</span></div><div class="lang-en"><p>The phalaśruti follows the standard promise-form: recitation (pāṭha) in Śiva&#x27;s presence yields liberation from sin and residence in his world. &#x27;Presence&#x27; (sannidhi) traditionally means before the liṅga or image — the hymn is meant to be sung as an act of temple worship, leaf in hand.</p></div></div><div class="commentary"><div class="src">Symbolic/philosophical reading</div><div class="lang-en"><p>Read as the hymn&#x27;s own summary: eight verses of seeing the sacred in a leaf retrain perception itself, and &#x27;freedom from all sins&#x27; is the natural result of seeing truly — guilt cannot survive sustained, loving attention to the real. Śivaloka, then, is not elsewhere; it is this world, seen whole.</p></div></div>
+
+<div class="pagenav"><a href="#verse-bilvashtakam-8"><div class="lbl"><span class="bl-en lang-en">← Previous</span><span class="bl-mr lang-mr">← मागील</span></div><div><span class="bl-en lang-en">Verse 8</span><span class="bl-mr lang-mr">श्लोक 8</span></div></a><a class="next" href="#stotra-bilvashtakam"><div class="lbl"><span class="bl-en lang-en">Next →</span><span class="bl-mr lang-mr">पुढील →</span></div><div><span class="bl-en lang-en">Index</span><span class="bl-mr lang-mr">सूची</span></div></a></div>
+</section>
+<div class="jayjay end deva">॥ श्रीगुरुभ्यो नमः ॥</div>
+<div class="footer"><span class="bl-en lang-en">Sanskrit Stotras · a local library — works offline, no internet needed.</span><span class="bl-mr lang-mr">संस्कृत स्तोत्रे · स्थानिक ग्रंथालय — ऑफलाइन चालते, इंटरनेट लागत नाही.</span></div>
+</div>
+
+<script>
+(function(){
+  var LANG_KEY = 'stotra-lang';
+  function applyLang(l){
+    document.body.setAttribute('data-lang', l);
+    var btns = document.querySelectorAll('[data-setlang]');
+    for(var i = 0; i < btns.length; i++)
+      btns[i].classList.toggle('on', btns[i].getAttribute('data-setlang') === l);
+    try { localStorage.setItem(LANG_KEY, l); } catch(e) {}
+  }
+  var initLang = 'both';
+  try { initLang = localStorage.getItem(LANG_KEY) || 'both'; } catch(e) {}
+  applyLang(initLang);
+  document.addEventListener('click', function(e){
+    var b = e.target.closest ? e.target.closest('[data-setlang]') : null;
+    if(b) applyLang(b.getAttribute('data-setlang'));
+  });
+  function route(){
+    var h = location.hash || '';
+    var m, el = null;
+    if((m = h.match(/^#verse-([A-Za-z0-9-]+)-([0-9]+)$/))){
+      el = document.getElementById('verse-' + m[1] + '-' + m[2]);
+    } else if((m = h.match(/^#stotra-([A-Za-z0-9-]+)$/))){
+      el = document.getElementById('stotra-' + m[1]);
+    }
+    if(!el) el = document.querySelector('.view.active') || document.querySelector('.view');
+    var views = document.querySelectorAll('.view');
+    for(var i = 0; i < views.length; i++) views[i].classList.remove('active');
+    if(el){
+      el.classList.add('active');
+      document.title = el.getAttribute('data-title') || 'Sanskrit Stotras';
+    }
+    window.scrollTo(0, 0);
+  }
+  window.addEventListener('hashchange', route);
+  route();
+  var notes = document.querySelectorAll('textarea[data-notes]');
+  for(var i = 0; i < notes.length; i++)(function(ta){
+    var key = 'stotra-notes|' + ta.getAttribute('data-notes');
+    try { ta.value = localStorage.getItem(key) || ''; } catch(e) {}
+    var saved = ta.parentElement.querySelector('.notes-saved');
+    ta.addEventListener('input', function(){
+      try { localStorage.setItem(key, ta.value); } catch(e) {}
+      if(saved){ saved.textContent = 'Saved \u2713';
+        clearTimeout(ta._t); ta._t = setTimeout(function(){ saved.textContent=''; }, 1500); }
+    });
+  })(notes[i]);
+})();
+</script>
+
+</body>
+</html>

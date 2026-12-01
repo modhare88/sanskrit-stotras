@@ -1,0 +1,1172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Shraddha Sukta — Sanskrit Stotras: “श्रद्धयाग्निः समिध्यते श्रद्धया हूयते हविः ।” — English and Marathi translation, word-by-word analysis and commentary. Sanskrit Stotras Study.">
+<title>Shraddha Sukta — Sanskrit Stotras</title>
+<style>:root{
+  --paper:#faf6ee; --ink:#2b241c; --muted:#6f6355;
+  --accent:#9a3b1e; --accent-soft:#f5e7d2; --card:#fffdf8;
+  --border:#e5d9c3; --gold:#a8791f;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);
+  font-family:Georgia,'Times New Roman','Noto Serif Devanagari','Tiro Devanagari Sanskrit',serif;
+  line-height:1.7;font-size:17px}
+.deva{font-family:'Tiro Devanagari Sanskrit','Noto Sans Devanagari','Noto Serif Devanagari','Kokila','Mangal',serif}
+.wrap{max-width:780px;margin:0 auto;padding:1.25rem 1.25rem 4rem}
+a{color:var(--accent)}
+.view{display:none}
+.view.active{display:block}
+.view:target{display:block}
+.apphead{display:flex;align-items:center;justify-content:space-between;gap:.6rem;
+  padding:.9rem 0;border-bottom:1px solid var(--border);margin-bottom:1.2rem}
+.apphead a.brand{text-decoration:none;color:var(--ink);font-weight:bold;font-size:1.1rem}
+.apphead a.brand span{color:var(--accent)}
+.topbar{display:flex;align-items:center;gap:.6rem;flex-wrap:wrap;
+  font-size:.95rem;margin-bottom:.6rem}
+.topbar .crumb{color:var(--muted);text-decoration:none}
+.topbar .crumb:hover{color:var(--accent)}
+.topbar .here{font-weight:bold}
+.verse-block{background:var(--card);border:1px solid var(--border);border-radius:12px;
+  padding:1.75rem 1.5rem;text-align:center;margin:1.5rem 0;box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.verse-deva{font-size:1.65rem;line-height:2.1;color:var(--ink)}
+.verse-iast{font-style:italic;color:var(--muted);margin-top:.9rem;line-height:1.9}
+.verse-trans{margin-top:1rem;padding-top:1rem;border-top:1px dashed var(--border);
+  font-size:1.05rem;text-align:left}
+.verse-vigraha{margin-top:.9rem;padding:.8rem 1rem;background:#f7f1e3;border-radius:8px;text-align:left}
+.verse-vigraha .lbl{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.3rem}
+.verse-vigraha .deva{font-size:1.15rem;line-height:2}
+.vig-iast{font-style:italic;color:var(--muted);font-size:.9rem;margin-top:.3rem}
+.trans-label{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.2rem}
+.lang-mr{margin-top:.7rem}
+body[data-lang="en"] .lang-mr{display:none}
+body[data-lang="mr"] .lang-en{display:none}
+.langset{display:flex;gap:.25rem;background:var(--accent-soft);border-radius:20px;padding:.2rem}
+.langset button{border:0;background:transparent;border-radius:14px;padding:.25rem .7rem;
+  font-size:.8rem;cursor:pointer;color:var(--muted);font-family:inherit}
+.langset button.on{background:var(--card);color:var(--accent);font-weight:bold;
+  box-shadow:0 1px 3px rgba(0,0,0,.12)}
+h1{font-size:1.9rem;margin:.4rem 0 .2rem}
+h2{font-size:1.3rem;color:var(--accent);margin:2.2rem 0 .8rem;
+  padding-bottom:.3rem;border-bottom:2px solid var(--accent-soft)}
+.meta{color:var(--muted);font-size:.95rem}
+.word{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.1rem;margin:0 0 .9rem}
+.word-head{display:flex;align-items:baseline;gap:.8rem;flex-wrap:wrap}
+.word-deva{font-size:1.35rem;font-weight:bold;color:var(--accent)}
+.word-iast{font-style:italic;color:var(--muted)}
+.word-grammar{display:inline-block;font-size:.8rem;background:var(--accent-soft);
+  color:#7a4a12;border-radius:20px;padding:.1rem .7rem;margin:.5rem 0}
+.word-meaning{margin:.4rem 0}
+.word-form{font-size:.85rem;color:var(--muted);font-style:italic}
+.word-usage{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin-top:.7rem}
+.word-usage .deva{font-size:1.1rem}
+.usage-iast{font-style:italic;color:var(--muted);font-size:.92rem}
+.usage-meaning{font-size:.95rem}
+.word-xref{font-size:.85rem;color:var(--muted);margin-top:.5rem}
+.commentary{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.2rem;margin:0 0 .9rem}
+.commentary .src{font-weight:bold;color:var(--accent);font-size:.95rem;
+  text-transform:uppercase;letter-spacing:.04em}
+.stotra-card{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:12px;padding:1.4rem;margin:0 0 1rem;text-decoration:none;color:var(--ink);
+  box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.stotra-card:hover{border-color:var(--accent)}
+.stotra-card h3{margin:0 0 .2rem;font-size:1.4rem;color:var(--accent)}
+.stotra-card .deva{font-size:1.2rem;color:var(--muted)}
+.verse-link{display:flex;gap:1rem;align-items:baseline;background:var(--card);
+  border:1px solid var(--border);border-radius:10px;padding:.9rem 1.1rem;
+  margin:0 0 .7rem;text-decoration:none;color:var(--ink)}
+.verse-link:hover{border-color:var(--accent)}
+.verse-num{font-weight:bold;color:var(--accent);min-width:4.5rem;flex-shrink:0}
+.verse-first{font-size:1.05rem}
+.pagenav{display:grid;grid-template-columns:1fr 1fr;gap:.8rem;margin-top:2.5rem}
+.pagenav a{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:10px;padding:.8rem 1rem;text-decoration:none;color:var(--ink)}
+.pagenav a:hover{border-color:var(--accent)}
+.pagenav .lbl{font-size:.8rem;color:var(--muted);text-transform:uppercase;letter-spacing:.05em}
+.pagenav .next{text-align:right}
+.footer{margin-top:3rem;padding-top:1rem;border-top:1px solid var(--border);
+  color:var(--muted);font-size:.85rem;text-align:center}
+.catch{font-size:1.25rem;color:var(--accent);margin:2.2rem 0 .7rem;
+  padding-bottom:.25rem;border-bottom:2px solid var(--accent-soft)}
+.libsearch{position:sticky;top:0;background:var(--paper);padding:.7rem 0 .4rem;z-index:5}
+.libsearch input{width:100%;font-family:inherit;font-size:1.05rem;padding:.7rem 1rem;
+  border:1px solid var(--border);border-radius:24px;background:var(--card);color:var(--ink)}
+.libsearch input:focus{outline:none;border-color:var(--accent)}
+.librow{display:flex;align-items:center;gap:.6rem;margin-top:.5rem;flex-wrap:wrap}
+.libfilters{display:flex;gap:.5rem;flex-wrap:wrap;margin-top:.5rem}
+.libfilters select{font-family:inherit;font-size:.9rem;padding:.4rem .6rem;
+  border:1px solid var(--border);border-radius:16px;background:var(--card);color:var(--ink)}
+.libfilters select:focus{outline:none;border-color:var(--accent)}
+.libcount{font-size:.85rem;color:var(--muted)}
+.libclear{border:1px solid var(--border);background:var(--card);border-radius:16px;
+  padding:.25rem .8rem;font-size:.85rem;cursor:pointer;color:var(--muted);font-family:inherit}
+.libclear:hover{color:var(--accent);border-color:var(--accent)}
+.catchips{display:flex;flex-wrap:wrap;gap:.45rem;margin:.9rem 0 .4rem}
+.catchips a{font-size:.85rem;text-decoration:none;color:var(--ink);background:var(--card);
+  border:1px solid var(--border);border-radius:18px;padding:.28rem .8rem}
+.catchips a:hover{border-color:var(--accent);color:var(--accent)}
+.catchips a .n{color:var(--muted);font-size:.78rem}
+.catdesc{font-size:.92rem;color:var(--muted);margin:-.4rem 0 .8rem}
+.libnoresults{display:none;background:var(--card);border:1px solid var(--border);
+  border-radius:12px;padding:1.5rem;text-align:center;color:var(--muted);margin-top:1rem}
+.hide{display:none!important}
+@media (max-width:600px){ .verse-deva{font-size:1.35rem} h1{font-size:1.5rem} }
+@media print{ .apphead,.pagenav{display:none} }
+.jayjay{text-align:center;color:var(--accent);font-size:1.2rem;letter-spacing:.02em;margin:.2rem 0 1.1rem}
+.jayjay.end{margin:2rem 0 1rem}
+.goto{display:flex;gap:.5rem;align-items:center;flex-wrap:wrap;margin:.9rem 0 .4rem;font-size:.92rem;color:var(--muted)}
+.goto select,.goto input{font:inherit;font-size:.92rem;padding:.2rem .5rem;border:1px solid var(--border);border-radius:8px;background:var(--card);color:var(--ink)}
+.goto input{width:4.5rem}.goto button{font:inherit;font-size:.88rem;border:0;border-radius:14px;padding:.25rem .9rem;background:var(--accent);color:#fff;cursor:pointer}
+body[data-lang="both"] .goto .bl-mr{display:inline;margin:0}body[data-lang="both"] .goto .bl-mr::before{content:" / ";opacity:.6}
+body[data-lang="both"] .verse-num .bl-mr,body[data-lang="both"] .meta .bl-mr{display:inline;margin-top:0}
+body[data-lang="both"] .verse-num .bl-mr::before,body[data-lang="both"] .meta .bl-mr::before{content:" / ";font-weight:normal;opacity:.6}
+body[data-lang="both"] .tag .bl-mr,body[data-lang="both"] .toc a .bl-mr{display:inline;margin:0}
+body[data-lang="both"] .tag .bl-mr::before,body[data-lang="both"] .toc a .bl-mr::before{content:" / ";opacity:.6}
+body[data-lang="both"] .verse-link{flex-wrap:wrap;row-gap:.3rem}body[data-lang="both"] .verse-link .verse-num{min-width:0}
+body[data-lang="both"] .verse-link>span:last-child{flex:1 1 16rem}
+/*CSS-POLISH-2*/body[data-lang="both"] .bl-mr{display:block;margin-top:.12em}/*CSS-BLOCK*/</style>
+</head>
+<body data-lang="both">
+<div class="wrap">
+<div class="apphead">
+  <a class="brand" href="../index.html"><span>&#x1FA94;</span> <span class="bl-en lang-en">Sanskrit Stotras</span><span class="bl-mr lang-mr">संस्कृत स्तोत्रे</span></a>
+  <div class="langset" role="group" aria-label="Language">
+    <button type="button" data-setlang="en">EN</button><button type="button" data-setlang="both" class="on">EN + मराठी</button><button type="button" data-setlang="mr">मराठी</button>
+  </div>
+</div>
+<div class="jayjay deva">॥ श्रीगुरुभ्यो नमः ॥</div>
+
+<section class="view active" id="stotra-shraddha-suktam" data-title="Shraddha Sukta — Sanskrit Stotras">
+<div class="topbar">
+  <a class="crumb" href="../index.html"><span class="bl-en lang-en">Library</span><span class="bl-mr lang-mr">ग्रंथालय</span></a><span>&rsaquo;</span>
+  <span class="here"><span class="bl-en lang-en">Shraddha Sukta</span><span class="bl-mr lang-mr">श्रद्धासूक्तम्</span></span>
+</div>
+<h1><span class="bl-en lang-en">Shraddha Sukta</span><span class="bl-mr lang-mr">श्रद्धासूक्तम्</span></h1>
+<div class="deva" style="font-size:1.4rem;color:var(--muted)">श्रद्धासूक्तम्</div>
+<p class="meta"><span class="bl-en lang-en">Vedic Suktas &amp; Samhita Hymns · Source: Rigveda 10.151 (saṃhitā-pāṭha; svara marks stripped per library convention) · 5 verses</span><span class="bl-mr lang-mr">वैदिक सूक्ते आणि संहिता · स्रोत: Rigveda 10.151 (saṃhitā-pāṭha; svara marks stripped per library convention) · 5 श्लोक</span></p>
+<p>The Shraddha Sukta is Rigveda 10.151, a short hymn of five verses addressed to Śraddhā — faith, trust, the wholehearted &#x27;yes&#x27; with which the worshipper meets the gods. It is one of the few Vedic hymns whose deity is not a cosmic power but an inner disposition: the rishi declares that it is by śraddhā that Agni is kindled and the oblation offered, that śraddhā stands at the head — mūrdhani — of all that is precious (bhaga), and that the gods themselves, the sacrificers, and every creature honour her.</p><p>The hymn is chanted today for steadfastness of purpose: before beginning study, vows, or any demanding work. Its movement is simple and complete — from the cosmic claim (faith kindles fire), to personal prayer (grant me what is dear), to the gods&#x27; own example, to the daily rhythm of invoking her morning, noon, and evening.</p>
+<h2 ><span class="lang-en">Verses</span><span class="lang-mr"><br>श्लोक</span></h2>
+
+<a class="verse-link" href="#verse-shraddha-suktam-1">
+  <span class="verse-num"><span class="bl-en lang-en">Verse 1</span><span class="bl-mr lang-mr">श्लोक 1</span></span>
+  <span class="deva verse-first">श्रद्धयाग्निः समिध्यते श्रद्धया हूयते हविः ।</span>
+</a>
+<a class="verse-link" href="#verse-shraddha-suktam-2">
+  <span class="verse-num"><span class="bl-en lang-en">Verse 2</span><span class="bl-mr lang-mr">श्लोक 2</span></span>
+  <span class="deva verse-first">प्रियं श्रद्धे ददतः प्रियं श्रद्धे दिदासतः ।</span>
+</a>
+<a class="verse-link" href="#verse-shraddha-suktam-3">
+  <span class="verse-num"><span class="bl-en lang-en">Verse 3</span><span class="bl-mr lang-mr">श्लोक 3</span></span>
+  <span class="deva verse-first">यथा देवा असुरेषु श्रद्धामुग्रेषु चक्रिरे ।</span>
+</a>
+<a class="verse-link" href="#verse-shraddha-suktam-4">
+  <span class="verse-num"><span class="bl-en lang-en">Verse 4</span><span class="bl-mr lang-mr">श्लोक 4</span></span>
+  <span class="deva verse-first">श्रद्धां देवा यजमाना वायुगोपा उपासते ।</span>
+</a>
+<a class="verse-link" href="#verse-shraddha-suktam-5">
+  <span class="verse-num"><span class="bl-en lang-en">Verse 5</span><span class="bl-mr lang-mr">श्लोक 5</span></span>
+  <span class="deva verse-first">श्रद्धां प्रातर्हवामहे श्रद्धां मध्यन्दिनं परि ।</span>
+</a>
+</section>
+
+<section class="view" id="verse-shraddha-suktam-1" data-title="Verse 1 — Shraddha Sukta">
+<div class="topbar">
+  <a class="crumb" href="../index.html"><span class="bl-en lang-en">Library</span><span class="bl-mr lang-mr">ग्रंथालय</span></a><span>&rsaquo;</span>
+  <a class="crumb" href="#stotra-shraddha-suktam"><span class="bl-en lang-en">Shraddha Sukta</span><span class="bl-mr lang-mr">श्रद्धासूक्तम्</span></a><span>&rsaquo;</span>
+  <span class="here"><span class="bl-en lang-en">Verse 1</span><span class="bl-mr lang-mr">श्लोक 1</span></span>
+</div>
+<h1><span class="bl-en lang-en">Verse 1</span><span class="bl-mr lang-mr">श्लोक 1</span> <span class="meta">of 5</span></h1>
+<div class="verse-block">
+  <div class="deva verse-deva">श्रद्धयाग्निः समिध्यते श्रद्धया हूयते हविः ।<br>श्रद्धां भगस्य मूर्धनि वचसावेदयामसि ॥</div>
+  <div class="verse-iast">śraddhayāgniḥ samidhyate śraddhayā hūyate haviḥ /<br>śraddhāṃ bhagasya mūrdhani vacasāvedayāmasi //</div>
+  <div class="verse-vigraha"><div class="lbl"><span class="bl-en lang-en">सन्धिविग्रह · sandhi-vigraha (word by word)</span><span class="bl-mr lang-mr">सन्धिविग्रह · संधी सोडवून शब्दशः</span></div><div class="deva">श्रद्धया अग्निः समिध्यते श्रद्धया हूयते हविः ।<br>श्रद्धाम् भगस्य मूर्धनि वचसा आ वेदयामसि ॥</div><div class="vig-iast">śraddhayā agniḥ samidhyate śraddhayā hūyate haviḥ /<br>śraddhām bhagasya mūrdhani vacasā ā vedayāmasi //</div></div>
+  <div class="verse-vigraha"><div class="lbl"><span class="bl-en lang-en">अन्वय · anvaya (prose order)</span><span class="bl-mr lang-mr">अन्वय · गद्य क्रम</span></div><div class="deva">श्रद्धया अग्निः समिध्यते श्रद्धया हूयते हविः । श्रद्धाम् भगस्य मूर्धनि वचसा आ वेदयामसि ।</div><div class="vig-iast">śraddhayā agniḥ samidhyate śraddhayā hūyate haviḥ । śraddhām bhagasya mūrdhani vacasā ā vedayāmasi ।</div></div>
+  <div class="verse-trans"><div class="lang-en"><div class="trans-label">English</div><p>By faith Agni is kindled; by faith the oblation is offered. We proclaim with our speech that faith stands at the head of all that is precious.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>श्रद्धेने अग्नि प्रज्वलित होतो; श्रद्धेनेच हवी अर्पण केला जातो. जे काही मोलवान (भग) आहे त्याच्या शिखरावर श्रद्धा विराजमान आहे, हे आम्ही आमच्या वाणीने घोषित करतो.</p></div></div>
+</div>
+
+<h2><span class="bl-en lang-en">Word by word</span><span class="bl-mr lang-mr">शब्दार्थ</span></h2>
+
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">श्रद्धा</span>
+    <span class="word-iast">śraddhā</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">noun · feminine · instrumental singular</span><span class="bl-mr lang-mr">नाम · स्त्रीलिंगी · तृतीया एकवचन</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: श्रद्धया</span><span class="bl-mr lang-mr">या श्लोकात: श्रद्धया</span></div>
+  <p class="word-meaning lang-en">by faith, with trust and wholehearted resolve</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>श्रद्धेने, विश्वासाने आणि मनःपूर्वक निश्चयाने</p>
+  <div class="word-usage">
+    <div class="deva">श्रद्धया कर्माणि सिध्यन्ति ।</div>
+    <div class="usage-iast">śraddhayā karmāṇi sidhyanti.</div>
+    <div class="usage-meaning lang-en">Deeds succeed through faith.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>श्रद्धेने कार्ये सिद्ध होतात.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">अग्नि</span>
+    <span class="word-iast">agni</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">noun · masculine · nominative singular</span><span class="bl-mr lang-mr">नाम · पुल्लिंगी · प्रथमा एकवचन</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: अग्निः</span><span class="bl-mr lang-mr">या श्लोकात: अग्निः</span></div>
+  <p class="word-meaning lang-en">Agni, the sacred fire; the divine will and messenger</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>अग्नि, पवित्र अग्नी; दिव्य संकल्प आणि दूत</p>
+  <div class="word-usage">
+    <div class="deva">अग्निः दूतो देवानाम् ।</div>
+    <div class="usage-iast">agniḥ dūto devānām.</div>
+    <div class="usage-meaning lang-en">Agni is the messenger of the gods.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>अग्नि हा देवांचा दूत आहे.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">समिध्यते</span>
+    <span class="word-iast">samidhyate</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">verb · 3rd person singular present (ātmanepada) of सम् + √इन्ध् (&#x27;to kindle&#x27;)</span><span class="bl-mr lang-mr">क्रियापद · तृतीय पुरुष एकवचन वर्तमानकाळ (आत्मनेपद) सम् चे + √इन्ध् ('प्रज्वलित करणे')</span></span></div>
+  
+  <p class="word-meaning lang-en">is kindled, is lit up</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>प्रज्वलित केला जातो, पेटवला जातो</p>
+  <div class="word-usage">
+    <div class="deva">सायमग्निः समिध्यते ।</div>
+    <div class="usage-iast">sāyam agniḥ samidhyate.</div>
+    <div class="usage-meaning lang-en">In the evening the fire is kindled.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>सायंकाळी अग्नि प्रज्वलित केला जातो.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">हूयते</span>
+    <span class="word-iast">hūyate</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">verb · 3rd person singular present passive (ātmanepada) of √हु (&#x27;to offer&#x27;)</span><span class="bl-mr lang-mr">√हु (''अर्पण करणे'') चे क्रियापद · तृतीय पुरुष एकवचन वर्तमानकाळ कर्मणि (आत्मनेपद)</span></span></div>
+  
+  <p class="word-meaning lang-en">is offered (as oblation into the fire)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>अर्पण केला जातो (अग्नीत हवी म्हणून)</p>
+  <div class="word-usage">
+    <div class="deva">अग्नौ हविः हूयते ।</div>
+    <div class="usage-iast">agnau haviḥ hūyate.</div>
+    <div class="usage-meaning lang-en">The oblation is offered into the fire.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>अग्नीत हवी अर्पण केला जातो.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">हविस्</span>
+    <span class="word-iast">havis</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">noun · neuter · nominative singular</span><span class="bl-mr lang-mr">नाम · नपुंसकलिंगी · प्रथमा एकवचन</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: हविः</span><span class="bl-mr lang-mr">या श्लोकात: हविः</span></div>
+  <p class="word-meaning lang-en">the oblation, the offering poured into the fire</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>हवी, अग्नीत ओतले जाणारे अर्पण</p>
+  <div class="word-usage">
+    <div class="deva">हविः देवान् प्रीणाति ।</div>
+    <div class="usage-iast">haviḥ devān prīṇāti.</div>
+    <div class="usage-meaning lang-en">The oblation pleases the gods.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>हवी देवांना संतुष्ट करतो.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">श्रद्धा</span>
+    <span class="word-iast">śraddhā</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">noun · feminine · accusative singular</span><span class="bl-mr lang-mr">नाम · स्त्रीलिंगी · द्वितीया एकवचन</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: श्रद्धाम्</span><span class="bl-mr lang-mr">या श्लोकात: श्रद्धाम्</span></div>
+  <p class="word-meaning lang-en">faith (as the direct object — faith itself, proclaimed)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>श्रद्धा (कर्म म्हणून — स्वतः श्रद्धा, जिची घोषणा केली जाते)</p>
+  <div class="word-usage">
+    <div class="deva">श्रद्धां धारयामि ।</div>
+    <div class="usage-iast">śraddhāṃ dhārayāmi.</div>
+    <div class="usage-meaning lang-en">I hold fast to faith.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>मी श्रद्धा धारण करतो.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">भग</span>
+    <span class="word-iast">bhaga</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">noun · masculine · genitive singular</span><span class="bl-mr lang-mr">नाम · पुल्लिंगी · षष्ठी एकवचन</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: भगस्य</span><span class="bl-mr lang-mr">या श्लोकात: भगस्य</span></div>
+  <p class="word-meaning lang-en">of bhaga — fortune, excellence, all that is precious and desirable</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>भगाचा — सौभाग्य, श्रेष्ठता, जे काही मोलवान आणि इच्छित आहे त्याचा</p>
+  <div class="word-usage">
+    <div class="deva">भगस्य भागी भव ।</div>
+    <div class="usage-iast">bhagasya bhāgī bhava.</div>
+    <div class="usage-meaning lang-en">Become a partaker of good fortune.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>सौभाग्याचा भागीदार हो.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">मूर्धन्</span>
+    <span class="word-iast">mūrdhan</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">noun · masculine · locative singular</span><span class="bl-mr lang-mr">नाम · पुल्लिंगी · सप्तमी एकवचन</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: मूर्धनि</span><span class="bl-mr lang-mr">या श्लोकात: मूर्धनि</span></div>
+  <p class="word-meaning lang-en">at/on the head, the top, the highest point</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>शिखरावर, डोक्यावर, सर्वोच्च स्थानी</p>
+  <div class="word-usage">
+    <div class="deva">मूर्धनि रत्नं धारयति ।</div>
+    <div class="usage-iast">mūrdhani ratnaṃ dhārayati.</div>
+    <div class="usage-meaning lang-en">He wears a jewel on his head.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>तो डोक्यावर रत्न धारण करतो.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">वचस्</span>
+    <span class="word-iast">vacas</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">noun · neuter · instrumental singular</span><span class="bl-mr lang-mr">नाम · नपुंसकलिंगी · तृतीया एकवचन</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: वचसा</span><span class="bl-mr lang-mr">या श्लोकात: वचसा</span></div>
+  <p class="word-meaning lang-en">with speech, by word of mouth</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>वाणीने, शब्दांनी</p>
+  <div class="word-usage">
+    <div class="deva">वचसा सत्यं वद ।</div>
+    <div class="usage-iast">vacasā satyaṃ vada.</div>
+    <div class="usage-meaning lang-en">Speak the truth with your speech.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>वाणीने सत्य बोल.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">आ</span>
+    <span class="word-iast">ā</span>
+  </div>
+  <div><span class="word-grammar">indeclinable · verbal prefix (upasarga) meaning &#x27;towards, fully&#x27;</span></div>
+  
+  <p class="word-meaning lang-en">verbal prefix: towards, completely (here strengthening vedayāmasi — &#x27;we proclaim&#x27;)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>उपसर्ग: कडे, पूर्णपणे (येथे वेदयामसि ला बळ देणारा — &#x27;आम्ही घोषित करतो&#x27;)</p>
+  <div class="word-usage">
+    <div class="deva">आगच्छति देवः ।</div>
+    <div class="usage-iast">āgacchati devaḥ.</div>
+    <div class="usage-meaning lang-en">The god comes hither.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>देव इकडे येतो.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">वेदयामसि</span>
+    <span class="word-iast">vedayāmasi</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">verb · 1st person plural present (causative) of √विद् (&#x27;to know&#x27;)</span><span class="bl-mr lang-mr">√विद् (जाणणे) चे क्रियापद · प्रथम पुरुष अनेकवचन वर्तमानकाळ (प्रयोजक) रूप</span></span></div>
+  
+  <p class="word-meaning lang-en">we make known, we proclaim, we declare</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>आम्ही जाहीर करतो, आम्ही घोषित करतो</p>
+  <div class="word-usage">
+    <div class="deva">वयं सत्यं वेदयामसि ।</div>
+    <div class="usage-iast">vayaṃ satyaṃ vedayāmasi.</div>
+    <div class="usage-meaning lang-en">We proclaim the truth.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>आम्ही सत्य घोषित करतो.</div>
+  </div>
+  
+</article>
+
+<h2><span class="bl-en lang-en">Spiritual meaning</span><span class="bl-mr lang-mr">आध्यात्मिक अर्थ</span></h2>
+<div class="lang-en"><div class="trans-label">English</div><p>The hymn opens with its whole doctrine in one line: the fire does not burn by wood alone, nor the offering reach by ritual alone — śraddhayā, &#x27;by faith,&#x27; is the kindling in both. Then comes the bolder claim: śraddhāṃ bhagasya mūrdhani — faith is not one virtue among many but stands at the head, the mūrdhan, of bhaga, all fortune and excellence. What we place our trust in becomes the crown of our life.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>संपूर्ण सिद्धान्त एकाच ओळीत मांडला आहे: केवळ लाकडाने अग्नि पेटत नाही, केवळ विधीने हवी पोहोचत नाही — दोन्हींत श्रद्धयाच प्रज्वलन आहे. मग अधिक धाडसी विधान येते: श्रद्धां भगस्य मूर्धनि — श्रद्धा ही अनेक गुणांपैकी एक नाही, तर भगाच्या — सर्व सौभाग्य आणि श्रेष्ठतेच्या — शिखरावर, मूर्धन्य स्थानी विराजमान आहे. आपण ज्यावर विश्वास ठेवतो तेच आपल्या जीवनाचा मुकुट बनते.</p></div>
+
+<h2><span class="bl-en lang-en">Commentaries</span><span class="bl-mr lang-mr">टीका</span></h2>
+<div class="commentary"><div class="src"><span class="bl-en lang-en">Sayana (Vedic commentary tradition)</span><span class="bl-mr lang-mr">सायण (वैदिक टीकापरंपरा)</span></div><div class="lang-en"><p>Sayana glosses śraddhā as āstikyabuddhi — the mind&#x27;s settled conviction in the reality of the gods and the fruit of rites. Samidhyate is the kindling of the sacrificial fire; hūyate, the offering of havis into it. Both acts are &#x27;by faith&#x27; because a rite performed without inner assent is an empty gesture. Bhagasya mūrdhani: bhaga is fortune, excellence, the desirable — and śraddhā is declared its head, its highest part.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>सायण श्रद्धा म्हणजे आस्तिक्यबुद्धी — देवांच्या सत्यतेवर आणि कर्मफलावर मनाची स्थिर निष्ठा — असे स्पष्ट करतात. समिध्यते म्हणजे यज्ञाग्नीचे प्रज्वलन; हूयते म्हणजे त्यात हवीचा होम. दोन्ही कृती &#x27;श्रद्धेने&#x27; होतात, कारण आंतरिक संमतीशिवाय केलेला विधी हा पोकळ हावभाव ठरतो. भगस्य मूर्धनि: भग म्हणजे सौभाग्य, श्रेष्ठता, इच्छित वस्तू — आणि श्रद्धा ही त्याचे शिखर, त्याचा सर्वोच्च भाग म्हणून घोषित केली आहे.</p></div></div><div class="commentary"><div class="src"><span class="bl-en lang-en">Sri Aurobindo (Vedic reading)</span><span class="bl-mr lang-mr">श्रीअरविंद (वैदिक वाचन)</span></div><div class="lang-en"><p>For Aurobindo śraddhā is the soul&#x27;s consent to the divine working — the flame of aspiration answering the divine Flame. Agni kindled &#x27;by faith&#x27; is the will lit not by outer fuel but by inner assent; the oblation &#x27;offered by faith&#x27; is the self given, not merely the ghee poured. To set faith at the head of bhaga is to say that all felicity follows from this one inward act of trust.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>श्रीअरविंदांसाठी श्रद्धा म्हणजे दिव्य कार्याला आत्म्याची संमती — दिव्य ज्योतीला उत्तर देणारी अभीप्सेची ज्योत. &#x27;श्रद्धेने&#x27; प्रज्वलित अग्नि म्हणजे बाह्य इंधनाने नव्हे तर आंतरिक संमतीने पेटलेला संकल्प; &#x27;श्रद्धेने&#x27; अर्पण केलेला हवी म्हणजे केवळ तूप ओतणे नव्हे तर स्वतःचे समर्पण. भगाच्या शिखरावर श्रद्धा ठेवणे म्हणजे सर्व कल्याण या एकाच आंतरिक विश्वासाच्या कृतीतून येते असे सांगणे होय.</p></div></div><div class="commentary"><div class="src"><span class="bl-en lang-en">Devotional (bhakti) reading</span><span class="bl-mr lang-mr">भक्तिपर (भक्ती) वाचन</span></div><div class="lang-en"><p>The devotional ear hears a practical promise here: no rite is too small if faith is in it, and no rite is great enough without it. Vedasā vedayāmasi — &#x27;we proclaim with speech&#x27; — makes the hymn itself an act of śraddhā: saying the truth aloud is how the heart learns to hold it. Begin anything with trust, and the fire is already half kindled.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>भक्तिमार्गी कान येथे व्यावहारिक आश्वासन ऐकतो: श्रद्धा असेल तर कोणताही विधी लहान नाही, आणि श्रद्धेशिवाय कोणताही विधी पुरेसा मोठा नाही. वचसा वेदयामसि — &#x27;आम्ही वाणीने घोषित करतो&#x27; — यामुळे हे सूक्तच श्रद्धेची कृती बनते: सत्य मोठ्याने म्हणणे हीच हृदयाला ते धरायला शिकवण्याची रीत आहे. कोणत्याही गोष्टीची सुरुवात विश्वासाने करा, आणि अग्नि अर्धा पेटलेलाच असतो.</p></div></div>
+
+<div class="pagenav"><a href="#stotra-shraddha-suktam"><div class="lbl"><span class="bl-en lang-en">← Back</span><span class="bl-mr lang-mr">← मागे</span></div><div><span class="bl-en lang-en">Index</span><span class="bl-mr lang-mr">सूची</span></div></a><a class="next" href="#verse-shraddha-suktam-2"><div class="lbl"><span class="bl-en lang-en">Next →</span><span class="bl-mr lang-mr">पुढील →</span></div><div><span class="bl-en lang-en">Verse 2</span><span class="bl-mr lang-mr">श्लोक 2</span></div></a></div>
+</section>
+<section class="view" id="verse-shraddha-suktam-2" data-title="Verse 2 — Shraddha Sukta">
+<div class="topbar">
+  <a class="crumb" href="../index.html"><span class="bl-en lang-en">Library</span><span class="bl-mr lang-mr">ग्रंथालय</span></a><span>&rsaquo;</span>
+  <a class="crumb" href="#stotra-shraddha-suktam"><span class="bl-en lang-en">Shraddha Sukta</span><span class="bl-mr lang-mr">श्रद्धासूक्तम्</span></a><span>&rsaquo;</span>
+  <span class="here"><span class="bl-en lang-en">Verse 2</span><span class="bl-mr lang-mr">श्लोक 2</span></span>
+</div>
+<h1><span class="bl-en lang-en">Verse 2</span><span class="bl-mr lang-mr">श्लोक 2</span> <span class="meta">of 5</span></h1>
+<div class="verse-block">
+  <div class="deva verse-deva">प्रियं श्रद्धे ददतः प्रियं श्रद्धे दिदासतः ।<br>प्रियं भोजेषु यज्वस्विदं म उदितं कृधि ॥</div>
+  <div class="verse-iast">priyaṃ śraddhe dadataḥ priyaṃ śraddhe didāsataḥ /<br>priyaṃ bhojeṣu yajvasv idaṃ ma uditaṃ kṛdhi //</div>
+  <div class="verse-vigraha"><div class="lbl"><span class="bl-en lang-en">सन्धिविग्रह · sandhi-vigraha (word by word)</span><span class="bl-mr lang-mr">सन्धिविग्रह · संधी सोडवून शब्दशः</span></div><div class="deva">प्रियम् श्रद्धे ददतः प्रियम् श्रद्धे दिदासतः ।<br>प्रियम् भोजेषु यज्वसु इदम् मे उदितम् कृधि ॥</div><div class="vig-iast">priyam śraddhe dadataḥ priyam śraddhe didāsataḥ /<br>priyam bhojeṣu yajvasu idam me uditam kṛdhi //</div></div>
+  <div class="verse-vigraha"><div class="lbl"><span class="bl-en lang-en">अन्वय · anvaya (prose order)</span><span class="bl-mr lang-mr">अन्वय · गद्य क्रम</span></div><div class="deva">प्रियम् श्रद्धे ददतः प्रियम् श्रद्धे दिदासतः प्रियम् भोजेषु यज्वसु इदम् मे उदितम् कृधि ।</div><div class="vig-iast">priyam śraddhe dadataḥ priyam śraddhe didāsataḥ priyam bhojeṣu yajvasu idam me uditam kṛdhi ।</div></div>
+  <div class="verse-trans"><div class="lang-en"><div class="trans-label">English</div><p>O Faith, make dear (to us) the giver, make dear the one who desires to give; make dear (to us) among the generous sacrificers — this wish uttered by me, fulfil it.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>हे श्रद्धे, देणाऱ्याला (आम्हाला) प्रिय कर, देऊ इच्छिणाऱ्याला प्रिय कर; उदार यज्ञकर्त्यांमध्ये (आम्हाला) प्रिय कर — माझ्याकडून उच्चारलेली ही इच्छा पूर्ण कर.</p></div></div>
+</div>
+
+<h2><span class="bl-en lang-en">Word by word</span><span class="bl-mr lang-mr">शब्दार्थ</span></h2>
+
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">प्रिय</span>
+    <span class="word-iast">priya</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">adjective · neuter · accusative singular</span><span class="bl-mr lang-mr">विशेषण · नपुंसकलिंगी · द्वितीया एकवचन</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: प्रियम्</span><span class="bl-mr lang-mr">या श्लोकात: प्रियम्</span></div>
+  <p class="word-meaning lang-en">dear, beloved, pleasing (as object: &#x27;make dear&#x27;)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>प्रिय, आवडते (कर्म म्हणून: &#x27;प्रिय कर&#x27;)</p>
+  <div class="word-usage">
+    <div class="deva">प्रियं वदति माता ।</div>
+    <div class="usage-iast">priyaṃ vadati mātā.</div>
+    <div class="usage-meaning lang-en">The mother speaks dear (loving) words.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>आई प्रिय (प्रेमळ) बोलते.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">श्रद्धा</span>
+    <span class="word-iast">śraddhā</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">noun · feminine · vocative singular</span><span class="bl-mr lang-mr">नाम · स्त्रीलिंगी · संबोधन एकवचन</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: श्रद्धे</span><span class="bl-mr lang-mr">या श्लोकात: श्रद्धे</span></div>
+  <p class="word-meaning lang-en">O Faith! (addressed as goddess)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>हे श्रद्धे! (देवी म्हणून संबोधन)</p>
+  <div class="word-usage">
+    <div class="deva">श्रद्धे मां पाहि ।</div>
+    <div class="usage-iast">śraddhe māṃ pāhi.</div>
+    <div class="usage-meaning lang-en">O Faith, protect me.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>हे श्रद्धे, माझे रक्षण कर.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">ददत्</span>
+    <span class="word-iast">dadat</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">participle · masculine · genitive singular of present participle of √दा (&#x27;to give&#x27;)</span><span class="bl-mr lang-mr">√दा (''देणे'') चे कृदंत · पुल्लिंगी · षष्ठी एकवचन वर्तमानकालवाचक चे कृदंत</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: ददतः</span><span class="bl-mr lang-mr">या श्लोकात: ददतः</span></div>
+  <p class="word-meaning lang-en">of the giver, of him who gives</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>देणाऱ्याचा, जो देतो त्याचा</p>
+  <div class="word-usage">
+    <div class="deva">ददतः हस्तः शुभः ।</div>
+    <div class="usage-iast">dadataḥ hastaḥ śubhaḥ.</div>
+    <div class="usage-meaning lang-en">The giver&#x27;s hand is auspicious.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>देणाऱ्याचा हात शुभ असतो.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">दिदासत्</span>
+    <span class="word-iast">didāsat</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">participle · masculine · genitive singular of desiderative of √दा (&#x27;to desire to give&#x27;)</span><span class="bl-mr lang-mr">√दा (''इच्छा करणे देणे'') चे desiderative चे कृदंत · पुल्लिंगी · षष्ठी एकवचन</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: दिदासतः</span><span class="bl-mr lang-mr">या श्लोकात: दिदासतः</span></div>
+  <p class="word-meaning lang-en">of the one who desires/intends to give</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>देऊ इच्छिणाऱ्याचा, देण्याचा संकल्प करणाऱ्याचा</p>
+  <div class="word-usage">
+    <div class="deva">दिदासतः चित्तं शुद्धम् ।</div>
+    <div class="usage-iast">didāsataḥ cittaṃ śuddham.</div>
+    <div class="usage-meaning lang-en">The intending giver&#x27;s mind is pure.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>देऊ इच्छिणाऱ्याचे चित्त शुद्ध असते.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">भोज</span>
+    <span class="word-iast">bhoja</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">noun · masculine · locative plural</span><span class="bl-mr lang-mr">नाम · पुल्लिंगी · सप्तमी अनेकवचन</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: भोजेषु</span><span class="bl-mr lang-mr">या श्लोकात: भोजेषु</span></div>
+  <p class="word-meaning lang-en">among the generous, the liberal patrons/enjoyers</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>उदारांमध्ये, दानशूर आश्रयदात्यांमध्ये</p>
+  <div class="word-usage">
+    <div class="deva">भोजेषु दानं प्रशस्तम् ।</div>
+    <div class="usage-iast">bhojeṣu dānaṃ praśastam.</div>
+    <div class="usage-meaning lang-en">Giving among the generous is praised.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>उदारांमध्ये दान प्रशंसनीय आहे.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">यज्वन्</span>
+    <span class="word-iast">yajvan</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">noun · masculine · locative plural</span><span class="bl-mr lang-mr">नाम · पुल्लिंगी · सप्तमी अनेकवचन</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: यज्वसु</span><span class="bl-mr lang-mr">या श्लोकात: यज्वसु</span></div>
+  <p class="word-meaning lang-en">among the sacrificers, those who perform the yajña</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>यज्ञकर्त्यांमध्ये, यज्ञ करणाऱ्यांमध्ये</p>
+  <div class="word-usage">
+    <div class="deva">यज्वसु श्रद्धा दृश्यते ।</div>
+    <div class="usage-iast">yajvasu śraddhā dṛśyate.</div>
+    <div class="usage-meaning lang-en">Faith is seen among the sacrificers.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>यज्ञकर्त्यांमध्ये श्रद्धा दिसते.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">इदम्</span>
+    <span class="word-iast">idam</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">pronoun · neuter · accusative singular</span><span class="bl-mr lang-mr">सर्वनाम · नपुंसकलिंगी · द्वितीया एकवचन</span></span></div>
+  
+  <p class="word-meaning lang-en">this (wish, just uttered)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>हे (आत्ताच उच्चारलेली इच्छा)</p>
+  <div class="word-usage">
+    <div class="deva">इदं मे वचः शृणु ।</div>
+    <div class="usage-iast">idaṃ me vacaḥ śṛṇu.</div>
+    <div class="usage-meaning lang-en">Hear this word of mine.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>माझे हे वचन ऐक.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">उदित</span>
+    <span class="word-iast">udita</span>
+  </div>
+  <div><span class="word-grammar">participle · neuter · accusative singular of उद् + √वद् (&#x27;uttered, spoken&#x27;)</span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: उदितम्</span><span class="bl-mr lang-mr">या श्लोकात: उदितम्</span></div>
+  <p class="word-meaning lang-en">uttered, spoken aloud (the wish expressed in speech)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>उच्चारलेले, मोठ्याने बोललेले (वाणीत व्यक्त केलेली इच्छा)</p>
+  <div class="word-usage">
+    <div class="deva">उदितं वाक्यं सत्यं भवतु ।</div>
+    <div class="usage-iast">uditaṃ vākyaṃ satyaṃ bhavatu.</div>
+    <div class="usage-meaning lang-en">May the uttered sentence come true.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>उच्चारलेले वाक्य सत्य होवो.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">कृधि</span>
+    <span class="word-iast">kṛdhi</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">verb · 2nd person singular imperative (Vedic) of √कृ (&#x27;to do, make&#x27;)</span><span class="bl-mr lang-mr">√कृ (''करणे, घडवणे'') चे क्रियापद · द्वितीय पुरुष एकवचन आज्ञार्थ (वैदिक)</span></span></div>
+  
+  <p class="word-meaning lang-en">make! do! fulfil!</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>कर! पूर्ण कर!</p>
+  <div class="word-usage">
+    <div class="deva">कृधि मे प्रियम् ।</div>
+    <div class="usage-iast">kṛdhi me priyam.</div>
+    <div class="usage-meaning lang-en">Do what is dear to me.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>मला प्रिय ते कर.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">अहम्</span>
+    <span class="word-iast">aham</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">personal pronoun, 1st person: अहम्/अहं (nom. sg.), माम् (acc. sg.), मम/मे (gen./dat. sg. enclitic), मत् (abl. sg.)</span><span class="bl-mr lang-mr">पुरुषवाचक सर्वनाम, प्रथम पुरुष: अहम्/अहं (प्रथमा एकवचन), माम् (द्वितीया एकवचन), मम/मे (षष्ठी/चतुर्थी एकवचन संलग्न), मत् (पंचमी एकवचन)</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: मे</span><span class="bl-mr lang-mr">या श्लोकात: मे</span></div>
+  <p class="word-meaning lang-en">I; me; my, of me; to me</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>मी; मला; माझे; मला</p>
+  <div class="word-usage">
+    <div class="deva">अहं गच्छामि।</div>
+    <div class="usage-iast">ahaṃ gacchāmi.</div>
+    <div class="usage-meaning lang-en">I am going.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>मी जात आहे.</div>
+  </div>
+  <div class="word-xref"><span class="bl-en lang-en">Common word · same meaning in every verse.</span><span class="bl-mr lang-mr">सामान्य शब्द · अर्थ प्रत्येक श्लोकात तोच.</span></div>
+</article>
+
+<h2><span class="bl-en lang-en">Spiritual meaning</span><span class="bl-mr lang-mr">आध्यात्मिक अर्थ</span></h2>
+<div class="lang-en"><div class="trans-label">English</div><p>The hymn turns from doctrine to prayer, and the prayer is strikingly social: śraddhā is asked to make the giver dear — to knit the bonds between those who give and those who receive. Faith here is not private belief but the trust that makes generosity circulate: the giver trusted, the would-be giver encouraged, the community of sacrificers made mutually dear. Uditaṃ kṛdhi — &#x27;make what is uttered (come true)&#x27; — treats speech itself as an act of faith.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>सूक्त सिद्धान्ताकडून प्रार्थनेकडे वळते, आणि प्रार्थना लक्षणीयरीत्या सामाजिक आहे: देणारा प्रिय व्हावा म्हणून श्रद्धेला विनंती केली जाते — देणारे आणि घेणारे यांच्यातील बंध विणण्यासाठी. येथील श्रद्धा हा खाजगी विश्वास नाही, तर औदार्य फिरते ठेवणारा विश्वास आहे: देणाऱ्यावर विश्वास, देऊ इच्छिणाऱ्याला प्रोत्साहन, यज्ञकर्त्यांचा समुदाय परस्पर प्रिय. उदितं कृधि — &#x27;उच्चारलेले सत्य कर&#x27; — वाणीलाच श्रद्धेची कृती मानते.</p></div>
+
+<h2><span class="bl-en lang-en">Commentaries</span><span class="bl-mr lang-mr">टीका</span></h2>
+<div class="commentary"><div class="src"><span class="bl-en lang-en">Sayana (Vedic commentary tradition)</span><span class="bl-mr lang-mr">सायण (वैदिक टीकापरंपरा)</span></div><div class="lang-en"><p>Sayana reads dadataḥ as the present giver and didāsataḥ as the desiderative — &#x27;the one who desires to give,&#x27; whose intention is good though the act is not yet done. Priyaṃ kṛdhi: &#x27;make dear,&#x27; i.e., make him beloved of the gods and of men, so that giving returns to him as love. Bhojeṣu yajvasu: among the bhojas, the generous patrons, and the yajvas, those who perform the sacrifice.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>सायण ददतः म्हणजे सध्याचा देणारा आणि दिदासतः म्हणजे इच्छार्थक — &#x27;देऊ इच्छिणारा&#x27;, ज्याचा हेतू चांगला आहे पण कृती अजून झालेली नाही — असे वाचतात. प्रियं कृधि: &#x27;प्रिय कर&#x27;, म्हणजे त्याला देवांचा आणि माणसांचा प्रिय कर, जेणेकरून देणे त्याच्याकडे प्रेम म्हणून परत येईल. भोजेषु यज्वसु: भोजांमध्ये, उदार आश्रयदात्यांमध्ये, आणि यज्वांमध्ये, यज्ञ करणाऱ्यांमध्ये.</p></div></div><div class="commentary"><div class="src"><span class="bl-en lang-en">Sri Aurobindo (Vedic reading)</span><span class="bl-mr lang-mr">श्रीअरविंद (वैदिक वाचन)</span></div><div class="lang-en"><p>Aurobindo hears in this verse the law of spiritual exchange: what we give with faith returns to us as delight — priyam, &#x27;dear.&#x27; The giver, the intending giver, and the whole company of the sacrifice are all to be made &#x27;dear&#x27; to one another, because the sacrifice is one body; faith is the circulation of its lifeblood. To utter the wish (uditam) is already to begin its fulfilment.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>श्रीअरविंद या श्लोकात आध्यात्मिक देवाणघेवाणीचा नियम ऐकतात: आपण श्रद्धेने जे देतो ते आपल्याकडे आनंद म्हणून — प्रियम्, &#x27;प्रिय&#x27; — परत येते. देणारा, देऊ इच्छिणारा आणि यज्ञाचा संपूर्ण समुदाय हे सर्व एकमेकांना &#x27;प्रिय&#x27; व्हावेत, कारण यज्ञ हे एकच शरीर आहे; श्रद्धा हे त्याच्या जीवनरक्ताचे अभिसरण आहे. इच्छा उच्चारणे (उदितम्) हीच तिच्या पूर्ततेची सुरुवात आहे.</p></div></div><div class="commentary"><div class="src"><span class="bl-en lang-en">Devotional (bhakti) reading</span><span class="bl-mr lang-mr">भक्तिपर (भक्ती) वाचन</span></div><div class="lang-en"><p>Devotion reads this as a prayer for the whole economy of kindness: bless the hands that give, bless the hearts that wish to give, and bless the fellowship in which giving happens. It is a strikingly unselfish verse — the worshipper asks nothing for himself directly, only that love circulate among givers. Pray this before any act of charity.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>भक्ती याला दयाळूपणाच्या संपूर्ण अर्थव्यवस्थेसाठीची प्रार्थना म्हणून वाचते: देणाऱ्या हातांना आशीर्वाद दे, देऊ इच्छिणाऱ्या हृदयांना आशीर्वाद दे, आणि ज्या संगतीत देणे घडते तिला आशीर्वाद दे. हा लक्षणीय निःस्वार्थी श्लोक आहे — उपासक स्वतःसाठी थेट काहीच मागत नाही, फक्त देणाऱ्यांमध्ये प्रेम फिरते राहावे अशी विनंती करतो. कोणत्याही दानकृतीपूर्वी याची प्रार्थना करा.</p></div></div>
+
+<div class="pagenav"><a href="#verse-shraddha-suktam-1"><div class="lbl"><span class="bl-en lang-en">← Previous</span><span class="bl-mr lang-mr">← मागील</span></div><div><span class="bl-en lang-en">Verse 1</span><span class="bl-mr lang-mr">श्लोक 1</span></div></a><a class="next" href="#verse-shraddha-suktam-3"><div class="lbl"><span class="bl-en lang-en">Next →</span><span class="bl-mr lang-mr">पुढील →</span></div><div><span class="bl-en lang-en">Verse 3</span><span class="bl-mr lang-mr">श्लोक 3</span></div></a></div>
+</section>
+<section class="view" id="verse-shraddha-suktam-3" data-title="Verse 3 — Shraddha Sukta">
+<div class="topbar">
+  <a class="crumb" href="../index.html"><span class="bl-en lang-en">Library</span><span class="bl-mr lang-mr">ग्रंथालय</span></a><span>&rsaquo;</span>
+  <a class="crumb" href="#stotra-shraddha-suktam"><span class="bl-en lang-en">Shraddha Sukta</span><span class="bl-mr lang-mr">श्रद्धासूक्तम्</span></a><span>&rsaquo;</span>
+  <span class="here"><span class="bl-en lang-en">Verse 3</span><span class="bl-mr lang-mr">श्लोक 3</span></span>
+</div>
+<h1><span class="bl-en lang-en">Verse 3</span><span class="bl-mr lang-mr">श्लोक 3</span> <span class="meta">of 5</span></h1>
+<div class="verse-block">
+  <div class="deva verse-deva">यथा देवा असुरेषु श्रद्धामुग्रेषु चक्रिरे ।<br>एवं भोजेषु यज्वस्वस्माकमुदितं कृधि ॥</div>
+  <div class="verse-iast">yathā devā asureṣu śraddhām ugreṣu cakrire /<br>evaṃ bhojeṣu yajvasv asmākam uditaṃ kṛdhi //</div>
+  <div class="verse-vigraha"><div class="lbl"><span class="bl-en lang-en">सन्धिविग्रह · sandhi-vigraha (word by word)</span><span class="bl-mr lang-mr">सन्धिविग्रह · संधी सोडवून शब्दशः</span></div><div class="deva">यथा देवाः असुरेषु श्रद्धाम् उग्रेषु चक्रिरे ।<br>एवम् भोजेषु यज्वसु अस्माकम् उदितम् कृधि ॥</div><div class="vig-iast">yathā devāḥ asureṣu śraddhām ugreṣu cakrire /<br>evam bhojeṣu yajvasu asmākam uditam kṛdhi //</div></div>
+  <div class="verse-vigraha"><div class="lbl"><span class="bl-en lang-en">अन्वय · anvaya (prose order)</span><span class="bl-mr lang-mr">अन्वय · गद्य क्रम</span></div><div class="deva">यथा देवाः असुरेषु श्रद्धाम् उग्रेषु चक्रिरे । एवम् भोजेषु यज्वसु अस्माकम् उदितम् कृधि ।</div><div class="vig-iast">yathā devāḥ asureṣu śraddhām ugreṣu cakrire । evam bhojeṣu yajvasu asmākam uditam kṛdhi ।</div></div>
+  <div class="verse-trans"><div class="lang-en"><div class="trans-label">English</div><p>As the gods placed their faith in the fierce ones among the Asuras, so — among the generous sacrificers — fulfil this uttered wish of ours.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>जसे देवांनी असुरांमधील उग्रांवर श्रद्धा ठेवली, तसे — उदार यज्ञकर्त्यांमध्ये — आमची ही उच्चारलेली इच्छा पूर्ण कर.</p></div></div>
+</div>
+
+<h2><span class="bl-en lang-en">Word by word</span><span class="bl-mr lang-mr">शब्दार्थ</span></h2>
+
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">यथा</span>
+    <span class="word-iast">yathā</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">indeclinable · relative adverb</span><span class="bl-mr lang-mr">अव्यय · संबंधी क्रियाविशेषण</span></span></div>
+  
+  <p class="word-meaning lang-en">as, just as, in the manner that</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>जसे, ज्या प्रकारे</p>
+  <div class="word-usage">
+    <div class="deva">यथा राजा तथा प्रजा ।</div>
+    <div class="usage-iast">yathā rājā tathā prajā.</div>
+    <div class="usage-meaning lang-en">As the king, so the subjects.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>जसा राजा तशी प्रजा.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">देव</span>
+    <span class="word-iast">deva</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">noun · masculine · nominative plural</span><span class="bl-mr lang-mr">नाम · पुल्लिंगी · प्रथमा अनेकवचन</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: देवाः</span><span class="bl-mr lang-mr">या श्लोकात: देवाः</span></div>
+  <p class="word-meaning lang-en">the gods, the shining ones</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>देव, तेजस्वी</p>
+  <div class="word-usage">
+    <div class="deva">देवाः यज्ञं रक्षन्ति ।</div>
+    <div class="usage-iast">devāḥ yajñaṃ rakṣanti.</div>
+    <div class="usage-meaning lang-en">The gods protect the sacrifice.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>देव यज्ञाचे रक्षण करतात.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">असुर</span>
+    <span class="word-iast">asura</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">noun · masculine · locative plural</span><span class="bl-mr lang-mr">नाम · पुल्लिंगी · सप्तमी अनेकवचन</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: असुरेषु</span><span class="bl-mr lang-mr">या श्लोकात: असुरेषु</span></div>
+  <p class="word-meaning lang-en">among the Asuras, the dark opposing powers</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>असुरांमध्ये, अंधारी विरोधी शक्तींमध्ये</p>
+  <div class="word-usage">
+    <div class="deva">असुरेषु बलेन जयः ।</div>
+    <div class="usage-iast">asureṣu balena jayaḥ.</div>
+    <div class="usage-meaning lang-en">Victory over the Asuras comes by strength.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>असुरांवर बळाने विजय मिळतो.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">श्रद्धा</span>
+    <span class="word-iast">śraddhā</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">noun · feminine · accusative singular</span><span class="bl-mr lang-mr">नाम · स्त्रीलिंगी · द्वितीया एकवचन</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: श्रद्धाम्</span><span class="bl-mr lang-mr">या श्लोकात: श्रद्धाम्</span></div>
+  <p class="word-meaning lang-en">faith (as the direct object — faith itself, proclaimed)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>श्रद्धा (कर्म म्हणून — स्वतः श्रद्धा, जिची घोषणा केली जाते)</p>
+  <div class="word-usage">
+    <div class="deva">श्रद्धां धारयामि ।</div>
+    <div class="usage-iast">śraddhāṃ dhārayāmi.</div>
+    <div class="usage-meaning lang-en">I hold fast to faith.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>मी श्रद्धा धारण करतो.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">उग्र</span>
+    <span class="word-iast">ugra</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">adjective · masculine · locative plural</span><span class="bl-mr lang-mr">विशेषण · पुल्लिंगी · सप्तमी अनेकवचन</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: उग्रेषु</span><span class="bl-mr lang-mr">या श्लोकात: उग्रेषु</span></div>
+  <p class="word-meaning lang-en">among the fierce, terrible, formidable ones</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>उग्रांमध्ये, भयंकरांमध्ये</p>
+  <div class="word-usage">
+    <div class="deva">उग्रेषु शत्रुषु धैर्यं धारय ।</div>
+    <div class="usage-iast">ugreṣu śatruṣu dhairyaṃ dhāraya.</div>
+    <div class="usage-meaning lang-en">Keep courage among fierce foes.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>उग्र शत्रूंमध्ये धैर्य धारण कर.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">चक्रिरे</span>
+    <span class="word-iast">cakrire</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">verb · 3rd person plural perfect (ātmanepada) of √कृ (&#x27;to do, make&#x27;)</span><span class="bl-mr lang-mr">√कृ (''करणे, घडवणे'') चे क्रियापद · तृतीय पुरुष अनेकवचन परोक्ष भूतकाळ (आत्मनेपद)</span></span></div>
+  
+  <p class="word-meaning lang-en">they made, they set up (for themselves); they placed</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>त्यांनी केले, त्यांनी (स्वतःसाठी) प्रस्थापित केले</p>
+  <div class="word-usage">
+    <div class="deva">देवाः श्रद्धां चक्रिरे ।</div>
+    <div class="usage-iast">devāḥ śraddhāṃ cakrire.</div>
+    <div class="usage-meaning lang-en">The gods set up faith (for themselves).</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>देवांनी (स्वतःसाठी) श्रद्धा प्रस्थापित केली.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">एवम्</span>
+    <span class="word-iast">evam</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">indeclinable · correlative adverb</span><span class="bl-mr lang-mr">अव्यय · संबद्ध क्रियाविशेषण</span></span></div>
+  
+  <p class="word-meaning lang-en">so, in the same way, thus</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>असे, त्याच प्रकारे</p>
+  <div class="word-usage">
+    <div class="deva">एवं भवतु ।</div>
+    <div class="usage-iast">evaṃ bhavatu.</div>
+    <div class="usage-meaning lang-en">So be it.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>असे होवो.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">भोज</span>
+    <span class="word-iast">bhoja</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">noun · masculine · locative plural</span><span class="bl-mr lang-mr">नाम · पुल्लिंगी · सप्तमी अनेकवचन</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: भोजेषु</span><span class="bl-mr lang-mr">या श्लोकात: भोजेषु</span></div>
+  <p class="word-meaning lang-en">among the generous, the liberal patrons/enjoyers</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>उदारांमध्ये, दानशूर आश्रयदात्यांमध्ये</p>
+  <div class="word-usage">
+    <div class="deva">भोजेषु दानं प्रशस्तम् ।</div>
+    <div class="usage-iast">bhojeṣu dānaṃ praśastam.</div>
+    <div class="usage-meaning lang-en">Giving among the generous is praised.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>उदारांमध्ये दान प्रशंसनीय आहे.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">यज्वन्</span>
+    <span class="word-iast">yajvan</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">noun · masculine · locative plural</span><span class="bl-mr lang-mr">नाम · पुल्लिंगी · सप्तमी अनेकवचन</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: यज्वसु</span><span class="bl-mr lang-mr">या श्लोकात: यज्वसु</span></div>
+  <p class="word-meaning lang-en">among the sacrificers, those who perform the yajña</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>यज्ञकर्त्यांमध्ये, यज्ञ करणाऱ्यांमध्ये</p>
+  <div class="word-usage">
+    <div class="deva">यज्वसु श्रद्धा दृश्यते ।</div>
+    <div class="usage-iast">yajvasu śraddhā dṛśyate.</div>
+    <div class="usage-meaning lang-en">Faith is seen among the sacrificers.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>यज्ञकर्त्यांमध्ये श्रद्धा दिसते.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">अस्मद्</span>
+    <span class="word-iast">asmad</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">pronoun · 1st person plural · genitive</span><span class="bl-mr lang-mr">सर्वनाम · प्रथम पुरुष अनेकवचन · षष्ठी</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: अस्माकम्</span><span class="bl-mr lang-mr">या श्लोकात: अस्माकम्</span></div>
+  <p class="word-meaning lang-en">of us, our</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>आमचा, आम्हांला</p>
+  <div class="word-usage">
+    <div class="deva">अस्माकं गृहम् ।</div>
+    <div class="usage-iast">asmākaṃ gṛham.</div>
+    <div class="usage-meaning lang-en">Our house.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>आमचे घर.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">उदित</span>
+    <span class="word-iast">udita</span>
+  </div>
+  <div><span class="word-grammar">participle · neuter · accusative singular of उद् + √वद् (&#x27;uttered, spoken&#x27;)</span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: उदितम्</span><span class="bl-mr lang-mr">या श्लोकात: उदितम्</span></div>
+  <p class="word-meaning lang-en">uttered, spoken aloud (the wish expressed in speech)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>उच्चारलेले, मोठ्याने बोललेले (वाणीत व्यक्त केलेली इच्छा)</p>
+  <div class="word-usage">
+    <div class="deva">उदितं वाक्यं सत्यं भवतु ।</div>
+    <div class="usage-iast">uditaṃ vākyaṃ satyaṃ bhavatu.</div>
+    <div class="usage-meaning lang-en">May the uttered sentence come true.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>उच्चारलेले वाक्य सत्य होवो.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">कृधि</span>
+    <span class="word-iast">kṛdhi</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">verb · 2nd person singular imperative (Vedic) of √कृ (&#x27;to do, make&#x27;)</span><span class="bl-mr lang-mr">√कृ (''करणे, घडवणे'') चे क्रियापद · द्वितीय पुरुष एकवचन आज्ञार्थ (वैदिक)</span></span></div>
+  
+  <p class="word-meaning lang-en">make! do! fulfil!</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>कर! पूर्ण कर!</p>
+  <div class="word-usage">
+    <div class="deva">कृधि मे प्रियम् ।</div>
+    <div class="usage-iast">kṛdhi me priyam.</div>
+    <div class="usage-meaning lang-en">Do what is dear to me.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>मला प्रिय ते कर.</div>
+  </div>
+  
+</article>
+
+<h2><span class="bl-en lang-en">Spiritual meaning</span><span class="bl-mr lang-mr">आध्यात्मिक अर्थ</span></h2>
+<div class="lang-en"><div class="trans-label">English</div><p>The verse reasons by precedent: even the gods, faced with the fierce (ugra) powers of darkness, met them with śraddhā — trust held steady against terror — and prevailed. Faith is thus not naïveté but courage: the deliberate holding of trust precisely where fear would be natural. &#x27;So fulfil our uttered wish&#x27;: the worshipper claims the same logic for his own prayer.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>हा श्लोक पूर्वदृष्टान्ताने युक्तिवाद करतो: देवांनीसुद्धा अंधाराच्या उग्र शक्तींसमोर श्रद्धेने — भीती स्वाभाविक असताना जाणीवपूर्वक धरलेल्या विश्वासाने — तोंड दिले आणि विजय मिळवला. श्रद्धा म्हणजे भोळेपणा नव्हे तर धैर्य आहे: भीती जिथे नैसर्गिक तिथेच विश्वास जाणीवपूर्वक धरणे. &#x27;तसे आमची उच्चारलेली इच्छा पूर्ण कर&#x27;: उपासक आपल्या प्रार्थनेसाठी तोच न्याय मागतो.</p></div>
+
+<h2><span class="bl-en lang-en">Commentaries</span><span class="bl-mr lang-mr">टीका</span></h2>
+<div class="commentary"><div class="src"><span class="bl-en lang-en">Sayana (Vedic commentary tradition)</span><span class="bl-mr lang-mr">सायण (वैदिक टीकापरंपरा)</span></div><div class="lang-en"><p>Sayana explains: in the ancient conflict the gods, though facing the terrible Asuras, &#x27;made faith&#x27; (śraddhāṃ cakrire) — they held their resolve unshaken — and thereby overcame them. Cakrire is the perfect of kṛ with middle sense: they made faith for themselves, they took it up as their strength. The worshipper asks the same firmness for his own uttered wish.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>सायण स्पष्ट करतात: प्राचीन संघर्षात देवांनी, भयंकर असुरांसमोर असूनही, &#x27;श्रद्धा केली&#x27; (श्रद्धां चक्रिरे) — त्यांनी आपला निश्चय अढळ ठेवला — आणि त्यामुळे त्यांच्यावर मात केली. चक्रिरे हे कृ धातूचे आत्मनेपदी पूर्णभूतकाळ आहे: त्यांनी स्वतःसाठी श्रद्धा निर्माण केली, तिला आपले बळ बनवले. उपासक आपल्या उच्चारलेल्या इच्छेसाठी तेच स्थैर्य मागतो.</p></div></div><div class="commentary"><div class="src"><span class="bl-en lang-en">Sri Aurobindo (Vedic reading)</span><span class="bl-mr lang-mr">श्रीअरविंद (वैदिक वाचन)</span></div><div class="lang-en"><p>Aurobindo reads the Asuras as the dark, divided powers of the lower nature — the &#x27;fierce ones&#x27; within. That the gods met them with śraddhā means the divine powers conquer not by answering darkness with darkness but by holding luminous trust. The inner battle is won the same way: faith kept steady dissolves the fierce resistances of our own obscurity.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>श्रीअरविंद असुरांना खालच्या प्रकृतीच्या अंधारी, विभाजित शक्ती — आतील &#x27;उग्र&#x27; — म्हणून वाचतात. देवांनी त्यांना श्रद्धेने तोंड दिले याचा अर्थ दिव्य शक्ती अंधाराला अंधाराने उत्तर देऊन नव्हे, तर तेजस्वी विश्वास धरून जिंकतात. आंतरिक युद्धही तसेच जिंकले जाते: स्थिर ठेवलेली श्रद्धा आपल्याच अज्ञानाच्या उग्र प्रतिकारांना विरघळवते.</p></div></div><div class="commentary"><div class="src"><span class="bl-en lang-en">Devotional (bhakti) reading</span><span class="bl-mr lang-mr">भक्तिपर (भक्ती) वाचन</span></div><div class="lang-en"><p>For devotion this verse is the answer to fear: when what confronts you is fierce — illness, loss, opposition — the Vedic counsel is not denial but śraddhā, trust placed deliberately. The gods are cited as precedent, which means your situation is not unprecedented: the same faith that steadied them is available to steady you.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>भक्तीसाठी हा श्लोक भीतीचे उत्तर आहे: जेव्हा समोर येणारे उग्र असते — आजार, हानी, विरोध — तेव्हा वैदिक उपदेश नकार नव्हे तर श्रद्धा, जाणीवपूर्वक ठेवलेला विश्वास. देवांना दृष्टान्त म्हणून उद्धृत केले आहे, याचा अर्थ तुमची परिस्थिती अभूतपूर्व नाही: त्यांना स्थिर करणारी तीच श्रद्धा तुम्हाला स्थिर करण्यासाठी उपलब्ध आहे.</p></div></div>
+
+<div class="pagenav"><a href="#verse-shraddha-suktam-2"><div class="lbl"><span class="bl-en lang-en">← Previous</span><span class="bl-mr lang-mr">← मागील</span></div><div><span class="bl-en lang-en">Verse 2</span><span class="bl-mr lang-mr">श्लोक 2</span></div></a><a class="next" href="#verse-shraddha-suktam-4"><div class="lbl"><span class="bl-en lang-en">Next →</span><span class="bl-mr lang-mr">पुढील →</span></div><div><span class="bl-en lang-en">Verse 4</span><span class="bl-mr lang-mr">श्लोक 4</span></div></a></div>
+</section>
+<section class="view" id="verse-shraddha-suktam-4" data-title="Verse 4 — Shraddha Sukta">
+<div class="topbar">
+  <a class="crumb" href="../index.html"><span class="bl-en lang-en">Library</span><span class="bl-mr lang-mr">ग्रंथालय</span></a><span>&rsaquo;</span>
+  <a class="crumb" href="#stotra-shraddha-suktam"><span class="bl-en lang-en">Shraddha Sukta</span><span class="bl-mr lang-mr">श्रद्धासूक्तम्</span></a><span>&rsaquo;</span>
+  <span class="here"><span class="bl-en lang-en">Verse 4</span><span class="bl-mr lang-mr">श्लोक 4</span></span>
+</div>
+<h1><span class="bl-en lang-en">Verse 4</span><span class="bl-mr lang-mr">श्लोक 4</span> <span class="meta">of 5</span></h1>
+<div class="verse-block">
+  <div class="deva verse-deva">श्रद्धां देवा यजमाना वायुगोपा उपासते ।<br>श्रद्धां हृदय्याकूत्या श्रद्धया विन्दते वसु ॥</div>
+  <div class="verse-iast">śraddhāṃ devā yajamānā vāyugopā upāsate /<br>śraddhāṃ hṛdayyākūtyā śraddhayā vindate vasu //</div>
+  <div class="verse-vigraha"><div class="lbl"><span class="bl-en lang-en">सन्धिविग्रह · sandhi-vigraha (word by word)</span><span class="bl-mr lang-mr">सन्धिविग्रह · संधी सोडवून शब्दशः</span></div><div class="deva">श्रद्धाम् देवाः यजमानाः वायुगोपाः उपासते ।<br>श्रद्धाम् हृदय्या आकूत्या श्रद्धया विन्दते वसु ॥</div><div class="vig-iast">śraddhām devāḥ yajamānāḥ vāyugopāḥ upāsate /<br>śraddhām hṛdayyā ākūtyā śraddhayā vindate vasu //</div></div>
+  <div class="verse-vigraha"><div class="lbl"><span class="bl-en lang-en">अन्वय · anvaya (prose order)</span><span class="bl-mr lang-mr">अन्वय · गद्य क्रम</span></div><div class="deva">श्रद्धाम् देवाः यजमानाः वायुगोपाः उपासते । श्रद्धाम् हृदय्या आकूत्या श्रद्धया विन्दते वसु ।</div><div class="vig-iast">śraddhām devāḥ yajamānāḥ vāyugopāḥ upāsate । śraddhām hṛdayyā ākūtyā śraddhayā vindate vasu ।</div></div>
+  <div class="verse-trans"><div class="lang-en"><div class="trans-label">English</div><p>The gods and the sacrificers, guarded by Vayu, worship faith. By the resolve that is in the heart, with faith, one wins wealth.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>देव आणि यज्ञकर्ते, वायूने रक्षिलेले, श्रद्धेची उपासना करतात. हृदयातील संकल्पाने, श्रद्धेने, (माणूस) धन मिळवतो.</p></div></div>
+</div>
+
+<h2><span class="bl-en lang-en">Word by word</span><span class="bl-mr lang-mr">शब्दार्थ</span></h2>
+
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">श्रद्धा</span>
+    <span class="word-iast">śraddhā</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">noun · feminine · accusative singular</span><span class="bl-mr lang-mr">नाम · स्त्रीलिंगी · द्वितीया एकवचन</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: श्रद्धाम्</span><span class="bl-mr lang-mr">या श्लोकात: श्रद्धाम्</span></div>
+  <p class="word-meaning lang-en">faith (as the direct object — faith itself, proclaimed)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>श्रद्धा (कर्म म्हणून — स्वतः श्रद्धा, जिची घोषणा केली जाते)</p>
+  <div class="word-usage">
+    <div class="deva">श्रद्धां धारयामि ।</div>
+    <div class="usage-iast">śraddhāṃ dhārayāmi.</div>
+    <div class="usage-meaning lang-en">I hold fast to faith.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>मी श्रद्धा धारण करतो.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">देव</span>
+    <span class="word-iast">deva</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">noun · masculine · nominative plural</span><span class="bl-mr lang-mr">नाम · पुल्लिंगी · प्रथमा अनेकवचन</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: देवाः</span><span class="bl-mr lang-mr">या श्लोकात: देवाः</span></div>
+  <p class="word-meaning lang-en">the gods, the shining ones</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>देव, तेजस्वी</p>
+  <div class="word-usage">
+    <div class="deva">देवाः यज्ञं रक्षन्ति ।</div>
+    <div class="usage-iast">devāḥ yajñaṃ rakṣanti.</div>
+    <div class="usage-meaning lang-en">The gods protect the sacrifice.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>देव यज्ञाचे रक्षण करतात.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">यजमान</span>
+    <span class="word-iast">yajamāna</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">noun · masculine · nominative plural (present participle of √यज् used as noun)</span><span class="bl-mr lang-mr">नाम · पुल्लिंगी · प्रथमा अनेकवचन (वर्तमानकालवाचक कृदंत √यज् चे वापरलेले म्हणून नाम)</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: यजमानाः</span><span class="bl-mr lang-mr">या श्लोकात: यजमानाः</span></div>
+  <p class="word-meaning lang-en">the sacrificers, the patrons of the rite</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>यज्ञकर्ते, यज्ञाचे यजमान</p>
+  <div class="word-usage">
+    <div class="deva">यजमानाः हवींषि जुह्वति ।</div>
+    <div class="usage-iast">yajamānāḥ havīṃṣi juhvati.</div>
+    <div class="usage-meaning lang-en">The sacrificers offer oblations.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>यज्ञकर्ते हवी अर्पण करतात.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">वायुगोप</span>
+    <span class="word-iast">vāyugopa</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">adjective · masculine · nominative plural (compound: वायु + गोप)</span><span class="bl-mr lang-mr">विशेषण · पुल्लिंगी · प्रथमा अनेकवचन (समास: वायु + गोप)</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: वायुगोपाः</span><span class="bl-mr lang-mr">या श्लोकात: वायुगोपाः</span></div>
+  <p class="word-meaning lang-en">guarded/protected by Vayu (the life-breath)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>वायूने (प्राणाने) रक्षिलेले</p>
+  <div class="word-usage">
+    <div class="deva">वायुगोपाः जनाः स्वस्थाः ।</div>
+    <div class="usage-iast">vāyugopāḥ janāḥ svasthāḥ.</div>
+    <div class="usage-meaning lang-en">People guarded by Vayu are healthy.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>वायूने रक्षिलेले लोक निरोगी असतात.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">उपासते</span>
+    <span class="word-iast">upāsate</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">verb · 3rd person plural present (ātmanepada) of उप + √आस् (&#x27;to sit near, attend, worship&#x27;)</span><span class="bl-mr lang-mr">क्रियापद · तृतीय पुरुष अनेकवचन वर्तमानकाळ (आत्मनेपद) उप चे + √आस् ('बसणे जवळ, सेवा करणे, उपासना')</span></span></div>
+  
+  <p class="word-meaning lang-en">they worship, they attend upon, they sit near (in reverence)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>ते उपासना करतात, ते सेवा करतात</p>
+  <div class="word-usage">
+    <div class="deva">भक्ताः देवमुपासते ।</div>
+    <div class="usage-iast">bhaktāḥ devam upāsate.</div>
+    <div class="usage-meaning lang-en">Devotees worship God.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>भक्त देवाची उपासना करतात.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">हृदय्य</span>
+    <span class="word-iast">hṛdayya</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">adjective · feminine · instrumental singular (of हृदय्य, &#x27;dwelling in the heart&#x27;)</span><span class="bl-mr lang-mr">विशेषण · स्त्रीलिंगी · तृतीया एकवचन (हृदय्य चे, 'निवास मध्ये हृदय')</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: हृदय्या</span><span class="bl-mr lang-mr">या श्लोकात: हृदय्या</span></div>
+  <p class="word-meaning lang-en">by that which is in the heart (joining ākūtyā: by the heart&#x27;s resolve)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>हृदयातील (आकूत्याशी जोडून: हृदयाच्या संकल्पाने)</p>
+  <div class="word-usage">
+    <div class="deva">हृदय्या श्रद्धया कार्यं कुरु ।</div>
+    <div class="usage-iast">hṛdayyā śraddhayā kāryaṃ kuru.</div>
+    <div class="usage-meaning lang-en">Do the deed with heartfelt faith.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>हृदयपूर्वक श्रद्धेने कार्य कर.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">आकूति</span>
+    <span class="word-iast">ākūti</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">noun · feminine · instrumental singular</span><span class="bl-mr lang-mr">नाम · स्त्रीलिंगी · तृतीया एकवचन</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: आकूत्या</span><span class="bl-mr lang-mr">या श्लोकात: आकूत्या</span></div>
+  <p class="word-meaning lang-en">by resolve, intention, directed purpose</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>संकल्पाने, हेतूने, दिशादर्शित उद्देशाने</p>
+  <div class="word-usage">
+    <div class="deva">आकूत्या विना सिद्धिर्नास्ति ।</div>
+    <div class="usage-iast">ākūtyā vinā siddhir nāsti.</div>
+    <div class="usage-meaning lang-en">Without resolve there is no success.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>संकल्पाशिवाय सिद्धी नाही.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">श्रद्धा</span>
+    <span class="word-iast">śraddhā</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">noun · feminine · instrumental singular</span><span class="bl-mr lang-mr">नाम · स्त्रीलिंगी · तृतीया एकवचन</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: श्रद्धया</span><span class="bl-mr lang-mr">या श्लोकात: श्रद्धया</span></div>
+  <p class="word-meaning lang-en">by faith, with trust and wholehearted resolve</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>श्रद्धेने, विश्वासाने आणि मनःपूर्वक निश्चयाने</p>
+  <div class="word-usage">
+    <div class="deva">श्रद्धया कर्माणि सिध्यन्ति ।</div>
+    <div class="usage-iast">śraddhayā karmāṇi sidhyanti.</div>
+    <div class="usage-meaning lang-en">Deeds succeed through faith.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>श्रद्धेने कार्ये सिद्ध होतात.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">विन्दते</span>
+    <span class="word-iast">vindate</span>
+  </div>
+  <div><span class="word-grammar">verb · 3rd person singular present (ātmanepada) of √विद् (&#x27;to find, win&#x27;)</span></div>
+  
+  <p class="word-meaning lang-en">he/she wins, finds, obtains (for oneself)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>तो/ती जिंकतो, मिळवतो (स्वतःसाठी)</p>
+  <div class="word-usage">
+    <div class="deva">श्रद्धावान् वसु विन्दते ।</div>
+    <div class="usage-iast">śraddhāvān vasu vindate.</div>
+    <div class="usage-meaning lang-en">The faithful one wins wealth.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>श्रद्धावान धन मिळवतो.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">वसु</span>
+    <span class="word-iast">vasu</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">noun · neuter · accusative singular</span><span class="bl-mr lang-mr">नाम · नपुंसकलिंगी · द्वितीया एकवचन</span></span></div>
+  
+  <p class="word-meaning lang-en">wealth, substance, all sustaining goods</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>धन, सार, सर्व धारण करणारी शुभे</p>
+  <div class="word-usage">
+    <div class="deva">वसु दानेन वर्धते ।</div>
+    <div class="usage-iast">vasu dānena vardhate.</div>
+    <div class="usage-meaning lang-en">Wealth grows by giving.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>दानाने धन वाढते.</div>
+  </div>
+  
+</article>
+
+<h2><span class="bl-en lang-en">Spiritual meaning</span><span class="bl-mr lang-mr">आध्यात्मिक अर्थ</span></h2>
+<div class="lang-en"><div class="trans-label">English</div><p>The circle widens: not only men but the gods themselves upāsate — sit near, attend upon — śraddhā. Faith is the common ground of gods and men. And the mechanism is named precisely: hṛdayyākūtyā, &#x27;by the resolve/intention that dwells in the heart&#x27; — faith is not vague hope but ākūti, directed intention. With that, śraddhayā vindate vasu: by faith one finds vasu — wealth, substance, the good that sustains life.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>वर्तुळ रुंदावते: केवळ माणसेच नव्हे तर देवसुद्धा श्रद्धेची उपासते — जवळ बसतात, सेवा करतात. श्रद्धा हे देव आणि माणसे यांची सामाईक भूमी आहे. आणि यंत्रणा नेमकेपणाने सांगितली आहे: हृदय्याकूत्या, &#x27;हृदयात वसणाऱ्या संकल्पाने&#x27; — श्रद्धा हा अस्पष्ट आशावाद नव्हे तर आकूति, दिशादर्शित हेतू. त्याने, श्रद्धया विन्दते वसु: श्रद्धेने (माणूस) वसु मिळवतो — धन, सार, जीवन धारण करणारे कल्याण.</p></div>
+
+<h2><span class="bl-en lang-en">Commentaries</span><span class="bl-mr lang-mr">टीका</span></h2>
+<div class="commentary"><div class="src"><span class="bl-en lang-en">Sayana (Vedic commentary tradition)</span><span class="bl-mr lang-mr">सायण (वैदिक टीकापरंपरा)</span></div><div class="lang-en"><p>Sayana takes vāyugopāḥ as &#x27;those who have Vayu as protector&#x27; — the breath guarded, the life-force secure, worship proceeds undisturbed. Hṛdayyākūti is the saṅkalpa seated in the heart; vindate is the middle voice, &#x27;one wins for oneself.&#x27; Vasu is wealth in the full Vedic sense: cattle, substance, all sustaining goods.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>सायण वायुगोपाः म्हणजे &#x27;ज्यांचा रक्षक वायू आहे&#x27; — प्राण रक्षिलेला, जीवनशक्ती सुरक्षित, उपासना अखंड चालते — असे घेतात. हृदय्याकूति म्हणजे हृदयात बसलेला संकल्प; विन्दते हे आत्मनेपदी आहे, &#x27;स्वतःसाठी मिळवतो.&#x27; वसु म्हणजे पूर्ण वैदिक अर्थाने धन: गोधन, सार, सर्व धारण करणारी शुभे.</p></div></div><div class="commentary"><div class="src"><span class="bl-en lang-en">Sri Aurobindo (Vedic reading)</span><span class="bl-mr lang-mr">श्रीअरविंद (वैदिक वाचन)</span></div><div class="lang-en"><p>Aurobindo notes the order of the verse: first the worship (upāsate), then the instrument (hṛdayyākūtyā), then the fruit (vindate vasu). The gods worship faith because even divine action moves by trust in the Truth it serves. For us the teaching is direct: wealth — outer and inner — is not seized but won, and won by the heart&#x27;s resolved faith.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>श्रीअरविंद श्लोकाचा क्रम नोंदवतात: प्रथम उपासना (उपासते), मग साधन (हृदय्याकूत्या), मग फळ (विन्दते वसु). देव श्रद्धेची उपासना करतात कारण दिव्य कृतीसुद्धा ज्या सत्याची सेवा करते त्यावरच्या विश्वासाने चालते. आपल्यासाठी शिकवण थेट आहे: धन — बाह्य आणि आंतरिक — हिसकावले जात नाही तर जिंकले जाते, आणि हृदयाच्या संकल्पित श्रद्धेने जिंकले जाते.</p></div></div><div class="commentary"><div class="src"><span class="bl-en lang-en">Devotional (bhakti) reading</span><span class="bl-mr lang-mr">भक्तिपर (भक्ती) वाचन</span></div><div class="lang-en"><p>Devotion loves the tenderness of vāyugopāḥ — even worship needs guarding, and the breath itself (Vayu) is named the guard: steady breathing, steady life, steady prayer. And hṛdayyākūtyā gives the devotee the whole method in one word: let the heart form its resolve, and hold it. Wealth follows resolve as the shadow follows the body.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>भक्तीला वायुगोपाः ची कोमलता आवडते — उपासनेलाही रक्षण हवे असते, आणि स्वतः प्राण (वायू) रक्षक म्हणून सांगितला आहे: स्थिर श्वास, स्थिर जीवन, स्थिर प्रार्थना. आणि हृदय्याकूत्या एकाच शब्दात भक्ताला संपूर्ण पद्धत देते: हृदयाने आपला संकल्प घडवावा आणि धरून ठेवावा. संकल्पामागे धन येते, जसे शरीरामागे सावली येते.</p></div></div>
+
+<div class="pagenav"><a href="#verse-shraddha-suktam-3"><div class="lbl"><span class="bl-en lang-en">← Previous</span><span class="bl-mr lang-mr">← मागील</span></div><div><span class="bl-en lang-en">Verse 3</span><span class="bl-mr lang-mr">श्लोक 3</span></div></a><a class="next" href="#verse-shraddha-suktam-5"><div class="lbl"><span class="bl-en lang-en">Next →</span><span class="bl-mr lang-mr">पुढील →</span></div><div><span class="bl-en lang-en">Verse 5</span><span class="bl-mr lang-mr">श्लोक 5</span></div></a></div>
+</section>
+<section class="view" id="verse-shraddha-suktam-5" data-title="Verse 5 — Shraddha Sukta">
+<div class="topbar">
+  <a class="crumb" href="../index.html"><span class="bl-en lang-en">Library</span><span class="bl-mr lang-mr">ग्रंथालय</span></a><span>&rsaquo;</span>
+  <a class="crumb" href="#stotra-shraddha-suktam"><span class="bl-en lang-en">Shraddha Sukta</span><span class="bl-mr lang-mr">श्रद्धासूक्तम्</span></a><span>&rsaquo;</span>
+  <span class="here"><span class="bl-en lang-en">Verse 5</span><span class="bl-mr lang-mr">श्लोक 5</span></span>
+</div>
+<h1><span class="bl-en lang-en">Verse 5</span><span class="bl-mr lang-mr">श्लोक 5</span> <span class="meta">of 5</span></h1>
+<div class="verse-block">
+  <div class="deva verse-deva">श्रद्धां प्रातर्हवामहे श्रद्धां मध्यन्दिनं परि ।<br>श्रद्धां सूर्यस्य निम्रुचि श्रद्धे श्रद्धापयेह नः ॥</div>
+  <div class="verse-iast">śraddhāṃ prātar havāmahe śraddhāṃ madhyandinaṃ pari /<br>śraddhāṃ sūryasya nimruci śraddhe śraddhāpayeha naḥ //</div>
+  <div class="verse-vigraha"><div class="lbl"><span class="bl-en lang-en">सन्धिविग्रह · sandhi-vigraha (word by word)</span><span class="bl-mr lang-mr">सन्धिविग्रह · संधी सोडवून शब्दशः</span></div><div class="deva">श्रद्धाम् प्रातः हवामहे श्रद्धाम् मध्यन्दिनम् परि ।<br>श्रद्धाम् सूर्यस्य निम्रुचि श्रद्धे श्रद्धापय इह नः ॥</div><div class="vig-iast">śraddhām prātaḥ havāmahe śraddhām madhyandinam pari /<br>śraddhām sūryasya nimruci śraddhe śraddhāpaya iha naḥ //</div></div>
+  <div class="verse-vigraha"><div class="lbl"><span class="bl-en lang-en">अन्वय · anvaya (prose order)</span><span class="bl-mr lang-mr">अन्वय · गद्य क्रम</span></div><div class="deva">श्रद्धाम् प्रातः हवामहे श्रद्धाम् मध्यन्दिनम् परि । श्रद्धाम् सूर्यस्य निम्रुचि श्रद्धे श्रद्धापय इह नः ।</div><div class="vig-iast">śraddhām prātaḥ havāmahe śraddhām madhyandinam pari । śraddhām sūryasya nimruci śraddhe śraddhāpaya iha naḥ ।</div></div>
+  <div class="verse-trans"><div class="lang-en"><div class="trans-label">English</div><p>Faith we invoke in the morning, faith at midday, faith at the sun&#x27;s setting. O Faith, make us full of faith here.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>प्रातःकाळी आम्ही श्रद्धेचे आवाहन करतो, मध्यान्ही श्रद्धेचे, सूर्यास्तसमयी श्रद्धेचे. हे श्रद्धे, येथे आम्हाला श्रद्धावान कर.</p></div></div>
+</div>
+
+<h2><span class="bl-en lang-en">Word by word</span><span class="bl-mr lang-mr">शब्दार्थ</span></h2>
+
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">श्रद्धा</span>
+    <span class="word-iast">śraddhā</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">noun · feminine · accusative singular</span><span class="bl-mr lang-mr">नाम · स्त्रीलिंगी · द्वितीया एकवचन</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: श्रद्धाम्</span><span class="bl-mr lang-mr">या श्लोकात: श्रद्धाम्</span></div>
+  <p class="word-meaning lang-en">faith (as the direct object — faith itself, proclaimed)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>श्रद्धा (कर्म म्हणून — स्वतः श्रद्धा, जिची घोषणा केली जाते)</p>
+  <div class="word-usage">
+    <div class="deva">श्रद्धां धारयामि ।</div>
+    <div class="usage-iast">śraddhāṃ dhārayāmi.</div>
+    <div class="usage-meaning lang-en">I hold fast to faith.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>मी श्रद्धा धारण करतो.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">प्रातर्</span>
+    <span class="word-iast">prātar</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">indeclinable · adverb of time</span><span class="bl-mr lang-mr">अव्यय · कालवाचक क्रियाविशेषण</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: प्रातः</span><span class="bl-mr lang-mr">या श्लोकात: प्रातः</span></div>
+  <p class="word-meaning lang-en">in the morning, at dawn</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>सकाळी, पहाटे</p>
+  <div class="word-usage">
+    <div class="deva">प्रातः स्नानं कुरु ।</div>
+    <div class="usage-iast">prātaḥ snānaṃ kuru.</div>
+    <div class="usage-meaning lang-en">Bathe in the morning.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>सकाळी स्नान कर.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">हवामहे</span>
+    <span class="word-iast">havāmahe</span>
+  </div>
+  <div><span class="word-grammar">verb · 1st person plural present (ātmanepada) of √ह्वे (&#x27;to call, invoke&#x27;)</span></div>
+  
+  <p class="word-meaning lang-en">we call upon, we invoke</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>आम्ही हाक मारतो, आम्ही आवाहन करतो</p>
+  <div class="word-usage">
+    <div class="deva">वयं देवीं हवामहे ।</div>
+    <div class="usage-iast">vayaṃ devīṃ havāmahe.</div>
+    <div class="usage-meaning lang-en">We invoke the goddess.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>आम्ही देवीचे आवाहन करतो.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">मध्यन्दिन</span>
+    <span class="word-iast">madhyandina</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">noun · neuter · accusative singular (of time)</span><span class="bl-mr lang-mr">नाम · नपुंसकलिंगी · द्वितीया एकवचन (काळ चे)</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: मध्यन्दिनम्</span><span class="bl-mr lang-mr">या श्लोकात: मध्यन्दिनम्</span></div>
+  <p class="word-meaning lang-en">midday, noon (as the time of invocation)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>मध्यान्ह, दुपार (आवाहनाचा काळ म्हणून)</p>
+  <div class="word-usage">
+    <div class="deva">मध्यन्दिनं भोजनं कुरु ।</div>
+    <div class="usage-iast">madhyandinaṃ bhojanaṃ kuru.</div>
+    <div class="usage-meaning lang-en">Take your meal at midday.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>दुपारी भोजन कर.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">सूर्य</span>
+    <span class="word-iast">sūrya</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">noun · masculine · genitive singular</span><span class="bl-mr lang-mr">नाम · पुल्लिंगी · षष्ठी एकवचन</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: सूर्यस्य</span><span class="bl-mr lang-mr">या श्लोकात: सूर्यस्य</span></div>
+  <p class="word-meaning lang-en">of the sun</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>सूर्याचा</p>
+  <div class="word-usage">
+    <div class="deva">सूर्यस्य उदये नमः ।</div>
+    <div class="usage-iast">sūryasyodaye namaḥ.</div>
+    <div class="usage-meaning lang-en">Salutation at the sun&#x27;s rising.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>सूर्योदयी नमस्कार.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">निम्रुचि</span>
+    <span class="word-iast">nimruci</span>
+  </div>
+  <div><span class="word-grammar">noun · feminine · locative singular of नि + √म्रुच् (&#x27;sinking, setting&#x27;)</span></div>
+  
+  <p class="word-meaning lang-en">at the sinking down, at sunset</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>बुडताना, सूर्यास्तसमयी</p>
+  <div class="word-usage">
+    <div class="deva">सूर्यस्य निम्रुचि दीपं ज्वालय ।</div>
+    <div class="usage-iast">sūryasya nimruci dīpaṃ jvālaya.</div>
+    <div class="usage-meaning lang-en">Light the lamp at sunset.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>सूर्यास्तसमयी दिवा लाव.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">श्रद्धा</span>
+    <span class="word-iast">śraddhā</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">noun · feminine · vocative singular</span><span class="bl-mr lang-mr">नाम · स्त्रीलिंगी · संबोधन एकवचन</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: श्रद्धे</span><span class="bl-mr lang-mr">या श्लोकात: श्रद्धे</span></div>
+  <p class="word-meaning lang-en">O Faith! (addressed as goddess)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>हे श्रद्धे! (देवी म्हणून संबोधन)</p>
+  <div class="word-usage">
+    <div class="deva">श्रद्धे मां पाहि ।</div>
+    <div class="usage-iast">śraddhe māṃ pāhi.</div>
+    <div class="usage-meaning lang-en">O Faith, protect me.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>हे श्रद्धे, माझे रक्षण कर.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">श्रद्धापय</span>
+    <span class="word-iast">śraddhāpaya</span>
+  </div>
+  <div><span class="word-grammar">verb · 2nd person singular imperative (causative) of श्रद्धापय (&#x27;to make faithful&#x27;)</span></div>
+  
+  <p class="word-meaning lang-en">make (us) faithful, cause (us) to have faith</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>(आम्हाला) श्रद्धावान कर, (आमच्यात) श्रद्धा निर्माण कर</p>
+  <div class="word-usage">
+    <div class="deva">देवि मां श्रद्धापय ।</div>
+    <div class="usage-iast">devi māṃ śraddhāpaya.</div>
+    <div class="usage-meaning lang-en">O goddess, make me faithful.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>हे देवि, मला श्रद्धावान कर.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">इह</span>
+    <span class="word-iast">iha</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">indeclinable · adverb of place</span><span class="bl-mr lang-mr">अव्यय · स्थानवाचक क्रियाविशेषण</span></span></div>
+  
+  <p class="word-meaning lang-en">here, in this (world, life, matter)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>येथे, या (जगात, जीवनात, विषयात)</p>
+  <div class="word-usage">
+    <div class="deva">इहैव फलं लभते ।</div>
+    <div class="usage-iast">ihaiva phalaṃ labhate.</div>
+    <div class="usage-meaning lang-en">Right here one reaps the fruit.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>येथेच फळ मिळते.</div>
+  </div>
+  
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">परि</span>
+    <span class="word-iast">pari</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">preposition / verbal prefix (indeclinable)</span><span class="bl-mr lang-mr">उपसर्ग / क्रियावाचक उपसर्ग (अव्यय)</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: परि</span><span class="bl-mr lang-mr">या श्लोकात: परि</span></div>
+  <p class="word-meaning lang-en">around, about</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>भोवती, सभोवती</p>
+  <div class="word-usage">
+    <div class="deva">भक्ताः देवालयं परिगच्छन्ति।</div>
+    <div class="usage-iast">bhaktāḥ devālayaṃ parigacchanti.</div>
+    <div class="usage-meaning lang-en">The devotees walk around the temple.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>भक्त देवालयाभोवती प्रदक्षिणा घालतात।</div>
+  </div>
+  <div class="word-xref"><span class="bl-en lang-en">Common word · same meaning in every verse.</span><span class="bl-mr lang-mr">सामान्य शब्द · अर्थ प्रत्येक श्लोकात तोच.</span></div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">नः</span>
+    <span class="word-iast">naḥ</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">pronoun: enclitic dative/genitive/accusative plural of अहम्</span><span class="bl-mr lang-mr">अहम् चे सर्वनाम: संलग्न चतुर्थी/षष्ठी/द्वितीया अनेकवचन रूप</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: नः</span><span class="bl-mr lang-mr">या श्लोकात: नः</span></div>
+  <p class="word-meaning lang-en">to us, for us; of us, our; us</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>आम्हाला; आमचे; आम्हांला</p>
+  <div class="word-usage">
+    <div class="deva">देवः नः रक्षतु।</div>
+    <div class="usage-iast">devaḥ naḥ rakṣatu.</div>
+    <div class="usage-meaning lang-en">May God protect us.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>देव आमचे रक्षण करो.</div>
+  </div>
+  <div class="word-xref"><span class="bl-en lang-en">Common word · same meaning in every verse.</span><span class="bl-mr lang-mr">सामान्य शब्द · अर्थ प्रत्येक श्लोकात तोच.</span></div>
+</article>
+
+<h2><span class="bl-en lang-en">Spiritual meaning</span><span class="bl-mr lang-mr">आध्यात्मिक अर्थ</span></h2>
+<div class="lang-en"><div class="trans-label">English</div><p>The hymn closes by folding faith into the rhythm of the day: prātar, madhyandinam, sūryasya nimruci — morning, noon, sunset. Faith is not a single act but a returning: invoked when the day begins, held at its height, and called upon again as light fails. The final prayer turns causative — śraddhāpaya, &#x27;make (us) faithful&#x27; — the honest admission that even our faith needs giving: we ask faith herself to make us faithful.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>सूक्ताचा शेवट श्रद्धेला दिवसाच्या लयीत गुंफून होतो: प्रातर्, मध्यन्दिनम्, सूर्यस्य निम्रुचि — सकाळ, दुपार, सूर्यास्त. श्रद्धा ही एकच कृती नव्हे तर परत परत येणे आहे: दिवस सुरू होताना आवाहन, त्याच्या शिखरावर धारण, आणि प्रकाश मावळताना पुन्हा हाक. शेवटची प्रार्थना प्रयोजक होते — श्रद्धापय, &#x27;(आम्हाला) श्रद्धावान कर&#x27; — आपली श्रद्धासुद्धा द्यावी लागते ही प्रामाणिक कबुली: आम्ही स्वतः श्रद्धेलाच आम्हाला श्रद्धावान करण्याची विनंती करतो.</p></div>
+
+<h2><span class="bl-en lang-en">Commentaries</span><span class="bl-mr lang-mr">टीका</span></h2>
+<div class="commentary"><div class="src"><span class="bl-en lang-en">Sayana (Vedic commentary tradition)</span><span class="bl-mr lang-mr">सायण (वैदिक टीकापरंपरा)</span></div><div class="lang-en"><p>Sayana notes the threefold invocation follows the three daily savanas, the soma-pressings of morning, midday, and evening. Nimruci is the setting of the sun (ni-mruc, &#x27;sinking down&#x27;). Śraddhāpaya is the causative imperative: &#x27;cause us to have faith&#x27; — the worshipper confesses that faith itself is a gift to be prayed for, not a possession to be claimed.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>सायण नोंदवतात की तिहेरी आवाहन तीन दैनिक सवनांना — प्रातः, मध्यान्ह आणि सायं सोमपिळवणींना — अनुसरते. निम्रुचि म्हणजे सूर्यास्त (नि-म्रुच्, &#x27;खाली बुडणे&#x27;). श्रद्धापय हे प्रयोजक आज्ञार्थ आहे: &#x27;आम्हाला श्रद्धा होऊ दे&#x27; — उपासक कबूल करतो की श्रद्धा ही मागायची देणगी आहे, स्वतःची म्हणून मिरवायची मालमत्ता नव्हे.</p></div></div><div class="commentary"><div class="src"><span class="bl-en lang-en">Sri Aurobindo (Vedic reading)</span><span class="bl-mr lang-mr">श्रीअरविंद (वैदिक वाचन)</span></div><div class="lang-en"><p>Aurobindo reads the three times as the soul&#x27;s whole day: the morning of aspiration, the noon of labour, the evening when strength sinks like the sun. Faith invoked at all three means the inner consent renewed at every phase — beginning, effort, and ending. Śraddhāpaya is the summit of the hymn: the soul asking to be made capable of its own asking.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>श्रीअरविंद तीन काळांना आत्म्याचा संपूर्ण दिवस म्हणून वाचतात: अभीप्सेची सकाळ, श्रमाची दुपार, आणि शक्ती सूर्याप्रमाणे बुडणारी संध्याकाळ. तिन्ही वेळी आवाहन केलेली श्रद्धा म्हणजे प्रत्येक टप्प्यावर — सुरुवात, प्रयत्न आणि शेवट — नूतनीकृत आंतरिक संमती. श्रद्धापय हे सूक्ताचे शिखर आहे: स्वतःच्या मागणीला समर्थ होण्यासाठी आत्म्याची विनंती.</p></div></div><div class="commentary"><div class="src"><span class="bl-en lang-en">Devotional (bhakti) reading</span><span class="bl-mr lang-mr">भक्तिपर (भक्ती) वाचन</span></div><div class="lang-en"><p>This verse is a complete daily practice in two lines: greet faith in the morning, reaffirm it at noon, and cling to it at nightfall. The last line is the devotee&#x27;s humblest and boldest prayer at once — &#x27;make me faithful&#x27; — admitting that faith wavers, and trusting the goddess of faith to steady it. End every day with it.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>हा श्लोक दोन ओळींत संपूर्ण दैनिक साधना आहे: सकाळी श्रद्धेचे स्वागत करा, दुपारी तिची पुनःपुष्टी करा, आणि संध्याकाळी तिला घट्ट धरा. शेवटची ओळ भक्ताची एकाच वेळी नम्रतम आणि धाडसी प्रार्थना आहे — &#x27;मला श्रद्धावान कर&#x27; — श्रद्धा डळमळते हे कबूल करून, आणि तिला स्थिर करण्यासाठी श्रद्धेच्या देवीवर विश्वास ठेवून. प्रत्येक दिवसाचा शेवट हिने करा.</p></div></div>
+
+<div class="pagenav"><a href="#verse-shraddha-suktam-4"><div class="lbl"><span class="bl-en lang-en">← Previous</span><span class="bl-mr lang-mr">← मागील</span></div><div><span class="bl-en lang-en">Verse 4</span><span class="bl-mr lang-mr">श्लोक 4</span></div></a><a class="next" href="#stotra-shraddha-suktam"><div class="lbl"><span class="bl-en lang-en">Next →</span><span class="bl-mr lang-mr">पुढील →</span></div><div><span class="bl-en lang-en">Index</span><span class="bl-mr lang-mr">सूची</span></div></a></div>
+</section>
+<div class="jayjay end deva">॥ श्रीगुरुभ्यो नमः ॥</div>
+<div class="footer"><span class="bl-en lang-en">Sanskrit Stotras · a local library — works offline, no internet needed.</span><span class="bl-mr lang-mr">संस्कृत स्तोत्रे · स्थानिक ग्रंथालय — ऑफलाइन चालते, इंटरनेट लागत नाही.</span></div>
+</div>
+
+<script>
+(function(){
+  var LANG_KEY = 'stotra-lang';
+  function applyLang(l){
+    document.body.setAttribute('data-lang', l);
+    var btns = document.querySelectorAll('[data-setlang]');
+    for(var i = 0; i < btns.length; i++)
+      btns[i].classList.toggle('on', btns[i].getAttribute('data-setlang') === l);
+    try { localStorage.setItem(LANG_KEY, l); } catch(e) {}
+  }
+  var initLang = 'both';
+  try { initLang = localStorage.getItem(LANG_KEY) || 'both'; } catch(e) {}
+  applyLang(initLang);
+  document.addEventListener('click', function(e){
+    var b = e.target.closest ? e.target.closest('[data-setlang]') : null;
+    if(b) applyLang(b.getAttribute('data-setlang'));
+  });
+  function route(){
+    var h = location.hash || '';
+    var m, el = null;
+    if((m = h.match(/^#verse-([A-Za-z0-9-]+)-([0-9]+)$/))){
+      el = document.getElementById('verse-' + m[1] + '-' + m[2]);
+    } else if((m = h.match(/^#stotra-([A-Za-z0-9-]+)$/))){
+      el = document.getElementById('stotra-' + m[1]);
+    }
+    if(!el) el = document.querySelector('.view.active') || document.querySelector('.view');
+    var views = document.querySelectorAll('.view');
+    for(var i = 0; i < views.length; i++) views[i].classList.remove('active');
+    if(el){
+      el.classList.add('active');
+      document.title = el.getAttribute('data-title') || 'Sanskrit Stotras';
+    }
+    window.scrollTo(0, 0);
+  }
+  window.addEventListener('hashchange', route);
+  route();
+  var notes = document.querySelectorAll('textarea[data-notes]');
+  for(var i = 0; i < notes.length; i++)(function(ta){
+    var key = 'stotra-notes|' + ta.getAttribute('data-notes');
+    try { ta.value = localStorage.getItem(key) || ''; } catch(e) {}
+    var saved = ta.parentElement.querySelector('.notes-saved');
+    ta.addEventListener('input', function(){
+      try { localStorage.setItem(key, ta.value); } catch(e) {}
+      if(saved){ saved.textContent = 'Saved \u2713';
+        clearTimeout(ta._t); ta._t = setTimeout(function(){ saved.textContent=''; }, 1500); }
+    });
+  })(notes[i]);
+})();
+</script>
+
+</body>
+</html>
