@@ -129,7 +129,15 @@ body[data-lang="both"] .tag .bl-mr,body[data-lang="both"] .toc a .bl-mr{display:
 body[data-lang="both"] .tag .bl-mr::before,body[data-lang="both"] .toc a .bl-mr::before{content:" / ";opacity:.6}
 body[data-lang="both"] .verse-link{flex-wrap:wrap;row-gap:.3rem}body[data-lang="both"] .verse-link .verse-num{min-width:0}
 body[data-lang="both"] .verse-link>span:last-child{flex:1 1 16rem}
-/*CSS-POLISH-2*/body[data-lang="both"] .bl-mr{display:block;margin-top:.12em}/*CSS-BLOCK*/</style>
+/*CSS-POLISH-2*/body[data-lang="both"] .bl-mr{display:block;margin-top:.12em}/*CSS-BLOCK*/
+/* verse-labels */
+.pillrow{display:flex;gap:.6rem;flex-wrap:wrap;align-items:center;justify-content:inherit;margin:0 0 .8rem}
+.pillrow .speaker,.pillrow .chandas{display:inline-block;background:var(--accent-soft);color:var(--accent);border-radius:20px;padding:.25rem 1rem;font-size:.95rem;line-height:1.5;margin:0}
+.pillrow .lang-mr,.pillrow .lang-en{display:inline;margin:0;font-size:inherit;color:inherit}
+body[data-lang="en"] .pillrow .lang-mr{display:none}
+body[data-lang="mr"] .pillrow .lang-en{display:none}
+body[data-lang="en"] .pillrow .lang-sep,body[data-lang="mr"] .pillrow .lang-sep{display:none}
+</style>
 </head>
 <body data-lang="both">
 <div class="wrap">
@@ -150,6 +158,7 @@ body[data-lang="both"] .verse-link>span:last-child{flex:1 1 16rem}
 </div>
 <h1><span class="bl-en lang-en">Perils and Mantras</span><span class="bl-mr lang-mr">संकटे आणि मंत्र</span></h1>
 <p class="meta"><span class="bl-en lang-en">Shiva Kavacham · 13 verses</span><span class="bl-mr lang-mr">शिवकवचम् · 13 श्लोक</span></p>
+<div class="pillrow"><span class="speaker">Rishabha</span></div>
 <p><span class="bl-en lang-en">Dangers on the road, the turn to japa, the praise of vibhūti and bhasma, the six seed-mantras, and the release of the quarters.</span><span class="bl-mr lang-mr">वाटेवरील संकटे, जपाकडे वळणे, विभूती आणि भस्माची स्तुती, सहा बीजमंत्र आणि दिशांचे विमोचन.</span></p>
 <h2 ><span class="lang-en">Verses</span><span class="lang-mr"><br>श्लोक</span></h2>
 
